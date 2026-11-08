@@ -33,6 +33,7 @@
     .cf-briefing { min-height:120px; margin:6px 0 16px; color:#e6d0ff; font-size:clamp(14px,2vw,18px); line-height:1.7; font-style:italic; text-shadow:0 2px 8px #000; }
     .cf-briefing-sub { color:#8a7aa0; font-size:12px; letter-spacing:.25em; margin-bottom:12px; }
     .cf-credit { position:absolute; bottom:10px; width:100%; font-size:11px; color:#7c6a90; pointer-events:none; }
+    .cf-sound-hint { bottom:auto; top:12px; text-align:center; letter-spacing:.2em; color:#b99be0; }
 
     .hidden { display:none !important; }
 
@@ -717,13 +718,20 @@ const MUSIC = {
 const music = {
     current: null, el: null, target: 0, fading: [],
     play(name, vol = 1) {
-        if (this.current === name && this.el) { this.target = vol; return; }
+        if (this.current === name && this.el) { this.target = vol; if (this.el.paused) this.resume(); return; }
         if (this.el) this.fading.push(this.el);
         const el = new Audio(MUSIC[name]);
         el.loop = true; el.volume = 0; el.preload = 'auto';
-        el.play().catch(() => {});
+        el.play().catch(() => {});   // refused until the page has had a user gesture; resume() retries
         this.el = el; this.current = name; this.target = vol;
     },
+    /* retry a track whose play() was refused by the browser's autoplay policy */
+    resume() {
+        const el = this.el;
+        if (!el || !el.paused) return;
+        try { const p = el.play(); if (p && p.catch) p.catch(() => {}); } catch (e) { }
+    },
+    get playing() { return !!this.el && !this.el.paused; },
     update() {
         if (this.el) {
             const t = this.target * opts.musicVol;
@@ -784,7 +792,13 @@ function activateSfxPlayback() {
     const ctx = ensureSfxCtx();
     if (ctx && ctx.state === 'suspended') ctx.resume().catch(() => {});
 }
-function playSnd(s, vol = 1, pitch = 1) { if (soundModeAllows('synth', s)) s.play(undefined, vol, pitch); }
+const synthLastStart = new WeakMap();
+function playSnd(s, vol = 1, pitch = 1) {
+    if (!soundModeAllows('synth', s)) return;
+    const now=performance.now(),last=synthLastStart.get(s);
+    if(last!==undefined&&now-last<40)return; // coalesce identical same-frame impacts
+    synthLastStart.set(s,now);s.play(undefined,vol,pitch);
+}
 
 /* ─── file-based SFX (SFX/ folder) — HTMLAudioElement works on file:// where fetch fails ── */
 const SFX_FILES = {
@@ -833,15 +847,74 @@ let sfxWarmStarted = false;
 const SFX_MAX_ACTIVE = { laserShot: 3, scatterShot: 2, arcShot: 3, plasmaShot: 2, reload: 2, plasmaReload: 2, creature: 3, wingFlap: 3, bossRoar: 3, enemyDie: 3, unburrow: 3 };
 const SFX_MAX_ACTIVE_DEFAULT = 5;
 const sfxActive = {};                      // key -> currently-playing count
-function sfxReserve(key) {
-    const max = SFX_MAX_ACTIVE[key] || SFX_MAX_ACTIVE_DEFAULT;
-    const cur = sfxActive[key] || 0;
-    if (cur >= max) return false;
-    sfxActive[key] = cur + 1;
-    return true;
+// One shared budget across file effects; local guns, damage and objectives win
+// over distant impacts/ambience. No delayed queue of stale combat sounds.
+const sfxVoices = new Set(), sfxLastStart = new Map();
+const sfxMixStats = { requested:0, started:0, dropped:0, stolen:0, peakVoices:0 };
+const SFX_VOICE_LIMIT = 16;
+let sfxBus = null;
+function sfxPriority(key, local) {
+    if (['droneAlert','reload','plasmaReload','accessOk','accessDeny','empty'].includes(key)) return 4;
+    if (local && ['laserShot','scatterShot','arcShot','plasmaShot','unitHit','armorHit'].includes(key)) return 3;
+    if (['explode','bossRoar','screech'].includes(key)) return 2;
+    return 1;
 }
-function sfxRelease(key) { if ((sfxActive[key] || 0) > 0) sfxActive[key]--; }
-function sfxReleaseAfter(key, ms) { setTimeout(() => sfxRelease(key), ms); }
+function sfxAdmit(key, gain, local) {
+    sfxMixStats.requested++;
+    const now=performance.now(), priority=sfxPriority(key,local);
+    const cooldown=key==='laserSparks'?55:['wingFlap','creature','unburrow'].includes(key)?100:priority>=3?20:35;
+    const cooldownKey=key+(priority>=3?':important':':world');
+    const last=sfxLastStart.get(cooldownKey);
+    const remoteGun=priority===1&&['laserShot','scatterShot','arcShot','plasmaShot'].includes(key);
+    if(remoteGun&&(sfxActive[key]||0)>=(SFX_MAX_ACTIVE[key]||3)-1){sfxMixStats.dropped++;return null;}
+    if (last!==undefined && now-last<cooldown || (sfxActive[key]||0)>=(SFX_MAX_ACTIVE[key]||SFX_MAX_ACTIVE_DEFAULT)) {sfxMixStats.dropped++;return null;}
+    const capacity=key==='droneAlert'?SFX_VOICE_LIMIT:priority>=3?SFX_VOICE_LIMIT-1:SFX_VOICE_LIMIT-4;
+    if (sfxVoices.size>=capacity) {
+        const victim=[...sfxVoices].filter(v=>!v.retiring&&v.priority<priority).sort((a,b)=>a.priority-b.priority||a.gain-b.gain)[0];
+        if (!victim || !victim.fade) {sfxMixStats.dropped++;return null;}
+        // Reserve a bounded release tail; do not repeatedly steal fading voices.
+        victim.retiring=true;victim.fade();sfxMixStats.stolen++;
+        if(sfxVoices.size>=capacity+2){sfxMixStats.dropped++;return null;}
+    }
+    const voice={key,priority,gain,retiring:false,fade:null};
+    sfxVoices.add(voice);sfxActive[key]=(sfxActive[key]||0)+1;
+    voice.release=()=>{if(!sfxVoices.delete(voice))return;sfxActive[key]=Math.max(0,(sfxActive[key]||0)-1);};
+    voice.started=()=>{sfxLastStart.set(cooldownKey,now);sfxMixStats.started++;sfxMixStats.peakVoices=Math.max(sfxMixStats.peakVoices,sfxVoices.size);};
+    return voice;
+}
+/* ── CP3-E-A4 SFX mix profiles ────────────────────────────────────────────────────────────
+   Bus gains + compressor + HTML-fallback voice factor.  `restore` (default) brings SFX loudness
+   back to within ~1 dB of the pre-CP3-E-A level while the compressor still protects peaks;
+   `current` is the CP3-E-A/A2 mix (~9 dB quieter); `original` is the pre-CP3-E-A unity chain with
+   the limiter bypassed (REFERENCE ONLY: it clips under dense fire at high slider settings).
+   Listening A/B (also works on file://):  ?sfxMix=current | restore | original
+   A 150 ms latency/lead timing experiment was measured and NOT adopted; see MILESTONE-4.3-CP3-E-A4.md. */
+const SFX_MIX_PROFILES = {
+    current:  { input:.45, output:.8, threshold:-6, knee:6, ratio:12, attack:.003, release:.12, fallback:.36 },
+    original: { input:1,   output:1,  threshold:0,  knee:0, ratio:1,  attack:.003, release:.25, fallback:1 },
+    restore:  { input:.8,  output:.9, threshold:-6, knee:6, ratio:12, attack:.003, release:.12, fallback:.6 },
+};
+const SFX_EXP = (() => {
+    let q = null; try { q = new URLSearchParams(location.search); } catch (e) { }
+    return { mix: q && SFX_MIX_PROFILES[q.get('sfxMix')] ? q.get('sfxMix') : 'restore' };
+})();
+const SFX_MIX = SFX_MIX_PROFILES[SFX_EXP.mix];
+/* HTML-fallback voices cannot use the Web Audio limiter (file-origin media can't be routed), so the
+   top of the SFX slider gives headroom back progressively: unchanged up to 60%, then the per-voice
+   factor shrinks by sqrt(.6/slider).  The slider still gets louder all the way to 100%. */
+function sfxFallbackFactor() {
+    const v = opts.sfxVol;
+    return SFX_MIX.fallback * (v > .6 ? Math.sqrt(.6 / v) : 1);
+}
+function ensureSfxBus(ctx) {
+    if(sfxBus)return sfxBus;
+    const input=ctx.createGain(), limiter=ctx.createDynamicsCompressor(), output=ctx.createGain(), m=SFX_MIX;
+    // Preserve the user's slider at each voice; this is fixed mixing headroom.
+    input.gain.value=m.input;limiter.threshold.value=m.threshold;limiter.knee.value=m.knee;
+    limiter.ratio.value=m.ratio;limiter.attack.value=m.attack;limiter.release.value=m.release;
+    output.gain.value=m.output;input.connect(limiter);limiter.connect(output);output.connect(ctx.destination);
+    sfxBus={input,output,limiter};return sfxBus;
+}
 
 /* distance-based volume falloff (2D world distance to the player); no position = player-local/UI = full volume */
 const SFX_MAX_DIST = 130;
@@ -928,50 +1001,48 @@ function initFileSfx() {
         for (const src of SFX_FILES[key]) loadSfxBuffer(key, src);
     }
 }
-function playFileSfxAudio(key, vol, pitch) {   // fallback: pooled <audio> elements (pre-warmed); vol is FINAL
-    const pools = fileSfxAudio[key];
-    if (!pools) return;
-    const pool = pools[randInt(pools.length)];
-    let el = null;
-    for (const c of pool) { if (c.paused || c.ended) { el = c; break; } }
-    if (!el) el = pool[randInt(pool.length)];
+function playFileSfxAudio(key, vol, pitch, voice) {
+    const pools=fileSfxAudio[key];
+    if(!pools){voice.release();return;}
+    const pool=pools[randInt(pools.length)];
+    const el=pool.find(c=>c.paused||c.ended);
+    // Never rewind an audible voice to obtain a free slot.
+    if(!el){sfxMixStats.dropped++;voice.release();return;}
     try {
-        el.__cfWarming = false;
-        el.volume = clamp(vol, 0, 1);
-        el.playbackRate = pitch;
-        if (el.readyState >= 1) { try { el.currentTime = 0; } catch (e) { } }
-        const p = el.play();
-        if (p && p.catch) p.catch(() => {});
-    } catch (e) { }
+        // Pitch variation must resample (as the Web Audio path does). The element default
+        // preservesPitch=true time-stretches every pitch-varied clip, which both changes the
+        // intended sound and runs the stretch algorithm on dense gunfire.
+        if(el.preservesPitch!==false)el.preservesPitch=false;
+        el.__cfWarming=false;el.volume=clamp(vol*sfxFallbackFactor(),0,1);el.playbackRate=pitch;
+        if(el.readyState>=1)el.currentTime=0;
+        const release=()=>{el.removeEventListener('ended',release);el.removeEventListener('error',release);voice.release();};
+        el.addEventListener('ended',release);el.addEventListener('error',release);
+        const promise=el.play();voice.started();
+        if(promise&&promise.catch)promise.catch(release);
+    }catch(e){voice.release();}
 }
 function playFileSfx(key, vol = 0.5, pitch = 1, px, py) {
-    if (!soundModeAllows('file', key)) return;
-    const gain = sfxGainFrom(px, py);
-    if (gain <= 0.02) return;                 // too far to be heard
-    if (!sfxReserve(key)) return;             // per-key simultaneous-play cap
-    const finalVol = clamp(vol * opts.sfxVol * gain, 0, 1);
-    const bufs = fileSfx[key];
-    if (bufs && bufs.length > 0) {            // Web Audio path (low latency, polyphonic)
-        const ctx = ensureSfxCtx();
-        if (ctx) {
-            const buf = bufs[randInt(bufs.length)];
-            sfxReleaseAfter(key, ((buf.duration || 0.4) / Math.max(0.1, pitch)) * 1000 + 90);
-            try {
-                const src = ctx.createBufferSource();
-                src.buffer = buf;
-                src.playbackRate.value = pitch;
-                const g = ctx.createGain();
-                g.gain.value = finalVol;
-                src.connect(g);
-                g.connect(ctx.destination);
-                src.start(0);
-                src.onended = () => { try { src.disconnect(); g.disconnect(); } catch (e) { } };
-                return;
-            } catch (e) { /* fall through to the HTMLAudioElement pool */ }
-        }
+    if(!soundModeAllows('file',key))return;
+    const gain=sfxGainFrom(px,py), finalVol=clamp(vol*opts.sfxVol*gain,0,1);
+    if(gain<=.02||finalVol<=.001)return;
+    pitch=Number.isFinite(pitch)?clamp(pitch,.25,4):1;
+    const voice=sfxAdmit(key,finalVol,px===undefined||py===undefined||Math.hypot(player.pos.x-px,player.pos.y-py)<1);if(!voice)return;
+    const bufs=fileSfx[key];
+    if(bufs?.length){
+        const ctx=ensureSfxCtx();
+        if(ctx)try{
+            const buffer=bufs[randInt(bufs.length)],src=ctx.createBufferSource(),g=ctx.createGain(),now=ctx.currentTime;
+            src.buffer=buffer;src.playbackRate.value=pitch;
+            const duration=buffer.duration/pitch,attack=Math.min(.004,duration/4),end=now+duration;
+            g.gain.setValueAtTime(0,now);g.gain.linearRampToValueAtTime(finalVol,now+attack);
+            g.gain.setValueAtTime(finalVol,Math.max(now+attack,end-.008));g.gain.linearRampToValueAtTime(0,end);
+            src.connect(g);g.connect(ensureSfxBus(ctx).input);
+            voice.fade=()=>{const t=ctx.currentTime;if(g.gain.cancelAndHoldAtTime)g.gain.cancelAndHoldAtTime(t);else{const value=g.gain.value;g.gain.cancelScheduledValues(t);g.gain.setValueAtTime(value,t);}g.gain.linearRampToValueAtTime(0,t+.012);src.stop(t+.015);};
+            src.onended=()=>{src.disconnect();g.disconnect();voice.release();};
+            src.start();voice.started();return;
+        }catch(e){voice.release();return;}
     }
-    sfxReleaseAfter(key, 520);              // rough estimate; pool size also bounds concurrency
-    playFileSfxAudio(key, finalVol, pitch); // always-available fallback path
+    playFileSfxAudio(key,finalVol,pitch,voice);
 }
 /* every laser bolt uses the SFX/ sparks on impact (volume falls off with distance) */
 function boltImpactSfx(x, y) {
@@ -11185,6 +11256,7 @@ function createContinuedMission4Snapshot() {
         squadCommand,
         squad:persistentSquadSnapshot(),
         securityTurret: !!campaignRun.worldState.securityTurret,
+        m4AlarmPlayed: !!campaignRun.worldState.m4AlarmPlayed,
         turretFireT: campaignContent.lab?.turret.fireT || 0,
         securityPortalSealed: !!campaignRun.worldState.securityPortalSealed,
         securityPortalRecovery: !!campaignRun.worldState.securityPortalRecovery,
@@ -11231,6 +11303,7 @@ function applyContinuedMission4Snapshot(snapshot) {
     campaignRun.entryMode = 'continued'; campaignRun.restartSnapshot = boundary;
     campaignRun.chapterStats = Array.isArray(boundary.chapterStats) ? boundary.chapterStats.slice(0,4) : [];
     campaignRun.worldState.securityTurret = !!boundary.securityTurret; campaignRun.enemyIntel = !!boundary.enemyIntel;
+    campaignRun.worldState.m4AlarmPlayed = boundary.m4AlarmPlayed === true;
     missionTime = Math.max(0, Number(boundary.missionTime) || 0); kills = Math.max(0, boundary.kills | 0);
     totalAmmoCrafted = Math.max(0, boundary.totalAmmoCrafted | 0); totalMedkitsCrafted = Math.max(0, boundary.totalMedkitsCrafted | 0);
     const savedPlayer = boundary.player || {};
@@ -11803,6 +11876,7 @@ function buildOverlays() {
     start.className = 'cf-overlay';
     start.innerHTML = `
         <div class="cf-title">CHARGE FRONT</div>
+        <div class="cf-credit cf-sound-hint hidden" id="sound-hint" role="status">CLICK OR PRESS ANY KEY TO ENABLE SOUND</div>
 
         <div class="cf-menu" id="menu-buttons">
             <button class="cf-menu-btn" id="btn-campaign">CAMPAIGN</button>
@@ -12048,17 +12122,39 @@ async function boot() {
     }
     if (PREVIEW || FACILITY_CAPTURE) { start.classList.add('hidden'); return; }
     LJS.setInputPreventDefault(false);   // menu visible → allow HTML controls (sliders / checkboxes / selects)
-    /* start ambient music on the first user gesture (browsers block autoplay before that) */
-    const firstGesture = () => {
+    /* Audio unlock.  Browsers refuse audio until the page has had a user gesture, so the menu
+       tries to start music immediately (it plays if the browser allows it) and otherwise every
+       gesture retries until music, the SFX context and LittleJS's own context are all running.
+       Notes: a mouse `pointerdown` is not an activating event in Chromium (`mousedown`/`click`/
+       `keydown` are), and the menu overlays stop `mousedown` propagating, so LittleJS never
+       resumes its own AudioContext (ZzFX sounds, ambient wind) — it is resumed here instead. */
+    const soundHint = document.getElementById('sound-hint');
+    const lj = () => LJS.audioContext;
+    const audioUnlocked = () => music.playing && (!sfxCtx || sfxCtx.state === 'running') && (!lj() || LJS.audioIsRunning());
+    const startWind = () => {
+        if (windStarted || !LJS.audioIsRunning()) return;
+        windStarted = true; sfx.wind.play(undefined, 0.35, 1);   // looping ambient wind (audio #20)
+    };
+    const UNLOCK_EVENTS = ['pointerdown', 'pointerup', 'mousedown', 'click', 'touchend', 'keydown'];
+    let unlockTimer = 0;
+    const syncUnlock = () => {
+        if (soundHint) soundHint.classList.toggle('hidden', music.playing);
+        if (!audioUnlocked()) return;
+        for (const type of UNLOCK_EVENTS) window.removeEventListener(type, unlockAudio, true);
+        clearInterval(unlockTimer);
+    };
+    function unlockAudio() {
         ensureSfxCtx();                       // create/resume the SFX AudioContext inside this gesture
         warmFileSfx();                        // pre-decode fallback elements (only if XHR was blocked)
-        if (!music.current) music.play('safe', 0.7);
-        if (!windStarted) { windStarted = true; sfx.wind.play(undefined, 0.35, 1); }   // looping ambient wind (audio #20)
-        window.removeEventListener('pointerdown', firstGesture);
-        window.removeEventListener('keydown', firstGesture, true);
-    };
-    window.addEventListener('pointerdown', firstGesture);
-    window.addEventListener('keydown', firstGesture, true); // audio gesture still reaches us before menu input isolation
+        if (!music.current) music.play('safe', 0.7); else music.resume();
+        const ctx = lj();
+        if (ctx && !LJS.audioIsRunning()) ctx.resume().then(startWind, () => {}); else startWind();
+        setTimeout(syncUnlock, 300);
+    }
+    for (const type of UNLOCK_EVENTS) window.addEventListener(type, unlockAudio, true);   // capture: before menu input isolation
+    music.play('safe', 0.7);                  // autoplay attempt (silently refused when the browser requires a gesture)
+    unlockTimer = setInterval(syncUnlock, 500);
+    setTimeout(syncUnlock, 300);
 
     /* main menu navigation */
     const el = (id) => document.getElementById(id);
@@ -12764,7 +12860,8 @@ window.__cf = {
         return {
             mode: webBufs > 0 ? 'web-audio' : 'fallback(audio)',
             webAudioBuffers: webBufs, fallbackAudioEls: audioEls, ctxState: sfxCtx ? sfxCtx.state : 'none',
-            active: Object.assign({}, sfxActive),
+            active: Object.assign({}, sfxActive), mixer: {...sfxMixStats, voices:sfxVoices.size, limit:SFX_VOICE_LIMIT, reduction:sfxBus?.limiter.reduction||0},
+            experiment: { ...SFX_EXP, profile: SFX_MIX, baseLatency: sfxCtx?.baseLatency ?? null, outputLatency: sfxCtx?.outputLatency ?? null },
         };
     },
     setPhase(p) { phase = p; },

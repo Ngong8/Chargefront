@@ -47,5 +47,5 @@ for(const sync of [1,1.5]){
 }
 for(const file of ['src/progression.js','tests/helpers/endless-economy-model.mjs','tests/endless-economy.mjs']){const result=spawnSync(process.execPath,['--check',file],{encoding:'utf8'});assert.equal(result.status,0,result.stderr);}
 const syntax=spawnSync(process.execPath,['--check','--input-type=module'],{input:html.match(/<script type="module">([\s\S]*?)<\/script>/)[1],encoding:'utf8'});assert.equal(syntax.status,0,syntax.stderr);
-writeFileSync(root+'/state.json',JSON.stringify({passed:true,campaignRolls,introRolls,heavyRolls,rates,bankSplittingCases:800,htmlAllowedEdits:3,savedQuantities:'No clamps, migrations or rerolls; material and passive bulk/split results match'},null,2));
+writeFileSync((process.env.CF_ARTIFACT_DIR||root)+'/state.json',JSON.stringify({passed:true,campaignRolls,introRolls,heavyRolls,rates,bankSplittingCases:800,htmlAllowedEdits:3,savedQuantities:'No clamps, migrations or rerolls; material and passive bulk/split results match'},null,2));
 console.log('PASS CP3-C economy: Campaign/intro/heavy drop streams exact, staged fodder/brood rewards, power modifiers, bank batching invariant, prior balances preserved, exact CP3-C HTML call sites and syntax');

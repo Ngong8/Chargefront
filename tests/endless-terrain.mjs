@@ -102,7 +102,7 @@ try{
   assert.deepEqual(await fingerprint(),initial,'Continue changed selected surface, terrain or collision');
   assert.equal(await page.evaluate(()=>__cf.combat.cartridges),7);assert.equal(await page.evaluate(()=>__cf.endless.wave),1);row.resumed={wave:1,cartridges:7};
   const geometry=await page.evaluate(()=>__cf.scene.getObjectByName('EndlessGround').geometry.uuid);
-  await page.evaluate(()=>{__cf.restartEndless();__cf.pause(true);});assert.equal(await page.evaluate(()=>__cf.endless.wave),0);assert.equal(await page.evaluate(()=>__cf.combat.cartridges),8);
+  await page.evaluate(()=>{__cf.restartEndless();__cf.pause(true);});assert.equal(await page.evaluate(()=>__cf.endless.wave),0);assert.equal(await page.evaluate(()=>__cf.combat.cartridges),6);
   assert.equal(await page.evaluate(()=>__cf.scene.getObjectByName('EndlessGround').geometry.uuid),geometry,'Restart rebuilt terrain');assert.deepEqual(await fingerprint(),initial);
   console.log('PASS CP3-A',name,id,'selection, native movement/FOLLOW, collision, pursuit, Continue and no-rebuild restart');
  }

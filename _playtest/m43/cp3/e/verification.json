@@ -1,0 +1,528 @@
+{
+  "checked": "2026-11-07T11:50:23.967Z",
+  "branch": "milestone-4.3",
+  "head": "b2aae3a72026070f6f1f02c502723f922e3e08d0",
+  "productionUnchanged": false,
+  "productionDelta": {
+    "file": "chargefront.html",
+    "addedLines": 2,
+    "scope": "Persist/restore M4 alarm latch only",
+    "exactAllowlistPassed": true,
+    "allSrcModulesUnchanged": true
+  },
+  "indexEmpty": true,
+  "stashUnchanged": true,
+  "originalUntrackedPathsPresent": 1631,
+  "syntax": true,
+  "diffCheck": true,
+  "htmlSHA256": "44299d5f5d67fb111a5b1808fbf9d22c691aa4ce696cbd2d9f4e972df2248a66",
+  "modifiedTracked": [
+    "chargefront.html",
+    "tests/cp3r.mjs",
+    "tests/endless-director-state.mjs",
+    "tests/endless-director.mjs",
+    "tests/endless-economy-state.mjs",
+    "tests/endless-economy.mjs",
+    "tests/endless-replayability-state.mjs",
+    "tests/endless-terrain.mjs",
+    "tests/helpers/endless-economy-model.mjs",
+    "tests/results-flow.mjs"
+  ],
+  "newTests": [
+    "tests/cp3e-run.mjs",
+    "tests/cp3e-extended.mjs",
+    "tests/cp3e-economy.mjs",
+    "tests/cp3e-evidence.mjs"
+  ],
+  "latestSuites": [
+    {
+      "job": "combat-state",
+      "started": "2026-11-07T10:41:50.416Z",
+      "seconds": 0.356,
+      "code": 0,
+      "signal": null,
+      "log": "combat-state/console.log",
+      "batch": "state-runs.json"
+    },
+    {
+      "job": "progression-state",
+      "started": "2026-11-07T11:40:10.798Z",
+      "seconds": 0.078,
+      "code": 0,
+      "signal": null,
+      "log": "postfix-progression-state.log",
+      "batch": "postfix-runs.json"
+    },
+    {
+      "job": "objective-hud-state",
+      "started": "2026-11-07T10:41:50.923Z",
+      "seconds": 0.091,
+      "code": 0,
+      "signal": null,
+      "log": "objective-hud-state/console.log",
+      "batch": "state-runs.json"
+    },
+    {
+      "job": "relay-routing-state",
+      "started": "2026-11-07T10:41:51.017Z",
+      "seconds": 0.216,
+      "code": 0,
+      "signal": null,
+      "log": "relay-routing-state/console.log",
+      "batch": "state-runs.json"
+    },
+    {
+      "job": "environment-placement-state",
+      "started": "2026-11-07T10:41:51.235Z",
+      "seconds": 0.138,
+      "code": 0,
+      "signal": null,
+      "log": "environment-placement-state/console.log",
+      "batch": "state-runs.json"
+    },
+    {
+      "job": "campaign-terrain-state",
+      "started": "2026-11-07T10:41:51.376Z",
+      "seconds": 0.806,
+      "code": 0,
+      "signal": null,
+      "log": "campaign-terrain-state/console.log",
+      "batch": "state-runs.json"
+    },
+    {
+      "job": "enemy-tactics-state",
+      "started": "2026-11-07T10:41:52.185Z",
+      "seconds": 0.227,
+      "code": 0,
+      "signal": null,
+      "log": "enemy-tactics-state/console.log",
+      "batch": "state-runs.json"
+    },
+    {
+      "job": "results-state",
+      "started": "2026-11-07T11:40:10.878Z",
+      "seconds": 0.521,
+      "code": 0,
+      "signal": null,
+      "log": "postfix-results-state.log",
+      "batch": "postfix-runs.json"
+    },
+    {
+      "job": "cp2r-state",
+      "started": "2026-11-07T11:40:11.400Z",
+      "seconds": 0.36,
+      "code": 0,
+      "signal": null,
+      "log": "postfix-cp2r-state.log",
+      "batch": "postfix-runs.json"
+    },
+    {
+      "job": "endless-terrain-state",
+      "started": "2026-11-07T11:40:11.761Z",
+      "seconds": 0.609,
+      "code": 0,
+      "signal": null,
+      "log": "postfix-endless-terrain-state.log",
+      "batch": "postfix-runs.json"
+    },
+    {
+      "job": "endless-director-state",
+      "started": "2026-11-07T10:41:54.588Z",
+      "seconds": 0.479,
+      "code": 0,
+      "signal": null,
+      "log": "endless-director-state/console.log",
+      "batch": "state-runs.json"
+    },
+    {
+      "job": "endless-economy-state",
+      "started": "2026-11-07T10:56:04.122Z",
+      "seconds": 1.06,
+      "code": 0,
+      "signal": null,
+      "log": "state-post-endless-economy-state.log",
+      "batch": "state-post-runs.json"
+    },
+    {
+      "job": "endless-replayability-state",
+      "started": "2026-11-07T10:56:05.185Z",
+      "seconds": 10.393,
+      "code": 0,
+      "signal": null,
+      "log": "state-post-endless-replayability-state.log",
+      "batch": "state-post-runs.json"
+    },
+    {
+      "job": "cp3r",
+      "started": "2026-11-07T11:40:12.371Z",
+      "seconds": 35.348,
+      "code": 0,
+      "signal": null,
+      "log": "postfix-cp3r.log",
+      "batch": "postfix-runs.json"
+    },
+    {
+      "job": "endless-replayability",
+      "started": "2026-11-07T10:43:17.414Z",
+      "seconds": 139.939,
+      "code": 0,
+      "signal": null,
+      "log": "endless-retry-endless-replayability.log",
+      "batch": "endless-retry-runs.json"
+    },
+    {
+      "job": "endless-economy",
+      "started": "2026-11-07T11:37:57.797Z",
+      "seconds": 75.08,
+      "code": 0,
+      "signal": null,
+      "log": "corrected-endless-economy.log",
+      "batch": "corrected-runs.json"
+    },
+    {
+      "job": "results-flow",
+      "started": "2026-11-07T11:41:31.174Z",
+      "seconds": 88.615,
+      "code": 0,
+      "signal": null,
+      "log": "postfix-results-flow.log",
+      "batch": "postfix-runs.json"
+    },
+    {
+      "job": "endless-unlock",
+      "started": "2026-11-07T10:49:46.374Z",
+      "seconds": 214.49,
+      "code": 0,
+      "signal": null,
+      "log": "campaign-endless-unlock.log",
+      "batch": "campaign-runs.json"
+    },
+    {
+      "job": "campaign-tactics",
+      "started": "2026-11-07T10:53:20.866Z",
+      "seconds": 35.375,
+      "code": 0,
+      "signal": null,
+      "log": "campaign-campaign-tactics.log",
+      "batch": "campaign-runs.json"
+    },
+    {
+      "job": "cp3r firefox",
+      "started": "2026-11-07T11:40:47.720Z",
+      "seconds": 43.452,
+      "code": 0,
+      "signal": null,
+      "log": "postfix-cp3r-firefox.log",
+      "batch": "postfix-runs.json"
+    },
+    {
+      "job": "endless-director --only=lifecycle",
+      "started": "2026-11-07T10:57:50.231Z",
+      "seconds": 27.607,
+      "code": 0,
+      "signal": null,
+      "log": "final-endless-director---only=lifecycle.log",
+      "batch": "final-runs.json"
+    },
+    {
+      "job": "endless-terrain",
+      "started": "2026-11-07T11:00:09.666Z",
+      "seconds": 92.34,
+      "code": 0,
+      "signal": null,
+      "log": "final-endless-terrain.log",
+      "batch": "final-runs.json"
+    },
+    {
+      "job": "endless-terrain firefox",
+      "started": "2026-11-07T11:01:42.007Z",
+      "seconds": 157.282,
+      "code": 0,
+      "signal": null,
+      "log": "final-endless-terrain-firefox.log",
+      "batch": "final-runs.json"
+    },
+    {
+      "job": "tactical-ai",
+      "started": "2026-11-07T11:04:19.290Z",
+      "seconds": 56.253,
+      "code": 0,
+      "signal": null,
+      "log": "final-tactical-ai.log",
+      "batch": "final-runs.json"
+    },
+    {
+      "job": "tactical-ai firefox",
+      "started": "2026-11-07T11:05:15.544Z",
+      "seconds": 84.072,
+      "code": 0,
+      "signal": null,
+      "log": "final-tactical-ai-firefox.log",
+      "batch": "final-runs.json"
+    },
+    {
+      "job": "enemy-cover",
+      "started": "2026-11-07T11:06:39.617Z",
+      "seconds": 18.353,
+      "code": 0,
+      "signal": null,
+      "log": "final-enemy-cover.log",
+      "batch": "final-runs.json"
+    },
+    {
+      "job": "enemy-cover firefox",
+      "started": "2026-11-07T11:06:57.970Z",
+      "seconds": 30.102,
+      "code": 0,
+      "signal": null,
+      "log": "final-enemy-cover-firefox.log",
+      "batch": "final-runs.json"
+    },
+    {
+      "job": "results-flow firefox",
+      "started": "2026-11-07T11:07:28.074Z",
+      "seconds": 142.648,
+      "code": 0,
+      "signal": null,
+      "log": "final-results-flow-firefox.log",
+      "batch": "final-runs.json"
+    },
+    {
+      "job": "endless-unlock firefox",
+      "started": "2026-11-07T11:09:50.723Z",
+      "seconds": 200.958,
+      "code": 0,
+      "signal": null,
+      "log": "final-endless-unlock-firefox.log",
+      "batch": "final-runs.json"
+    },
+    {
+      "job": "campaign-tactics firefox",
+      "started": "2026-11-07T11:13:11.682Z",
+      "seconds": 41.36,
+      "code": 0,
+      "signal": null,
+      "log": "final-campaign-tactics-firefox.log",
+      "batch": "final-runs.json"
+    },
+    {
+      "job": "facility-e-integration",
+      "started": "2026-11-07T11:13:53.043Z",
+      "seconds": 42.35,
+      "code": 0,
+      "signal": null,
+      "log": "final-facility-e-integration.log",
+      "batch": "final-runs.json"
+    },
+    {
+      "job": "facility-e-integration firefox",
+      "started": "2026-11-07T11:14:35.394Z",
+      "seconds": 59.965,
+      "code": 0,
+      "signal": null,
+      "log": "final-facility-e-integration-firefox.log",
+      "batch": "final-runs.json"
+    },
+    {
+      "job": "facility-regression",
+      "started": "2026-11-07T11:15:35.360Z",
+      "seconds": 31.882,
+      "code": 0,
+      "signal": null,
+      "log": "final-facility-regression.log",
+      "batch": "final-runs.json"
+    },
+    {
+      "job": "facility-regression firefox",
+      "started": "2026-11-07T11:16:07.243Z",
+      "seconds": 59.848,
+      "code": 0,
+      "signal": null,
+      "log": "final-facility-regression-firefox.log",
+      "batch": "final-runs.json"
+    },
+    {
+      "job": "facility-persistent-lighting",
+      "started": "2026-11-07T11:17:07.092Z",
+      "seconds": 38.452,
+      "code": 0,
+      "signal": null,
+      "log": "final-facility-persistent-lighting.log",
+      "batch": "final-runs.json"
+    },
+    {
+      "job": "facility-persistent-lighting firefox",
+      "started": "2026-11-07T11:17:45.544Z",
+      "seconds": 40.257,
+      "code": 0,
+      "signal": null,
+      "log": "final-facility-persistent-lighting-firefox.log",
+      "batch": "final-runs.json"
+    },
+    {
+      "job": "cp3e-extended",
+      "started": "2026-11-07T11:28:54.003Z",
+      "seconds": 173.801,
+      "code": 0,
+      "signal": null,
+      "log": "corrected-cp3e-extended.log",
+      "batch": "corrected-runs.json"
+    },
+    {
+      "job": "cp3e-extended firefox",
+      "started": "2026-11-07T11:31:47.806Z",
+      "seconds": 242.133,
+      "code": 0,
+      "signal": null,
+      "log": "corrected-cp3e-extended-firefox.log",
+      "batch": "corrected-runs.json"
+    },
+    {
+      "job": "sample-lockdown-live",
+      "started": "2026-11-07T11:23:25.566Z",
+      "seconds": 113.498,
+      "code": 0,
+      "signal": null,
+      "log": "final-sample-lockdown-live.log",
+      "batch": "final-runs.json"
+    },
+    {
+      "job": "sample-lockdown-live firefox",
+      "started": "2026-11-07T11:25:19.065Z",
+      "seconds": 151.363,
+      "code": 0,
+      "signal": null,
+      "log": "final-sample-lockdown-live-firefox.log",
+      "batch": "final-runs.json"
+    },
+    {
+      "job": "cp3e-economy",
+      "started": "2026-11-07T11:39:12.879Z",
+      "seconds": 5.443,
+      "code": 0,
+      "signal": null,
+      "log": "corrected-cp3e-economy.log",
+      "batch": "corrected-runs.json"
+    },
+    {
+      "job": "endless-terrain --capture-only",
+      "started": "2026-11-07T11:39:18.324Z",
+      "seconds": 34.439,
+      "code": 0,
+      "signal": null,
+      "log": "corrected-endless-terrain---capture-only.log",
+      "batch": "corrected-runs.json"
+    },
+    {
+      "job": "tactical-performance firefox",
+      "started": "2026-11-07T11:43:44.497Z",
+      "seconds": 134.729,
+      "code": 0,
+      "signal": null,
+      "log": "paired-tactical-performance-firefox.log",
+      "batch": "paired-runs.json"
+    }
+  ],
+  "failedAttempts": [
+    {
+      "job": "cp3r",
+      "started": "2026-11-07T10:42:08.061Z",
+      "seconds": 9.919,
+      "code": 1,
+      "signal": null,
+      "log": "cp3r/console.log",
+      "batch": "endless-runs.json"
+    },
+    {
+      "job": "endless-replayability",
+      "started": "2026-11-07T10:42:17.982Z",
+      "seconds": 0.433,
+      "code": 1,
+      "signal": null,
+      "log": "endless-replayability/console.log",
+      "batch": "endless-runs.json"
+    },
+    {
+      "job": "endless-economy",
+      "started": "2026-11-07T10:42:18.417Z",
+      "seconds": 0.449,
+      "code": 1,
+      "signal": null,
+      "log": "endless-economy/console.log",
+      "batch": "endless-runs.json"
+    },
+    {
+      "job": "endless-retry",
+      "started": "2026-11-07T10:43:17.343Z",
+      "seconds": 0.07,
+      "code": 1,
+      "signal": null,
+      "log": "endless-retry-endless-retry.log",
+      "batch": "endless-retry-runs.json"
+    },
+    {
+      "job": "endless-economy",
+      "started": "2026-11-07T10:45:37.355Z",
+      "seconds": 65.58,
+      "code": 1,
+      "signal": null,
+      "log": "endless-retry-endless-economy.log",
+      "batch": "endless-retry-runs.json"
+    },
+    {
+      "job": "results-flow",
+      "started": "2026-11-07T10:47:51.263Z",
+      "seconds": 115.109,
+      "code": 1,
+      "signal": null,
+      "log": "campaign-results-flow.log",
+      "batch": "campaign-runs.json"
+    },
+    {
+      "job": "endless-economy",
+      "started": "2026-11-07T10:57:01.778Z",
+      "seconds": 48.451,
+      "code": 1,
+      "signal": null,
+      "log": "final-endless-economy.log",
+      "batch": "final-runs.json"
+    },
+    {
+      "job": "cp3e-extended firefox",
+      "started": "2026-11-07T11:20:20.510Z",
+      "seconds": 185.054,
+      "code": 4294967295,
+      "signal": null,
+      "log": "final-cp3e-extended-firefox.log",
+      "batch": "final-runs.json"
+    },
+    {
+      "job": "cp3r",
+      "started": "2026-11-07T11:35:49.941Z",
+      "seconds": 59.192,
+      "code": 1,
+      "signal": null,
+      "log": "corrected-cp3r.log",
+      "batch": "corrected-runs.json"
+    },
+    {
+      "job": "cp3r firefox",
+      "started": "2026-11-07T11:36:49.134Z",
+      "seconds": 68.661,
+      "code": 1,
+      "signal": null,
+      "log": "corrected-cp3r-firefox.log",
+      "batch": "corrected-runs.json"
+    }
+  ],
+  "qualifiedArtifacts": [
+    {
+      "path": "final-cp3e-extended/edge/extended.json",
+      "reason": "Initial in-place diagnostic Continue loop bypasses native Main Menu document reload and stacks world builds. Valid queue/purchase observations, invalid native render/memory protocol; superseded by corrected runs."
+    },
+    {
+      "path": "final-cp3e-extended-firefox.log",
+      "reason": "Intentionally terminated after the same protocol error was diagnosed; not an application assertion failure."
+    }
+  ]
+}

@@ -62,5 +62,5 @@ for(const scenario of ['visible','relay-arrival','moving','unseen-stalled','outs
  c.enemies.push(e);c.audit(2);assert.equal(!c.enemies.includes(e),['unseen-stalled','outside-world'].includes(scenario),scenario+' retirement policy');c.enemies.length=0;
 }
 const syntax=spawnSync(process.execPath,['--check','--input-type=module'],{input:current.match(/<script type="module">([\s\S]*?)<\/script>/)[1],encoding:'utf8'});assert.equal(syntax.status,0,syntax.stderr);
-writeFileSync(root+'/composition.json',JSON.stringify({passed:true,seedCount:6,waves:[1,2,3,4,5,6,8,10,12,16,20,32],rows},null,2));
+writeFileSync((process.env.CF_ARTIFACT_DIR||root)+'/composition.json',JSON.stringify({passed:true,seedCount:6,waves:[1,2,3,4,5,6,8,10,12,16,20,32],rows},null,2));
 console.log('PASS CP3-B: 72 old/new seeded compositions, anti-repeat/unlocks/role limits, live/cost/brood bounds, spawn retry/boss pending/cooldown/reward-once lifecycle, module syntax');

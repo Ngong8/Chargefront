@@ -19,7 +19,7 @@ async function arena(id='valley',seed=430012){
 }
 async function resume(saved){await boot();await page.evaluate(s=>{localStorage.cf_endless_v1=JSON.stringify(s);if(!__cf.continueEndless())throw Error('Continue failed');__cf.pause(true);__cf.setNoSpawn(true);},saved);}
 async function capture(file){await page.locator('#cf-perf-diagnostics').evaluate(el=>el.style.display='none');await page.screenshot({path:resolve(out,file+'.png')});}
-const summary=()=>page.evaluate(()=>{const c=__cf,p=ChargefrontEndlessDirector.plan(c.endless.wave,c.endless.worldSeed),live=ChargefrontEndlessDirector.live(c.enemies);return {wave:c.endless.wave,active:c.endless.waveActive,pending:c.endless.budgetLeft,alive:c.endless.alive,rest:c.endless.intermissionT,hp:c.player.hp,dead:c.player.dead,kills:c.resultInfo().current.kills,...live,cap:p.activeCap,threatCap:p.threatCap};});
+const summary=()=>page.evaluate(()=>{const c=__cf,p=ChargefrontEndlessDirector.plan(c.endless.wave,c.endless.encounterSeed,c.endless.directorVersion),live=ChargefrontEndlessDirector.live(c.enemies);return {wave:c.endless.wave,active:c.endless.waveActive,pending:c.endless.budgetLeft,alive:c.endless.alive,rest:c.endless.intermissionT,hp:c.player.hp,dead:c.player.dead,kills:c.resultInfo().current.kills,...live,cap:p.activeCap,threatCap:p.threatCap};});
 async function wave(w){await page.evaluate(w=>{const c=__cf;c.pause(true);c.clearTestEnemies();c.endless.waveActive=false;c.endless.intermissionT=0;c.setWave(w-1);c.startWave();},w);}
 try{
  if(run('early')){
@@ -42,7 +42,7 @@ try{
   const blocked=await page.evaluate(()=>{const n=__cf.endless.wave;__cf.startWave();return __cf.endless.wave===n;});assert(blocked,'Minimum recovery is enforced');
   await resume(saved);assert.equal(await page.evaluate(()=>__cf.endless.intermissionT),6);
   await page.evaluate(()=>{__cf.advanceEncounterSystems(6);__cf.startWave();});assert.equal((await summary()).wave,2);
-  const waveStart=await page.evaluate(()=>__cf.endlessSaveInfo());assert.equal(waveStart.run.budgetLeft,10);assert.equal(waveStart.run.directorVersion,1);
+  const waveStart=await page.evaluate(()=>__cf.endlessSaveInfo());assert.equal(waveStart.run.budgetLeft,10);assert.equal(waveStart.run.directorVersion,2);
   await page.evaluate(()=>{__cf.endless.spawnT=0;__cf.advanceEncounterSystems(.25);});assert.equal((await summary()).pending,9);assert.equal(await page.evaluate(()=>__cf.saveEndless()),false,'No mid-wave snapshot');
   await resume(waveStart);assert.equal((await summary()).pending,10);assert.equal((await summary()).alive,0);
   assert.deepEqual(await page.evaluate(()=>__cf.endlessSaveInfo().craft),waveStart.craft,'Continue cannot repay a refresh/reward');
@@ -56,7 +56,7 @@ try{
   await wave(8);
   const retry=await page.evaluate(()=>{const c=__cf,b=c.addTestSolid(210,210,590,590),before=c.endless.budgetLeft;c.endless.spawnT=0;c.advanceEncounterSystems(0);b.disabled=true;return {before,after:c.endless.budgetLeft,count:c.enemies.length};});assert.equal(retry.before,retry.after);assert.equal(retry.count,0);
   const emitted=await page.evaluate(()=>{
-   const c=__cf,plan=ChargefrontEndlessDirector.plan(8,c.endless.worldSeed),types=[],invalid=[];c.setNoAggro(true);c.move(400-c.player.pos.x,640-c.player.pos.y);
+   const c=__cf,plan=ChargefrontEndlessDirector.plan(8,c.endless.encounterSeed,c.endless.directorVersion),types=[],invalid=[];c.setNoAggro(true);c.move(400-c.player.pos.x,640-c.player.pos.y);
    for(const m of c.squad){m.pos.set(400,640);m.holdPos.set(400,640);m.fireT=m.abilityCd=1e8;}
    for(let i=0;i<80&&c.endless.budgetLeft;i++){
     c.endless.spawnT=0;c.advanceEncounterSystems(1);
@@ -71,7 +71,7 @@ try{
    const c=__cf;c.endless.budgetLeft=0;
    const carrier=c.spawnTestEnemy('carrier',60,-240);carrier.encounterSource='endless_wave';carrier.die();c.advanceEncounterSystems(0);
    const first=c.enemies.filter(e=>!e.dead&&!e.dying),active=c.endless.waveActive,alive=c.endless.alive;
-   const plan=ChargefrontEndlessDirector.plan(6,c.endless.worldSeed);
+   const plan=ChargefrontEndlessDirector.plan(6,c.endless.encounterSeed,c.endless.directorVersion);
    while(ChargefrontEndlessDirector.live(c.enemies).count<plan.activeCap-1)c.spawnTestEnemy('skitter',80,0);
    const second=c.spawnTestEnemy('carrier',-60,-240);second.encounterSource='endless_wave';const before=ChargefrontEndlessDirector.live(c.enemies).count;second.die();
    const after=ChargefrontEndlessDirector.live(c.enemies).count;
@@ -92,7 +92,7 @@ try{
   const geometry=await page.evaluate(()=>__cf.scene.getObjectByName('EndlessGround').geometry.uuid),identity=await page.evaluate(()=>[__cf.endless.arena.id,__cf.endless.worldSeed]);
   await page.locator('#btn-result-retry').click();await page.waitForFunction(()=>__cf.phaseName==='ENDLESS'&&!__cf.player.dead);await page.evaluate(()=>__cf.pause(true));
   assert.equal(await page.evaluate(()=>__cf.scene.getObjectByName('EndlessGround').geometry.uuid),geometry);assert.deepEqual(await page.evaluate(()=>[__cf.endless.arena.id,__cf.endless.worldSeed]),identity);
-  assert.deepEqual(await page.evaluate(()=>({wave:__cf.endless.wave,budget:__cf.endless.budgetLeft,rest:__cf.endless.intermissionT,kills:__cf.resultInfo().current.kills,cartridges:__cf.combat.cartridges,medkits:__cf.craft.medkits})),{wave:0,budget:0,rest:0,kills:0,cartridges:8,medkits:3});
+  assert.deepEqual(await page.evaluate(()=>({wave:__cf.endless.wave,budget:__cf.endless.budgetLeft,rest:__cf.endless.intermissionT,kills:__cf.resultInfo().current.kills,cartridges:__cf.combat.cartridges,medkits:__cf.craft.medkits})),{wave:0,budget:0,rest:0,kills:0,cartridges:6,medkits:3});
   await page.evaluate(()=>__cf.startWave());assert.equal((await summary()).pending,8);
   report.cases.push({label:'survival-debrief-active-wave-and-replay-no-world-rebuild',wave:result.wave,cleared:result.cleared,identity,passed:true});
   console.log('PASS CP3-B spawn retries, boss lifecycle, Carrier tracking, straggler recovery and debrief/replay');
@@ -104,7 +104,7 @@ try{
    await page.waitForTimeout(8000);await page.evaluate(()=>__cf.pause(true));
    const row=await page.evaluate(()=>{const c=__cf,initial=initialArrivals.map(a=>{const e=c.enemies.find(e=>e.tacticalId===a.id);return {...a,after:Math.hypot(e.pos.x-400,e.pos.y-400),inside:c.insideSolid(e.pos.x,e.pos.y),awareness:e.awareness,attacks:e.attackCount};});return {arena:c.endless.arena.id,initial,validHomes:c.enemies.every(e=>!c.insideSolid(e.home.x,e.home.y)&&c.terrainHeight(e.home.x,e.home.y)<=32),state:ChargefrontEndlessDirector.live(c.enemies)};});
    assert(row.initial.length>=1&&row.initial.every(e=>!e.inside&&e.after<e.d-15&&e.attacks===0));assert(row.validHomes);
-   const capped=await page.evaluate(()=>{const c=__cf;for(let n=0;n<40;n++){c.endless.spawnT=0;c.advanceEncounterSystems(0);}const plan=ChargefrontEndlessDirector.plan(12,c.endless.worldSeed);return {state:ChargefrontEndlessDirector.live(c.enemies),cap:plan.activeCap,threat:plan.threatCap,pending:c.endless.budgetLeft};});assert(capped.state.count<=capped.cap&&capped.state.cost<=capped.threat&&capped.pending>0);
+   const capped=await page.evaluate(()=>{const c=__cf;for(let n=0;n<40;n++){c.endless.spawnT=0;c.advanceEncounterSystems(0);}const plan=ChargefrontEndlessDirector.plan(12,c.endless.encounterSeed,c.endless.directorVersion);return {state:ChargefrontEndlessDirector.live(c.enemies),cap:plan.activeCap,threat:plan.threatCap,pending:c.endless.budgetLeft};});assert(capped.state.count<=capped.cap&&capped.state.cost<=capped.threat&&capped.pending>0);
    report.cases.push({label:'native-Director-spawn-validity-advance-and-pressure',...row,capped});
   }
   console.log('PASS CP3-B native wave actors advance on Valley, Crater and Ridges; valid spawns and pressure bounded');

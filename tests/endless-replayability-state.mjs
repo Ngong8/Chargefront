@@ -73,5 +73,5 @@ assert(html.includes("music.play(plan.pattern === 'airborne' || endlessRun.wave 
 const a=context(430012),b=context(430012);a.m.run.wave=b.m.run.wave=20;
 for(const type of D.plan(20,430012).queue){for(let i=0;i<17;i++)b.c.Math.random();a.c.drops(type);b.c.drops(type);}assert.deepEqual(serial(a.pending),serial(b.pending));assert.equal(a.m.run.eventRng,b.m.run.eventRng);
 const syntax=spawnSync(process.execPath,['--check','--input-type=module'],{input:html.match(/<script type="module">([\s\S]*?)<\/script>/)[1],encoding:'utf8'});assert.equal(syntax.status,0,syntax.stderr);
-writeFileSync(root+'/seeded.json',JSON.stringify({passed:true,plans,seedCount:64,legacyOrders:oldOrders.size,newOrders:newOrders.size,rawScrapRatio:raw.after/raw.before,compatibility,representatives},null,2));
+writeFileSync((process.env.CF_ARTIFACT_DIR||root)+'/seeded.json',JSON.stringify({passed:true,plans,seedCount:64,legacyOrders:oldOrders.size,newOrders:newOrders.size,rawScrapRatio:raw.after/raw.before,compatibility,representatives},null,2));
 console.log('PASS CP3-D seeded:',JSON.stringify({plans,legacyOrders:oldOrders.size,newOrders:newOrders.size,rawScrapRatio:raw.after/raw.before,loadouts:compatibility.length,legacyExact:true}));

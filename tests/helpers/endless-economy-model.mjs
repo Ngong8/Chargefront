@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import '../../src/combat.js';
 import '../../src/endless-director.js';
 export const cut=(s,a,b)=>{const i=s.indexOf(a),j=s.indexOf(b,i);assert(i>=0&&j>i,a);return s.slice(i,j);};
-export function economyContext(html,progression,seed=430012,loadout={}) {
+export function economyContext(html,progression,seed=430012,loadout={},options={}) {
  const math=Object.create(Math),pending=[];let ledger=null;
  const vec2=(x=0,y=0)=>({x,y,copy(){return vec2(this.x,this.y);},add(v){this.x+=v.x;this.y+=v.y;return this;}});
  const config=ChargefrontCombat.endlessConfig(loadout),combat=ChargefrontCombat.create();combat.reset({loadout:config.player,cartridges:8});
@@ -21,7 +21,7 @@ export function economyContext(html,progression,seed=430012,loadout={}) {
    if(pending.length>=160){if(ledger)ledger.capRejected++;return;}
    // The model resolves the existing 2..4 generic supply-drop bundle once, so
    // generated/collected totals can be compared. Runtime saves remain untouched.
-   const n=kind==='scrap'?(quantity||c.randInt(2,5)):1;
+   const n=kind==='scrap'?(quantity||(options.current?Math.floor(c.endlessRand(5,2)):c.randInt(2,5))):1;
    pending.push({kind,quantity:n,source:c.rewardSource||'enemy',age:0});
    if(ledger){ledger.generated[kind]=(ledger.generated[kind]||0)+n;ledger.bySource[c.rewardSource||'enemy']=(ledger.bySource[c.rewardSource||'enemy']||0)+(kind==='scrap'?n:0);}
   },
@@ -41,13 +41,19 @@ export function economyContext(html,progression,seed=430012,loadout={}) {
   cut(html,'const CRAFT_COSTS','let deployT ='),
  ];
  for(const code of scripts)vm.runInContext(code,c);
- const drops=cut(html,'        const scrapAmount =','    detonate()').replace(/\s*}\s*$/,'');
+ if(options.current){
+  c.ChargefrontEndlessDirector=ChargefrontEndlessDirector;c.endlessConfiguration=config;
+  vm.runInContext(cut(html,'const endlessDirectorState =','function endlessPlan()'),c);
+  vm.runInContext('endlessRun.worldSeed='+String(seed>>>0)+';initializeEndlessVariation();',c);
+  combat.cartridges=6;
+ }
+ const drops=cut(html,options.current?'        const rewardRandom =':'        const scrapAmount =','    detonate()').replace(/\s*}\s*$/,'');
  vm.runInContext('function economyDeath(type){(function(){'+drops+'}).call({type,pos:LJS.vec2(),encounterSource:rewardSource==="brood"?"carrier_spawn":"endless_wave"});}',c);
  const refresh=cut(html,'    /* relay upgrades that refresh','    saveEndlessBoundary();');vm.runInContext('function economyRefresh(){'+refresh+'}',c);
  const clear=cut(html,'        /* COMBAT MEDICS (relay)','/* ── interact (E)');vm.runInContext('function economyClear(){if(true){'+clear,c);
  vm.runInContext('this.model={run:endlessRun,stats:ENEMY_STATS,baseSquad:SQUAD_DEFS,upgrades:ENDLESS_RELAY_UPGRADES,mutators:ENDLESS_MUTATORS,bank:bankDna,pickup:applyPickup,ammo:craftAmmo,medkit:craftMedkit,useMedkit,share:giveSquadAmmo,grenade:craftGrenade,offers:refreshEndlessUpgradeOffers,buy:buyEndlessUpgrade,refresh:economyRefresh,clear:economyClear,drops:economyDeath,ammoCost,medkitCost,cap:reserveCap,get offersNow(){return endlessUpgradeOffers;}};',c);
  const m=c.model;
- c.squadMembers.push(...m.baseSquad.map((base,i)=>{const def=ChargefrontCombat.squadLoadout(base,config.squad[['rook','vex','kade'][i]]);return {def,maxHp:def.hp,hp:def.hp,maxShield:Math.round(def.hp*.8),shield:Math.round(def.hp*.8),mag:def.magSize,magSize:def.magSize,reserve:def.reserve,dmgMult:1,rateMult:1,critChance:0,critMult:2,reloadMult:1,speedMult:1,dmgTakenMult:1};}));
+ c.squadMembers.push(...m.baseSquad.map((base,i)=>{const def=ChargefrontCombat.squadLoadout(base,config.squad[['rook','vex','kade'][i]]);return {def,maxHp:def.hp,hp:def.hp,maxShield:Math.round(def.hp*.8),shield:Math.round(def.hp*.8),mag:def.magSize,magSize:def.magSize,reserve:options.current?3:def.reserve,dmgMult:1,rateMult:1,critChance:0,critMult:2,reloadMult:1,speedMult:1,dmgTakenMult:1};}));
  return {c,m,pending,config,setLedger(value){ledger=value;}};
 }
 const add=(a,b)=>{for(const [k,v] of Object.entries(b))a[k]=(a[k]||0)+v;};
@@ -58,8 +64,8 @@ export const scenarios=[
  {id:'corrosive-refinery',collect:.85,revisit:.25,accuracy:.75,broods:2,mutator:'corrosive',bank:'split',player:{slot1:'rifle',slot2:'arc'}},
  {id:'low-collection',collect:.40,revisit:.08,accuracy:.60,broods:.5,mutator:'mixed',bank:'wave',player:{slot1:'rifle',slot2:'scatter'}},
 ];
-export function simulate(html,progression,seed,scenario,waves=40) {
- const ctx=economyContext(html,progression,seed,scenario),{c,m,pending}=ctx,P=c.ChargefrontProgression;
+export function simulate(html,progression,seed,scenario,waves=40,options={}) {
+ const ctx=economyContext(html,progression,seed,scenario,options),{c,m,pending}=ctx,P=c.ChargefrontProgression;
  const route=P.seedRandom(seed^0xc011ec7),fight=P.seedRandom(seed^0xa660),broodRandom=P.seedRandom(seed^0xb00d),mutatorRandom=P.seedRandom(seed^0x437);
  const rows=[],sum={generated:{scrap:0,power:0,dna:0,grenade:0},collected:{scrap:0,power:0,dna:0,grenade:0},bankScrap:0,bankCells:0,clearScrap:0,clearCells:0,ammoSpent:0,medSpent:0,upgradeScrap:0,upgradeCells:0,grenadeCells:0,reloads:0,unfundedReloads:0,shortfallScrap:0};
  let healthDebt=0,previousMutator=null;
@@ -76,7 +82,7 @@ export function simulate(html,progression,seed,scenario,waves=40) {
  }
  for(let wave=1;wave<=waves;wave++){
   const row={wave,generated:{scrap:0,power:0,dna:0,grenade:0},collected:{scrap:0,power:0,dna:0,grenade:0},bySource:{},capRejected:0,ammoSpent:0,medSpent:0,upgradeScrap:0,upgradeCells:0,grenadeCells:0,reloads:0,unfundedReloads:0,shortfallScrap:0,bankScrap:0,bankCells:0,clearScrap:0,clearCells:0,broodKills:0};ctx.setLedger(row);m.run.wave=wave;
-  m.run.mutator=scenario.mutator==='corrosive'&&wave>=6?m.mutators.find(x=>x.id==='corrosive'):ChargefrontCombat.chooseMutator(wave,previousMutator,m.mutators,mutatorRandom);previousMutator=m.run.mutator?.id||null;row.mutator=previousMutator;
+  m.run.mutator=scenario.mutator==='corrosive'&&wave>=6?m.mutators.find(x=>x.id==='corrosive'):ChargefrontCombat.chooseMutator(wave,previousMutator,options.current?ChargefrontEndlessDirector.eligibleMutators(m.mutators,ctx.config):m.mutators,options.current?()=>c.endlessRandom('decisionRng'):mutatorRandom);previousMutator=m.run.mutator?.id||null;row.mutator=previousMutator;
   m.refresh();const roster=[...ChargefrontEndlessDirector.plan(wave,seed).queue].map(type=>({type,source:'enemy'}));
   for(const entry of roster){
    if(entry.type==='carrier'){const children=Math.floor(scenario.broods)+(broodRandom()<scenario.broods%1?1:0);for(let j=0;j<children;j++)roster.push({type:'skitter',source:'brood'});row.broodKills+=children;}

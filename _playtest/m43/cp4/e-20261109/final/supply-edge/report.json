@@ -1,0 +1,773 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "e-supply",
+  "version": "157.0.4341.42",
+  "sourceHashes": {
+    "html": "2afa46b6acdfe2b22eab6bdb20d428f03ae78a089a17084e61c93397e4dc5606",
+    "support": "3c4903bea60f48f7bb04b5b776cdaf4b84ca790e9299583fa7753d245e89b0cd",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "lockerOpens",
+      "pass": true
+    },
+    {
+      "key": "lockerFull",
+      "pass": true
+    },
+    {
+      "key": "lockerCartridges",
+      "pass": true
+    },
+    {
+      "key": "lockerOneShot",
+      "pass": true
+    },
+    {
+      "key": "lockerGrenades",
+      "pass": true
+    },
+    {
+      "key": "lockerThenTransfer",
+      "pass": true
+    },
+    {
+      "key": "lockerContinue",
+      "pass": true
+    },
+    {
+      "key": "worldScrapCollected",
+      "pass": true
+    },
+    {
+      "key": "craftFromScrap",
+      "pass": true
+    },
+    {
+      "key": "scrapCartridgesToSquad",
+      "pass": true
+    },
+    {
+      "key": "m4CacheNative",
+      "pass": true
+    },
+    {
+      "key": "m4CacheOneShot",
+      "pass": true
+    },
+    {
+      "key": "m4CacheCapped",
+      "pass": true
+    },
+    {
+      "key": "m4CacheThenTransfer",
+      "pass": true
+    },
+    {
+      "key": "m4TransitionSanitizer",
+      "pass": true
+    },
+    {
+      "key": "m4ContinueAfterSanitizer",
+      "pass": true
+    }
+  ],
+  "data": {
+    "lockerOpens": {
+      "locker": [
+        {
+          "kind": "cartridges",
+          "visible": true,
+          "pos": [
+            373,
+            624,
+            0.030000000000000054
+          ],
+          "remaining": 3
+        },
+        {
+          "kind": "grenade",
+          "visible": true,
+          "pos": [
+            379,
+            624,
+            0.17000000059604645
+          ],
+          "remaining": 2
+        }
+      ],
+      "notes": [
+        "SUPPLY LOCKER OPEN — collect reserve cartridges and electric grenades with E"
+      ]
+    },
+    "lockerFull": {
+      "cart": 12,
+      "remaining": 3,
+      "notes": [
+        "INVENTORY FULL — supplies remain in the locker"
+      ]
+    },
+    "lockerCartridges": {
+      "before": {
+        "cart": 5,
+        "gren": 2,
+        "scrap": 0,
+        "squad": [
+          {
+            "mag": 30,
+            "reserve": 1,
+            "downed": false
+          },
+          {
+            "mag": 70,
+            "reserve": 2,
+            "downed": false
+          },
+          {
+            "mag": 50,
+            "reserve": 0,
+            "downed": false
+          }
+        ],
+        "notes": []
+      },
+      "after": {
+        "cart": 8,
+        "gren": 2,
+        "scrap": 0,
+        "squad": [
+          {
+            "mag": 30,
+            "reserve": 1,
+            "downed": false
+          },
+          {
+            "mag": 70,
+            "reserve": 2,
+            "downed": false
+          },
+          {
+            "mag": 50,
+            "reserve": 0,
+            "downed": false
+          }
+        ],
+        "notes": [
+          "Move out — Reach the abandoned facility perimeter",
+          "FACILITY PERIMETER REACHED — locate emergency power",
+          "COLLECTED 3 CARTRIDGES"
+        ]
+      },
+      "remaining": [
+        {
+          "kind": "cartridges",
+          "visible": false,
+          "pos": [
+            373,
+            624,
+            0.030000000000000054
+          ],
+          "remaining": 0
+        },
+        {
+          "kind": "grenade",
+          "visible": true,
+          "pos": [
+            379,
+            624,
+            0.17000000059604645
+          ],
+          "remaining": 2
+        }
+      ]
+    },
+    "lockerOneShot": {
+      "cart": 8,
+      "gren": 2,
+      "scrap": 0,
+      "squad": [
+        {
+          "mag": 30,
+          "reserve": 1,
+          "downed": false
+        },
+        {
+          "mag": 70,
+          "reserve": 2,
+          "downed": false
+        },
+        {
+          "mag": 50,
+          "reserve": 0,
+          "downed": false
+        }
+      ],
+      "notes": [
+        "Move out — Reach the abandoned facility perimeter",
+        "FACILITY PERIMETER REACHED — locate emergency power",
+        "COLLECTED 3 CARTRIDGES"
+      ]
+    },
+    "lockerGrenades": {
+      "cart": 8,
+      "gren": 4,
+      "scrap": 0,
+      "squad": [
+        {
+          "mag": 30,
+          "reserve": 1,
+          "downed": false
+        },
+        {
+          "mag": 70,
+          "reserve": 2,
+          "downed": false
+        },
+        {
+          "mag": 50,
+          "reserve": 0,
+          "downed": false
+        }
+      ],
+      "notes": [
+        "Move out — Reach the abandoned facility perimeter",
+        "FACILITY PERIMETER REACHED — locate emergency power",
+        "COLLECTED 3 CARTRIDGES",
+        "COLLECTED 2 GRENADE"
+      ]
+    },
+    "lockerThenTransfer": {
+      "after": {
+        "cart": 0,
+        "gren": 4,
+        "scrap": 0,
+        "squad": [
+          {
+            "mag": 30,
+            "reserve": 4,
+            "downed": false
+          },
+          {
+            "mag": 70,
+            "reserve": 4,
+            "downed": false
+          },
+          {
+            "mag": 50,
+            "reserve": 3,
+            "downed": false
+          }
+        ],
+        "notes": [
+          "No reserve cartridges to give",
+          "No reserve cartridges to give",
+          "No reserve cartridges to give",
+          "No reserve cartridges to give"
+        ]
+      },
+      "total0": 11,
+      "total1": 11
+    },
+    "lockerContinue": {
+      "saved": {
+        "cart": 7,
+        "gren": 4,
+        "scrap": 0,
+        "squad": [
+          {
+            "mag": 30,
+            "reserve": 2,
+            "downed": false
+          },
+          {
+            "mag": 70,
+            "reserve": 3,
+            "downed": false
+          },
+          {
+            "mag": 50,
+            "reserve": 4,
+            "downed": false
+          }
+        ],
+        "notes": [
+          "No reserve cartridges to give",
+          "No reserve cartridges to give",
+          "No reserve cartridges to give",
+          "No reserve cartridges to give"
+        ]
+      },
+      "restored": {
+        "cart": 7,
+        "gren": 4,
+        "scrap": 0,
+        "squad": [
+          {
+            "mag": 30,
+            "reserve": 2,
+            "downed": false
+          },
+          {
+            "mag": 70,
+            "reserve": 3,
+            "downed": false
+          },
+          {
+            "mag": 50,
+            "reserve": 4,
+            "downed": false
+          }
+        ],
+        "notes": []
+      }
+    },
+    "worldScrapCollected": {
+      "s0": {
+        "cart": 0,
+        "gren": 3,
+        "scrap": 0,
+        "squad": [
+          {
+            "mag": 30,
+            "reserve": 0,
+            "downed": false
+          },
+          {
+            "mag": 70,
+            "reserve": 0,
+            "downed": false
+          },
+          {
+            "mag": 50,
+            "reserve": 0,
+            "downed": false
+          }
+        ],
+        "notes": []
+      },
+      "s1": {
+        "cart": 0,
+        "gren": 3,
+        "scrap": 4,
+        "squad": [
+          {
+            "mag": 30,
+            "reserve": 0,
+            "downed": false
+          },
+          {
+            "mag": 70,
+            "reserve": 0,
+            "downed": false
+          },
+          {
+            "mag": 50,
+            "reserve": 0,
+            "downed": false
+          }
+        ],
+        "notes": [
+          "+ SCRAP x2",
+          "+ SCRAP x2"
+        ]
+      },
+      "world": [
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 430,
+          "y": 165
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 372,
+          "y": 320
+        }
+      ]
+    },
+    "craftFromScrap": {
+      "s1": {
+        "cart": 0,
+        "gren": 3,
+        "scrap": 4,
+        "squad": [
+          {
+            "mag": 30,
+            "reserve": 0,
+            "downed": false
+          },
+          {
+            "mag": 70,
+            "reserve": 0,
+            "downed": false
+          },
+          {
+            "mag": 50,
+            "reserve": 0,
+            "downed": false
+          }
+        ],
+        "notes": [
+          "+ SCRAP x2",
+          "+ SCRAP x2"
+        ]
+      },
+      "s2": {
+        "cart": 1,
+        "gren": 3,
+        "scrap": 0,
+        "squad": [
+          {
+            "mag": 30,
+            "reserve": 0,
+            "downed": false
+          },
+          {
+            "mag": 70,
+            "reserve": 0,
+            "downed": false
+          },
+          {
+            "mag": 50,
+            "reserve": 0,
+            "downed": false
+          }
+        ],
+        "notes": [
+          "Need 4 scrap for a cartridge",
+          "Need 4 scrap for a cartridge",
+          "Need 4 scrap for a cartridge",
+          "Move out — Reach the abandoned facility perimeter"
+        ]
+      }
+    },
+    "scrapCartridgesToSquad": {
+      "s2": {
+        "cart": 1,
+        "gren": 3,
+        "scrap": 0,
+        "squad": [
+          {
+            "mag": 30,
+            "reserve": 0,
+            "downed": false
+          },
+          {
+            "mag": 70,
+            "reserve": 0,
+            "downed": false
+          },
+          {
+            "mag": 50,
+            "reserve": 0,
+            "downed": false
+          }
+        ],
+        "notes": [
+          "Need 4 scrap for a cartridge",
+          "Need 4 scrap for a cartridge",
+          "Need 4 scrap for a cartridge",
+          "Move out — Reach the abandoned facility perimeter"
+        ]
+      },
+      "s3": {
+        "cart": 0,
+        "gren": 3,
+        "scrap": 0,
+        "squad": [
+          {
+            "mag": 30,
+            "reserve": 1,
+            "downed": false
+          },
+          {
+            "mag": 70,
+            "reserve": 0,
+            "downed": false
+          },
+          {
+            "mag": 50,
+            "reserve": 0,
+            "downed": false
+          }
+        ],
+        "notes": [
+          "No reserve cartridges to give",
+          "No reserve cartridges to give",
+          "No reserve cartridges to give",
+          "No reserve cartridges to give"
+        ]
+      },
+      "total": 1
+    },
+    "m4Diag": {
+      "phase": "M4_REACH_LZ",
+      "mission": "break_contact",
+      "mode": "campaign",
+      "pos": [
+        438,
+        97.5
+      ],
+      "cache": [
+        438,
+        96,
+        false,
+        true
+      ],
+      "dead": false,
+      "focus": true,
+      "prompt": null
+    },
+    "m4CacheNative": {
+      "m0": {
+        "cart": 2,
+        "gren": 1,
+        "scrap": 0,
+        "squad": [
+          {
+            "mag": 30,
+            "reserve": 3,
+            "downed": false
+          },
+          {
+            "mag": 70,
+            "reserve": 1,
+            "downed": false
+          },
+          {
+            "mag": 50,
+            "reserve": 2,
+            "downed": false
+          }
+        ],
+        "notes": []
+      },
+      "m1": {
+        "cart": 6,
+        "gren": 2,
+        "scrap": 0,
+        "squad": [
+          {
+            "mag": 30,
+            "reserve": 3,
+            "downed": false
+          },
+          {
+            "mag": 70,
+            "reserve": 1,
+            "downed": false
+          },
+          {
+            "mag": 50,
+            "reserve": 2,
+            "downed": false
+          }
+        ],
+        "notes": [
+          "EMERGENCY CACHE SECURED — ammunition and grenade restored"
+        ]
+      },
+      "used": true,
+      "phase": "M4_REACH_LZ"
+    },
+    "m4CacheOneShot": {
+      "cart": 6,
+      "gren": 2,
+      "scrap": 0,
+      "squad": [
+        {
+          "mag": 30,
+          "reserve": 3,
+          "downed": false
+        },
+        {
+          "mag": 70,
+          "reserve": 1,
+          "downed": false
+        },
+        {
+          "mag": 50,
+          "reserve": 2,
+          "downed": false
+        }
+      ],
+      "notes": [
+        "EMERGENCY CACHE SECURED — ammunition and grenade restored",
+        "CONTAINMENT ACCESS RESEALED — east evacuation route remains open"
+      ]
+    },
+    "m4CacheCapped": {
+      "cart": 12,
+      "gren": 3,
+      "scrap": 0,
+      "squad": [
+        {
+          "mag": 30,
+          "reserve": 3,
+          "downed": false
+        },
+        {
+          "mag": 70,
+          "reserve": 1,
+          "downed": false
+        },
+        {
+          "mag": 50,
+          "reserve": 2,
+          "downed": false
+        }
+      ],
+      "notes": [
+        "EMERGENCY CACHE SECURED — ammunition and grenade restored",
+        "CONTAINMENT ACCESS RESEALED — east evacuation route remains open",
+        "EMERGENCY CACHE SECURED — ammunition and grenade restored"
+      ]
+    },
+    "m4CacheThenTransfer": {
+      "after": {
+        "cart": 6,
+        "gren": 3,
+        "scrap": 0,
+        "squad": [
+          {
+            "mag": 30,
+            "reserve": 4,
+            "downed": false
+          },
+          {
+            "mag": 70,
+            "reserve": 4,
+            "downed": false
+          },
+          {
+            "mag": 50,
+            "reserve": 4,
+            "downed": false
+          }
+        ],
+        "notes": [
+          "Squad reserves are full",
+          "Squad reserves are full",
+          "Squad reserves are full",
+          "Squad reserves are full"
+        ]
+      }
+    },
+    "m4TransitionSanitizer": {
+      "pre": {
+        "cart": 4,
+        "gren": 0,
+        "scrap": 0,
+        "squad": [
+          {
+            "mag": 0,
+            "reserve": 0,
+            "downed": false
+          },
+          {
+            "mag": 0,
+            "reserve": 2,
+            "downed": true
+          },
+          {
+            "mag": 10,
+            "reserve": 1,
+            "downed": false
+          }
+        ],
+        "notes": [
+          "Squad reserves are full",
+          "Squad reserves are full",
+          "MISSION 3 — SAMPLE ZERO",
+          "Bio-lab access confirmed — breach from command"
+        ]
+      },
+      "post": {
+        "squad": [
+          {
+            "mag": 0,
+            "reserve": 1,
+            "downed": false,
+            "hp": 130,
+            "max": 130
+          },
+          {
+            "mag": 0,
+            "reserve": 2,
+            "downed": false,
+            "hp": 35,
+            "max": 100
+          },
+          {
+            "mag": 10,
+            "reserve": 1,
+            "downed": false,
+            "hp": 110,
+            "max": 110
+          }
+        ],
+        "med": 1,
+        "gren": 1,
+        "cart": 4
+      }
+    },
+    "m4ContinueAfterSanitizer": {
+      "saved": {
+        "cart": 4,
+        "gren": 1,
+        "scrap": 0,
+        "squad": [
+          {
+            "mag": 0,
+            "reserve": 1,
+            "downed": false
+          },
+          {
+            "mag": 0,
+            "reserve": 2,
+            "downed": false
+          },
+          {
+            "mag": 10,
+            "reserve": 1,
+            "downed": false
+          }
+        ],
+        "notes": [
+          "Squad reserves are full",
+          "MISSION 3 — SAMPLE ZERO",
+          "Bio-lab access confirmed — breach from command",
+          "MISSION 4 — BREAK CONTACT: use the east maintenance breach"
+        ]
+      },
+      "restored": {
+        "cart": 4,
+        "gren": 1,
+        "scrap": 0,
+        "squad": [
+          {
+            "mag": 0,
+            "reserve": 1,
+            "downed": false
+          },
+          {
+            "mag": 0,
+            "reserve": 2,
+            "downed": false
+          },
+          {
+            "mag": 10,
+            "reserve": 1,
+            "downed": false
+          }
+        ],
+        "notes": []
+      }
+    }
+  },
+  "passed": true
+}

@@ -1,0 +1,59 @@
+{
+ "playwrightVersion": "1.65.0",
+ "firefoxVersion": "159.0",
+ "resolution": "firefox.executablePath() from explicit PLAYWRIGHT_PACKAGE; standard PLAYWRIGHT_BROWSERS_PATH selects the installed cache; no revision scanning or browser fallback",
+ "sourceHashes": {
+  "chargefront.html": "2afa46b6acdfe2b22eab6bdb20d428f03ae78a089a17084e61c93397e4dc5606",
+  "src/squad-navigation.js": "fdcb16cade2a4482e512979112d3c7df778ed30fbf69c5bf52b281ff85cded43",
+  "src/squad-formation.js": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c",
+  "src/render-visibility.js": "0848bb3e38c20541d2550bebddf1b5c7c5f90c1ebbbaa73e569897c4d2e895bc",
+  "src/squad-support.js": "3c4903bea60f48f7bb04b5b776cdaf4b84ca790e9299583fa7753d245e89b0cd"
+ },
+ "afterHashes": {
+  "chargefront.html": "2afa46b6acdfe2b22eab6bdb20d428f03ae78a089a17084e61c93397e4dc5606",
+  "src/squad-navigation.js": "fdcb16cade2a4482e512979112d3c7df778ed30fbf69c5bf52b281ff85cded43",
+  "src/squad-formation.js": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c",
+  "src/render-visibility.js": "0848bb3e38c20541d2550bebddf1b5c7c5f90c1ebbbaa73e569897c4d2e895bc",
+  "src/squad-support.js": "3c4903bea60f48f7bb04b5b776cdaf4b84ca790e9299583fa7753d245e89b0cd"
+ },
+ "harnessHashes": {
+  "tests/campaign-economy.mjs": "ac2496e82bdf603b6119f9b1c5c22bb1a250a5c8cc3e29e4adf66afe8bdd7f01",
+  "tests/audio-unlock.mjs": "0e1e1f489b1f0d978041213bba48d9d5419e686b848903298da55336409a725c"
+ },
+ "runs": [
+  {
+   "name": "campaign-economy-edge",
+   "exit": 0,
+   "seconds": 48.111
+  },
+  {
+   "name": "campaign-economy-firefox",
+   "exit": 0,
+   "seconds": 83.597
+  },
+  {
+   "name": "audio-unlock-edge",
+   "exit": 0,
+   "seconds": 42.701
+  },
+  {
+   "name": "audio-unlock-firefox",
+   "exit": 0,
+   "seconds": 28.146
+  }
+ ],
+ "cleanroomRuntimeImports": [
+  {
+   "browser": "edge",
+   "three": "160",
+   "littlejs": "1.18.25",
+   "passed": true
+  },
+  {
+   "browser": "firefox",
+   "three": "160",
+   "littlejs": "1.18.25",
+   "passed": true
+  }
+ ]
+}

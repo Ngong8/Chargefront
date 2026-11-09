@@ -1,0 +1,825 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "section": "endless",
+  "version": "157.0.4341.42",
+  "sourceHashes": {
+    "html": "d71649b9c05d086d4c23f3f2f382b861124c3a2e74ada84eb99180d2f24488f0",
+    "navigation": "fdcb16cade2a4482e512979112d3c7df778ed30fbf69c5bf52b281ff85cded43"
+  },
+  "preciseTimers": false,
+  "errors": [],
+  "fixtures": [],
+  "native": [],
+  "performance": [],
+  "protected": {},
+  "nativeDeployment": {
+    "mission": "dead_signal",
+    "phase": "DEPLOY",
+    "squad": 3
+  },
+  "endless": [
+    {
+      "arena": "valley",
+      "initial": {
+        "arena": "valley",
+        "combat": {
+          "version": 3,
+          "activeId": "rifle",
+          "cartridges": 6,
+          "weapons": {
+            "rifle": {
+              "mag": 50
+            },
+            "scatter": {
+              "mag": 20
+            }
+          }
+        },
+        "squad": [
+          {
+            "mag": 20,
+            "reserve": 3
+          },
+          {
+            "mag": 32,
+            "reserve": 3
+          },
+          {
+            "mag": 50,
+            "reserve": 3
+          }
+        ]
+      },
+      "after": {
+        "arena": "valley",
+        "combat": {
+          "version": 3,
+          "activeId": "rifle",
+          "cartridges": 6,
+          "weapons": {
+            "rifle": {
+              "mag": 50
+            },
+            "scatter": {
+              "mag": 20
+            }
+          }
+        },
+        "squad": [
+          {
+            "mag": 20,
+            "reserve": 3
+          },
+          {
+            "mag": 32,
+            "reserve": 3
+          },
+          {
+            "mag": 50,
+            "reserve": 3
+          }
+        ]
+      },
+      "player": [
+        454.64364217599797,
+        435.09255645792587
+      ],
+      "squad": [
+        {
+          "name": "ROOK",
+          "role": "heavy",
+          "mode": "RECOVER",
+          "hp": 130,
+          "shield": 104,
+          "downed": false,
+          "position": {
+            "x": 450.65458560887055,
+            "y": 433.85561099014416
+          },
+          "formation": {
+            "x": 451.380506454488,
+            "y": 433.6670932830225
+          },
+          "target": null,
+          "targetPosition": null,
+          "ability": "bulwark",
+          "abilityCooldown": 0,
+          "lastAbilitySource": null,
+          "lastAbilityTime": null
+        },
+        {
+          "name": "VEX",
+          "role": "medic",
+          "mode": "RECOVER",
+          "hp": 100,
+          "shield": 80,
+          "downed": false,
+          "position": {
+            "x": 451.76068611173116,
+            "y": 438.1142826874438
+          },
+          "formation": {
+            "x": 452.48661429907844,
+            "y": 437.9257932532171
+          },
+          "target": null,
+          "targetPosition": null,
+          "ability": "medic_pulse",
+          "abilityCooldown": 0,
+          "lastAbilitySource": null,
+          "lastAbilityTime": null
+        },
+        {
+          "name": "KADE",
+          "role": "rifle",
+          "mode": "RECOVER",
+          "hp": 110,
+          "shield": 88,
+          "downed": false,
+          "position": {
+            "x": 448.59433375392723,
+            "y": 436.66366039277864
+          },
+          "formation": {
+            "x": 449.32026721325474,
+            "y": 436.475191263664
+          },
+          "target": null,
+          "targetPosition": null,
+          "ability": "target_designator",
+          "abilityCooldown": 0,
+          "lastAbilitySource": null,
+          "lastAbilityTime": null
+        }
+      ],
+      "nav": {
+        "plans": 209,
+        "failedPlans": 0,
+        "partialPlans": 0,
+        "queued": 29,
+        "blocked": 0,
+        "projections": 3,
+        "invalidations": 210,
+        "edges": 209,
+        "maxEdges": 1,
+        "maxNodes": 2,
+        "maxExpanded": 0,
+        "planMs": 4.299999982118607,
+        "maxPlanMs": 0.29999999701976776,
+        "frame": 1197,
+        "timing": {
+          "samples": 1046,
+          "p95Ms": 0.20000000298023224,
+          "p99Ms": 0.29999999701976776,
+          "maxMs": 0.5
+        },
+        "members": [
+          {
+            "name": "ROOK",
+            "status": "arrived",
+            "goal": {
+              "x": 451.380506454488,
+              "y": 433.6670932830225
+            },
+            "request": {
+              "x": 451.380506454488,
+              "y": 433.6670932830225
+            },
+            "path": [
+              {
+                "x": 451.380506454488,
+                "y": 433.6670932830225
+              }
+            ],
+            "destination": {
+              "x": 451.380506454488,
+              "y": 433.6670932830225
+            },
+            "portal": null,
+            "lastPlan": {
+              "nodes": 2,
+              "edges": 1,
+              "expanded": 0,
+              "ms": 0,
+              "partial": false,
+              "complete": true
+            },
+            "partial": false,
+            "projected": false,
+            "plans": 70,
+            "recoveries": 0,
+            "blockedFor": 0
+          },
+          {
+            "name": "VEX",
+            "status": "arrived",
+            "goal": {
+              "x": 452.48661429907844,
+              "y": 437.9257932532171
+            },
+            "request": {
+              "x": 452.48661429907844,
+              "y": 437.9257932532171
+            },
+            "path": [
+              {
+                "x": 452.48661429907844,
+                "y": 437.9257932532171
+              }
+            ],
+            "destination": {
+              "x": 452.48661429907844,
+              "y": 437.9257932532171
+            },
+            "portal": null,
+            "lastPlan": {
+              "nodes": 2,
+              "edges": 1,
+              "expanded": 0,
+              "ms": 0,
+              "partial": false,
+              "complete": true
+            },
+            "partial": false,
+            "projected": false,
+            "plans": 70,
+            "recoveries": 0,
+            "blockedFor": 0
+          },
+          {
+            "name": "KADE",
+            "status": "arrived",
+            "goal": {
+              "x": 449.32026721325474,
+              "y": 436.475191263664
+            },
+            "request": {
+              "x": 449.32026721325474,
+              "y": 436.475191263664
+            },
+            "path": [
+              {
+                "x": 449.32026721325474,
+                "y": 436.475191263664
+              }
+            ],
+            "destination": {
+              "x": 449.32026721325474,
+              "y": 436.475191263664
+            },
+            "portal": null,
+            "lastPlan": {
+              "nodes": 2,
+              "edges": 1,
+              "expanded": 0,
+              "ms": 0,
+              "partial": false,
+              "complete": true
+            },
+            "partial": false,
+            "projected": false,
+            "plans": 69,
+            "recoveries": 0,
+            "blockedFor": 0
+          }
+        ]
+      }
+    },
+    {
+      "arena": "crater",
+      "initial": {
+        "arena": "crater",
+        "combat": {
+          "version": 3,
+          "activeId": "rifle",
+          "cartridges": 6,
+          "weapons": {
+            "rifle": {
+              "mag": 50
+            },
+            "scatter": {
+              "mag": 20
+            }
+          }
+        },
+        "squad": [
+          {
+            "mag": 20,
+            "reserve": 3
+          },
+          {
+            "mag": 32,
+            "reserve": 3
+          },
+          {
+            "mag": 50,
+            "reserve": 3
+          }
+        ]
+      },
+      "after": {
+        "arena": "crater",
+        "combat": {
+          "version": 3,
+          "activeId": "rifle",
+          "cartridges": 6,
+          "weapons": {
+            "rifle": {
+              "mag": 50
+            },
+            "scatter": {
+              "mag": 20
+            }
+          }
+        },
+        "squad": [
+          {
+            "mag": 20,
+            "reserve": 3
+          },
+          {
+            "mag": 32,
+            "reserve": 3
+          },
+          {
+            "mag": 50,
+            "reserve": 3
+          }
+        ]
+      },
+      "player": [
+        454.29265176816193,
+        435.18361121199547
+      ],
+      "squad": [
+        {
+          "name": "ROOK",
+          "role": "heavy",
+          "mode": "RECOVER",
+          "hp": 130,
+          "shield": 104,
+          "downed": false,
+          "position": {
+            "x": 450.30377056473924,
+            "y": 433.9460932542516
+          },
+          "formation": {
+            "x": 451.0297192790011,
+            "y": 433.757682892907
+          },
+          "target": null,
+          "targetPosition": null,
+          "ability": "bulwark",
+          "abilityCooldown": 0,
+          "lastAbilitySource": null,
+          "lastAbilityTime": null
+        },
+        {
+          "name": "VEX",
+          "role": "medic",
+          "mode": "RECOVER",
+          "hp": 100,
+          "shield": 80,
+          "downed": false,
+          "position": {
+            "x": 451.40926258409405,
+            "y": 438.2049171853107
+          },
+          "formation": {
+            "x": 452.135220036407,
+            "y": 438.01654049505515
+          },
+          "target": null,
+          "targetPosition": null,
+          "ability": "medic_pulse",
+          "abilityCooldown": 0,
+          "lastAbilitySource": null,
+          "lastAbilityTime": null
+        },
+        {
+          "name": "KADE",
+          "role": "rifle",
+          "mode": "RECOVER",
+          "hp": 110,
+          "shield": 88,
+          "downed": false,
+          "position": {
+            "x": 448.24311477616146,
+            "y": 436.75383480086407
+          },
+          "formation": {
+            "x": 448.96907976547675,
+            "y": 436.5654871587529
+          },
+          "target": null,
+          "targetPosition": null,
+          "ability": "target_designator",
+          "abilityCooldown": 0,
+          "lastAbilitySource": null,
+          "lastAbilityTime": null
+        }
+      ],
+      "nav": {
+        "plans": 213,
+        "failedPlans": 0,
+        "partialPlans": 0,
+        "queued": 34,
+        "blocked": 0,
+        "projections": 2,
+        "invalidations": 214,
+        "edges": 213,
+        "maxEdges": 1,
+        "maxNodes": 2,
+        "maxExpanded": 0,
+        "planMs": 5.800000034272671,
+        "maxPlanMs": 0.30000000447034836,
+        "frame": 1184,
+        "timing": {
+          "samples": 1029,
+          "p95Ms": 0.20000000298023224,
+          "p99Ms": 0.30000000447034836,
+          "maxMs": 0.5000000074505806
+        },
+        "members": [
+          {
+            "name": "ROOK",
+            "status": "arrived",
+            "goal": {
+              "x": 451.0297192790011,
+              "y": 433.757682892907
+            },
+            "request": {
+              "x": 451.0297192790011,
+              "y": 433.757682892907
+            },
+            "path": [
+              {
+                "x": 451.0297192790011,
+                "y": 433.757682892907
+              }
+            ],
+            "destination": {
+              "x": 451.0297192790011,
+              "y": 433.757682892907
+            },
+            "portal": null,
+            "lastPlan": {
+              "nodes": 2,
+              "edges": 1,
+              "expanded": 0,
+              "ms": 0.09999999403953552,
+              "partial": false,
+              "complete": true
+            },
+            "partial": false,
+            "projected": false,
+            "plans": 72,
+            "recoveries": 0,
+            "blockedFor": 0
+          },
+          {
+            "name": "VEX",
+            "status": "arrived",
+            "goal": {
+              "x": 452.135220036407,
+              "y": 438.01654049505515
+            },
+            "request": {
+              "x": 452.135220036407,
+              "y": 438.01654049505515
+            },
+            "path": [
+              {
+                "x": 452.135220036407,
+                "y": 438.01654049505515
+              }
+            ],
+            "destination": {
+              "x": 452.135220036407,
+              "y": 438.01654049505515
+            },
+            "portal": null,
+            "lastPlan": {
+              "nodes": 2,
+              "edges": 1,
+              "expanded": 0,
+              "ms": 0,
+              "partial": false,
+              "complete": true
+            },
+            "partial": false,
+            "projected": false,
+            "plans": 72,
+            "recoveries": 0,
+            "blockedFor": 0
+          },
+          {
+            "name": "KADE",
+            "status": "arrived",
+            "goal": {
+              "x": 448.96907976547675,
+              "y": 436.5654871587529
+            },
+            "request": {
+              "x": 448.96907976547675,
+              "y": 436.5654871587529
+            },
+            "path": [
+              {
+                "x": 448.96907976547675,
+                "y": 436.5654871587529
+              }
+            ],
+            "destination": {
+              "x": 448.96907976547675,
+              "y": 436.5654871587529
+            },
+            "portal": null,
+            "lastPlan": {
+              "nodes": 2,
+              "edges": 1,
+              "expanded": 0,
+              "ms": 0,
+              "partial": false,
+              "complete": true
+            },
+            "partial": false,
+            "projected": false,
+            "plans": 69,
+            "recoveries": 0,
+            "blockedFor": 0
+          }
+        ]
+      }
+    },
+    {
+      "arena": "ridges",
+      "initial": {
+        "arena": "ridges",
+        "combat": {
+          "version": 3,
+          "activeId": "rifle",
+          "cartridges": 6,
+          "weapons": {
+            "rifle": {
+              "mag": 50
+            },
+            "scatter": {
+              "mag": 20
+            }
+          }
+        },
+        "squad": [
+          {
+            "mag": 20,
+            "reserve": 3
+          },
+          {
+            "mag": 32,
+            "reserve": 3
+          },
+          {
+            "mag": 50,
+            "reserve": 3
+          }
+        ]
+      },
+      "after": {
+        "arena": "ridges",
+        "combat": {
+          "version": 3,
+          "activeId": "rifle",
+          "cartridges": 6,
+          "weapons": {
+            "rifle": {
+              "mag": 50
+            },
+            "scatter": {
+              "mag": 20
+            }
+          }
+        },
+        "squad": [
+          {
+            "mag": 20,
+            "reserve": 3
+          },
+          {
+            "mag": 32,
+            "reserve": 3
+          },
+          {
+            "mag": 50,
+            "reserve": 3
+          }
+        ]
+      },
+      "player": [
+        454.0833837629115,
+        435.2312941567964
+      ],
+      "squad": [
+        {
+          "name": "ROOK",
+          "role": "heavy",
+          "mode": "RECOVER",
+          "hp": 130,
+          "shield": 104,
+          "downed": false,
+          "position": {
+            "x": 450.1030049361934,
+            "y": 433.9666904224632
+          },
+          "formation": {
+            "x": 450.83021824359207,
+            "y": 433.7832216089208
+          },
+          "target": null,
+          "targetPosition": null,
+          "ability": "bulwark",
+          "abilityCooldown": 0,
+          "lastAbilitySource": null,
+          "lastAbilityTime": null
+        },
+        {
+          "name": "VEX",
+          "role": "medic",
+          "mode": "RECOVER",
+          "hp": 100,
+          "shield": 80,
+          "downed": false,
+          "position": {
+            "x": 451.17952382926137,
+            "y": 438.2329231187547
+          },
+          "formation": {
+            "x": 451.9067473001524,
+            "y": 438.0494945948397
+          },
+          "target": null,
+          "targetPosition": null,
+          "ability": "medic_pulse",
+          "abilityCooldown": 0,
+          "lastAbilitySource": null,
+          "lastAbilityTime": null
+        },
+        {
+          "name": "KADE",
+          "role": "rifle",
+          "mode": "RECOVER",
+          "hp": 110,
+          "shield": 88,
+          "downed": false,
+          "position": {
+            "x": 448.02331167336723,
+            "y": 436.76035471526933
+          },
+          "formation": {
+            "x": 448.7505425305129,
+            "y": 436.5769554774969
+          },
+          "target": null,
+          "targetPosition": null,
+          "ability": "target_designator",
+          "abilityCooldown": 0,
+          "lastAbilitySource": null,
+          "lastAbilityTime": null
+        }
+      ],
+      "nav": {
+        "plans": 214,
+        "failedPlans": 0,
+        "partialPlans": 0,
+        "queued": 29,
+        "blocked": 0,
+        "projections": 3,
+        "invalidations": 215,
+        "edges": 214,
+        "maxEdges": 1,
+        "maxNodes": 2,
+        "maxExpanded": 0,
+        "planMs": 4.800000004470348,
+        "maxPlanMs": 0.4000000059604645,
+        "frame": 1210,
+        "timing": {
+          "samples": 1062,
+          "p95Ms": 0.20000000298023224,
+          "p99Ms": 0.20000000298023224,
+          "maxMs": 0.6000000014901161
+        },
+        "members": [
+          {
+            "name": "ROOK",
+            "status": "arrived",
+            "goal": {
+              "x": 450.83021824359207,
+              "y": 433.7832216089208
+            },
+            "request": {
+              "x": 450.83021824359207,
+              "y": 433.7832216089208
+            },
+            "path": [
+              {
+                "x": 450.83021824359207,
+                "y": 433.7832216089208
+              }
+            ],
+            "destination": {
+              "x": 450.83021824359207,
+              "y": 433.7832216089208
+            },
+            "portal": null,
+            "lastPlan": {
+              "nodes": 2,
+              "edges": 1,
+              "expanded": 0,
+              "ms": 0,
+              "partial": false,
+              "complete": true
+            },
+            "partial": false,
+            "projected": false,
+            "plans": 72,
+            "recoveries": 0,
+            "blockedFor": 0
+          },
+          {
+            "name": "VEX",
+            "status": "arrived",
+            "goal": {
+              "x": 451.9067473001524,
+              "y": 438.0494945948397
+            },
+            "request": {
+              "x": 451.9067473001524,
+              "y": 438.0494945948397
+            },
+            "path": [
+              {
+                "x": 451.9067473001524,
+                "y": 438.0494945948397
+              }
+            ],
+            "destination": {
+              "x": 451.9067473001524,
+              "y": 438.0494945948397
+            },
+            "portal": null,
+            "lastPlan": {
+              "nodes": 2,
+              "edges": 1,
+              "expanded": 0,
+              "ms": 0,
+              "partial": false,
+              "complete": true
+            },
+            "partial": false,
+            "projected": false,
+            "plans": 72,
+            "recoveries": 0,
+            "blockedFor": 0
+          },
+          {
+            "name": "KADE",
+            "status": "arrived",
+            "goal": {
+              "x": 448.7505425305129,
+              "y": 436.5769554774969
+            },
+            "request": {
+              "x": 448.7505425305129,
+              "y": 436.5769554774969
+            },
+            "path": [
+              {
+                "x": 448.7505425305129,
+                "y": 436.5769554774969
+              }
+            ],
+            "destination": {
+              "x": 448.7505425305129,
+              "y": 436.5769554774969
+            },
+            "portal": null,
+            "lastPlan": {
+              "nodes": 2,
+              "edges": 1,
+              "expanded": 0,
+              "ms": 0.10000000149011612,
+              "partial": false,
+              "complete": true
+            },
+            "partial": false,
+            "projected": false,
+            "plans": 70,
+            "recoveries": 0,
+            "blockedFor": 0
+          }
+        ]
+      }
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,91 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "sections": [
+    "native"
+  ],
+  "version": "157.0.4341.42",
+  "sourceHashes": {
+    "html": "89f23d3fe8503f519cd47346fe5472506699e5c4d7971add4a206d01b8487ffa",
+    "formation": "f214f1e8b72077cd3f7040db3faf930fd5e1c7f539b64337b4696819e6aa4710",
+    "navigation": "fdcb16cade2a4482e512979112d3c7df778ed30fbf69c5bf52b281ff85cded43"
+  },
+  "errors": [],
+  "sim": {},
+  "native": {
+    "holdToAssistFacility": {
+      "cmdHold": "hold",
+      "holdAnchorsKept": [
+        true,
+        true,
+        true
+      ],
+      "arrivedS": 12.976,
+      "stats": {
+        "maxStep": 0.596,
+        "nan": 0,
+        "crowdMax": 0.75,
+        "stallMax": 0.4,
+        "minPairPortal": 1.1545674946771702,
+        "plans": 45,
+        "failed": 2
+      },
+      "final": [
+        {
+          "n": "ROOK",
+          "mode": "RECOVER",
+          "p": [
+            361.5,
+            715.1
+          ]
+        },
+        {
+          "n": "VEX",
+          "mode": "RECOVER",
+          "p": [
+            358.7,
+            710.8
+          ]
+        },
+        {
+          "n": "KADE",
+          "mode": "RECOVER",
+          "p": [
+            360,
+            713.1
+          ]
+        }
+      ],
+      "inSolid": 0,
+      "nav": [
+        {
+          "n": "ROOK",
+          "status": "direct",
+          "plans": 15,
+          "blockedFor": 0
+        },
+        {
+          "n": "VEX",
+          "status": "direct",
+          "plans": 15,
+          "blockedFor": 0
+        },
+        {
+          "n": "KADE",
+          "status": "direct",
+          "plans": 15,
+          "blockedFor": 0
+        }
+      ]
+    }
+  },
+  "perf": [],
+  "checks": [
+    {
+      "key": "holdToAssistFacility",
+      "pass": true
+    }
+  ],
+  "formationActive": true,
+  "passed": true
+}

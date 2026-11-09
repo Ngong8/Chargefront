@@ -1,0 +1,52 @@
+[
+  {
+    "test": "squad-navigation-correction-state",
+    "exit": 0,
+    "output": "PASS CP4-B-R state: reproduced zero-vector facing defect; stationary/blocked heading retention; walking and combat facing; deep facility portal chain, crossing/reversal, live lock changes and M4 restrictions\n"
+  },
+  {
+    "test": "squad-navigation-state",
+    "exit": 0,
+    "output": "{\n  \"passed\": true,\n  \"results\": [\n    {\n      \"case\": \"moving formation does not trigger false stuck recovery\",\n      \"plans\": 1\n    },\n    {\n      \"case\": \"small moving destination without graph replanning\",\n      \"plans\": 1\n    },\n    {\n      \"case\": \"closed automatic door approach and replan\",\n      \"end\": {\n        \"x\": 120,\n        \"y\": 100\n      },\n      \"plans\": 2\n    },\n    {\n      \"case\": \"wall detour\",\n      \"end\": {\n        \"x\": 125,\n        \"y\": 100\n      },\n      \"stats\": {\n        \"plans\": 1,\n        \"failedPlans\": 0,\n        \"partialPlans\": 0,\n        \"queued\": 0,\n        \"blocked\": 0,\n        \"projections\": 0,\n        \"invalidations\": 1,\n        \"edges\": 56,\n        \"maxEdges\": 56,\n        \"maxNodes\": 22,\n        \"maxExpanded\": 15,\n        \"planMs\": 6.265600000000006,\n        \"maxPlanMs\": 6.265600000000006\n      }\n    },\n    {\n      \"case\": \"solid destination projection\",\n      \"goal\": {\n        \"x\": 109.4,\n        \"y\": 100\n      }\n    },\n    {\n      \"case\": \"narrow doorway, live close/open, reversal\",\n      \"stats\": {\n        \"plans\": 6,\n        \"failedPlans\": 2,\n        \"partialPlans\": 4,\n        \"queued\": 30,\n        \"blocked\": 0,\n        \"projections\": 0,\n        \"invalidations\": 4,\n        \"edges\": 546,\n        \"maxEdges\": 152,\n        \"maxNodes\": 26,\n        \"maxExpanded\": 21,\n        \"planMs\": 6.497499999999974,\n        \"maxPlanMs\": 2.3567999999999927\n      }\n    },\n    {\n      \"case\": \"three actors and repeated interruptions\",\n      \"stats\": {\n        \"plans\": 30,\n        \"failedPlans\": 0,\n        \"partialPlans\": 0,\n        \"queued\": 30,\n        \"blocked\": 0,\n        \"projections\": 0,\n        \"invalidations\": 30,\n        \"edges\": 858,\n        \"maxEdges\": 56,\n        \"maxNodes\": 22,\n        \"maxExpanded\": 15,\n        \"planMs\": 11.993499999999926,\n        \"maxPlanMs\": 2.477199999999982\n      }\n    },\n    {\n      \"case\": \"progress watchdog and shared frame budget\",\n      \"recoveries\": 1\n    },\n    {\n      \"case\": \"hard search limits\",\n      \"nodes\": 66,\n      \"edges\": 202,\n      \"expanded\": 64\n    },\n    {\n      \"case\": \"actual runtime contact clearance and terrain-step detour\",\n      \"end\": {\n        \"x\": 120,\n        \"y\": 100\n      }\n    },\n    {\n      \"case\": \"actual runtime concave prop collector\",\n      \"end\": {\n        \"x\": 125,\n        \"y\": 100\n      },\n      \"stats\": {\n        \"plans\": 1,\n        \"failedPlans\": 0,\n        \"partialPlans\": 0,\n        \"queued\": 0,\n        \"blocked\": 0,\n        \"projections\": 0,\n        \"invalidations\": 1,\n        \"edges\": 137,\n        \"maxEdges\": 137,\n        \"maxNodes\": 25,\n        \"maxExpanded\": 19,\n        \"planMs\": 4.116100000000017,\n        \"maxPlanMs\": 4.116100000000017\n      }\n    }\n  ]\n}\nPASS squad navigation: physical detours, projected goals, door transitions, three actors, reversals, interruptions, watchdog, frame/search budgets and HTML syntax\n"
+  },
+  {
+    "test": "squad-navigation-preservation",
+    "exit": 0,
+    "output": "PASS exact CP4-B source boundary: all accepted non-navigation HTML and all existing src modules unchanged, including combat, commands, abilities, ammo, progression, saves, Director, results, world and CP3-E audio\n"
+  },
+  {
+    "test": "squad-navigation-audio",
+    "exit": 0,
+    "output": "PASS scoped audio behavioral assertions: cp3ea-state.mjs\nPASS scoped audio behavioral assertions: cp3ea2-state.mjs\nPASS exact CP4-B source boundary: all accepted non-navigation HTML and all existing src modules unchanged, including combat, commands, abilities, ammo, progression, saves, Director, results, world and CP3-E audio\n"
+  },
+  {
+    "test": "combat-state",
+    "exit": 0,
+    "output": "PASS combat state: ordered pairs, four universal abilities/defaults, 15-shot PX accounting, unchanged PX tuning, shared ammo, migration, mutators and cadence\n"
+  },
+  {
+    "test": "progression-state",
+    "exit": 0,
+    "output": "PASS Campaign completion authority: canonical flag/final record, all-four legacy derivation, locked replay entries and invalid/ambiguous saves\nPASS progression state: reserves, bounded difficulty drops, atomic replacement/backup, legacy validation, quota failure, durable actor ownership\n"
+  },
+  {
+    "test": "enemy-tactics-state",
+    "exit": 0,
+    "output": "PASS enemy tactical policies: visible targeting/commitment, roles, bounded corner search, wind-ups and unchanged base combat tuning\n"
+  },
+  {
+    "test": "results-state",
+    "exit": 0,
+    "output": "PASS results-state: aggregation, history, partial saves, identity, immutability, wave semantics and finite formatting\n"
+  },
+  {
+    "test": "relay-routing-state",
+    "exit": 0,
+    "output": "PASS relay routing: obstacle traversal, skipped corridors, rejoin, reverse, deterministic ties, no-path fallback\n"
+  },
+  {
+    "test": "cp3ea4-state",
+    "exit": 0,
+    "output": "PASS CP3-E-A4 state: restored mix default, compressor/limits retained, fallback headroom, no delay code shipped, experiment rules verified\n"
+  }
+]

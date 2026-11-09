@@ -1,6 +1,6 @@
 // Ledger model, not an AI/playthrough simulator. Executes the shipped reward,
 // upgrade, banking and crafting functions against CP3-B's exact seeded rosters.
-import {readFileSync} from 'node:fs';
+import {readFileSync,existsSync} from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import '../../src/combat.js';
@@ -26,11 +26,14 @@ export function economyContext(html,progression,seed=430012,loadout={},options={
    if(ledger){ledger.generated[kind]=(ledger.generated[kind]||0)+n;ledger.bySource[c.rewardSource||'enemy']=(ledger.bySource[c.rewardSource||'enemy']||0)+(kind==='scrap'?n:0);}
   },
  };
- vm.createContext(c);vm.runInContext(progression,c);math.random=c.ChargefrontProgression.seedRandom(seed);
+ vm.createContext(c);vm.runInContext(progression,c);
+ // CP4-E compatibility: since CP4-D the shipped giveSquadAmmo/shareAmmo use the pure ChargefrontSquadSupport module (a script tag in the page).
+ if(existsSync('src/squad-support.js'))vm.runInContext(readFileSync('src/squad-support.js','utf8'),c);math.random=c.ChargefrontProgression.seedRandom(seed);
  const scripts=[
   cut(html,'const endlessRun =','let endlessRelay ='),
   cut(html,'const ENEMY_STATS =','/* Kamikaze runner'),
-  cut(html,'const SQUAD_DEFS =','const SQUAD_AI_MODE'),
+  // CP4-E compatibility: since CP4-C the span up to SQUAD_AI_MODE also contains the formation module wiring; the ledger only needs the SQUAD_DEFS table.
+  cut(html,'const SQUAD_DEFS =',html.includes('/* CP4-C: formation geometry')?'/* CP4-C: formation geometry':'const SQUAD_AI_MODE'),
   cut(html,'const ENDLESS_DNA_LADDER =','/* ═══ RELAY — tiered purchasable'),
   cut(html,'const ENDLESS_RELAY_UPGRADES =','function endlessRarityColor'),
   cut(html,'function upgradeCount','/* relay auto-turret'),

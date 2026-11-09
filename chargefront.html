@@ -233,6 +233,10 @@
 <script src="src/progression.js"></script>
 <script src="src/results.js"></script>
 <script src="src/enemy-tactics.js"></script>
+<script src="src/squad-navigation.js"></script>
+<script src="src/squad-formation.js"></script>
+<script src="src/squad-support.js"></script>
+<script src="src/render-visibility.js"></script>
 <script src="src/endless-director.js"></script>
 <script src="src/relay-routing.js"></script>
 <script src="src/fps-reload.js"></script>
@@ -1113,8 +1117,65 @@ function initWorld() {
     scene.add(camera);
     /* sky dome (purple gradient) + stars */
     buildSky();
+    initRenderVisibility();
     /* terrain is built lazily per mode (campaign or endless) — see the world builders */
 }
+
+/* CP4-B-P rendering-only cell/portal visibility (src/render-visibility.js).
+   Six enclosed rooms follow FOUNDATION/MAP_SEGMENTS: hall, vault, vestibule,
+   research (decontamination + laboratory, joined by the doorless y704
+   threshold), containment and the service wing. Their only openings are the
+   seven PORTALS doorways (front, bio-lab, vault-north, lab access, security,
+   emergency, emergency exit). Interior props of a room that cannot be seen
+   through a chain of open openings inside the view frustum (and exterior props,
+   from inside a closed room) are left out of the main render pass only; shadows
+   are unchanged. It is independent of the CP4-B-R navigation rooms and never
+   affects collision, navigation, sound, AI, lights or simulation.
+   ?renderVisibility=0 disables it. */
+const RENDER_VISIBILITY = new URLSearchParams(location.search).get('renderVisibility') !== '0';
+const RENDER_CELLS = [
+    { id: 'hall', rects: [[330, 390, 618, 660]] }, { id: 'vault', rects: [[342, 378, 660, 684]] },
+    { id: 'vestibule', rects: [[330, 390, 684, 690]] }, { id: 'research', rects: [[330, 390, 690, 735]] },
+    { id: 'containment', rects: [[330, 410, 735, 795]] }, { id: 'service', rects: [[410, 450, 736, 770]] },
+];
+const RENDER_OPENINGS = [['front', 'outside', 'hall'], ['bio_lab', 'hall', 'vault'], ['vault_north', 'vault', 'vestibule'], ['lab_access', 'vestibule', 'research'],
+    ['lab_security', 'research', 'containment'], ['lab_emergency', 'containment', 'service'], ['lab_emergency_exit', 'service', 'outside']].map(([id, a, b]) => {
+    const p = ChargefrontFacility.PORTALS.find(portal => portal.id === id);
+    const half = p.half + 0.5;
+    const box = p.axis === 'x' ? [p.x - half, p.x + half, p.face0 - 1, p.face1 + 1, -1, p.top + 1] : [p.face0 - 1, p.face1 + 1, p.y - half, p.y + half, -1, p.top + 1];
+    return { id, a, b, x: p.x, y: p.y, box };
+});
+// Closed only while every leaf of a present, enabled, visible door sits exactly
+// (bitwise) at its closed position. CP4-B made the leaves meet without overlap,
+// so any residual opening, however small, is treated as a sightline.
+function renderOpeningOpen(opening) {
+    const door = facilityDoors.find(d => d.base[0] === opening.x && d.base[1] === opening.y);
+    if (!door || !door.enabled || door.forceOpen) return true;
+    for (const panel of door.panels) {
+        const p = panel.g.position;
+        if (!panel.g.visible) return true;
+        if (door.axis === 'x' ? p.x !== door.base[0] + panel.offC || p.y !== door.base[1] : p.x !== door.base[0] || p.y !== door.base[1] + panel.offC) return true;
+    }
+    return false;
+}
+let renderVisibility = null, renderVisibilitySuspended = false;
+// Actors, pickups, viewmodel, door leaves and the menu set are never classified.
+function renderExcludedRoots() {
+    const roots = [viewModel, ...pickups.map(p => p.mesh || p.group), ...enemies.map(e => e.mesh), ...squadMembers.map(m => m.mesh)];
+    for (const o of LJS.engineObjects) if (o.mesh) roots.push(o.mesh);
+    for (const d of facilityDoors || []) for (const panel of d.panels || []) roots.push(panel.g);
+    if (menuBackdrop && menuBackdrop.group) roots.push(menuBackdrop.group);
+    return roots.filter(Boolean);
+}
+function initRenderVisibility() {
+    if (!RENDER_VISIBILITY || renderVisibility || typeof ChargefrontRenderVisibility === 'undefined') return;
+    renderVisibility = ChargefrontRenderVisibility.create({ THREE, renderer: threeJS.renderer, getScene: () => scene, cells: RENDER_CELLS, openings: RENDER_OPENINGS,
+        isOpen: renderOpeningOpen, excludedRoots: renderExcludedRoots,
+        enabled: () => !renderVisibilitySuspended && mode === 'campaign' && campaignWorldBuilt && !FACILITY_CAPTURE && facilityCutawayMeshes.every(m => m.visible) });
+    renderVisibility.attach(scene);
+}
+// Mission, chapter and Endless starts reclassify the static scene on the next render.
+function resetRenderVisibility() { if (renderVisibility) renderVisibility.reset(); }
 
 function ensureLocalLightSlots() {
     if (localLightSlots.length) return;
@@ -4397,7 +4458,7 @@ function applyEndlessBoundary(saved) {
         endlessRun.upgradeStacks[u.id]=Math.floor(clamp(saved.run.upgradeStacks[u.id],0,upgradeMax(u)));
     playerCombat.cartridges = Math.floor(ChargefrontProgression.bounded(saved.player.combat.cartridges,8,reserveCap()));
     if (playerCombat.slots.includes(saved.player.combat.activeId)) playerCombat.activeId=saved.player.combat.activeId;
-    restorePersistentActors(saved);setViewmodelWeapon(player.weapon);
+    restorePersistentActors(saved);setViewmodelWeapon(player.weapon);squadMembers.forEach(clampSquadInventory);
     const place=(actor,pos)=>{if(pos&&Number.isFinite(pos.x)&&Number.isFinite(pos.y)){actor.pos.set(clamp(pos.x,2,WORLD-2),clamp(pos.y,2,WORLD-2));resolveCircle(actor.pos,.5);}};
     place(player,saved.player.position);player.zPos=terrainHeight(player.pos.x,player.pos.y);player.yaw=Number.isFinite(saved.player.yaw)?saved.player.yaw:0;
     for(let i=0;i<3;i++){const m=squadMembers[i];place(m,saved.squad[i].position);m.z=terrainHeight(m.pos.x,m.pos.y);m.holdPos.set(m.pos.x,m.pos.y);}
@@ -4424,6 +4485,7 @@ function startEndless(configuration = {}, saved = null) {
     placeEndlessSquad();
     if (saved) applyEndlessBoundary(saved);
     initializeEndlessVariation(saved);
+    resetRenderVisibility();
     if (menuBackdrop) menuBackdrop.group.visible = false;
     beginEndless();
     if (!saved) saveEndlessBoundary();
@@ -4805,11 +4867,15 @@ function updateEncounterDirector(dt) {
 }
 const squadAbilityCoordination = { decisionT: 0.35, suppressionT: 0, lastUser: null, lastAbility: null, uses: 0 };
 function resetSquadIntelligence() {
+    squadNavigation.reset();
+    squadFormation.reset();
+    Object.assign(squadNavigationTiming, { frame: -1, ms: 0, samples: [] });
     player.lastAbilitySource=null;player.lastAbilityTime=-Infinity;
     squadAbilityCoordination.decisionT = 0.35; squadAbilityCoordination.suppressionT = 0;
     squadAbilityCoordination.lastUser = null; squadAbilityCoordination.lastAbility = null; squadAbilityCoordination.uses = 0;
     squadCommand = 'assist';
     for (const member of squadMembers) {
+        member.squadNav = null; member.arb = squadArbiter.create(); member.tacticalElapsed = 0; member.pursuitFrom = null; member.fireMem = ChargefrontSquadSupport.newFireMemory();
         member.aiMode = SQUAD_AI_MODE.FOLLOW; member.tacticalT = 0.1 + member.slot * 0.08;
         member.commitT = 0; member.reactionT = 0; member.repositionT = 0; member.lastSeenT = 0; member.targetT = member.slot * 0.08;
         member.engageT = 0; member.breakT = 0; member.evadeT = 0; member.evadePos = null;
@@ -7061,6 +7127,80 @@ function spawnTypedGroup(center, rMin, rMax, types, scale = 1, targetOverride = 
 /* ═══════════════════════════════════════════════════════════════════════════
    SQUAD (AI teammates with commands)
    ═══════════════════════════════════════════════════════════════════════════ */
+/* CP4-B: physical squad navigation, independent of enemy tactical policies. */
+let squadNavigationFrame = 0;
+const squadNavigationTiming = { frame: -1, ms: 0, samples: [] };
+function squadWalkClear(a, b) {
+    if (b.x < 4 || b.x > WORLD - 4 || b.y < 4 || b.y > worldMaxY(b.x, 4)) return false;
+    if (solidQueryBounds(Math.min(a.x,b.x)-.42, Math.min(a.y,b.y)-.42, Math.max(a.x,b.x)+.42, Math.max(a.y,b.y)+.42, s => {
+        if(s.disabled || s.overhead || segRectEntry(a.x,a.y,b.x,b.y,s.x0-.42,s.y0-.42,s.x1+.42,s.y1+.42)<0)return false;
+        // Collision resolution leaves an actor exactly .4 m from a surface.
+        // Permit tangential/outward travel from that contact, while retaining
+        // conservative .42 m clearance for approaching paths. The separating
+        // normal guarantees the whole segment stays outside the solid.
+        const dx=a.x-clamp(a.x,s.x0,s.x1),dy=a.y-clamp(a.y,s.y0,s.y1);
+        return !(dx*dx+dy*dy>=.399999*.399999 && (b.x-a.x)*dx+(b.y-a.y)*dy>=-1e-9);
+    })) return false;
+    const samples = Math.max(1, Math.ceil(Math.hypot(b.x-a.x,b.y-a.y) / 1.5));
+    let h = terrainHeight(a.x,a.y);
+    for (let i=1;i<=samples;i++) { const t=i/samples,z=terrainHeight(lerp(a.x,b.x,t),lerp(a.y,b.y,t)); if(z>h+MAX_STEP)return false; h=z; }
+    return true;
+}
+function squadNavigationAnchors(from, goal) {
+    if (mode !== 'campaign') return [];
+    const points = [], legacy = facilityNavigationWaypoint(from.x,from.y,goal.x,goal.y);
+    if (legacy) points.push(legacy);
+    if (!segIntersectsRect(from.x,from.y,goal.x,goal.y,312,590,470,814)) return points;
+    for (const portal of ChargefrontFacility.PORTALS) {
+        const dx=portal.axis==='y'?3:0,dy=portal.axis==='x'?3:0;
+        const wait=facilityDoors.some(d=>d.base[0]===portal.x&&d.base[1]===portal.y&&!d.solid.disabled);
+        points.push({x:portal.x-dx,y:portal.y-dy,wait},{x:portal.x+dx,y:portal.y+dy,wait});
+    }
+    for (const [x,y] of [[320,608],[400,600],[360,610],[320,670],[320,806],[420,806],[462,780],[462,720],[462,608],[360,710],[360,724],[395,752],[430,752]]) points.push({x,y});
+    return points;
+}
+const squadNavigation = ChargefrontSquadNavigation.create({
+    free: p => p.x>=4 && p.x<=WORLD-4 && p.y>=4 && p.y<=worldMaxY(p.x,4) && !isInsideSolid(p.x,p.y,.43),
+    clear: squadWalkClear,
+    blockers(a,b) {
+        const found=[];
+        const x0=Math.min(a.x,b.x)-8,y0=Math.min(a.y,b.y)-8,x1=Math.max(a.x,b.x)+8,y1=Math.max(a.y,b.y)+8;
+        solidQueryBounds(x0,y0,x1,y1,s=>{
+            if(s.disabled||s.overhead||s.x1<x0||s.x0>x1||s.y1<y0||s.y0>y1)return false;
+            // Include adjoining faces of concave props, not only the first
+            // face crossing the direct line. Retain at most twelve candidates.
+            const direct=segRectEntry(a.x,a.y,b.x,b.y,s.x0-.5,s.y0-.5,s.x1+.5,s.y1+.5)>=0;
+            const score=(direct?0:1e6)+Math.hypot(a.x-(s.x0+s.x1)/2,a.y-(s.y0+s.y1)/2);
+            found.push({solid:s,score});found.sort((p,q)=>p.score-q.score);if(found.length>12)found.pop();
+            return false;
+        });
+        return found.map(entry=>entry.solid);
+    },
+    revision: () => mode + ':' + activeMissionId + ':' + SOLIDS.length + ':' + facilityDoors.map(d=>+!!d.solid.disabled).join(''),
+});
+// CP4-B-R: seven small indoor regions plus the exterior. These coordinates
+// describe existing openings, never alter geometry or grant door permissions.
+const squadFacilityRooms = [
+    ['hall',330,390,618,660],['vault',342,378,660,684],['vestibule',330,390,684,690],
+    ['decon',330,390,690,704],['lab',330,390,704,735],['containment',330,410,735,795],['service',410,450,736,770],
+];
+const squadFacilityConnections = {
+    front:['outside','hall'],bio_lab:['hall','vault'],vault_north:['vault','vestibule'],
+    lab_access:['vestibule','decon'],research_entry:['decon','lab'],lab_security:['lab','containment'],
+    lab_emergency:['containment','service'],lab_emergency_exit:['service','outside'],
+};
+const squadFacilityRouter = ChargefrontSquadNavigation.createPortalRouter({
+    region(p) { return squadFacilityRooms.find(([,x0,x1,y0,y1])=>p.x>=x0&&p.x<x1&&p.y>=y0&&p.y<y1)?.[0]||'outside'; },
+    links:[...ChargefrontFacility.PORTALS,{id:'research_entry',x:360,y:704,axis:'x',half:8}].map(p=>{
+        const [from,to]=squadFacilityConnections[p.id];
+        const dx=p.axis==='y'?3:0,dy=p.axis==='x'?3:0;
+        return {id:p.id,from,to,half:p.half,before:{x:p.x-dx,y:p.y-dy},after:{x:p.x+dx,y:p.y+dy},x:p.x,y:p.y};
+    }),
+    blocked(edge) {
+        const door=facilityDoors.find(d=>d.base[0]===edge.x&&d.base[1]===edge.y);
+        return !!door&&door.enabled!==false&&!door.forceOpen&&(!!door.locked||(door.id==='bio_lab'&&!campaignRun.worldState.labAccess));
+    },
+});
 const SQUAD_DEFS = [
     /* ROOK — shotgun-like laser: 8 pellets per trigger pull, wide spread, shorter effective range */
     { name: 'ROOK', role: 'heavy', color: 0x4a8a3a, dmg: 5, cd: 0.55, range: 42, acc: 0.09, hp: 130, magSize: 30, reserve: 4, pellets: 8,
@@ -7075,6 +7215,17 @@ const SQUAD_DEFS = [
         combat: { preferredRange: 34, lane: -4, reaction: 0.32, commit: 1.8, acquire: 0.42, reposition: 0.75, dangerWeight: 12, allyWeight: 22, closeWeight: 0.45, evadeChance: 0.6 },
         ability: { id: 'target_designator', category: 'offense', cooldown: 18 } },
 ];
+/* CP4-C: formation geometry, regroup latch and command/evasion arbitration (pure rules in
+   src/squad-formation.js; locomotion remains the CP4-B/CP4-B-R navigation above). */
+const squadFormation = ChargefrontSquadFormation.createFormation({
+    free: p => p.x>=4 && p.x<=WORLD-4 && p.y>=4 && p.y<=worldMaxY(p.x,4) && !isInsideSolid(p.x,p.y,.43),
+    clear: squadWalkClear,
+});
+const squadArbiter = ChargefrontSquadFormation.createArbiter();
+const squadFormationContext = { anchor: { x: 0, y: 0 }, rawYaw: 0, yaw: 0, count: 3,
+    raw(i, yaw) { return squadMembers[i] ? squadMembers[i].rawFormationSpot(this.anchor.x, this.anchor.y, yaw) : this.anchor; },
+    alive(i) { return !!squadMembers[i] && !squadMembers[i].downed; },
+    pos(i) { return squadMembers[i].pos; } };
 const SQUAD_AI_MODE = Object.freeze({ FOLLOW: 'FOLLOW', ENGAGE: 'ENGAGE', DEFEND_OBJECTIVE: 'DEFEND_OBJECTIVE', RECOVER: 'RECOVER' });
 function squadObjectiveAnchor() {
     const relay = relayByPhase();
@@ -7130,6 +7281,8 @@ class SquadMember extends LJS.ThreeJSObject {
         this.evadeT = 0; this.evadeCd = rand(0.3, 0.9); this.evadePos = null;
         this.abilityCd = 0; this.bulwarkT = 0; this.lastAbilitySource = null; this.lastAbilityTime = -Infinity;
         this.aiMode = SQUAD_AI_MODE.FOLLOW; this.tacticalT = rand(0.1, 0.35);
+        this.arb = squadArbiter.create(); this.tacticalElapsed = 0; this.pursuitFrom = null;   // CP4-C
+        this.fireMem = ChargefrontSquadSupport.newFireMemory(); this.combatSpotClear = false;   // CP4-D
         squadMembers.push(this);
     }
     takeDamage(dmg) {
@@ -7149,46 +7302,63 @@ class SquadMember extends LJS.ThreeJSObject {
         playFileSfx('unitHit', 0.7, rand(0.9, 1.1), this.pos.x, this.pos.y);
         if (this.hp <= 0) { this.hp = 0; this.downed = true; notify(this.def.name + ' is DOWN — revive them!', '#ff7766'); }
     }
-    revive() { this.downed = false; this.hp = Math.round(this.maxHp * 0.55); this.shield = this.maxShield; this.shieldDelayT = 0; this.hpDelayT = 0; this.mesh.rotation.x = 0; }
+    revive() {
+        this.downed = false; this.hp = Math.round(this.maxHp * 0.55); this.shield = this.maxShield; this.shieldDelayT = 0; this.hpDelayT = 0; this.mesh.rotation.x = 0;
+        // CP4-C rule: a revived member's HOLD anchor is the place where they were revived, never a stale
+        // earlier anchor. Outside HOLD the member regroups (latch armed by the arbiter, distance permitting).
+        this.holdPos.set(this.pos.x, this.pos.y);
+        this.lastSeenTarget = null; this.evadeT = 0; this.evadePos = null; this.pursuitFrom = null;
+        if (this.arb) squadArbiter.markRevived(this.arb);
+    }
+    /* CP4-C: accepted wide role geometry (unchanged offsets); `yaw` is the slewed travel heading. */
+    rawFormationSpot(cx, cy, yaw) {
+        const objective = squadObjectiveAnchor();
+        const defendAtObjective = this.aiMode === SQUAD_AI_MODE.DEFEND_OBJECTIVE && objective && Math.hypot(player.pos.x - objective.x, player.pos.y - objective.y) < 38;
+        let slot;
+        if (defendAtObjective) {
+            const angles = [0.45, 2.55, 4.65];
+            const rad = squadCommand === 'spread' ? 11 : 7.5;
+            const ang = angles[this.slot];
+            slot = { x: cx + Math.cos(ang) * rad, y: cy + Math.sin(ang) * rad };
+        } else if (squadCommand === 'spread') {
+            const angles = [0.3, 2.6, 4.9];
+            const rad = this.aiMode === SQUAD_AI_MODE.RECOVER ? 8 : 13;
+            const ang = angles[this.slot];
+            slot = { x: cx + Math.cos(ang) * rad, y: cy + Math.sin(ang) * rad };
+        } else {
+            const engage = this.aiMode === SQUAD_AI_MODE.ENGAGE;
+            const recover = this.aiMode === SQUAD_AI_MODE.RECOVER;
+            const backs = engage ? [-4.8, 4.8, 0] : recover ? [-2.2, 2.2, 0] : [-2.8, 2.8, 0];
+            const dists = engage ? [3.5, 3.5, 6.5] : recover ? [2.8, 2.8, 5.5] : [3.4, 3.4, 7];
+            const postureScale = mode !== 'endless' ? 1 : endlessConfiguration.posture === 'escort' ? 0.7 : endlessConfiguration.posture === 'screen' ? 1.4 : 1;
+            const bx = (-Math.cos(yaw) * dists[this.slot] + Math.cos(yaw + Math.PI / 2) * backs[this.slot]) * postureScale;
+            const by = (-Math.sin(yaw) * dists[this.slot] + Math.sin(yaw + Math.PI / 2) * backs[this.slot]) * postureScale;
+            slot = { x: cx + bx, y: cy + by };
+        }
+        return slot;
+    }
     formationSpot() {
         const a = LJS.vec2();
         if (this.downed) return a;
         if (squadCommand === 'hold') return this.holdPos;
         const objective = squadObjectiveAnchor();
         const defendAtObjective = this.aiMode === SQUAD_AI_MODE.DEFEND_OBJECTIVE && objective && Math.hypot(player.pos.x - objective.x, player.pos.y - objective.y) < 38;
-        const cx = defendAtObjective ? objective.x : player.pos.x, cy = defendAtObjective ? objective.y : player.pos.y;
-        let slot;
-        if (defendAtObjective) {
-            const angles = [0.45, 2.55, 4.65];
-            const rad = squadCommand === 'spread' ? 11 : 7.5;
-            const ang = angles[this.slot];
-            slot = LJS.vec2(cx + Math.cos(ang) * rad, cy + Math.sin(ang) * rad);
-        } else if (squadCommand === 'spread') {
-            const angles = [0.3, 2.6, 4.9];
-            const rad = this.aiMode === SQUAD_AI_MODE.RECOVER ? 8 : 13;
-            const ang = angles[this.slot];
-            slot = LJS.vec2(cx + Math.cos(ang) * rad, cy + Math.sin(ang) * rad);
-        } else {
-            const engage = this.aiMode === SQUAD_AI_MODE.ENGAGE;
-            const recover = this.aiMode === SQUAD_AI_MODE.RECOVER;
-            const backs = engage ? [-4.8, 4.8, 0] : recover ? [-2.2, 2.2, 0] : [-2.8, 2.8, 0];
-            const dists = engage ? [3.5, 3.5, 6.5] : recover ? [2.8, 2.8, 5.5] : [3.4, 3.4, 7];
-            const fy = (player.lastMoveYaw !== undefined && player.lastMoveYaw !== null) ? player.lastMoveYaw : player.yaw;
-            const postureScale = mode !== 'endless' ? 1 : endlessConfiguration.posture === 'escort' ? 0.7 : endlessConfiguration.posture === 'screen' ? 1.4 : 1;
-            const bx = (-Math.cos(fy) * dists[this.slot] + Math.cos(fy + Math.PI / 2) * backs[this.slot]) * postureScale;
-            const by = (-Math.sin(fy) * dists[this.slot] + Math.sin(fy + Math.PI / 2) * backs[this.slot]) * postureScale;
-            slot = LJS.vec2(cx + bx, cy + by);
-        }
-        return slot;
+        const ctx = squadFormationContext;
+        ctx.anchor.x = defendAtObjective ? objective.x : player.pos.x; ctx.anchor.y = defendAtObjective ? objective.y : player.pos.y;
+        ctx.rawYaw = (player.lastMoveYaw !== undefined && player.lastMoveYaw !== null) ? player.lastMoveYaw : player.yaw;
+        const slot = squadFormation.resolve(LJS.time, squadNavigationFrame, this.slot, ctx);
+        return LJS.vec2(slot.x, slot.y);
     }
     updateTacticalMode(dt) {
-        this.tacticalT -= dt;
+        // CP4-C: deterministic priority with dwell/hold hysteresis (see squadArbiter.step).
+        this.tacticalT -= dt; this.tacticalElapsed += dt;
         if (this.tacticalT > 0) return;
+        const elapsed = this.tacticalElapsed; this.tacticalElapsed = 0;
         this.tacticalT = 0.28 + this.slot * 0.06;
-        if (encounterDirector.pressure === 'RECOVERY') this.aiMode = SQUAD_AI_MODE.RECOVER;
-        else if (isSquadObjectiveDefense()) this.aiMode = SQUAD_AI_MODE.DEFEND_OBJECTIVE;
-        else if (this.target || this.lastSeenTarget) this.aiMode = SQUAD_AI_MODE.ENGAGE;
-        else this.aiMode = SQUAD_AI_MODE.FOLLOW;
+        let distance = 0;
+        if (!this.downed && squadCommand !== 'hold') { const spot = this.formationSpot(); distance = Math.hypot(spot.x - this.pos.x, spot.y - this.pos.y); }
+        this.aiMode = squadArbiter.step(this.arb, { command: squadCommand, recovery: encounterDirector.pressure === 'RECOVERY', objective: isSquadObjectiveDefense(),
+            combat: !!(this.target || this.lastSeenTarget), distance }, elapsed);
     }
     update() {
         const dt = LJS.timeDelta;
@@ -7203,10 +7373,15 @@ class SquadMember extends LJS.ThreeJSObject {
             this.reloadT -= dt;
             if (this.reloadT <= 0) { if (this.reserve > 0) { this.reserve--; this.mag = this.magSize; } this.reloading = false; }
         }
+        ChargefrontSquadSupport.tickFire(this.fireMem, dt);   // CP4-D
+        if (this.dropTargetPending) { this.dropTargetPending = false; this.target = null; this.targetT = 0; this.commitT = 0; this.engageTarget = null; }
         this.targetT -= dt;
         this.commitT = Math.max(0, this.commitT - dt); this.reactionT = Math.max(0, this.reactionT - dt); this.repositionT = Math.max(0, this.repositionT - dt);
         this.lastSeenT = Math.max(0, this.lastSeenT - dt);
         if (!this.lastSeenT || Math.hypot(this.pos.x - player.pos.x, this.pos.y - player.pos.y) > 40) this.lastSeenTarget = null;
+        // CP4-C: last-seen pursuit is obsolete once the player has moved on or a regroup is latched.
+        if (this.lastSeenTarget && ((this.pursuitFrom && Math.hypot(player.pos.x - this.pursuitFrom.x, player.pos.y - this.pursuitFrom.y) > ChargefrontSquadFormation.ARBITRATION.pursuitPlayerMove) || this.arb.regroup)) this.lastSeenTarget = null;
+        if (!this.lastSeenTarget) this.pursuitFrom = null;
         if (this.breakT > 0) {
             this.breakT -= dt;            // cool-down after disengaging — rejoin the player first
             this.target = null;
@@ -7222,7 +7397,7 @@ class SquadMember extends LJS.ThreeJSObject {
                 this.target = null;
                 this.lastSeenTarget = null;
             } else if (!hasLOS(this.pos.x, this.pos.y, this.target.pos.x, this.target.pos.y, 0.6)) {
-                if (!this.lastSeenTarget) { this.lastSeenTarget = this.target.pos.copy(); this.lastSeenT = 2.5; }
+                if (!this.lastSeenTarget) { this.lastSeenTarget = this.target.pos.copy(); this.lastSeenT = 2.5; this.pursuitFrom = { x: player.pos.x, y: player.pos.y }; }
                 this.target = null;
             } else {
                 this.lastSeenTarget = null;
@@ -7259,7 +7434,8 @@ class SquadMember extends LJS.ThreeJSObject {
                 if (!this.reloading && this.reactionT <= 0) {
                     this.fireT -= dt;
                     if (this.fireT <= 0) {
-                        if (this.mag > 0) { this.fireT = this.def.cd * rand(0.9, 1.2) / (this.rateMult || 1); this.shoot(); }
+                        // CP4-D: after a blocked attempt wait (and reposition) instead of retrying every cooldown
+                        if (this.mag > 0) { if (this.fireMem.retryT <= 0) { this.fireT = this.def.cd * rand(0.9, 1.2) / (this.rateMult || 1); this.shoot(); } }
                         else if (this.reserve > 0) { this.reloading = true; this.reloadT = 2.0 * (this.reloadMult || 1); playFileSfx('reload', 0.7, rand(0.95, 1.05), this.pos.x, this.pos.y); }
                     }
                 }
@@ -7269,10 +7445,14 @@ class SquadMember extends LJS.ThreeJSObject {
                 if (this.repositionT <= 0) {
                     this.repositionT = this.def.combat.reposition;
                     const lane = this.def.combat.lane;
-                    this.combatSpot.x = this.target.pos.x - Math.cos(facing) * preferred - Math.sin(facing) * lane;
-                    this.combatSpot.y = this.target.pos.y - Math.sin(facing) * preferred + Math.cos(facing) * lane;
-                    // Bounded lane guesses retain existing formation/navigation at walls.
-                    if (Math.hypot(this.combatSpot.x - player.pos.x, this.combatSpot.y - player.pos.y) > postureLeash || isInsideSolid(this.combatSpot.x, this.combatSpot.y, 0.5)) this.combatSpot = spot.copy();
+                    // CP4-C: preferred range first (unchanged in open ground); a blocked or sightless preferred
+                    // spot falls back to progressively closer reachable spots, then to the formation spot.
+                    const tp = this.target.pos;
+                    const pick = ChargefrontSquadFormation.combatSpot({ target: tp, from: this.pos, preferred, lane,
+                        free: p => !isInsideSolid(p.x, p.y, 0.5), withinLeash: p => Math.hypot(p.x - player.pos.x, p.y - player.pos.y) <= postureLeash,
+                        los: p => hasLOS(p.x, p.y, tp.x, tp.y, 0.6) && !ChargefrontSquadSupport.terrainBlocks(p.x, p.y, terrainHeight(p.x, p.y) + 1.25, tp.x, tp.y, squadAimZ(this.target), terrainHeight) });
+                    if (pick) { this.combatSpot.x = pick.x; this.combatSpot.y = pick.y; } else this.combatSpot = spot.copy();
+                    this.combatSpotClear = !!(pick && pick.clear);   // CP4-D: that spot has a clear fire lane
                 }
                 if (Math.abs(d - preferred) > 3 || Math.hypot(this.pos.x - this.combatSpot.x, this.pos.y - this.combatSpot.y) > 3) this.moveToward(this.combatSpot, dt, 0.8, 1.5, false);
             }
@@ -7335,13 +7515,17 @@ class SquadMember extends LJS.ThreeJSObject {
         if (diff > Math.PI) diff -= TAU;
         this.angle += diff * Math.min(1, (LJS.timeDelta || 0.016) * 6);
     }
-    moveToward(target, dt, speedMult = 1, stopDistance = 0, faceMovement = true) {
-        const waypoint = facilityNavigationWaypoint(this.pos.x, this.pos.y, target.x, target.y);
-        const moveTarget = waypoint || target;
+    moveToward(target, dt, speedMult = 1, stopDistance = 0, faceMovement = true, direct = false) {
+        const navStart = PERF_DIAGNOSTICS ? performance.now() : 0;
+        const startX=this.pos.x,startY=this.pos.y;
+        // CP4-C: `direct` is a short, collision-authorized evasion step; it leaves the cached route untouched.
+        const portal=!direct&&mode==='campaign'?squadFacilityRouter.waypoint(this.pos,target):null;
+        const moveTarget = direct ? target : squadNavigation.steer(this, portal?portal.point:target, LJS.time, squadNavigationFrame, dt);
+        if(!direct){this.squadNav.destination={x:target.x,y:target.y};this.squadNav.portal=portal;
+        if(portal?.blocked)this.squadNav.status='portal-blocked';}
+        const waypoint = !direct && (!!portal || this.squadNav.path.length > 1 || this.squadNav.projected || this.squadNav.partial);
         const distance = Math.hypot(moveTarget.x - this.pos.x, moveTarget.y - this.pos.y);
         const facing = Math.atan2(moveTarget.y - this.pos.y, moveTarget.x - this.pos.x);
-        this.lastMoveAngle = facing;               // remember where we walked (idle facing)
-        if (faceMovement) this.turnTo(-facing);
         const playerDistance = Math.hypot(player.pos.x - this.pos.x, player.pos.y - this.pos.y);
         const catchup = playerDistance > 52 ? 1.75 : playerDistance > 28 ? 1.3 : 1;
         const maxSpeed = Math.max(4.8, (player.lastSpeed || 5.2) * 0.94) * speedMult * catchup * (mode === 'endless' ? 1.35 : 1) * (this.speedMult || 1);
@@ -7354,14 +7538,44 @@ class SquadMember extends LJS.ThreeJSObject {
             if (other === this || other.downed) continue;
             const dx = this.pos.x - other.pos.x, dy = this.pos.y - other.pos.y;
             const distance = Math.hypot(dx, dy);
-            if (distance > 0.01 && distance < 2.4) { const strength = (2.4 - distance) / 2.4; separationX += dx / distance * strength; separationY += dy / distance * strength; }
+            if (distance < 2.4) {
+                const strength = (2.4 - distance) / 2.4;
+                // Deterministic opposite directions also separate coincident actors.
+                const angle = this.slot < other.slot ? -.8 : Math.PI-.8;
+                separationX += (distance > .01 ? dx / distance : Math.cos(angle)) * strength;
+                separationY += (distance > .01 ? dy / distance : Math.sin(angle)) * strength;
+            }
         }
-        let nx = this.pos.x + (Math.cos(facing) + separationX * 0.7) * sp * dt;
-        let ny = this.pos.y + (Math.sin(facing) + separationY * 0.7) * sp * dt;
+        let nx = this.pos.x + (Math.cos(facing) + separationX * 0.35) * sp * dt;
+        let ny = this.pos.y + (Math.sin(facing) + separationY * 0.35) * sp * dt;
+        // Separation cannot steer through a wall or turn a valid corridor path
+        // into repeated collision correction. Fall back to the authorized path.
+        let validStep = squadWalkClear(this.pos, {x:nx,y:ny});
+        if (!validStep) {
+            nx = this.pos.x + Math.cos(facing) * sp * dt;
+            ny = this.pos.y + Math.sin(facing) * sp * dt;
+            validStep = squadWalkClear(this.pos, {x:nx,y:ny});
+        }
         const curZ = terrainHeight(this.pos.x, this.pos.y);
-        if (terrainHeight(nx, ny) <= curZ + MAX_STEP) { this.pos.x = nx; this.pos.y = ny; }
+        if (terrainHeight(nx, ny) <= curZ + MAX_STEP && validStep) { this.pos.x = nx; this.pos.y = ny; }
+        const walkedX=this.pos.x-startX,walkedY=this.pos.y-startY;
         resolveCircle(this.pos, 0.4);
         this.pos.x = clamp(this.pos.x, 4, WORLD - 4); this.pos.y = clamp(this.pos.y, 4, worldMaxY(this.pos.x,4));
+        // Queued/blocked plans have no walking velocity. Never replace a valid
+        // heading with atan2(0,0), or face a transient collision correction.
+        // Combat still owns facing when faceMovement is false.
+        if(Math.hypot(walkedX,walkedY)>.0001){
+            this.lastMoveAngle=Math.atan2(walkedY,walkedX);
+            if(faceMovement)this.turnTo(-this.lastMoveAngle);
+        }
+        if (PERF_DIAGNOSTICS) {
+            if (squadNavigationTiming.frame !== squadNavigationFrame) {
+                if (squadNavigationTiming.frame >= 0) squadNavigationTiming.samples.push(squadNavigationTiming.ms);
+                if (squadNavigationTiming.samples.length > 1800) squadNavigationTiming.samples.shift();
+                squadNavigationTiming.frame = squadNavigationFrame; squadNavigationTiming.ms = 0;
+            }
+            squadNavigationTiming.ms += performance.now() - navStart;
+        }
     }
     incomingThreat() {
         let best = null, bestD = Infinity;
@@ -7383,21 +7597,36 @@ class SquadMember extends LJS.ThreeJSObject {
     updateEvasion(dt) {
         if (squadCommand === 'hold') { this.evadeT = 0; return false; }
         this.evadeCd = Math.max(0, this.evadeCd - dt);
+        squadArbiter.decayEvasion(this.arb, dt);
+        const playerDist = Math.hypot(player.pos.x - this.pos.x, player.pos.y - this.pos.y), ARB = ChargefrontSquadFormation.ARBITRATION;
         if (this.evadeT > 0 && this.evadePos) {
+            // CP4-C: the player-distance limit still applies mid-evasion unless the hazard is imminent.
+            if (playerDist > ARB.evadeTether) {
+                const live = this.incomingThreat();
+                if (!live || Math.hypot(live.x - this.pos.x, live.y - this.pos.y) > ARB.evadeImminent) { this.evadeT = 0; this.evadePos = null; return false; }
+            }
             this.evadeT -= dt;
-            this.moveToward(this.evadePos, dt, 1.5);
+            this.moveToward(this.evadePos, dt, 1.5, 0, true, true);
             return true;
         }
         const threat = this.incomingThreat();
         if (!threat || this.evadeCd > 0) return false;
         this.evadeCd = 0.8 + rand(0.7);
         if (Math.random() > this.def.combat.evadeChance) return false;
+        // CP4-C: bounded duty cycle and tether; an evasion step is always a clear, collision-authorized segment.
+        if (!squadArbiter.allowEvasion(this.arb, playerDist, Math.hypot(threat.x - this.pos.x, threat.y - this.pos.y))) return false;
         const away = Math.atan2(this.pos.y - threat.y, this.pos.x - threat.x) + rand(-0.55, 0.55);
         const distance = 4.5 + rand(2.5);
-        const x = clamp(this.pos.x + Math.cos(away) * distance, 2, WORLD - 2);
-        const y = clamp(this.pos.y + Math.sin(away) * distance, 2, worldMaxY(x));
-        this.evadePos = isInsideSolid(x, y) ? LJS.vec2(this.pos.x - Math.cos(away) * distance, this.pos.y - Math.sin(away) * distance) : LJS.vec2(x, y);
+        let found = null;
+        for (const turn of [0, Math.PI, Math.PI / 2, -Math.PI / 2]) {
+            const x = clamp(this.pos.x + Math.cos(away + turn) * distance, 2, WORLD - 2);
+            const y = clamp(this.pos.y + Math.sin(away + turn) * distance, 2, worldMaxY(x));
+            if (!isInsideSolid(x, y) && squadWalkClear(this.pos, { x, y })) { found = LJS.vec2(x, y); break; }
+        }
+        if (!found) return false;
+        this.evadePos = found;
         this.evadeT = 0.45 + rand(0.25);
+        squadArbiter.beginEvasion(this.arb, this.evadeT);
         return true;
     }
     acquireTarget() {
@@ -7405,13 +7634,14 @@ class SquadMember extends LJS.ThreeJSObject {
         const objective = squadObjectiveAnchor();
         const supportAnchor = this.aiMode === SQUAD_AI_MODE.DEFEND_OBJECTIVE && objective ? objective : player.pos;
         const supportRadius = squadCommand === 'spread' ? 58 : this.aiMode === SQUAD_AI_MODE.DEFEND_OBJECTIVE ? 34 : this.aiMode === SQUAD_AI_MODE.RECOVER ? 22 : 44;
-        if (this.commitT > 0 && this.target && !this.target.dead && !this.target.dying && !this.target.unburrowing &&
+        if (this.commitT > 0 && this.target && !this.target.dead && !this.target.dying && !this.target.unburrowing && !ChargefrontSquadSupport.isSetAside(this.fireMem, this.target) &&
             Math.hypot(this.target.pos.x - this.pos.x, this.target.pos.y - this.pos.y) < this.def.range &&
             Math.hypot(this.target.pos.x - supportAnchor.x, this.target.pos.y - supportAnchor.y) < supportRadius &&
             hasLOS(this.pos.x, this.pos.y, this.target.pos.x, this.target.pos.y, 0.6)) return;
         for (let i = 0; i < enemies.length; i++) {
             const e = enemies[i];
             if (e.dead || e.dying || e.unburrowing) continue;   // ignore still-burrowed creatures
+            if (ChargefrontSquadSupport.isSetAside(this.fireMem, e)) continue;   // CP4-D: recently fire-blocked
             const d = Math.hypot(e.pos.x - this.pos.x, e.pos.y - this.pos.y);
             const supportDistance = Math.hypot(e.pos.x - supportAnchor.x, e.pos.y - supportAnchor.y);
             if (d > this.def.range || supportDistance > supportRadius || !hasLOS(this.pos.x, this.pos.y, e.pos.x, e.pos.y, 0.6)) continue;
@@ -7428,14 +7658,24 @@ class SquadMember extends LJS.ThreeJSObject {
         if (best !== this.target) { this.commitT = best ? this.def.combat.commit : 0; this.reactionT = best ? this.def.combat.reaction : 0; this.repositionT = 0; }
         this.target = best;
     }
+    /* CP4-D: no round, no shot. Reposition at once; after repeated blocked attempts set the target aside briefly. */
+    fireLaneBlocked(e) {
+        this.repositionT = 0;
+        // still walking (never under HOLD, which cannot move) to a spot with a clear lane: just hold fire; otherwise count toward setting the target aside
+        const enRoute = squadCommand !== 'hold' && this.combatSpotClear && Math.hypot(this.pos.x - this.combatSpot.x, this.pos.y - this.combatSpot.y) > 3;
+        if (ChargefrontSquadSupport.noteBlocked(this.fireMem, e, !enRoute)) this.dropTargetPending = true;   // applied at the start of the next update
+    }
     shoot() {
         const e = this.target;
         if (!e || e.dead || e.dying || e.unburrowing || this.mag <= 0) return;
         const pellets = this.def.pellets || 1;   // shotguns fire a spread of pellets per trigger pull
         const ox = this.pos.x, oy = this.pos.y, oz = this.z + 1.25;
         const horizontal = Math.hypot(e.pos.x - ox, e.pos.y - oy);
-        const targetZ = e.z + (e.type === 'boss' ? 2.4 : e.type === 'drone' ? 1.2 : 0.8);
-        if (solidBlocksSegment(ox, oy, oz, e.pos.x, e.pos.y, targetZ, 0.1, null) || !hasLOS(ox, oy, e.pos.x, e.pos.y, 0.6)) return;
+        const targetZ = squadAimZ(e);
+        // CP4-D: the real muzzle-to-aim segment must also clear the terrain before a round is spent
+        if (solidBlocksSegment(ox, oy, oz, e.pos.x, e.pos.y, targetZ, 0.1, null) || !hasLOS(ox, oy, e.pos.x, e.pos.y, 0.6) ||
+            ChargefrontSquadSupport.terrainBlocks(ox, oy, oz, e.pos.x, e.pos.y, targetZ, terrainHeight)) { this.fireLaneBlocked(e); return; }
+        ChargefrontSquadSupport.noteClear(this.fireMem);
         this.mag--;
         const baseFacing = Math.atan2(e.pos.y - this.pos.y, e.pos.x - this.pos.x);
         const basePitch = Math.atan2(targetZ - oz, horizontal);
@@ -7529,13 +7769,30 @@ function hasLOS(x0, y0, x1, y1, margin) {
     return true;
 }
 
-function issueCommand(cmd) {
+/* CP4-C command transition (shared by the 4/5/6 keys, Continue restore and the test hook).
+   Every member, downed members included, anchors at its current position, so a later revive
+   never walks back to an old anchor. Leaving HOLD drops obsolete pursuit and re-evaluates goals
+   immediately (cached routes are compared by destination, so a new goal replans at once). */
+function applySquadCommand(cmd) {
+    const previous = squadCommand;
     squadCommand = cmd;
+    for (const m of squadMembers) {
+        m.holdPos.set(m.pos.x, m.pos.y);
+        if (m.arb) squadArbiter.onCommand(m.arb, previous, cmd);
+        if (previous !== cmd) {
+            m.repositionT = 0; m.idleT = 0; m.pursuitFrom = null;
+            if (previous === 'hold' || cmd === 'hold') m.lastSeenTarget = null;
+            if (cmd === 'hold') { m.evadeT = 0; m.evadePos = null; }
+            if (m.squadNav) m.squadNav.nextPlan = 0;
+        }
+    }
+}
+function issueCommand(cmd) {
+    applySquadCommand(cmd);
     playFileSfx('accessOk', 0.6);   // command buttons use the access-valid confirmation
     if (cmd === 'assist') notify('SQUAD: form up — ASSIST PLAYER', '#7ad87a');
     else if (cmd === 'spread') notify('SQUAD: break and SPREAD', '#7ad8d8');
     else notify('SQUAD: HOLD POSITION', '#d8d87a');
-    for (const m of squadMembers) if (!m.downed) { m.holdPos = m.pos.copy(); }
 }
 
 /* ═══════════════════════════════════════════════════════════════════════════
@@ -8604,26 +8861,31 @@ function craftGrenade() {
     notify('CRAFTED GRENADE +' + gain, '#ffcc66');
     playFileSfx('accessOk', 0.6);
 }
+/* CP4-D: one cartridge per successful action. Eligibility is evaluated once by ChargefrontSquadSupport
+   so the aim prompt, the action and the remote fallback can never contradict each other. */
+/* CP4-D: restored squad inventories are whole numbers within [0, capacity]; legitimate values are unchanged */
+function clampSquadInventory(m) {
+    m.reserve = clamp(Math.floor(Number.isFinite(m.reserve) ? m.reserve : 0), 0, m.def.reserve);
+    m.mag = clamp(Math.floor(Number.isFinite(m.mag) ? m.mag : 0), 0, m.magSize);
+}
+/* CP4-D: aim point of a squad shot at an enemy (unchanged heights) */
+const squadAimZ = e => e.z + (e.type === 'boss' ? 2.4 : e.type === 'drone' ? 1.2 : 0.8);
+const squadAmmoView = m => ({ name: m.def.name, downed: m.downed, reserve: m.reserve, cap: m.def.reserve, ref: m });
 /* give 1 spare cartridge to a specific squadmate (aim at them + [T]) */
-function giveSquadAmmo(m) {
-    if (m.downed) { notify(m.def.name + ' is DOWN', '#ffaa44'); playFileSfx('accessDeny', 0.4); return; }
-    if (playerCombat.cartridges <= 0) { notify('No reserve cartridges to give', '#ffaa44'); playFileSfx('accessDeny', 0.4); return; }
-    if (m.reserve >= m.def.reserve) { notify(m.def.name + ' reserve is full', '#7ad87a'); playFileSfx('accessDeny', 0.4); return; }   // only cares about reserve capacity, not the current mag
+function giveSquadAmmo(m, remote = false) {
+    const status = ChargefrontSquadSupport.transferStatus(squadAmmoView(m), playerCombat.cartridges);
+    if (!status.ok) { notify(status.message, status.code === 'full' ? '#7ad87a' : '#ffaa44'); playFileSfx('accessDeny', 0.4); return false; }
     playerCombat.cartridges--;
     m.reserve++;
-    notify('Gave 1 cartridge to ' + m.def.name, '#7ad87a');
+    notify('Gave 1 cartridge to ' + m.def.name + (remote ? ' (remote: lowest reserve)' : ''), '#7ad87a');
     playSnd(sfx.command, 0.7);
+    return true;
 }
-/* give 1 spare cartridge to the squadmate with the fewest reserve cartridges */
+/* intentional remote fallback (nobody aimed at): the squadmate with the fewest reserve cartridges */
 function shareAmmo() {
-    let best = null, bestTotal = 1e9;
-    for (const m of squadMembers) {
-        if (m.downed) continue;
-        if (m.reserve >= m.def.reserve) continue;   // only cares about reserve capacity now
-        if (m.reserve < bestTotal) { bestTotal = m.reserve; best = m; }
-    }
-    if (!best) { notify('Squad reserves are full', '#7ad87a'); playFileSfx('accessDeny', 0.4); return; }
-    giveSquadAmmo(best);
+    const best = ChargefrontSquadSupport.remoteRecipient(squadMembers.map(squadAmmoView));
+    if (!best) { notify(ChargefrontSquadSupport.remoteFailure(squadMembers.map(squadAmmoView)) || 'Squad reserves are full', '#7ad87a'); playFileSfx('accessDeny', 0.4); return false; }
+    return giveSquadAmmo(best.ref, true);
 }
 
 /* ═══════════════════════════════════════════════════════════════════════════
@@ -8804,6 +9066,7 @@ function startCampaignMission(missionId, origin = CAMPAIGN_RUN_ORIGIN.MISSION_SE
         else applyCampaignCheckpointSnapshot(savedContinuation);
     } else if (isPersistentCampaignRun()) checkpointCampaignState();
     const playsIntro = activeMissionId === 'dead_signal' && campaignRunOrigin !== CAMPAIGN_RUN_ORIGIN.CONTINUE_CAMPAIGN;
+    resetRenderVisibility();
     if (playsIntro) startIntro();
     else beginGameplay();
     return true;
@@ -9540,6 +9803,7 @@ function beginCampaignChapterTransition(completion) {
     campaignRun.rewards = rewards;
     campaignRun.chapterStats = chapterStats; // retain accumulated results while per-chapter HUD counters reset
     applyCampaignWorldSnapshot();
+    resetRenderVisibility();
     const snapshot = campaignSnapshot(toId);
     phase = snapshot.firstPhase; campaignRun.mainIndex = snapshot.firstMainIndex;
     heldInteract = 0; interactPrompt = null; interactProgress = 0;
@@ -10536,6 +10800,7 @@ const HFONT = () => 'Glitch Slap';
 let coverPose = null;   // debug: cover-art camera pose (set via __cf.setCoverPose) — [px,py,pz,tx,ty,tz]
 let facilityCaptureView = null;
 function gameRender() {
+    squadNavigationFrame++;
     updateRelayRibbonView();
     if (MOVEMENT_DIAGNOSTICS) movementDiagnostics.sample();
     if (facilityCaptureView) {
@@ -10669,19 +10934,29 @@ function hudPill(cx, cy, w, h, active, accent) {
     if (active) LJS.drawRect(LJS.vec2(cx, cy - h / 2 + 1), LJS.vec2(w - 4, 2), LJS.rgb(0.6, 1, 0.6, 0.55), 0, false, true);
 }
 
-/* returns the squadmate the player is currently aiming at (crosshair on them) */
+/* returns the squadmate the player is currently aiming at. CP4-D: the crosshair picks the valid squadmate whose
+   visible body (feet-to-head screen segment plus projected body radius) is closest, within 1.75x the previous
+   fixed 34 px tolerance (scaled with the canvas). 5 m range and line of sight (terrain and solids, also from
+   the camera) are unchanged requirements. */
 function squadAimInfo() {
-    const W = LJS.mainCanvasSize.x, H = LJS.mainCanvasSize.y;
+    const W = LJS.mainCanvasSize.x, H = LJS.mainCanvasSize.y, S = ChargefrontSquadSupport, A = S.AIM;
+    const scale = (H / 2) / Math.tan(camera.fov * Math.PI / 360), found = [];
     for (const m of squadMembers) {
         const d = Math.hypot(m.pos.x - player.pos.x, m.pos.y - player.pos.y);
-        if (d > 5) continue;                                                      // interact only up close (5 m)
+        if (d > A.range) continue;                                                // interact only up close (5 m)
         if (!hasLOS(player.pos.x, player.pos.y, m.pos.x, m.pos.y, 0.6)) continue; // behind a hill/wall
-        const v = new THREE.Vector3(m.pos.x, m.pos.y, m.z + 1.3).project(camera);
-        if (v.z > 1) continue;                                                    // behind the camera
-        const sx = (v.x * 0.5 + 0.5) * W, sy = (-v.y * 0.5 + 0.5) * H;
-        if (Math.abs(sx - W / 2) < 34 && Math.abs(sy - H / 2) < 34) return { m, sx, sy };
+        if (solidBlocksSegment(camera.position.x, camera.position.y, camera.position.z, m.pos.x, m.pos.y, m.z + 1.3, 0.05, null)) continue; // not through solids
+        const chest = new THREE.Vector3(m.pos.x, m.pos.y, m.z + 1.3).project(camera);
+        const feet = new THREE.Vector3(m.pos.x, m.pos.y, m.z + 0.05).project(camera);
+        const head = new THREE.Vector3(m.pos.x, m.pos.y, m.z + A.bodyHeight).project(camera);
+        if (chest.z > 1 || feet.z > 1 || head.z > 1) continue;                    // behind the camera
+        const px = v => ({ x: (v.x * 0.5 + 0.5) * W, y: (-v.y * 0.5 + 0.5) * H });
+        const camDist = Math.max(0.5, Math.hypot(m.pos.x - camera.position.x, m.pos.y - camera.position.y, m.z + 1.3 - camera.position.z));
+        const c = px(chest);
+        found.push({ m, d, sx: c.x, sy: c.y, feet: px(feet), head: px(head), radiusPx: A.bodyRadius * scale / camDist });
     }
-    return null;
+    const best = S.pickAimed(found, W / 2, H / 2, S.tolerancePx(H));
+    return best ? { m: best.m, sx: best.sx, sy: best.sy } : null;
 }
 /* floating nameplate + revive / heal / ammo prompt at the aimed-at squadmate */
 function drawSquadAimPrompt(W, H) {
@@ -10694,14 +10969,13 @@ function drawSquadAimPrompt(W, H) {
     if (m.downed) {
         hudText(m.def.name + '  —  DOWN', LJS.vec2(sx, sy - 26), 15, LJS.rgb(1, 0.5, 0.5, 1), 'center');
     } else {
-        hudText(m.def.name + '  ' + hpPct + '% HP  •  ' + shPct + '% SHLD  •  RES ' + m.reserve, LJS.vec2(sx, sy - 26), 15, LJS.rgb(0.72, 0.92, 1, 1), 'center');
+        hudText(m.def.name + '  ' + hpPct + '% HP  •  ' + shPct + '% SHLD  •  RES ' + m.reserve + '/' + m.def.reserve, LJS.vec2(sx, sy - 26), 15, LJS.rgb(0.72, 0.92, 1, 1), 'center');
     }
     /* the ammo give prompt (kept so ammo info stays visible under the heal prompt) */
-    const needsAmmo = m.mag < m.magSize * 0.5 || m.reserve === 0;
-    let ammoLabel, ammoCol;
-    if (playerCombat.cartridges <= 0) { ammoLabel = 'NO CARTRIDGES'; ammoCol = LJS.rgb(1, 0.7, 0.6, 0.95); }
-    else if (needsAmmo) { ammoLabel = '[T] GIVE CARTRIDGE'; ammoCol = LJS.rgb(0.6, 1, 0.6, 1); }
-    else { ammoLabel = 'FULLY LOADED'; ammoCol = LJS.rgb(0.62, 0.64, 0.82, 0.95); }
+    // CP4-D: the label is the real transfer eligibility (same rule the T action applies).
+    const ammo = ChargefrontSquadSupport.transferStatus(squadAmmoView(m), playerCombat.cartridges);
+    const ammoLabel = ammo.label;
+    const ammoCol = ammo.ok ? LJS.rgb(0.6, 1, 0.6, 1) : ammo.code === 'full' ? LJS.rgb(0.62, 0.8, 0.7, 0.95) : LJS.rgb(1, 0.7, 0.6, 0.95);
     if (m.downed) {
         /* downed — prompt the revive action (hold E near them) */
         hudText('HOLD [E] TO REVIVE', LJS.vec2(sx, sy + 6), 14, LJS.rgb(1, 0.55, 0.4, 1), 'center');
@@ -11168,7 +11442,7 @@ function applyCampaignCheckpointSnapshot(snapshot) {
         const member = squadMembers[i], saved = boundary.squad && boundary.squad[i];
         if (!saved) continue;
         member.hp = clamp(saved.hp || 1, 1, member.maxHp); member.shield = clamp(saved.shield || 0, 0, member.maxShield);
-        member.mag = Math.max(0, saved.mag || 0); member.reserve = Math.max(0, saved.reserve || 0); member.downed = !!saved.downed; member.mesh.rotation.x = member.downed ? Math.PI / 2 : 0;
+        member.mag = Math.max(0, saved.mag || 0); member.reserve = Math.max(0, saved.reserve || 0); clampSquadInventory(member); member.downed = !!saved.downed; member.mesh.rotation.x = member.downed ? Math.PI / 2 : 0;
         member.reloading = false; member.reloadT = 0;
         if (saved.position && Number.isFinite(saved.position.x) && Number.isFinite(saved.position.y)) {
             member.pos.x = clamp(saved.position.x, 2, WORLD - 2); member.pos.y = clamp(saved.position.y, 2, worldMaxY(member.pos.x)); member.z = terrainHeight(member.pos.x, member.pos.y);
@@ -11233,7 +11507,7 @@ function applyCampaignCheckpointSnapshot(snapshot) {
         campaignContent.lab.turret.fireT=clamp(Number(mission.turretFireT)||0,0,.72);campaignContent.lab.turret.target=null;
         updateFacilityDoors(0);
     }
-    restorePersistentActors(boundary);
+    restorePersistentActors(boundary); squadMembers.forEach(clampSquadInventory);
     restorePersistentPickups(boundary.pickups);
     restorePersistentHostiles(boundary.hostiles);
     syncLockerPickups();
@@ -11321,14 +11595,14 @@ function applyContinuedMission4Snapshot(snapshot) {
         const member = squadMembers[i], saved = boundary.squad && boundary.squad[i];
         if (!saved) continue;
         member.hp = clamp(saved.hp || 1, 1, member.maxHp); member.shield = clamp(saved.shield || 0, 0, member.maxShield);
-        member.mag = Math.max(0, saved.mag || 0); member.reserve = Math.max(0, saved.reserve || 0); member.downed = !!saved.downed; member.mesh.rotation.x = member.downed ? Math.PI / 2 : 0;
+        member.mag = Math.max(0, saved.mag || 0); member.reserve = Math.max(0, saved.reserve || 0); clampSquadInventory(member); member.downed = !!saved.downed; member.mesh.rotation.x = member.downed ? Math.PI / 2 : 0;
         member.reloading = false; member.reloadT = 0;
         if (saved.position && Number.isFinite(saved.position.x) && Number.isFinite(saved.position.y)) {
             member.pos.x = clamp(saved.position.x, 2, WORLD - 2); member.pos.y = clamp(saved.position.y, 2, worldMaxY(member.pos.x)); member.z = terrainHeight(member.pos.x, member.pos.y);
         }
     }
     if (['assist', 'spread', 'hold'].includes(boundary.squadCommand)) issueCommand(boundary.squadCommand);
-    restorePersistentActors(boundary);
+    restorePersistentActors(boundary); squadMembers.forEach(clampSquadInventory);
     restorePersistentPickups(boundary.pickups);
     const savedExtraction = boundary.extraction || {};
     const resumablePhases = [P.M4_BREAK_CONTACT, P.M4_REACH_LZ, P.M4_CALL_EXTRACTION, P.M4_HOLD_LZ, P.M4_BOARD];
@@ -11689,6 +11963,7 @@ function clipSeg(ax, ay, bx, by, x0, y0, x1, y1) {
     return [ax + t0 * dx, ay + t0 * dy, ax + t1 * dx, ay + t1 * dy];
 }
 
+let MINIMAP_TERRAIN_STYLES = null;
 function drawMinimap(W, H) {
     const size = 150, mx = W - size - 16, my = 18;
     const range = 120;                // meters shown from player
@@ -11698,6 +11973,13 @@ function drawMinimap(W, H) {
     /* terrain features: plains dark, hills purple, cliff faces bright magenta */
     const cell = 5;
     const wStep = WORLD / MAP_RES;
+    /* CP4-B-P: the 900 terrain cells use the same context, rectangle and colour
+       strings LJS.drawRect would produce (translate(pos+.5)*scale(size) of the
+       unit rect == this device-space rect), without a save/transform/restore and
+       colour formatting per cell. */
+    const ctx = LJS.drawContext, cellSize = cell + 1;
+    const colors = MINIMAP_TERRAIN_STYLES || (MINIMAP_TERRAIN_STYLES = [LJS.rgb(0.85, 0.5, 0.95, 0.55), LJS.rgb(0.55, 0.35, 0.75, 0.5), LJS.rgb(0.35, 0.22, 0.5, 0.5), LJS.rgb(0.16, 0.10, 0.24, 0.5)].map(c => c.toString()));
+    let style = -1;
     for (let py = 0; py < size; py += cell) {
         for (let px = 0; px < size; px += cell) {
             const wx = player.pos.x + (px - size / 2) / scale;
@@ -11708,12 +11990,10 @@ function drawMinimap(W, H) {
             if(mode==='campaign'&&wy>WORLD&&wy>worldMaxY(wx,0)+10)continue;
             const idx = Math.floor(wy / wStep) * MAP_RES + Math.floor(wx / wStep);
             const h = mapH[idx];
-            let c;
-            if (mapCliff[idx]) c = LJS.rgb(0.85, 0.5, 0.95, 0.55);      // cliffs
-            else if (h > 22) c = LJS.rgb(0.55, 0.35, 0.75, 0.5);        // hills
-            else if (h > 8) c = LJS.rgb(0.35, 0.22, 0.5, 0.5);          // foothills
-            else c = LJS.rgb(0.16, 0.10, 0.24, 0.5);                    // plains / valley floor
-            LJS.drawRect(LJS.vec2(mx + px + cell / 2, my + py + cell / 2), LJS.vec2(cell + 1, cell + 1), c, 0, false, true);
+            // cliffs, hills, foothills, plains / valley floor
+            const c = mapCliff[idx] ? 0 : h > 22 ? 1 : h > 8 ? 2 : 3;
+            if (c !== style) { ctx.fillStyle = colors[c]; style = c; }
+            ctx.fillRect(mx + px + cell / 2 + .5 - cellSize / 2, my + py + cell / 2 + .5 - cellSize / 2, cellSize, cellSize);
         }
     }
     const toMini = (x, y) => LJS.vec2(ox + (x - player.pos.x) * scale, oy - (y - player.pos.y) * scale);   // north-up: world +y (north) = up
@@ -12821,6 +13101,16 @@ window.__cf = {
     advanceSpacecraft(seconds) { updateShip(Math.max(0, seconds || 0)); return { campaignState: ship.campaignState, animationState: ship.state }; },
     get endless() { return endlessRun; },
     get command() { return squadCommand; },
+    squadNavigationInfo() {
+        const samples = [...squadNavigationTiming.samples, squadNavigationTiming.ms].sort((a,b)=>a-b);
+        return { ...squadNavigation.stats(), frame: squadNavigationFrame, timing: { samples:samples.length,
+            p95Ms:samples[Math.floor((samples.length-1)*.95)]||0,p99Ms:samples[Math.floor((samples.length-1)*.99)]||0,maxMs:samples.at(-1)||0 },
+            members:squadMembers.map(m=>m.squadNav?{name:m.def.name,status:m.squadNav.status,goal:{...m.squadNav.goal},request:{...m.squadNav.request},
+                path:m.squadNav.path.map(p=>({...p})),destination:m.squadNav.destination,portal:m.squadNav.portal,lastPlan:m.squadNav.lastPlan,partial:m.squadNav.partial,projected:m.squadNav.projected,plans:m.squadNav.plans,recoveries:m.squadNav.recoveries,blockedFor:m.squadNav.blockedFor}: {name:m.def.name,status:'idle'}) };
+    },
+    squadFireInfo() { return squadMembers.map(m => ({ name: m.def.name, mag: m.mag, reserve: m.reserve, blocked: m.fireMem.blocked, streak: m.fireMem.streak, retryT: m.fireMem.retryT, asideT: m.fireMem.asideT })); },
+    squadAimInfo() { const a = squadAimInfo(); return a ? { name: a.m.def.name, index: squadMembers.indexOf(a.m), sx: a.sx, sy: a.sy } : null; },
+    formationInfo() { return { ...squadFormation.info(), command: squadCommand, objective: (() => { const o = squadObjectiveAnchor(); return o ? { x: o.x, y: o.y } : null; })(), members: squadMembers.map(m => ({ name: m.def.name, mode: m.aiMode, regroup: !!m.arb?.regroup, transitions: m.arb?.transitions || 0, regroups: m.arb?.regroups || 0, evadeDebt: +(m.arb?.evadeDebt || 0).toFixed(3), hold: { x: m.holdPos.x, y: m.holdPos.y } })) }; },
     squadInfo() { return squadMembers.map((member) => { const spot = member.formationSpot(); return { name: member.def.name, role: member.def.role, mode: member.aiMode, hp: member.hp, shield: member.shield, downed: member.downed, position: { x: member.pos.x, y: member.pos.y }, formation: { x: spot.x, y: spot.y }, target: member.target ? member.target.type : null, targetPosition: member.target ? { x: member.target.pos.x, y: member.target.pos.y } : null, ability: member.def.ability.id, abilityCooldown: member.abilityCd, lastAbilitySource: member.lastAbilitySource, lastAbilityTime: member.lastAbilityTime }; }); },
     abilityCoordinationInfo() { return Object.assign({}, squadAbilityCoordination); },
     directorInfo() { return { phase: encounterDirector.phase, pressure: encounterDirector.pressure, activeHostiles: encounterDirector.activeHostiles, engagedHostiles: encounterDirector.engagedHostiles, activeCap: encounterDirector.activeCap, budgetUsed: encounterDirector.budgetUsed, budgetAvailable: encounterDirector.budgetAvailable, ammoPressure: encounterDirector.ammoPressure, squadCondition: encounterDirector.squadCondition, requests: encounterDirector.requests, accepted: encounterDirector.spawnAccepted, rejected: encounterDirector.spawnRejected, acceptance: encounterDirector.requests ? encounterDirector.spawnAccepted / encounterDirector.requests : 1, lastSpawnSource: encounterDirector.lastSpawnSource, lastRejectReason: encounterDirector.lastRejectReason, sourceCounts: Object.assign({}, encounterDirector.sourceCounts), rejectReasons: Object.assign({}, encounterDirector.rejectReasons) }; },
@@ -12831,7 +13121,7 @@ window.__cf = {
     setPlayerHealth(hp, shield = player.shield) { player.hp = clamp(hp, 1, player.maxHp); player.shield = clamp(shield, 0, player.maxShield); return { hp: player.hp, shield: player.shield }; },
     evaluateSquadAbilities(seconds = 1) { squadAbilityCoordination.decisionT = 0; updateSquadAbilityAutonomy(Math.max(0, seconds)); return { squad: this.squadInfo(), coordination: this.abilityCoordinationInfo() }; },
     evaluateSquadTactics(seconds = 1) { for (const member of squadMembers) { member.targetT = 0; member.acquireTarget(); member.tacticalT = 0; member.updateTacticalMode(Math.max(0, seconds)); } return this.squadInfo(); },
-    commandSquad(command) { if (!['assist', 'spread', 'hold'].includes(command)) return false; squadCommand = command; if (command === 'hold') for (const member of squadMembers) { member.holdPos.x = member.pos.x; member.holdPos.y = member.pos.y; } return true; },
+    commandSquad(command) { if (!['assist', 'spread', 'hold'].includes(command)) return false; applySquadCommand(command); return true; },
     useSquadAbility(slot) { return activateSquadAbility(slot, 'manual'); },
     useCommanderAbility() {return playerPulse();},
     operatorAbilityInfo() {return [player,...squadMembers].map((a,i)=>({name:i?a.def.name:'COMMANDER',ability:i?a.def.ability.id:commanderAbility().id,cooldown:a.abilityCd,bulwark:a.bulwarkT,lastSource:a.lastAbilitySource,lastTime:a.lastAbilityTime}));},
@@ -13040,6 +13330,8 @@ window.__cf = {
     /* cover-art / screenshot staging hooks */
     get renderer() { return threeJS && threeJS.renderer; },
     render() { if (threeJS && threeJS.renderer) {updateRelayRibbonView();updateArcRibbons();threeJS.renderer.render(scene, camera);} },
+    renderVisibilityInfo() { return renderVisibility ? renderVisibility.info() : null; },
+    setRenderVisibility(on) { renderVisibilitySuspended = !on; return !!renderVisibility; },
     pause(on) { LJS.setPaused(!!on); },
     setCoverPose(p) { coverPose = p ? [p[0], p[1], p[2], p[3], p[4], p[5]] : null; },
     hideViewmodel(on) { viewModel.visible = !on; },

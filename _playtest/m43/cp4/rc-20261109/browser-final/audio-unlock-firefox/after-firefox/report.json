@@ -1,0 +1,186 @@
+{
+ "name": "firefox",
+ "label": "after",
+ "htmlFile": "chargefront.html",
+ "scenarios": {
+  "click": {
+   "before": {
+    "track": "safe",
+    "music": [
+     {
+      "paused": true,
+      "t": 0,
+      "vol": 1,
+      "ready": 0
+     },
+     {
+      "paused": true,
+      "t": 0,
+      "vol": 0.486,
+      "ready": 0
+     }
+    ],
+    "ctx": [
+     "running"
+    ],
+    "hint": {
+     "text": "CLICK OR PRESS ANY KEY TO ENABLE SOUND",
+     "visible": true
+    },
+    "activation": {
+     "active": true,
+     "has": true
+    }
+   },
+   "after": {
+    "track": "safe",
+    "music": [
+     {
+      "paused": true,
+      "t": 0,
+      "vol": 1,
+      "ready": 4
+     },
+     {
+      "paused": false,
+      "t": 0.55,
+      "vol": 0.486,
+      "ready": 4
+     }
+    ],
+    "ctx": [
+     "running",
+     "running"
+    ],
+    "hint": {
+     "text": "CLICK OR PRESS ANY KEY TO ENABLE SOUND",
+     "visible": false
+    },
+    "activation": {
+     "active": true,
+     "has": true
+    },
+    "unlockMs": 1652
+   },
+   "later": {
+    "track": "safe",
+    "music": [
+     {
+      "paused": true,
+      "t": 0,
+      "vol": 1,
+      "ready": 4
+     },
+     {
+      "paused": false,
+      "t": 1.24,
+      "vol": 0.486,
+      "ready": 4
+     }
+    ],
+    "ctx": [
+     "running",
+     "running"
+    ],
+    "hint": {
+     "text": "CLICK OR PRESS ANY KEY TO ENABLE SOUND",
+     "visible": false
+    },
+    "activation": {
+     "active": true,
+     "has": true
+    }
+   }
+  },
+  "key": {
+   "before": {
+    "track": "safe",
+    "music": [
+     {
+      "paused": true,
+      "t": 0,
+      "vol": 1,
+      "ready": 0
+     },
+     {
+      "paused": true,
+      "t": 0,
+      "vol": 0.486,
+      "ready": 0
+     }
+    ],
+    "ctx": [
+     "running"
+    ],
+    "hint": {
+     "text": "CLICK OR PRESS ANY KEY TO ENABLE SOUND",
+     "visible": true
+    },
+    "activation": {
+     "active": true,
+     "has": true
+    }
+   },
+   "after": {
+    "track": "safe",
+    "music": [
+     {
+      "paused": true,
+      "t": 0,
+      "vol": 1,
+      "ready": 4
+     },
+     {
+      "paused": false,
+      "t": 0.51,
+      "vol": 0.486,
+      "ready": 4
+     }
+    ],
+    "ctx": [
+     "running",
+     "running"
+    ],
+    "hint": {
+     "text": "CLICK OR PRESS ANY KEY TO ENABLE SOUND",
+     "visible": false
+    },
+    "activation": {
+     "active": true,
+     "has": true
+    },
+    "unlockMs": 1337
+   },
+   "later": {
+    "track": "safe",
+    "music": [
+     {
+      "paused": true,
+      "t": 0,
+      "vol": 1,
+      "ready": 4
+     },
+     {
+      "paused": false,
+      "t": 1.24,
+      "vol": 0.486,
+      "ready": 4
+     }
+    ],
+    "ctx": [
+     "running",
+     "running"
+    ],
+    "hint": {
+     "text": "CLICK OR PRESS ANY KEY TO ENABLE SOUND",
+     "visible": false
+    },
+    "activation": {
+     "active": true,
+     "has": true
+    }
+   }
+  }
+ },
+ "errors": []
+}

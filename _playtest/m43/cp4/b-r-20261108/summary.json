@@ -1,0 +1,1566 @@
+{
+  "status": "manual review pending; Firefox facility rendering cost remains unresolved",
+  "sources": {
+    "chargefront.html": "d71649b9c05d086d4c23f3f2f382b861124c3a2e74ada84eb99180d2f24488f0",
+    "src/squad-navigation.js": "fdcb16cade2a4482e512979112d3c7df778ed30fbf69c5bf52b281ff85cded43",
+    "src/world/facility.js": "a3d31339c7972a9a366b5ae823dd0c792568b41ff3c396e8ec73f77fe0c308e1"
+  },
+  "signatures": {
+    "power_through": "4a9236bb6602b2ee02cad61f71e09bea2340809c636b0835fbac91e9b9af9da4",
+    "sample_zero": "5c920f8b7db7241b8bc4b1c57543be1d82ed7b34dd51d288d9c6584d23191a23"
+  },
+  "endless": [
+    {
+      "version": "accepted",
+      "identity": "fa13e6033fbf2c7d38594a7e9b2f9a9c53bd54e87c3baeb510821df86941c755",
+      "actualEnemies": 15,
+      "stages": [
+        {
+          "stage": "frozen-full",
+          "frames": 226,
+          "frameMs": {
+            "mean": 22.27654867256637,
+            "p95": 33.340000000000146,
+            "p99": 33.36000000000058,
+            "max": 50.02000000000044,
+            "over50": 1,
+            "over100": 0
+          },
+          "renderMs": {
+            "p95": 17,
+            "max": 22
+          },
+          "calls": {
+            "ms": 13,
+            "calls": 354,
+            "triangles": 252721,
+            "programs": 23
+          },
+          "ops": {
+            "lights": {
+              "calls": 303,
+              "ms": 3,
+              "max": 1
+            },
+            "gameUpdate": {
+              "calls": 303,
+              "ms": 175,
+              "max": 3
+            },
+            "squadUpdate": {
+              "calls": 909,
+              "ms": 2,
+              "max": 1
+            },
+            "enemyUpdate": {
+              "calls": 4545,
+              "ms": 2,
+              "max": 1
+            },
+            "gameUpdatePost": {
+              "calls": 303,
+              "ms": 14,
+              "max": 1
+            },
+            "collisionQuery": {
+              "calls": 227,
+              "ms": 4,
+              "max": 1
+            },
+            "muzzleSolidQuery": {
+              "calls": 227,
+              "ms": 4,
+              "max": 1
+            },
+            "LOS": {
+              "calls": 227,
+              "ms": 7,
+              "max": 1
+            },
+            "HUD": {
+              "calls": 227,
+              "ms": 1131,
+              "max": 12
+            },
+            "render": {
+              "calls": 227,
+              "ms": 2851,
+              "max": 22
+            }
+          }
+        },
+        {
+          "stage": "frozen-no3d",
+          "frames": 300,
+          "frameMs": {
+            "mean": 16.67053333333333,
+            "p95": 16.68000000000029,
+            "p99": 16.68000000000029,
+            "max": 16.68000000000029,
+            "over50": 0,
+            "over100": 0
+          },
+          "renderMs": {
+            "p95": 0,
+            "max": 0
+          },
+          "calls": null,
+          "ops": {
+            "lights": {
+              "calls": 301,
+              "ms": 0,
+              "max": 0
+            },
+            "gameUpdate": {
+              "calls": 301,
+              "ms": 88,
+              "max": 2
+            },
+            "squadUpdate": {
+              "calls": 903,
+              "ms": 1,
+              "max": 1
+            },
+            "enemyUpdate": {
+              "calls": 4515,
+              "ms": 0,
+              "max": 0
+            },
+            "gameUpdatePost": {
+              "calls": 301,
+              "ms": 11,
+              "max": 1
+            },
+            "collisionQuery": {
+              "calls": 301,
+              "ms": 9,
+              "max": 1
+            },
+            "muzzleSolidQuery": {
+              "calls": 301,
+              "ms": 16,
+              "max": 1
+            },
+            "LOS": {
+              "calls": 301,
+              "ms": 18,
+              "max": 1
+            },
+            "HUD": {
+              "calls": 301,
+              "ms": 1202,
+              "max": 6
+            }
+          }
+        },
+        {
+          "stage": "live",
+          "frames": 187,
+          "frameMs": {
+            "mean": 26.83326203208556,
+            "p95": 33.34000000000378,
+            "p99": 33.36000000000058,
+            "max": 50.02000000000044,
+            "over50": 1,
+            "over100": 0
+          },
+          "renderMs": {
+            "p95": 21,
+            "max": 28
+          },
+          "calls": {
+            "ms": 17,
+            "calls": 564,
+            "triangles": 257803,
+            "programs": 23
+          },
+          "ops": {
+            "lights": {
+              "calls": 303,
+              "ms": 5,
+              "max": 2
+            },
+            "gameUpdate": {
+              "calls": 303,
+              "ms": 186,
+              "max": 3
+            },
+            "squadUpdate": {
+              "calls": 909,
+              "ms": 30,
+              "max": 1
+            },
+            "enemyUpdate": {
+              "calls": 4545,
+              "ms": 58,
+              "max": 5
+            },
+            "gameUpdatePost": {
+              "calls": 303,
+              "ms": 8,
+              "max": 1
+            },
+            "collisionQuery": {
+              "calls": 188,
+              "ms": 7,
+              "max": 1
+            },
+            "muzzleSolidQuery": {
+              "calls": 188,
+              "ms": 14,
+              "max": 1
+            },
+            "LOS": {
+              "calls": 188,
+              "ms": 16,
+              "max": 1
+            },
+            "HUD": {
+              "calls": 188,
+              "ms": 1009,
+              "max": 9
+            },
+            "render": {
+              "calls": 188,
+              "ms": 3185,
+              "max": 28
+            }
+          }
+        },
+        {
+          "stage": "live-no3d",
+          "frames": 299,
+          "frameMs": {
+            "mean": 16.670501672240814,
+            "p95": 16.68000000000029,
+            "p99": 16.68000000000029,
+            "max": 16.68000000000029,
+            "over50": 0,
+            "over100": 0
+          },
+          "renderMs": {
+            "p95": 0,
+            "max": 0
+          },
+          "calls": null,
+          "ops": {
+            "lights": {
+              "calls": 300,
+              "ms": 0,
+              "max": 0
+            },
+            "gameUpdate": {
+              "calls": 300,
+              "ms": 124,
+              "max": 2
+            },
+            "squadUpdate": {
+              "calls": 900,
+              "ms": 32,
+              "max": 2
+            },
+            "enemyUpdate": {
+              "calls": 4500,
+              "ms": 35,
+              "max": 1
+            },
+            "gameUpdatePost": {
+              "calls": 300,
+              "ms": 6,
+              "max": 1
+            },
+            "collisionQuery": {
+              "calls": 300,
+              "ms": 5,
+              "max": 1
+            },
+            "muzzleSolidQuery": {
+              "calls": 300,
+              "ms": 7,
+              "max": 1
+            },
+            "LOS": {
+              "calls": 300,
+              "ms": 8,
+              "max": 1
+            },
+            "HUD": {
+              "calls": 300,
+              "ms": 1240,
+              "max": 9
+            }
+          }
+        }
+      ],
+      "source": "followup/firefox-accepted-endless-profile/report.json"
+    },
+    {
+      "version": "cp4b",
+      "identity": "fa13e6033fbf2c7d38594a7e9b2f9a9c53bd54e87c3baeb510821df86941c755",
+      "actualEnemies": 15,
+      "stages": [
+        {
+          "stage": "frozen-full",
+          "frames": 300,
+          "frameMs": {
+            "mean": 16.670466666666666,
+            "p95": 16.68000000000029,
+            "p99": 16.68000000000029,
+            "max": 16.68000000000029,
+            "over50": 0,
+            "over100": 0
+          },
+          "renderMs": {
+            "p95": 8,
+            "max": 9
+          },
+          "calls": {
+            "ms": 6,
+            "calls": 354,
+            "triangles": 252721,
+            "programs": 23
+          },
+          "ops": {
+            "lights": {
+              "calls": 301,
+              "ms": 3,
+              "max": 1
+            },
+            "gameUpdate": {
+              "calls": 301,
+              "ms": 170,
+              "max": 2
+            },
+            "squadUpdate": {
+              "calls": 903,
+              "ms": 1,
+              "max": 1
+            },
+            "enemyUpdate": {
+              "calls": 4515,
+              "ms": 2,
+              "max": 1
+            },
+            "gameUpdatePost": {
+              "calls": 301,
+              "ms": 7,
+              "max": 1
+            },
+            "collisionQuery": {
+              "calls": 301,
+              "ms": 5,
+              "max": 1
+            },
+            "muzzleSolidQuery": {
+              "calls": 301,
+              "ms": 6,
+              "max": 1
+            },
+            "LOS": {
+              "calls": 301,
+              "ms": 8,
+              "max": 1
+            },
+            "HUD": {
+              "calls": 301,
+              "ms": 925,
+              "max": 6
+            },
+            "render": {
+              "calls": 301,
+              "ms": 1778,
+              "max": 9
+            }
+          }
+        },
+        {
+          "stage": "frozen-no3d",
+          "frames": 299,
+          "frameMs": {
+            "mean": 16.670501672240814,
+            "p95": 16.68000000000029,
+            "p99": 16.68000000000029,
+            "max": 16.68000000000029,
+            "over50": 0,
+            "over100": 0
+          },
+          "renderMs": {
+            "p95": 0,
+            "max": 0
+          },
+          "calls": null,
+          "ops": {
+            "lights": {
+              "calls": 300,
+              "ms": 1,
+              "max": 1
+            },
+            "gameUpdate": {
+              "calls": 300,
+              "ms": 84,
+              "max": 2
+            },
+            "squadUpdate": {
+              "calls": 900,
+              "ms": 1,
+              "max": 1
+            },
+            "enemyUpdate": {
+              "calls": 4500,
+              "ms": 2,
+              "max": 1
+            },
+            "gameUpdatePost": {
+              "calls": 300,
+              "ms": 5,
+              "max": 1
+            },
+            "collisionQuery": {
+              "calls": 300,
+              "ms": 3,
+              "max": 1
+            },
+            "muzzleSolidQuery": {
+              "calls": 300,
+              "ms": 6,
+              "max": 1
+            },
+            "LOS": {
+              "calls": 300,
+              "ms": 7,
+              "max": 1
+            },
+            "HUD": {
+              "calls": 300,
+              "ms": 708,
+              "max": 6
+            }
+          }
+        },
+        {
+          "stage": "live",
+          "frames": 209,
+          "frameMs": {
+            "mean": 23.849186602870812,
+            "p95": 33.34000000000378,
+            "p99": 50,
+            "max": 50.020000000004075,
+            "over50": 2,
+            "over100": 0
+          },
+          "renderMs": {
+            "p95": 20,
+            "max": 23
+          },
+          "calls": {
+            "ms": 13,
+            "calls": 564,
+            "triangles": 257803,
+            "programs": 23
+          },
+          "ops": {
+            "lights": {
+              "calls": 300,
+              "ms": 2,
+              "max": 1
+            },
+            "gameUpdate": {
+              "calls": 300,
+              "ms": 138,
+              "max": 3
+            },
+            "squadUpdate": {
+              "calls": 900,
+              "ms": 22,
+              "max": 1
+            },
+            "enemyUpdate": {
+              "calls": 4500,
+              "ms": 42,
+              "max": 1
+            },
+            "gameUpdatePost": {
+              "calls": 300,
+              "ms": 10,
+              "max": 1
+            },
+            "collisionQuery": {
+              "calls": 210,
+              "ms": 4,
+              "max": 1
+            },
+            "muzzleSolidQuery": {
+              "calls": 210,
+              "ms": 8,
+              "max": 1
+            },
+            "LOS": {
+              "calls": 210,
+              "ms": 10,
+              "max": 1
+            },
+            "HUD": {
+              "calls": 210,
+              "ms": 973,
+              "max": 11
+            },
+            "render": {
+              "calls": 210,
+              "ms": 3006,
+              "max": 23
+            }
+          }
+        },
+        {
+          "stage": "live-no3d",
+          "frames": 300,
+          "frameMs": {
+            "mean": 16.67053333333332,
+            "p95": 16.68000000000029,
+            "p99": 16.68000000000029,
+            "max": 16.68000000000029,
+            "over50": 0,
+            "over100": 0
+          },
+          "renderMs": {
+            "p95": 0,
+            "max": 0
+          },
+          "calls": null,
+          "ops": {
+            "lights": {
+              "calls": 301,
+              "ms": 0,
+              "max": 0
+            },
+            "gameUpdate": {
+              "calls": 301,
+              "ms": 79,
+              "max": 2
+            },
+            "squadUpdate": {
+              "calls": 903,
+              "ms": 16,
+              "max": 1
+            },
+            "enemyUpdate": {
+              "calls": 4515,
+              "ms": 21,
+              "max": 1
+            },
+            "gameUpdatePost": {
+              "calls": 301,
+              "ms": 1,
+              "max": 1
+            },
+            "collisionQuery": {
+              "calls": 301,
+              "ms": 4,
+              "max": 1
+            },
+            "muzzleSolidQuery": {
+              "calls": 301,
+              "ms": 5,
+              "max": 1
+            },
+            "LOS": {
+              "calls": 301,
+              "ms": 6,
+              "max": 1
+            },
+            "HUD": {
+              "calls": 301,
+              "ms": 754,
+              "max": 6
+            }
+          }
+        }
+      ],
+      "source": "followup/firefox-cp4b-endless-profile/report.json"
+    },
+    {
+      "version": "candidate",
+      "identity": "fa13e6033fbf2c7d38594a7e9b2f9a9c53bd54e87c3baeb510821df86941c755",
+      "actualEnemies": 15,
+      "stages": [
+        {
+          "stage": "frozen-full",
+          "frames": 266,
+          "frameMs": {
+            "mean": 18.863984962406015,
+            "p95": 33.340000000000146,
+            "p99": 33.340000000000146,
+            "max": 50,
+            "over50": 0,
+            "over100": 0
+          },
+          "renderMs": {
+            "p95": 14,
+            "max": 23
+          },
+          "calls": {
+            "ms": 8,
+            "calls": 355,
+            "triangles": 252757,
+            "programs": 23
+          },
+          "ops": {
+            "lights": {
+              "calls": 302,
+              "ms": 2,
+              "max": 1
+            },
+            "gameUpdate": {
+              "calls": 302,
+              "ms": 168,
+              "max": 2
+            },
+            "squadUpdate": {
+              "calls": 906,
+              "ms": 1,
+              "max": 1
+            },
+            "enemyUpdate": {
+              "calls": 4530,
+              "ms": 0,
+              "max": 0
+            },
+            "gameUpdatePost": {
+              "calls": 302,
+              "ms": 5,
+              "max": 1
+            },
+            "collisionQuery": {
+              "calls": 267,
+              "ms": 7,
+              "max": 1
+            },
+            "muzzleSolidQuery": {
+              "calls": 267,
+              "ms": 7,
+              "max": 1
+            },
+            "LOS": {
+              "calls": 267,
+              "ms": 10,
+              "max": 1
+            },
+            "HUD": {
+              "calls": 267,
+              "ms": 984,
+              "max": 11
+            },
+            "render": {
+              "calls": 267,
+              "ms": 2274,
+              "max": 23
+            }
+          }
+        },
+        {
+          "stage": "frozen-no3d",
+          "frames": 299,
+          "frameMs": {
+            "mean": 16.6705016722408,
+            "p95": 16.68000000000029,
+            "p99": 16.68000000000029,
+            "max": 16.68000000000029,
+            "over50": 0,
+            "over100": 0
+          },
+          "renderMs": {
+            "p95": 0,
+            "max": 0
+          },
+          "calls": null,
+          "ops": {
+            "lights": {
+              "calls": 300,
+              "ms": 0,
+              "max": 0
+            },
+            "gameUpdate": {
+              "calls": 300,
+              "ms": 83,
+              "max": 2
+            },
+            "squadUpdate": {
+              "calls": 900,
+              "ms": 0,
+              "max": 0
+            },
+            "enemyUpdate": {
+              "calls": 4500,
+              "ms": 1,
+              "max": 1
+            },
+            "gameUpdatePost": {
+              "calls": 300,
+              "ms": 6,
+              "max": 1
+            },
+            "collisionQuery": {
+              "calls": 300,
+              "ms": 1,
+              "max": 1
+            },
+            "muzzleSolidQuery": {
+              "calls": 300,
+              "ms": 4,
+              "max": 1
+            },
+            "LOS": {
+              "calls": 300,
+              "ms": 4,
+              "max": 1
+            },
+            "HUD": {
+              "calls": 300,
+              "ms": 692,
+              "max": 4
+            }
+          }
+        },
+        {
+          "stage": "live",
+          "frames": 300,
+          "frameMs": {
+            "mean": 16.670466666666666,
+            "p95": 16.68000000000029,
+            "p99": 16.68000000000029,
+            "max": 16.68000000000029,
+            "over50": 0,
+            "over100": 0
+          },
+          "renderMs": {
+            "p95": 11,
+            "max": 13
+          },
+          "calls": {
+            "ms": 12,
+            "calls": 564,
+            "triangles": 257803,
+            "programs": 23
+          },
+          "ops": {
+            "lights": {
+              "calls": 301,
+              "ms": 3,
+              "max": 1
+            },
+            "gameUpdate": {
+              "calls": 301,
+              "ms": 124,
+              "max": 2
+            },
+            "squadUpdate": {
+              "calls": 903,
+              "ms": 25,
+              "max": 1
+            },
+            "enemyUpdate": {
+              "calls": 4515,
+              "ms": 38,
+              "max": 1
+            },
+            "gameUpdatePost": {
+              "calls": 301,
+              "ms": 3,
+              "max": 1
+            },
+            "collisionQuery": {
+              "calls": 301,
+              "ms": 4,
+              "max": 1
+            },
+            "muzzleSolidQuery": {
+              "calls": 301,
+              "ms": 7,
+              "max": 1
+            },
+            "LOS": {
+              "calls": 301,
+              "ms": 10,
+              "max": 1
+            },
+            "HUD": {
+              "calls": 301,
+              "ms": 894,
+              "max": 5
+            },
+            "render": {
+              "calls": 301,
+              "ms": 2610,
+              "max": 13
+            }
+          }
+        },
+        {
+          "stage": "live-no3d",
+          "frames": 300,
+          "frameMs": {
+            "mean": 16.670466666666666,
+            "p95": 16.68000000000029,
+            "p99": 16.68000000000029,
+            "max": 16.68000000000029,
+            "over50": 0,
+            "over100": 0
+          },
+          "renderMs": {
+            "p95": 0,
+            "max": 0
+          },
+          "calls": null,
+          "ops": {
+            "lights": {
+              "calls": 301,
+              "ms": 1,
+              "max": 1
+            },
+            "gameUpdate": {
+              "calls": 301,
+              "ms": 87,
+              "max": 1
+            },
+            "squadUpdate": {
+              "calls": 903,
+              "ms": 21,
+              "max": 1
+            },
+            "enemyUpdate": {
+              "calls": 4515,
+              "ms": 22,
+              "max": 1
+            },
+            "gameUpdatePost": {
+              "calls": 301,
+              "ms": 3,
+              "max": 1
+            },
+            "collisionQuery": {
+              "calls": 301,
+              "ms": 4,
+              "max": 1
+            },
+            "muzzleSolidQuery": {
+              "calls": 301,
+              "ms": 4,
+              "max": 1
+            },
+            "LOS": {
+              "calls": 301,
+              "ms": 7,
+              "max": 1
+            },
+            "HUD": {
+              "calls": 301,
+              "ms": 646,
+              "max": 4
+            }
+          }
+        }
+      ],
+      "source": "followup/firefox-candidate-endless-profile/report.json"
+    }
+  ],
+  "tests": {
+    "hold/runs.json": [
+      {
+        "name": "edge-hold-power_through",
+        "args": [
+          "--action=hold",
+          "--browser=edge",
+          "--version=candidate",
+          "--mission=power_through"
+        ],
+        "code": 0,
+        "seconds": 47.174
+      },
+      {
+        "name": "edge-hold-sample_zero",
+        "args": [
+          "--action=hold",
+          "--browser=edge",
+          "--version=candidate",
+          "--mission=sample_zero",
+          "--deeper"
+        ],
+        "code": 0,
+        "seconds": 74.272
+      },
+      {
+        "name": "firefox-hold-power_through",
+        "args": [
+          "--action=hold",
+          "--browser=firefox",
+          "--version=candidate",
+          "--mission=power_through"
+        ],
+        "code": 0,
+        "seconds": 66.094
+      },
+      {
+        "name": "firefox-hold-sample_zero",
+        "args": [
+          "--action=hold",
+          "--browser=firefox",
+          "--version=candidate",
+          "--mission=sample_zero",
+          "--deeper"
+        ],
+        "code": 0,
+        "seconds": 77.402
+      }
+    ],
+    "profile/runs.json": [
+      {
+        "name": "firefox-accepted-sample_zero",
+        "args": [
+          "--action=profile",
+          "--browser=firefox",
+          "--version=accepted",
+          "--mission=sample_zero",
+          "--seconds=5",
+          "--stages=frozen-full,frozen-no3d,frozen-noShadows,fixed-nav,live,live-no3d,live-fixedDoors"
+        ],
+        "code": 0,
+        "seconds": 85.336
+      },
+      {
+        "name": "firefox-cp4b-sample_zero",
+        "args": [
+          "--action=profile",
+          "--browser=firefox",
+          "--version=cp4b",
+          "--mission=sample_zero",
+          "--seconds=5",
+          "--stages=frozen-full,frozen-no3d,frozen-noShadows,fixed-nav,live,live-no3d,live-fixedDoors"
+        ],
+        "code": 0,
+        "seconds": 76.684
+      },
+      {
+        "name": "firefox-accepted-power_through",
+        "args": [
+          "--action=profile",
+          "--browser=firefox",
+          "--version=accepted",
+          "--mission=power_through",
+          "--seconds=5",
+          "--stages=frozen-full,frozen-no3d,frozen-noShadows,fixed-nav,live,live-no3d,live-fixedDoors"
+        ],
+        "code": 0,
+        "seconds": 91.254
+      },
+      {
+        "name": "firefox-cp4b-power_through",
+        "args": [
+          "--action=profile",
+          "--browser=firefox",
+          "--version=cp4b",
+          "--mission=power_through",
+          "--seconds=5",
+          "--stages=frozen-full,frozen-no3d,frozen-noShadows,fixed-nav,live,live-no3d,live-fixedDoors"
+        ],
+        "code": 0,
+        "seconds": 84.962
+      },
+      {
+        "name": "edge-accepted-sample_zero",
+        "args": [
+          "--action=profile",
+          "--browser=edge",
+          "--version=accepted",
+          "--mission=sample_zero",
+          "--seconds=5",
+          "--stages=frozen-full,frozen-no3d,frozen-noShadows,fixed-nav,live,live-no3d,live-fixedDoors"
+        ],
+        "code": 0,
+        "seconds": 64.89
+      },
+      {
+        "name": "edge-cp4b-sample_zero",
+        "args": [
+          "--action=profile",
+          "--browser=edge",
+          "--version=cp4b",
+          "--mission=sample_zero",
+          "--seconds=5",
+          "--stages=frozen-full,frozen-no3d,frozen-noShadows,fixed-nav,live,live-no3d,live-fixedDoors"
+        ],
+        "code": 0,
+        "seconds": 73.238
+      },
+      {
+        "name": "edge-accepted-power_through",
+        "args": [
+          "--action=profile",
+          "--browser=edge",
+          "--version=accepted",
+          "--mission=power_through",
+          "--seconds=5",
+          "--stages=frozen-full,frozen-no3d,frozen-noShadows,fixed-nav,live,live-no3d,live-fixedDoors"
+        ],
+        "code": 0,
+        "seconds": 71.391
+      },
+      {
+        "name": "edge-cp4b-power_through",
+        "args": [
+          "--action=profile",
+          "--browser=edge",
+          "--version=cp4b",
+          "--mission=power_through",
+          "--seconds=5",
+          "--stages=frozen-full,frozen-no3d,frozen-noShadows,fixed-nav,live,live-no3d,live-fixedDoors"
+        ],
+        "code": 0,
+        "seconds": 64.396
+      }
+    ],
+    "review/runs.json": [
+      {
+        "name": "edge-cp4b-facing",
+        "code": 0,
+        "seconds": 35.27
+      },
+      {
+        "name": "edge-candidate-facing",
+        "code": 0,
+        "seconds": 33.4
+      },
+      {
+        "name": "firefox-cp4b-facing",
+        "code": 0,
+        "seconds": 37.657
+      },
+      {
+        "name": "firefox-candidate-facing",
+        "code": 0,
+        "seconds": 45.142
+      },
+      {
+        "name": "firefox-candidate-sample_zero",
+        "code": 0,
+        "seconds": 64.638
+      },
+      {
+        "name": "firefox-candidate-power_through",
+        "code": 0,
+        "seconds": 74.01
+      },
+      {
+        "name": "edge-candidate-sample_zero",
+        "code": 0,
+        "seconds": 50.599
+      },
+      {
+        "name": "edge-candidate-power_through",
+        "code": 0,
+        "seconds": 54.401
+      },
+      {
+        "name": "firefox-cp4b-deep",
+        "code": 0,
+        "seconds": 52.205
+      },
+      {
+        "name": "firefox-candidate-deep",
+        "code": 0,
+        "seconds": 52.197
+      },
+      {
+        "name": "firefox-accepted-geometry",
+        "code": 0,
+        "seconds": 56.533
+      },
+      {
+        "name": "firefox-candidate-geometry",
+        "code": 0,
+        "seconds": 45.459
+      },
+      {
+        "name": "firefox-accepted-endless-profile",
+        "code": 1,
+        "seconds": 34.551
+      },
+      {
+        "name": "firefox-cp4b-endless-profile",
+        "code": 1,
+        "seconds": 27.25
+      },
+      {
+        "name": "firefox-candidate-endless-profile",
+        "code": 1,
+        "seconds": 17.842
+      },
+      {
+        "name": "edge-protected",
+        "code": 0,
+        "seconds": 38.271
+      },
+      {
+        "name": "firefox-protected",
+        "code": 0,
+        "seconds": 74.889
+      },
+      {
+        "name": "edge-m4-native",
+        "code": 0,
+        "seconds": 90.598
+      },
+      {
+        "name": "firefox-m4-native",
+        "code": 0,
+        "seconds": 106.961
+      },
+      {
+        "name": "firefox-endless-native",
+        "code": 0,
+        "seconds": 162.939
+      }
+    ],
+    "followup/runs.json": [
+      {
+        "name": "firefox-accepted-endless-profile",
+        "code": 0,
+        "seconds": 78.081
+      },
+      {
+        "name": "firefox-cp4b-endless-profile",
+        "code": 0,
+        "seconds": 71.229
+      },
+      {
+        "name": "firefox-candidate-endless-profile",
+        "code": 0,
+        "seconds": 87.957
+      },
+      {
+        "name": "edge-power_through-native",
+        "code": 0,
+        "seconds": 64.562
+      },
+      {
+        "name": "edge-sample_zero-native",
+        "code": 0,
+        "seconds": 106.939
+      },
+      {
+        "name": "firefox-power_through-native",
+        "code": 0,
+        "seconds": 85.34
+      },
+      {
+        "name": "firefox-sample_zero-native",
+        "code": 0,
+        "seconds": 132.47
+      },
+      {
+        "name": "edge-fixtures",
+        "code": 0,
+        "seconds": 32.202
+      },
+      {
+        "name": "firefox-fixtures",
+        "code": 0,
+        "seconds": 24.12
+      },
+      {
+        "name": "edge-endless-native",
+        "code": 0,
+        "seconds": 112.638
+      }
+    ]
+  },
+  "state": [
+    {
+      "test": "squad-navigation-correction-state",
+      "exit": 0,
+      "output": "PASS CP4-B-R state: reproduced zero-vector facing defect; stationary/blocked heading retention; walking and combat facing; deep facility portal chain, crossing/reversal, live lock changes and M4 restrictions\n"
+    },
+    {
+      "test": "squad-navigation-state",
+      "exit": 0,
+      "output": "{\n  \"passed\": true,\n  \"results\": [\n    {\n      \"case\": \"moving formation does not trigger false stuck recovery\",\n      \"plans\": 1\n    },\n    {\n      \"case\": \"small moving destination without graph replanning\",\n      \"plans\": 1\n    },\n    {\n      \"case\": \"closed automatic door approach and replan\",\n      \"end\": {\n        \"x\": 120,\n        \"y\": 100\n      },\n      \"plans\": 2\n    },\n    {\n      \"case\": \"wall detour\",\n      \"end\": {\n        \"x\": 125,\n        \"y\": 100\n      },\n      \"stats\": {\n        \"plans\": 1,\n        \"failedPlans\": 0,\n        \"partialPlans\": 0,\n        \"queued\": 0,\n        \"blocked\": 0,\n        \"projections\": 0,\n        \"invalidations\": 1,\n        \"edges\": 56,\n        \"maxEdges\": 56,\n        \"maxNodes\": 22,\n        \"maxExpanded\": 15,\n        \"planMs\": 6.265600000000006,\n        \"maxPlanMs\": 6.265600000000006\n      }\n    },\n    {\n      \"case\": \"solid destination projection\",\n      \"goal\": {\n        \"x\": 109.4,\n        \"y\": 100\n      }\n    },\n    {\n      \"case\": \"narrow doorway, live close/open, reversal\",\n      \"stats\": {\n        \"plans\": 6,\n        \"failedPlans\": 2,\n        \"partialPlans\": 4,\n        \"queued\": 30,\n        \"blocked\": 0,\n        \"projections\": 0,\n        \"invalidations\": 4,\n        \"edges\": 546,\n        \"maxEdges\": 152,\n        \"maxNodes\": 26,\n        \"maxExpanded\": 21,\n        \"planMs\": 6.497499999999974,\n        \"maxPlanMs\": 2.3567999999999927\n      }\n    },\n    {\n      \"case\": \"three actors and repeated interruptions\",\n      \"stats\": {\n        \"plans\": 30,\n        \"failedPlans\": 0,\n        \"partialPlans\": 0,\n        \"queued\": 30,\n        \"blocked\": 0,\n        \"projections\": 0,\n        \"invalidations\": 30,\n        \"edges\": 858,\n        \"maxEdges\": 56,\n        \"maxNodes\": 22,\n        \"maxExpanded\": 15,\n        \"planMs\": 11.993499999999926,\n        \"maxPlanMs\": 2.477199999999982\n      }\n    },\n    {\n      \"case\": \"progress watchdog and shared frame budget\",\n      \"recoveries\": 1\n    },\n    {\n      \"case\": \"hard search limits\",\n      \"nodes\": 66,\n      \"edges\": 202,\n      \"expanded\": 64\n    },\n    {\n      \"case\": \"actual runtime contact clearance and terrain-step detour\",\n      \"end\": {\n        \"x\": 120,\n        \"y\": 100\n      }\n    },\n    {\n      \"case\": \"actual runtime concave prop collector\",\n      \"end\": {\n        \"x\": 125,\n        \"y\": 100\n      },\n      \"stats\": {\n        \"plans\": 1,\n        \"failedPlans\": 0,\n        \"partialPlans\": 0,\n        \"queued\": 0,\n        \"blocked\": 0,\n        \"projections\": 0,\n        \"invalidations\": 1,\n        \"edges\": 137,\n        \"maxEdges\": 137,\n        \"maxNodes\": 25,\n        \"maxExpanded\": 19,\n        \"planMs\": 4.116100000000017,\n        \"maxPlanMs\": 4.116100000000017\n      }\n    }\n  ]\n}\nPASS squad navigation: physical detours, projected goals, door transitions, three actors, reversals, interruptions, watchdog, frame/search budgets and HTML syntax\n"
+    },
+    {
+      "test": "squad-navigation-preservation",
+      "exit": 0,
+      "output": "PASS exact CP4-B source boundary: all accepted non-navigation HTML and all existing src modules unchanged, including combat, commands, abilities, ammo, progression, saves, Director, results, world and CP3-E audio\n"
+    },
+    {
+      "test": "squad-navigation-audio",
+      "exit": 0,
+      "output": "PASS scoped audio behavioral assertions: cp3ea-state.mjs\nPASS scoped audio behavioral assertions: cp3ea2-state.mjs\nPASS exact CP4-B source boundary: all accepted non-navigation HTML and all existing src modules unchanged, including combat, commands, abilities, ammo, progression, saves, Director, results, world and CP3-E audio\n"
+    },
+    {
+      "test": "combat-state",
+      "exit": 0,
+      "output": "PASS combat state: ordered pairs, four universal abilities/defaults, 15-shot PX accounting, unchanged PX tuning, shared ammo, migration, mutators and cadence\n"
+    },
+    {
+      "test": "progression-state",
+      "exit": 0,
+      "output": "PASS Campaign completion authority: canonical flag/final record, all-four legacy derivation, locked replay entries and invalid/ambiguous saves\nPASS progression state: reserves, bounded difficulty drops, atomic replacement/backup, legacy validation, quota failure, durable actor ownership\n"
+    },
+    {
+      "test": "enemy-tactics-state",
+      "exit": 0,
+      "output": "PASS enemy tactical policies: visible targeting/commitment, roles, bounded corner search, wind-ups and unchanged base combat tuning\n"
+    },
+    {
+      "test": "results-state",
+      "exit": 0,
+      "output": "PASS results-state: aggregation, history, partial saves, identity, immutability, wave semantics and finite formatting\n"
+    },
+    {
+      "test": "relay-routing-state",
+      "exit": 0,
+      "output": "PASS relay routing: obstacle traversal, skipped corridors, rejoin, reverse, deterministic ties, no-path fallback\n"
+    },
+    {
+      "test": "cp3ea4-state",
+      "exit": 0,
+      "output": "PASS CP3-E-A4 state: restored mix default, compressor/limits retained, fallback headroom, no delay code shipped, experiment rules verified\n"
+    }
+  ],
+  "hold": [
+    {
+      "browser": "edge",
+      "mission": "power_through",
+      "members": [
+        {
+          "name": "ROOK",
+          "portals": [
+            {
+              "x": 361.30613155383355,
+              "y": 618,
+              "time": 15.966666666666667
+            }
+          ],
+          "maxStationaryFarSeconds": 0,
+          "final": [
+            362.7117748714503,
+            633.6619287723505
+          ],
+          "plans": 5
+        },
+        {
+          "name": "VEX",
+          "portals": [
+            {
+              "x": 362.84647438169407,
+              "y": 618,
+              "time": 16.233333333333334
+            }
+          ],
+          "maxStationaryFarSeconds": 0,
+          "final": [
+            357.44055827066995,
+            633.696222642594
+          ],
+          "plans": 5
+        },
+        {
+          "name": "KADE",
+          "portals": [
+            {
+              "x": 363.9007885813981,
+              "y": 618,
+              "time": 17.083333333333332
+            }
+          ],
+          "maxStationaryFarSeconds": 0,
+          "final": [
+            360.20806826899894,
+            630.0860697578621
+          ],
+          "plans": 5
+        }
+      ]
+    },
+    {
+      "browser": "edge",
+      "mission": "sample_zero",
+      "members": [
+        {
+          "name": "ROOK",
+          "portals": [
+            {
+              "x": 361.31486764624356,
+              "y": 618,
+              "time": 34.13333333333333
+            },
+            {
+              "x": 359.98929605091456,
+              "y": 660,
+              "time": 39.05
+            },
+            {
+              "x": 359.9996231169423,
+              "y": 684,
+              "time": 42.266666666666666
+            },
+            {
+              "x": 359.9999485809221,
+              "y": 690,
+              "time": 43.4
+            },
+            {
+              "x": 360.11293459085977,
+              "y": 704,
+              "time": 48.016666666666666
+            }
+          ],
+          "maxStationaryFarSeconds": 1.3500000000000014,
+          "final": [
+            362.685692039003,
+            719.2920948111134
+          ],
+          "plans": 18
+        },
+        {
+          "name": "VEX",
+          "portals": [
+            {
+              "x": 362.8749358235847,
+              "y": 618,
+              "time": 34.13333333333333
+            },
+            {
+              "x": 360.0278014159326,
+              "y": 660,
+              "time": 39.31666666666667
+            },
+            {
+              "x": 360.00047258852254,
+              "y": 684,
+              "time": 42.55
+            },
+            {
+              "x": 360.00005628188006,
+              "y": 690,
+              "time": 43.666666666666664
+            },
+            {
+              "x": 359.28784525077714,
+              "y": 704,
+              "time": 48.86666666666667
+            }
+          ],
+          "maxStationaryFarSeconds": 0,
+          "final": [
+            357.29607882415166,
+            719.289512306818
+          ],
+          "plans": 18
+        },
+        {
+          "name": "KADE",
+          "portals": [
+            {
+              "x": 364.1541522519342,
+              "y": 618,
+              "time": 34.983333333333334
+            },
+            {
+              "x": 360.03476009768667,
+              "y": 660,
+              "time": 39.85
+            },
+            {
+              "x": 360.0005015207964,
+              "y": 684,
+              "time": 43.4
+            },
+            {
+              "x": 360.01587272369034,
+              "y": 690,
+              "time": 44.75
+            },
+            {
+              "x": 359.88832334155916,
+              "y": 704,
+              "time": 47.45
+            }
+          ],
+          "maxStationaryFarSeconds": 0,
+          "final": [
+            359.99122918008123,
+            715.6833840419497
+          ],
+          "plans": 17
+        }
+      ]
+    },
+    {
+      "browser": "firefox",
+      "mission": "power_through",
+      "members": [
+        {
+          "name": "ROOK",
+          "portals": [
+            {
+              "x": 361.4466382655545,
+              "y": 618,
+              "time": 18.683333333333334
+            }
+          ],
+          "maxStationaryFarSeconds": 0,
+          "final": [
+            362.714333620268,
+            633.9215752149877
+          ],
+          "plans": 6
+        },
+        {
+          "name": "VEX",
+          "portals": [
+            {
+              "x": 362.89219331909095,
+              "y": 618,
+              "time": 18.683333333333334
+            }
+          ],
+          "maxStationaryFarSeconds": 0,
+          "final": [
+            357.4380700610807,
+            633.9554545703132
+          ],
+          "plans": 5
+        },
+        {
+          "name": "KADE",
+          "portals": [
+            {
+              "x": 363.8295262312447,
+              "y": 618,
+              "time": 19.783333333333335
+            }
+          ],
+          "maxStationaryFarSeconds": 0,
+          "final": [
+            360.2044317085591,
+            630.3450658930267
+          ],
+          "plans": 5
+        }
+      ]
+    },
+    {
+      "browser": "firefox",
+      "mission": "sample_zero",
+      "members": [
+        {
+          "name": "ROOK",
+          "portals": [
+            {
+              "x": 361.1839200829315,
+              "y": 618,
+              "time": 31.766666666666666
+            },
+            {
+              "x": 359.9911840478192,
+              "y": 660,
+              "time": 36.45
+            },
+            {
+              "x": 359.9997035606305,
+              "y": 684,
+              "time": 39.78333333333333
+            },
+            {
+              "x": 359.9999620673126,
+              "y": 690,
+              "time": 40.916666666666664
+            },
+            {
+              "x": 360.1890641068825,
+              "y": 704,
+              "time": 45.833333333333336
+            }
+          ],
+          "maxStationaryFarSeconds": 1.3500000000000014,
+          "final": [
+            362.68830955773575,
+            719.638363131285
+          ],
+          "plans": 18
+        },
+        {
+          "name": "VEX",
+          "portals": [
+            {
+              "x": 362.91459874708505,
+              "y": 618,
+              "time": 31.766666666666666
+            },
+            {
+              "x": 360.0263642504195,
+              "y": 660,
+              "time": 36.733333333333334
+            },
+            {
+              "x": 360.00037439189344,
+              "y": 684,
+              "time": 40.016666666666666
+            },
+            {
+              "x": 360.0000433005003,
+              "y": 690,
+              "time": 41.21666666666667
+            },
+            {
+              "x": 359.3415010968695,
+              "y": 704,
+              "time": 46.68333333333333
+            }
+          ],
+          "maxStationaryFarSeconds": 0.28333333333333854,
+          "final": [
+            357.29523263979445,
+            719.6360707397554
+          ],
+          "plans": 18
+        },
+        {
+          "name": "KADE",
+          "portals": [
+            {
+              "x": 363.92238760139446,
+              "y": 618,
+              "time": 32.63333333333333
+            },
+            {
+              "x": 360.03681116737044,
+              "y": 660,
+              "time": 37.516666666666666
+            },
+            {
+              "x": 360.0005117948099,
+              "y": 684,
+              "time": 41.21666666666667
+            },
+            {
+              "x": 360.0000613654499,
+              "y": 690,
+              "time": 42.4
+            },
+            {
+              "x": 359.90236351789497,
+              "y": 704,
+              "time": 45.233333333333334
+            }
+          ],
+          "maxStationaryFarSeconds": 0,
+          "final": [
+            359.994269171752,
+            716.0300218952948
+          ],
+          "plans": 16
+        }
+      ]
+    }
+  ]
+}

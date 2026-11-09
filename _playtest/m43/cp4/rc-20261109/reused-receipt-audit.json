@@ -1,0 +1,89 @@
+{
+ "finalHashes": {
+  "html": "2afa46b6acdfe2b22eab6bdb20d428f03ae78a089a17084e61c93397e4dc5606",
+  "navigation": "fdcb16cade2a4482e512979112d3c7df778ed30fbf69c5bf52b281ff85cded43",
+  "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c",
+  "support": "3c4903bea60f48f7bb04b5b776cdaf4b84ca790e9299583fa7753d245e89b0cd",
+  "visibility": "0848bb3e38c20541d2550bebddf1b5c7c5f90c1ebbbaa73e569897c4d2e895bc",
+  "facility": "a3d31339c7972a9a366b5ae823dd0c792568b41ff3c396e8ec73f77fe0c308e1"
+ },
+ "groups": {
+  "d-20261109/final-v3": {
+   "total": 24,
+   "final": 12,
+   "notFinal": 12,
+   "finalPassed": 12,
+   "finalFailed": [],
+   "notFinalExamples": [
+    {
+     "path": "_playtest\\m43\\cp4\\d-20261109\\final-v3\\edge-before-ammo\\report.json",
+     "mismatch": [
+      "html"
+     ]
+    },
+    {
+     "path": "_playtest\\m43\\cp4\\d-20261109\\final-v3\\edge-before-fire\\report.json",
+     "mismatch": [
+      "html"
+     ]
+    },
+    {
+     "path": "_playtest\\m43\\cp4\\d-20261109\\final-v3\\edge-before-select\\report.json",
+     "mismatch": [
+      "html"
+     ]
+    }
+   ]
+  },
+  "d-20261109/regression-v2": {
+   "total": 20,
+   "final": 18,
+   "notFinal": 2,
+   "finalPassed": 18,
+   "finalFailed": [],
+   "notFinalExamples": [
+    {
+     "path": "_playtest\\m43\\cp4\\d-20261109\\regression-v2\\corr-facing\\edge-cp4b-facing\\report.json",
+     "mismatch": [
+      "html",
+      "navigation"
+     ]
+    },
+    {
+     "path": "_playtest\\m43\\cp4\\d-20261109\\regression-v2\\corr-facing\\firefox-cp4b-facing\\report.json",
+     "mismatch": [
+      "html",
+      "navigation"
+     ]
+    }
+   ]
+  },
+  "e-20261109/final": {
+   "total": 24,
+   "final": 20,
+   "notFinal": 4,
+   "finalPassed": 20,
+   "finalFailed": [],
+   "notFinalExamples": [
+    {
+     "path": "_playtest\\m43\\cp4\\e-20261109\\final\\perf-edge-before-1\\report.json",
+     "mismatch": [
+      "html"
+     ]
+    },
+    {
+     "path": "_playtest\\m43\\cp4\\e-20261109\\final\\perf-edge-before-2\\report.json",
+     "mismatch": [
+      "html"
+     ]
+    },
+    {
+     "path": "_playtest\\m43\\cp4\\e-20261109\\final\\perf-firefox-before-1\\report.json",
+     "mismatch": [
+      "html"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -5,15 +5,18 @@
 // Firefox runs with autoplay blocked (media.autoplay.default=5, the stock user setting; Playwright's
 // Firefox otherwise allows it).  Native file:// load.  For each first gesture (mouse click, key press) it records, before and
 // after the gesture: music element paused/currentTime, every AudioContext state, hint visibility.
-import {mkdirSync,writeFileSync} from 'node:fs';
+import {mkdirSync,writeFileSync,existsSync} from 'node:fs';
 import {resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import assert from 'node:assert/strict';
 const {chromium,firefox}=await import(pathToFileURL(process.env.PLAYWRIGHT_PACKAGE));
 const arg=(k,d)=>{const a=process.argv.find(x=>x.startsWith('--'+k+'='));return a?a.slice(k.length+3):d;};
 const name=process.argv.includes('firefox')?'firefox':'edge',htmlFile=arg('html','chargefront.html'),label=arg('label','after'),noassert=process.argv.includes('--noassert');
-const out=resolve('_playtest/m43/cp3/e-a3/unlock',label+'-'+name);mkdirSync(out,{recursive:true});
-const browser=await(name==='edge'?chromium:firefox).launch(name==='edge'?{headless:false,executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',args:['--enable-unsafe-swiftshader'],ignoreDefaultArgs:['--mute-audio']}:{headless:false,firefoxUserPrefs:{'media.autoplay.default':5,'media.autoplay.blocking_policy':2}});
+const out=resolve(process.env.CF_ARTIFACT_DIR||'_playtest/m43/cp3/e-a3/unlock',label+'-'+name);assert(!existsSync(out),'Evidence directory already exists: '+out);mkdirSync(out,{recursive:true});
+// Resolve the browser belonging to PLAYWRIGHT_PACKAGE (honours PLAYWRIGHT_BROWSERS_PATH).
+const firefoxPath=name==='firefox'?firefox.executablePath():null;
+if(firefoxPath&&!existsSync(firefoxPath))throw Error('Firefox dependency unavailable: '+firefoxPath+'. Install Firefox for the configured PLAYWRIGHT_PACKAGE or set PLAYWRIGHT_BROWSERS_PATH to its installed browser cache. No browser fallback.');
+const browser=await(name==='edge'?chromium:firefox).launch(name==='edge'?{headless:false,executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',args:['--enable-unsafe-swiftshader'],ignoreDefaultArgs:['--mute-audio']}:{headless:false,executablePath:firefoxPath,firefoxUserPrefs:{'media.autoplay.default':5,'media.autoplay.blocking_policy':2}});
 const report={name,label,htmlFile,scenarios:{},errors:[]};
 const snap=()=>({
  // the game preloads every track, so select by the CURRENT track's file name (__cf.music = track key)

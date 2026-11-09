@@ -1,0 +1,253 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "e-perf",
+  "version": "157.0.4341.42",
+  "sourceHashes": {
+    "html": "2afa46b6acdfe2b22eab6bdb20d428f03ae78a089a17084e61c93397e4dc5606",
+    "support": "3c4903bea60f48f7bb04b5b776cdaf4b84ca790e9299583fa7753d245e89b0cd",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [],
+  "data": {
+    "perf-m2": {
+      "workload": "m2",
+      "frames": 894,
+      "squadUpdateMs": {
+        "mean": 0.20984340055743586,
+        "p50": 0.20000000298023224,
+        "p95": 0.4000000059604645,
+        "p99": 0.5999999940395355,
+        "max": 1.2000000029802322
+      },
+      "frame": {
+        "meanMs": 16.9,
+        "p95Ms": 16.9,
+        "p99Ms": 33.2,
+        "worstMs": 33.4,
+        "frames": 893
+      },
+      "navTiming": {
+        "samples": 995,
+        "p95Ms": 0.20000000298023224,
+        "p99Ms": 0.29999999701976776,
+        "maxMs": 0.6000000089406967
+      },
+      "navPlans": 66,
+      "navRecoveries": 0,
+      "navTotals": {
+        "plans": 71,
+        "failedPlans": 0,
+        "partialPlans": 0,
+        "queued": 16,
+        "blocked": 0,
+        "projections": 0,
+        "invalidations": 72,
+        "edges": 71,
+        "maxEdges": 1,
+        "maxNodes": 2,
+        "maxExpanded": 0,
+        "planMs": 2.100000023841858,
+        "maxPlanMs": 0.19999998807907104
+      },
+      "navTotals0": {
+        "plans": 5,
+        "failedPlans": 0,
+        "partialPlans": 0,
+        "queued": 14,
+        "blocked": 0,
+        "projections": 0,
+        "invalidations": 6,
+        "edges": 5,
+        "maxEdges": 1,
+        "maxNodes": 2,
+        "maxExpanded": 0,
+        "planMs": 0.30000002682209015,
+        "maxPlanMs": 0.10000000894069672
+      },
+      "squadRounds": 108,
+      "damageDealt": 1091.9475965499878,
+      "resources": {
+        "heapMB": 78.3,
+        "heapGrowthMB": 2.77,
+        "calls": 167,
+        "triangles": 220962,
+        "meshes": 2718,
+        "visibleMeshes": 2031,
+        "lights": 22,
+        "entities": {
+          "enemies": 12,
+          "squad": 3,
+          "pickups": 11,
+          "shots": 1,
+          "enemyShots": 0,
+          "acid": 0,
+          "acidPools": 0,
+          "grenades": 0,
+          "impacts": 7
+        },
+        "gpuMem": null
+      }
+    },
+    "perf-m3": {
+      "workload": "m3",
+      "frames": 894,
+      "squadUpdateMs": {
+        "mean": 0.24966442931685137,
+        "p50": 0.20000000298023224,
+        "p95": 0.5,
+        "p99": 0.6000000238418579,
+        "max": 2
+      },
+      "frame": {
+        "meanMs": 16.8,
+        "p95Ms": 16.9,
+        "p99Ms": 33.2,
+        "worstMs": 33.4,
+        "frames": 893
+      },
+      "navTiming": {
+        "samples": 1044,
+        "p95Ms": 0.20000001788139343,
+        "p99Ms": 0.30000001192092896,
+        "maxMs": 1.7999999821186066
+      },
+      "navPlans": 68,
+      "navRecoveries": 0,
+      "navTotals": {
+        "plans": 78,
+        "failedPlans": 0,
+        "partialPlans": 0,
+        "queued": 13,
+        "blocked": 0,
+        "projections": 5,
+        "invalidations": 78,
+        "edges": 95,
+        "maxEdges": 18,
+        "maxNodes": 51,
+        "maxExpanded": 2,
+        "planMs": 4.299999967217445,
+        "maxPlanMs": 1.699999988079071
+      },
+      "navTotals0": {
+        "plans": 10,
+        "failedPlans": 0,
+        "partialPlans": 0,
+        "queued": 3,
+        "blocked": 0,
+        "projections": 0,
+        "invalidations": 10,
+        "edges": 10,
+        "maxEdges": 1,
+        "maxNodes": 2,
+        "maxExpanded": 0,
+        "planMs": 0.4000000059604645,
+        "maxPlanMs": 0.20000000298023224
+      },
+      "squadRounds": 95,
+      "damageDealt": 617.1791543960571,
+      "resources": {
+        "heapMB": 84.7,
+        "heapGrowthMB": 7.3,
+        "calls": 162,
+        "triangles": 220652,
+        "meshes": 2704,
+        "visibleMeshes": 2048,
+        "lights": 19,
+        "entities": {
+          "enemies": 12,
+          "squad": 3,
+          "pickups": 12,
+          "shots": 2,
+          "enemyShots": 0,
+          "acid": 0,
+          "acidPools": 0,
+          "grenades": 0,
+          "impacts": 6
+        },
+        "gpuMem": null
+      }
+    },
+    "perf-endless": {
+      "workload": "endless",
+      "frames": 908,
+      "squadUpdateMs": {
+        "mean": 0.1464757707117675,
+        "p50": 0.10000000894069672,
+        "p95": 0.29999999701976776,
+        "p99": 0.3999999910593033,
+        "max": 0.5
+      },
+      "frame": {
+        "meanMs": 16.9,
+        "p95Ms": 16.9,
+        "p99Ms": 33.2,
+        "worstMs": 33.6,
+        "frames": 907
+      },
+      "navTiming": {
+        "samples": 1048,
+        "p95Ms": 0.20000000298023224,
+        "p99Ms": 0.20000000298023224,
+        "maxMs": 0.29999999701976776
+      },
+      "navPlans": 149,
+      "navRecoveries": 0,
+      "navTotals": {
+        "plans": 153,
+        "failedPlans": 0,
+        "partialPlans": 0,
+        "queued": 19,
+        "blocked": 0,
+        "projections": 0,
+        "invalidations": 154,
+        "edges": 153,
+        "maxEdges": 1,
+        "maxNodes": 2,
+        "maxExpanded": 0,
+        "planMs": 2.3999999910593033,
+        "maxPlanMs": 0.10000000894069672
+      },
+      "navTotals0": {
+        "plans": 4,
+        "failedPlans": 0,
+        "partialPlans": 0,
+        "queued": 6,
+        "blocked": 0,
+        "projections": 0,
+        "invalidations": 4,
+        "edges": 4,
+        "maxEdges": 1,
+        "maxNodes": 2,
+        "maxExpanded": 0,
+        "planMs": 0,
+        "maxPlanMs": 0
+      },
+      "squadRounds": 0,
+      "damageDealt": 0,
+      "resources": {
+        "heapMB": 87.4,
+        "heapGrowthMB": -9.34,
+        "calls": 298,
+        "triangles": 534454,
+        "meshes": 3025,
+        "visibleMeshes": 2369,
+        "lights": 18,
+        "entities": {
+          "enemies": 12,
+          "squad": 3,
+          "pickups": 0,
+          "shots": 0,
+          "enemyShots": 0,
+          "acid": 0,
+          "acidPools": 0,
+          "grenades": 0,
+          "impacts": 0
+        },
+        "gpuMem": null
+      }
+    }
+  },
+  "passed": true
+}

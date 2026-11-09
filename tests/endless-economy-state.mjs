@@ -4,7 +4,8 @@ import {spawnSync} from 'node:child_process';
 import vm from 'node:vm';
 import {economyContext} from './helpers/endless-economy-model.mjs';
 import '../src/progression.js';
-const root='_playtest/m43/cp3/c',html=readFileSync('chargefront.html','utf8'),source=readFileSync('src/progression.js','utf8'),oldSource=readFileSync(root+'/baseline-progression.js','utf8');
+// CP4-E compatibility: the Windows working tree is CRLF (index is LF via autocrlf); the CP3-C call-site assertions below use LF text.
+const root='_playtest/m43/cp3/c',html=readFileSync('chargefront.html','utf8').replaceAll('\r\n','\n'),source=readFileSync('src/progression.js','utf8'),oldSource=readFileSync(root+'/baseline-progression.js','utf8');
 const context={};vm.runInNewContext(oldSource,context);const old=context.ChargefrontProgression,P=ChargefrontProgression;
 const serial=x=>JSON.parse(JSON.stringify(x));
 assert.deepEqual(serial(P.reserves),serial(old.reserves));assert.deepEqual(serial(P.economy.campaign),serial(old.economy.campaign));assert.deepEqual(serial(P.scrap),serial(old.scrap));

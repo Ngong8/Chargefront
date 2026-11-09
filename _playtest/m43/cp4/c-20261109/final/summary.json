@@ -1,0 +1,464 @@
+{
+ "edge-sim": {
+  "passed": true,
+  "checks": [
+   {
+    "key": "openRecovery",
+    "pass": true
+   },
+   {
+    "key": "corridor",
+    "pass": true
+   },
+   {
+    "key": "corridorNarrow",
+    "pass": true
+   },
+   {
+    "key": "doorway",
+    "pass": true
+   },
+   {
+    "key": "doorwayNarrow",
+    "pass": true
+   },
+   {
+    "key": "combatToFollow",
+    "pass": true
+   },
+   {
+    "key": "playerLeavesDuringEngagement",
+    "pass": true
+   },
+   {
+    "key": "pursuitMemory",
+    "pass": true
+   },
+   {
+    "key": "evasionTether",
+    "pass": true
+   },
+   {
+    "key": "holdRevive",
+    "pass": true
+   },
+   {
+    "key": "reviveAssist",
+    "pass": true
+   },
+   {
+    "key": "combatDuringFollow",
+    "pass": true
+   },
+   {
+    "key": "reversal",
+    "pass": true
+   },
+   {
+    "key": "modeFlicker",
+    "pass": true
+   },
+   {
+    "key": "combatSpotBlocked",
+    "pass": true
+   },
+   {
+    "key": "defenseRegroup",
+    "pass": true
+   },
+   {
+    "key": "holdToAssistOpen",
+    "pass": true
+   },
+   {
+    "key": "roleSpacing",
+    "pass": true
+   },
+   {
+    "key": "roleSpacingEndless",
+    "pass": true
+   }
+  ],
+  "failures": 0,
+  "version": "157.0.4341.42",
+  "hashes": {
+   "html": "89f23d3fe8503f519cd47346fe5472506699e5c4d7971add4a206d01b8487ffa",
+   "formation": "f214f1e8b72077cd3f7040db3faf930fd5e1c7f539b64337b4696819e6aa4710",
+   "navigation": "fdcb16cade2a4482e512979112d3c7df778ed30fbf69c5bf52b281ff85cded43"
+  }
+ },
+ "edge-native": {
+  "passed": true,
+  "checks": [
+   {
+    "key": "commands",
+    "pass": true
+   },
+   {
+    "key": "rapidSwitch",
+    "pass": true
+   },
+   {
+    "key": "holdToAssistFacility",
+    "pass": true
+   },
+   {
+    "key": "doorChangeDuringTransition",
+    "pass": true
+   }
+  ],
+  "failures": 0
+ },
+ "firefox-sim": {
+  "passed": true,
+  "checks": [
+   {
+    "key": "openRecovery",
+    "pass": true
+   },
+   {
+    "key": "corridor",
+    "pass": true
+   },
+   {
+    "key": "corridorNarrow",
+    "pass": true
+   },
+   {
+    "key": "doorway",
+    "pass": true
+   },
+   {
+    "key": "doorwayNarrow",
+    "pass": true
+   },
+   {
+    "key": "combatToFollow",
+    "pass": true
+   },
+   {
+    "key": "playerLeavesDuringEngagement",
+    "pass": true
+   },
+   {
+    "key": "pursuitMemory",
+    "pass": true
+   },
+   {
+    "key": "evasionTether",
+    "pass": true
+   },
+   {
+    "key": "holdRevive",
+    "pass": true
+   },
+   {
+    "key": "reviveAssist",
+    "pass": true
+   },
+   {
+    "key": "combatDuringFollow",
+    "pass": true
+   },
+   {
+    "key": "reversal",
+    "pass": true
+   },
+   {
+    "key": "modeFlicker",
+    "pass": true
+   },
+   {
+    "key": "combatSpotBlocked",
+    "pass": true
+   },
+   {
+    "key": "defenseRegroup",
+    "pass": true
+   },
+   {
+    "key": "holdToAssistOpen",
+    "pass": true
+   },
+   {
+    "key": "roleSpacing",
+    "pass": true
+   },
+   {
+    "key": "roleSpacingEndless",
+    "pass": true
+   }
+  ],
+  "failures": 0,
+  "version": "159.0",
+  "hashes": {
+   "html": "89f23d3fe8503f519cd47346fe5472506699e5c4d7971add4a206d01b8487ffa",
+   "formation": "f214f1e8b72077cd3f7040db3faf930fd5e1c7f539b64337b4696819e6aa4710",
+   "navigation": "fdcb16cade2a4482e512979112d3c7df778ed30fbf69c5bf52b281ff85cded43"
+  }
+ },
+ "firefox-native": {
+  "passed": true,
+  "checks": [
+   {
+    "key": "commands",
+    "pass": true
+   },
+   {
+    "key": "rapidSwitch",
+    "pass": true
+   },
+   {
+    "key": "holdToAssistFacility",
+    "pass": true
+   },
+   {
+    "key": "doorChangeDuringTransition",
+    "pass": true
+   }
+  ],
+  "failures": 0
+ },
+ "perf": [
+  {
+   "browser": "edge",
+   "run": "edge-perf-after-1",
+   "label": "campaign-m3-hall-12-enemies",
+   "frames": 711,
+   "squad": {
+    "p50": 0.20000000298023224,
+    "p95": 0.4000000059604645,
+    "p99": 0.6000000089406967,
+    "max": 2.9000000059604645,
+    "mean": 0.22390998656823496
+   },
+   "framesP95": 17,
+   "worst": 33.4
+  },
+  {
+   "browser": "edge",
+   "run": "edge-perf-after-2",
+   "label": "campaign-m3-hall-12-enemies",
+   "frames": 735,
+   "squad": {
+    "p50": 0.20000000298023224,
+    "p95": 0.4000000059604645,
+    "p99": 0.5,
+    "max": 4.0999999940395355,
+    "mean": 0.21605442176465275
+   },
+   "framesP95": 16.9,
+   "worst": 33.4
+  },
+  {
+   "browser": "edge",
+   "run": "edge-perf-before-1",
+   "label": "campaign-m3-hall-12-enemies",
+   "frames": 735,
+   "squad": {
+    "p50": 0.20000000298023224,
+    "p95": 0.4000000059604645,
+    "p99": 0.7000000029802322,
+    "max": 3.6000000089406967,
+    "mean": 0.21306122450196013
+   },
+   "framesP95": 17,
+   "worst": 33.4
+  },
+  {
+   "browser": "edge",
+   "run": "edge-perf-before-2",
+   "label": "campaign-m3-hall-12-enemies",
+   "frames": 739,
+   "squad": {
+    "p50": 0.20000000298023224,
+    "p95": 0.4000000059604645,
+    "p99": 0.7000000029802322,
+    "max": 3.2000000029802322,
+    "mean": 0.2216508796234415
+   },
+   "framesP95": 16.9,
+   "worst": 33.6
+  },
+  {
+   "browser": "edge",
+   "run": "edge-perf-after-1",
+   "label": "endless-12-enemies",
+   "frames": 731,
+   "squad": {
+    "p50": 0.10000000894069672,
+    "p95": 0.29999999701976776,
+    "p99": 0.4000000059604645,
+    "max": 0.5999999940395355,
+    "mean": 0.14842681274857633
+   },
+   "framesP95": 16.9,
+   "worst": 33.4
+  },
+  {
+   "browser": "edge",
+   "run": "edge-perf-after-2",
+   "label": "endless-12-enemies",
+   "frames": 697,
+   "squad": {
+    "p50": 0.10000000894069672,
+    "p95": 0.29999999701976776,
+    "p99": 0.5,
+    "max": 0.5999999940395355,
+    "mean": 0.157962697158585
+   },
+   "framesP95": 17.4,
+   "worst": 33.5
+  },
+  {
+   "browser": "edge",
+   "run": "edge-perf-before-1",
+   "label": "endless-12-enemies",
+   "frames": 738,
+   "squad": {
+    "p50": 0.10000000894069672,
+    "p95": 0.20000000298023224,
+    "p99": 0.30000001192092896,
+    "max": 0.9000000059604645,
+    "mean": 0.12750677507986544
+   },
+   "framesP95": 17,
+   "worst": 33.5
+  },
+  {
+   "browser": "edge",
+   "run": "edge-perf-before-2",
+   "label": "endless-12-enemies",
+   "frames": 740,
+   "squad": {
+    "p50": 0.10000000894069672,
+    "p95": 0.20000000298023224,
+    "p99": 0.30000001192092896,
+    "max": 1.4000000059604645,
+    "mean": 0.13891891889475488
+   },
+   "framesP95": 16.9,
+   "worst": 33.4
+  },
+  {
+   "browser": "firefox",
+   "run": "firefox-perf-after-1",
+   "label": "campaign-m3-hall-12-enemies",
+   "frames": 531,
+   "squad": {
+    "p50": 0,
+    "p95": 1,
+    "p99": 1,
+    "max": 2,
+    "mean": 0.22598870056497175
+   },
+   "framesP95": 33.3,
+   "worst": 100
+  },
+  {
+   "browser": "firefox",
+   "run": "firefox-perf-after-2",
+   "label": "campaign-m3-hall-12-enemies",
+   "frames": 526,
+   "squad": {
+    "p50": 0,
+    "p95": 1,
+    "p99": 1,
+    "max": 2,
+    "mean": 0.2338403041825095
+   },
+   "framesP95": 33.3,
+   "worst": 100
+  },
+  {
+   "browser": "firefox",
+   "run": "firefox-perf-before-1",
+   "label": "campaign-m3-hall-12-enemies",
+   "frames": 503,
+   "squad": {
+    "p50": 0,
+    "p95": 1,
+    "p99": 2,
+    "max": 3,
+    "mean": 0.2147117296222664
+   },
+   "framesP95": 33.3,
+   "worst": 100
+  },
+  {
+   "browser": "firefox",
+   "run": "firefox-perf-before-2",
+   "label": "campaign-m3-hall-12-enemies",
+   "frames": 523,
+   "squad": {
+    "p50": 0,
+    "p95": 1,
+    "p99": 2,
+    "max": 3,
+    "mean": 0.22179732313575526
+   },
+   "framesP95": 33.3,
+   "worst": 100
+  },
+  {
+   "browser": "firefox",
+   "run": "firefox-perf-after-1",
+   "label": "endless-12-enemies",
+   "frames": 508,
+   "squad": {
+    "p50": 0,
+    "p95": 1,
+    "p99": 2,
+    "max": 3,
+    "mean": 0.17716535433070865
+   },
+   "framesP95": 33.4,
+   "worst": 66.7
+  },
+  {
+   "browser": "firefox",
+   "run": "firefox-perf-after-2",
+   "label": "endless-12-enemies",
+   "frames": 548,
+   "squad": {
+    "p50": 0,
+    "p95": 1,
+    "p99": 1,
+    "max": 3,
+    "mean": 0.16423357664233576
+   },
+   "framesP95": 33.3,
+   "worst": 66.7
+  },
+  {
+   "browser": "firefox",
+   "run": "firefox-perf-before-1",
+   "label": "endless-12-enemies",
+   "frames": 518,
+   "squad": {
+    "p50": 0,
+    "p95": 1,
+    "p99": 1,
+    "max": 2,
+    "mean": 0.11776061776061776
+   },
+   "framesP95": 33.3,
+   "worst": 83.3
+  },
+  {
+   "browser": "firefox",
+   "run": "firefox-perf-before-2",
+   "label": "endless-12-enemies",
+   "frames": 526,
+   "squad": {
+    "p50": 0,
+    "p95": 1,
+    "p99": 1,
+    "max": 2,
+    "mean": 0.12167300380228137
+   },
+   "framesP95": 33.4,
+   "worst": 66.7
+  }
+ ]
+}

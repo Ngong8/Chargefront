@@ -1,0 +1,372 @@
+{
+  "checkpoint": "M4.3 CP4-B",
+  "functionalValidationPassed": true,
+  "performanceAcceptance": "QUALIFIED: Firefox 12/24-enemy headless frame p95 regression unresolved; some native facility navigation timings exceed provisional targets",
+  "manualGameplayAcceptance": false,
+  "sourceHashes": {
+    "html": "563c80cd1a279a6f05344c1b1363e88ad9c73cc3f68e23ae98093f649a5b8494",
+    "navigation": "06d5768260f644e2388cd31e19e0e0cc81285876b606da0690ecb4a14d43586e"
+  },
+  "checks": {
+    "rows": [
+      {
+        "test": "squad-navigation-state",
+        "code": 0,
+        "seconds": 2.785
+      },
+      {
+        "test": "squad-navigation-preservation",
+        "code": 0,
+        "seconds": 1.843
+      },
+      {
+        "test": "squad-navigation-audio",
+        "code": 0,
+        "seconds": 1.328
+      },
+      {
+        "test": "combat-state",
+        "code": 0,
+        "seconds": 0.939
+      },
+      {
+        "test": "progression-state",
+        "code": 0,
+        "seconds": 0.232
+      },
+      {
+        "test": "enemy-tactics-state",
+        "code": 0,
+        "seconds": 0.271
+      },
+      {
+        "test": "results-state",
+        "code": 0,
+        "seconds": 1.444
+      },
+      {
+        "test": "relay-routing-state",
+        "code": 0,
+        "seconds": 0.103
+      },
+      {
+        "test": "cp3ea4-state",
+        "code": 0,
+        "seconds": 0.107
+      }
+    ],
+    "passed": true
+  },
+  "preservation": {
+    "originalUntracked": 2026,
+    "missing": [],
+    "changed": [],
+    "branch": "milestone-4.3",
+    "head": "a8ec528e45f813223972b2f1836e6564424c96f1",
+    "stashUnchanged": true,
+    "indexUnchanged": true,
+    "trackedChanges": [
+      "chargefront.html"
+    ],
+    "passed": true
+  },
+  "browserJobs": {
+    "attempted": 24,
+    "successful": 22,
+    "invalidArenaSetupAttempts": [
+      {
+        "matrix": "review",
+        "name": "edge-after-endless",
+        "args": [
+          "--section=endless"
+        ],
+        "code": 1,
+        "seconds": 39.943
+      },
+      {
+        "matrix": "review",
+        "name": "firefox-after-endless",
+        "args": [
+          "firefox",
+          "--section=endless"
+        ],
+        "code": 1,
+        "seconds": 54.425
+      }
+    ],
+    "effectiveReceipts": [
+      {
+        "path": "review/edge-after-fixtures",
+        "passed": true
+      },
+      {
+        "path": "review/firefox-after-fixtures",
+        "passed": true
+      },
+      {
+        "path": "review/edge-after-native",
+        "passed": true
+      },
+      {
+        "path": "review/edge-after-perf",
+        "passed": true
+      },
+      {
+        "path": "review/firefox-perf-repeat-after-1",
+        "passed": true
+      },
+      {
+        "path": "review/firefox-perf-repeat-after-2",
+        "passed": true
+      },
+      {
+        "path": "endless-final/edge-after-endless",
+        "passed": true
+      },
+      {
+        "path": "endless-final/firefox-after-endless",
+        "passed": true
+      },
+      {
+        "path": "final/edge-after-protected",
+        "passed": true
+      },
+      {
+        "path": "final/firefox-after-protected",
+        "passed": true
+      },
+      {
+        "path": "final/firefox-after-native",
+        "passed": true
+      }
+    ]
+  },
+  "performance": {
+    "edgeBefore": [
+      {
+        "enemies": 0,
+        "navigation": {
+          "p95": 0.19999999925494194,
+          "p99": 0.20000000298023224,
+          "max": 0.29999999329447746
+        },
+        "frameP95": 50.2,
+        "frameP99": 66.8,
+        "worstFrame": 83.3
+      },
+      {
+        "enemies": 12,
+        "navigation": {
+          "p95": 0.20000000298023224,
+          "p99": 0.29999999701976776,
+          "max": 0.30000000074505806
+        },
+        "frameP95": 66.6,
+        "frameP99": 66.8,
+        "worstFrame": 83.3
+      },
+      {
+        "enemies": 24,
+        "navigation": {
+          "p95": 0.20000000298023224,
+          "p99": 0.30000000447034836,
+          "max": 0.4000000059604645
+        },
+        "frameP95": 66.8,
+        "frameP99": 66.8,
+        "worstFrame": 83.4
+      }
+    ],
+    "edgeFinal": [
+      {
+        "enemies": 0,
+        "navigation": {
+          "p95": 0.3999999985098839,
+          "p99": 0.5,
+          "max": 1.4999999962747097
+        },
+        "frameP95": 50.1,
+        "frameP99": 66.7,
+        "worstFrame": 66.8
+      },
+      {
+        "enemies": 12,
+        "navigation": {
+          "p95": 0.4000000022351742,
+          "p99": 0.5,
+          "max": 0.5000000037252903
+        },
+        "frameP95": 66.7,
+        "frameP99": 66.8,
+        "worstFrame": 83.2
+      },
+      {
+        "enemies": 24,
+        "navigation": {
+          "p95": 0.3999999985098839,
+          "p99": 0.4999999962747097,
+          "max": 0.5
+        },
+        "frameP95": 66.7,
+        "frameP99": 66.8,
+        "worstFrame": 66.8
+      }
+    ],
+    "firefoxPreciseBefore1": [
+      {
+        "enemies": 0,
+        "navigation": {
+          "p95": 0.07999999999447027,
+          "p99": 0.10000000000582077,
+          "max": 0.13999999999941792
+        },
+        "frameP95": 66.7,
+        "frameP99": 66.7,
+        "worstFrame": 83.4
+      },
+      {
+        "enemies": 12,
+        "navigation": {
+          "p95": 0.059999999997671694,
+          "p99": 0.07999999998719431,
+          "max": 0.10000000000582077
+        },
+        "frameP95": 66.7,
+        "frameP99": 66.7,
+        "worstFrame": 83.4
+      },
+      {
+        "enemies": 24,
+        "navigation": {
+          "p95": 0.06000000000494765,
+          "p99": 0.09999999999126885,
+          "max": 0.14000000000669388
+        },
+        "frameP95": 66.7,
+        "frameP99": 83.3,
+        "worstFrame": 83.4
+      }
+    ],
+    "firefoxPreciseAfter1": [
+      {
+        "enemies": 0,
+        "navigation": {
+          "p95": 0.5799999999944703,
+          "p99": 0.6199999999953434,
+          "max": 2.9400000000096043
+        },
+        "frameP95": 83.4,
+        "frameP99": 100,
+        "worstFrame": 150
+      },
+      {
+        "enemies": 12,
+        "navigation": {
+          "p95": 0.31999999999970896,
+          "p99": 0.4399999999877764,
+          "max": 0.7199999999866122
+        },
+        "frameP95": 100,
+        "frameP99": 100,
+        "worstFrame": 100
+      },
+      {
+        "enemies": 24,
+        "navigation": {
+          "p95": 0.3200000000069849,
+          "p99": 0.49999999999272404,
+          "max": 0.680000000000291
+        },
+        "frameP95": 100,
+        "frameP99": 107,
+        "worstFrame": 116.7
+      }
+    ],
+    "firefoxPreciseAfter2": [
+      {
+        "enemies": 0,
+        "navigation": {
+          "p95": 0.31999999999970896,
+          "p99": 0.4400000000023283,
+          "max": 1.1199999999953434
+        },
+        "frameP95": 66.7,
+        "frameP99": 66.7,
+        "worstFrame": 83.4
+      },
+      {
+        "enemies": 12,
+        "navigation": {
+          "p95": 0.27999999999883585,
+          "p99": 0.3800000000046566,
+          "max": 1.1599999999962165
+        },
+        "frameP95": 83.4,
+        "frameP99": 100,
+        "worstFrame": 100
+      },
+      {
+        "enemies": 24,
+        "navigation": {
+          "p95": 0.26000000000203727,
+          "p99": 0.2800000000061118,
+          "max": 0.4800000000032014
+        },
+        "frameP95": 83.4,
+        "frameP99": 100,
+        "worstFrame": 116.7
+      }
+    ],
+    "firefoxPreciseBefore2": [
+      {
+        "enemies": 0,
+        "navigation": {
+          "p95": 0.1599999999962165,
+          "p99": 0.2200000000084401,
+          "max": 0.2999999999956344
+        },
+        "frameP95": 83.4,
+        "frameP99": 83.4,
+        "worstFrame": 83.4
+      },
+      {
+        "enemies": 12,
+        "navigation": {
+          "p95": 0.06000000000494765,
+          "p99": 0.08000000000902219,
+          "max": 0.09999999999854481
+        },
+        "frameP95": 66.7,
+        "frameP99": 66.7,
+        "worstFrame": 83.4
+      },
+      {
+        "enemies": 24,
+        "navigation": {
+          "p95": 0.059999999997671694,
+          "p99": 0.06000000001222361,
+          "max": 0.28000000001338776
+        },
+        "frameP95": 50,
+        "frameP99": 66.7,
+        "worstFrame": 83.3
+      }
+    ]
+  },
+  "git": {
+    "totalUntracked": 2144,
+    "originalUntracked": 2026,
+    "addedUntracked": 118,
+    "newFiles": [
+      "MILESTONE-4.3-CP4-B.md",
+      "src/squad-navigation.js",
+      "tests/squad-navigation-audio.mjs",
+      "tests/squad-navigation-browser.mjs",
+      "tests/squad-navigation-preservation.mjs",
+      "tests/squad-navigation-run.mjs",
+      "tests/squad-navigation-state.mjs"
+    ],
+    "newEvidenceFiles": 111,
+    "trackedDiff": "92\t6\tchargefront.html"
+  }
+}

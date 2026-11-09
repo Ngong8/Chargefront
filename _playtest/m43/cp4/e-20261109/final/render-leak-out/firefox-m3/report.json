@@ -1,0 +1,279 @@
+{
+  "viewport": [
+    1280,
+    720
+  ],
+  "browser": "firefox",
+  "browserVersion": "159.0",
+  "headed": true,
+  "version": "candidate",
+  "action": "leak",
+  "scene": "m3",
+  "mission": "sample_zero",
+  "sourceHashes": {
+    "html": "2afa46b6acdfe2b22eab6bdb20d428f03ae78a089a17084e61c93397e4dc5606",
+    "navigation": "fdcb16cade2a4482e512979112d3c7df778ed30fbf69c5bf52b281ff85cded43",
+    "facility": "a3d31339c7972a9a366b5ae823dd0c792568b41ff3c396e8ec73f77fe0c308e1",
+    "visibility": "0848bb3e38c20541d2550bebddf1b5c7c5f90c1ebbbaa73e569897c4d2e895bc"
+  },
+  "errors": [],
+  "poses": [
+    {
+      "pose": 0,
+      "at": [
+        360,
+        710,
+        1.5707963267948966,
+        0
+      ],
+      "stages": [],
+      "leak": [
+        {
+          "mode": "natural",
+          "doors": [
+            {
+              "id": "front",
+              "open": 0,
+              "locked": false,
+              "enabled": true
+            },
+            {
+              "id": "bio_lab",
+              "open": 0,
+              "locked": false,
+              "enabled": true
+            },
+            {
+              "id": "lab_access",
+              "open": 0,
+              "locked": false,
+              "enabled": true
+            },
+            {
+              "id": "lab_security",
+              "open": 0,
+              "locked": true,
+              "enabled": true
+            },
+            {
+              "id": "lab_emergency",
+              "open": 0,
+              "locked": true,
+              "enabled": true
+            },
+            {
+              "id": "lab_emergency_exit",
+              "open": 0,
+              "locked": true,
+              "enabled": true
+            }
+          ],
+          "poses": 1808,
+          "culling": 1808,
+          "leaks": 0,
+          "worst": [],
+          "visibleSets": {
+            "outside": 896,
+            "service": 118,
+            "containment": 194,
+            "outside+research": 10,
+            "outside+vault+vestibule": 18,
+            "outside+vault": 2,
+            "hall": 164,
+            "hall+outside": 46,
+            "vault": 43,
+            "vault+vestibule": 100,
+            "vestibule": 1,
+            "research": 216
+          },
+          "meanCulled": 1066.382743362832
+        },
+        {
+          "mode": "open",
+          "doors": [
+            {
+              "id": "front",
+              "open": 0.999772,
+              "locked": false,
+              "enabled": true
+            },
+            {
+              "id": "bio_lab",
+              "open": 0.999772,
+              "locked": false,
+              "enabled": true
+            },
+            {
+              "id": "lab_access",
+              "open": 0.999772,
+              "locked": false,
+              "enabled": true
+            },
+            {
+              "id": "lab_security",
+              "open": 0.999772,
+              "locked": true,
+              "enabled": true
+            },
+            {
+              "id": "lab_emergency",
+              "open": 0.999772,
+              "locked": true,
+              "enabled": true
+            },
+            {
+              "id": "lab_emergency_exit",
+              "open": 0.999772,
+              "locked": true,
+              "enabled": true
+            }
+          ],
+          "poses": 1808,
+          "culling": 1239,
+          "leaks": 0,
+          "worst": [],
+          "visibleSets": {
+            "hall+outside+research+vault+vestibule": 108,
+            "containment+hall+outside+research+vault+vestibule": 147,
+            "outside": 109,
+            "containment+outside+service": 69,
+            "containment+hall+outside+research+service+vault+vestibule": 569,
+            "containment+outside+research+service+vestibule": 22,
+            "service": 9,
+            "containment+hall+research+service+vault+vestibule": 14,
+            "outside+service": 66,
+            "containment+outside+research+service+vault+vestibule": 105,
+            "containment+outside+research+service": 75,
+            "hall+outside+research+service+vault+vestibule": 11,
+            "hall+outside+vault": 71,
+            "hall+outside": 87,
+            "containment+hall+research+vault+vestibule": 17,
+            "hall": 22,
+            "hall+outside+service": 2,
+            "hall+research+vault+vestibule": 28,
+            "hall+outside+service+vault": 5,
+            "hall+outside+vault+vestibule": 25,
+            "hall+vault": 12,
+            "containment+research+vault+vestibule": 28,
+            "hall+vault+vestibule": 6,
+            "research+vault+vestibule": 24,
+            "containment+research+service+vestibule": 2,
+            "containment+research+vestibule": 9,
+            "containment+research+service": 16,
+            "containment+research": 49,
+            "research": 24,
+            "research+vestibule": 2,
+            "containment": 35,
+            "containment+service": 21,
+            "containment+hall+outside+service+vault": 8,
+            "containment+research+service+vault+vestibule": 3,
+            "containment+hall+outside+service": 3,
+            "containment+hall+outside+service+vault+vestibule": 2,
+            "hall+outside+service+vault+vestibule": 3
+          },
+          "meanCulled": 604.0766747376916
+        },
+        {
+          "mode": "closed",
+          "doors": [
+            {
+              "id": "front",
+              "open": 0,
+              "locked": false,
+              "enabled": true
+            },
+            {
+              "id": "bio_lab",
+              "open": 0,
+              "locked": false,
+              "enabled": true
+            },
+            {
+              "id": "lab_access",
+              "open": 0,
+              "locked": false,
+              "enabled": true
+            },
+            {
+              "id": "lab_security",
+              "open": 0,
+              "locked": true,
+              "enabled": true
+            },
+            {
+              "id": "lab_emergency",
+              "open": 0,
+              "locked": true,
+              "enabled": true
+            },
+            {
+              "id": "lab_emergency_exit",
+              "open": 0,
+              "locked": true,
+              "enabled": true
+            }
+          ],
+          "poses": 1808,
+          "culling": 1808,
+          "leaks": 0,
+          "worst": [],
+          "visibleSets": {
+            "outside": 896,
+            "service": 118,
+            "containment": 194,
+            "outside+research": 10,
+            "outside+vault+vestibule": 18,
+            "outside+vault": 2,
+            "hall": 164,
+            "hall+outside": 46,
+            "vault": 43,
+            "vault+vestibule": 100,
+            "vestibule": 1,
+            "research": 216
+          },
+          "meanCulled": 1066.382743362832
+        }
+      ]
+    }
+  ],
+  "query": "",
+  "gpu": {
+    "renderer": "ANGLE (AMD, Radeon R9 200 Series Direct3D11 vs_5_0 ps_5_0), or similar",
+    "vendor": "Google Inc. (AMD)",
+    "version": "WebGL 2.0",
+    "timerQuery": false,
+    "pixelRatio": 1,
+    "buffer": [
+      1280,
+      720
+    ],
+    "antialias": true,
+    "samples": 4
+  },
+  "visibilityReadyMs": 56,
+  "visibilityInitial": {
+    "tracked": 1891,
+    "interior": {
+      "containment": 113,
+      "hall": 143,
+      "vault": 45,
+      "research": 106,
+      "service": 45,
+      "vestibule": 9
+    },
+    "exterior": 1447,
+    "released": 14,
+    "culledLast": 1785,
+    "visibleLast": "research",
+    "frames": 63,
+    "cullFrames": 61,
+    "classifyMs": 36,
+    "frameMs": 1,
+    "multiCell": 2,
+    "classified": true,
+    "lastVisible": "research",
+    "disabledReason": null,
+    "records": 1891
+  },
+  "completed": true
+}

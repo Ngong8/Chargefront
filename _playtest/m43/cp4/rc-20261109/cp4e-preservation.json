@@ -1,0 +1,80 @@
+{
+ "head": "a8ec528e45f813223972b2f1836e6564424c96f1",
+ "branch": "milestone-4.3",
+ "headMatchesExpected": true,
+ "headUnchanged": true,
+ "branchUnchanged": true,
+ "stashUnchanged": true,
+ "stash": "stash@{0}: On milestone-4.2: !!GitHub_Desktop<milestone-4.2>",
+ "indexEmpty": true,
+ "indexUnchanged": true,
+ "trackedModified": [
+  "chargefront.html",
+  "tests/endless-economy-state.mjs",
+  "tests/helpers/endless-economy-model.mjs"
+ ],
+ "manifests": {
+  "E-start": {
+   "count": 4906,
+   "missing": [],
+   "changed": [],
+   "allowedChanges": []
+  },
+  "CP4-B": {
+   "count": 2026,
+   "missing": [],
+   "changed": [],
+   "allowedChanges": []
+  },
+  "CP4-B-R": {
+   "count": 2144,
+   "missing": [],
+   "changed": [],
+   "allowedChanges": [
+    {
+     "path": "src/squad-navigation.js",
+     "reason": "CP4-B-R documented correction of the CP4-B module (B-R baseline hash == b-r/cp4b-src-squad-navigation.js)"
+    },
+    {
+     "path": "tests/squad-navigation-state.mjs",
+     "reason": "CP4-B-R documented fixture update (B-R baseline hash == b-r/cp4b-tests-squad-navigation-state.mjs)"
+    }
+   ]
+  },
+  "CP4-B-P": {
+   "count": 2289,
+   "missing": [],
+   "changed": [],
+   "allowedChanges": []
+  },
+  "CP4-C": {
+   "count": 4168,
+   "missing": [],
+   "changed": [],
+   "allowedChanges": []
+  },
+  "CP4-D": {
+   "count": 4393,
+   "missing": [],
+   "changed": [],
+   "allowedChanges": [
+    {
+     "path": "src/squad-formation.js",
+     "reason": "CP4-D authorized two-line change (fire-lane `clear` flag in combatSpot)"
+    }
+   ]
+  }
+ },
+ "newSinceEStart": [
+  "MILESTONE-4.3-CP4-E.md",
+  "_playtest/m43/cp4/rc-20261109/baseline-local.json",
+  "_playtest/m43/cp4/rc-20261109/economy-firefox.log",
+  "_playtest/m43/cp4/rc-20261109/node-final.txt",
+  "tests/fixtures/m43/cp4e-source-manifest.json",
+  "tests/helpers/m43-line-ending-view.mjs",
+  "tests/m43-integrated-perf.mjs",
+  "tests/m43-integrated-preservation.mjs",
+  "tests/m43-integrated-supply.mjs",
+  "tests/m43-suite.mjs"
+ ]
+}

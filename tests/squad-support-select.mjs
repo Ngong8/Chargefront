@@ -112,7 +112,7 @@ function checkSelect(rows){
    case 'centered': case 'offset-inside-legacy': case 'feet-vertical-offset': case 'head-vertical-offset': case 'range-4.9m':
     assert.equal(r.recipient,0,r.label+' selects the aimed squadmate '+JSON.stringify(r));assert.equal(r.spent,1);break;
    case 'offset-beyond-legacy-inside-new': assert(!r.legacyHit,'beyond the old box');if(!inGuard)assert.equal(r.gapPx<=r.tolPx,r.recipient===0,'widened tolerance honoured '+JSON.stringify(r));break;
-   case 'offset-just-outside-new': if(!inGuard)assert.equal(r.recipient,2,'outside the tolerance falls back to the remote recipient, never a wrong aimed one '+JSON.stringify(r));break;
+   case 'offset-just-outside-new': if(!inGuard)assert.equal(r.recipient,0,'outside the tolerance falls back to the lowest-reserve squadmate within 5 m (CP4-M-R1), never a wrong aimed one '+JSON.stringify(r));break;
    case 'range-5.1m': assert.equal(r.recipient,2,'beyond 5 m an aimed transfer is not made; the intentional remote fallback applies');break;
    case 'full-reserve-aimed': assert.equal(r.recipient,-1,'a clearly aimed full-reserve squadmate never silently redirects to another recipient '+JSON.stringify(r));assert.equal(r.spent,0);assert.match(r.toast||'',/reserve is full/i);break;
    case 'no-cartridges-aimed': assert.equal(r.recipient,-1);assert.equal(r.spent,0);assert.match(r.toast||'',/No reserve cartridges/);break;

@@ -1,0 +1,17 @@
+REGION edge 01-exterior-far quiet-warm {"frames":64,"p95":18.3,"worst":18.4,"links":0,"geometry":0,"materials":0}
+REGION edge 02-exterior-near quiet-warm {"frames":64,"p95":18.4,"worst":18.7,"links":0,"geometry":0,"materials":0}
+REGION edge 03-exterior-approach quiet-warm {"frames":64,"p95":18.6,"worst":18.7,"links":0,"geometry":0,"materials":0}
+REGION edge 04-front-entrance quiet-warm {"frames":64,"p95":18.2,"worst":18.4,"links":0,"geometry":0,"materials":0}
+REGION edge 05-main-hall quiet-warm {"frames":64,"p95":18.4,"worst":18.7,"links":0,"geometry":0,"materials":0}
+REGION edge 06-vault quiet-warm {"frames":64,"p95":18.7,"worst":18.7,"links":0,"geometry":0,"materials":0}
+REGION edge 07-decontamination quiet-warm {"frames":64,"p95":18.6,"worst":19,"links":0,"geometry":0,"materials":0}
+REGION edge 08-research-security quiet-warm {"frames":64,"p95":18.7,"worst":18.8,"links":0,"geometry":0,"materials":0}
+REGION edge 09-containment-before quiet-warm {"frames":64,"p95":18.5,"worst":18.6,"links":0,"geometry":0,"materials":0}
+REGION edge 12-active-drone-defence-30 live-combat {"frames":64,"p95":18.7,"worst":19,"links":0,"geometry":0,"materials":0}
+REGION edge 12-active-drone-defence-60 live-combat {"frames":64,"p95":18.5,"worst":18.7,"links":0,"geometry":0,"materials":0}
+REGION edge 15-sample-transfer live-transfer {"frames":89,"p95":18.6,"worst":19.1,"links":0,"geometry":5,"materials":2}
+REGION edge 16-transfer-release transition {"frames":107,"p95":18.4,"worst":18.7,"links":0,"geometry":2,"materials":2}
+REGION edge 18-M4-native-evacuation live-traversal {"frames":325,"p95":18.4,"worst":18.9,"links":0,"geometry":0,"materials":0}
+REGION edge 19-power-service quiet-warm {"frames":64,"p95":18.4,"worst":19,"links":0,"geometry":0,"materials":0}
+REGION edge 20-emergency-exit quiet-warm {"frames":64,"p95":18.5,"worst":18.9,"links":0,"geometry":0,"materials":0}
+PASS CP3-E2 gameplay edge

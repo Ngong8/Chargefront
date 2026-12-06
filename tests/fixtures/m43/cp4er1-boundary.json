@@ -1,0 +1,146 @@
+{
+ "parent": "314d45a1785bb1501e1199c24a94bb1e95a4cf43",
+ "baseSha256": "dff445cc2a3adf587c079aa421af0a89156f7d984e8852acca66f8156a1bc83e",
+ "edits": [
+  {
+   "id": "enemy corrective policies",
+   "before": "class Infested extends LJS.ThreeJSObject {",
+   "after": "/* CP4-E-R1: ARC-only policy. Authored threat costs, health, shields and combat roles\n   distinguish ordinary contacts, specialists and the three heavy archetypes. */\nconst ARC_STATUS = Object.freeze({\n    skitter: { tier: 'ordinary', chance: 1, interval: 0 }, runner: { tier: 'ordinary', chance: 1, interval: 0 },\n    spitter: { tier: 'medium', chance: .35, interval: .9 }, screecher: { tier: 'medium', chance: .35, interval: .9 },\n    shielded: { tier: 'medium', chance: .35, interval: .9 }, tunneler: { tier: 'medium', chance: .35, interval: .9 },\n    support: { tier: 'medium', chance: .35, interval: .9 }, artillery: { tier: 'medium', chance: .35, interval: .9 },\n    brute: { tier: 'large', chance: .05, interval: 3 }, carrier: { tier: 'large', chance: .05, interval: 3 },\n    boss: { tier: 'large', chance: .05, interval: 3 }, drone: { tier: 'drone', chance: 0, interval: 0 },\n});\nfunction applyArcStatus(enemy, random = Math.random) {\n    if (enemy.dead || enemy.dying) return;\n    const policy = ARC_STATUS[enemy.type];\n    if (!policy) return;\n    if (policy.tier === 'drone') { enemy.arcSlowT = 2; return; }\n    if (enemy.arcResistT > 0) return;\n    // Lock failed rolls too: rapid chain contacts cannot brute-force resistance.\n    enemy.arcResistT = policy.interval;\n    if (policy.chance === 1 || random() < policy.chance) enemy.stunT = Math.max(enemy.stunT || 0, .65);\n}\nfunction tickArcStatus(enemy, dt) {\n    const slowed = Math.min(dt, Math.max(0, enemy.arcSlowT || 0));\n    enemy.arcSlowT = Math.max(0, (enemy.arcSlowT || 0) - dt);\n    enemy.arcResistT = Math.max(0, (enemy.arcResistT || 0) - dt);\n    // Integrate the expiry-crossing frame; never mutate base speed/cooldowns.\n    return enemy.type === 'drone' ? dt - slowed * .25 : dt;\n}\nfunction createFlyingEvasion(type) {\n    if (type !== 'screecher' && type !== 'drone') return null;\n    const state = { time: 0, recovery: 0, pending: [], active: 0, cooldown: 0, cycles: 0, evaluations: 0, evasions: 0, suppressed: 0 };\n    return {\n        state,\n        fired() { state.recovery = .25; },\n        step(dt, attackDt, attacking, random = Math.random) {\n            state.time += dt; state.active = Math.max(0, state.active - dt); state.cooldown = Math.max(0, state.cooldown - dt);\n            if (state.recovery > 0) {\n                state.recovery = Math.max(0, state.recovery - attackDt);\n                if (state.recovery === 0) { state.cycles++; state.pending.push(state.time + 1); }\n            }\n            if (attacking || state.recovery > 0 || state.active > 0) return false;\n            const due = state.pending[0];\n            if (due === undefined || state.time + 1e-9 < due) return false;\n            state.pending.shift();\n            if (state.cooldown > 0) { state.suppressed++; return false; }\n            state.evaluations++;\n            if (random() >= (type === 'screecher' ? .3 : .2)) return false;\n            state.active = type === 'screecher' ? .5 : .4;\n            state.cooldown = type === 'screecher' ? 3 : 2.5;\n            state.evasions++; return true;\n        },\n        reset() { state.recovery = state.active = state.cooldown = 0; state.pending.length = 0; },\n    };\n}\n/* End CP4-E-R1 enemy policies. */\nclass Infested extends LJS.ThreeJSObject {"
+  },
+  {
+   "id": "actor transient status initialization",
+   "before": "        this.attackWindupT=0;this.attackVictim=null;this.attackKind=null;",
+   "after": "        this.attackWindupT=0;this.attackVictim=null;this.attackKind=null;\n        this.arcSlowT=0;this.arcResistT=0;this.flyingEvasion=createFlyingEvasion(type);"
+  },
+  {
+   "id": "no attacks during evasion",
+   "before": "        if(this.scatter||!this.canSeeTarget||!enemyTargetAlive(victim)||this.reactionT>0||RUNNER_ATTACKS[this.type]||this.type==='support'){",
+   "after": "        if(this.flyingEvasion?.state.active>0)return;\n        if(this.scatter||!this.canSeeTarget||!enemyTargetAlive(victim)||this.reactionT>0||RUNNER_ATTACKS[this.type]||this.type==='support'){"
+  },
+  {
+   "id": "record shot recovery",
+   "before": "        this.attackPose=.35;",
+   "after": "        this.attackPose=.35;\n        this.flyingEvasion?.fired();"
+  },
+  {
+   "id": "death status cleanup",
+   "before": "        this.dead = true; this.dying = true; this.dieT = 0.9;",
+   "after": "        this.dead = true; this.dying = true; this.dieT = 0.9;\n        this.arcSlowT=this.arcResistT=0;this.flyingEvasion?.reset();"
+  },
+  {
+   "id": "tick transient ARC status",
+   "before": "        this.markedT = Math.max(0, this.markedT - dt);",
+   "after": "        const attackDt = tickArcStatus(this, dt);\n        this.markedT = Math.max(0, this.markedT - dt);"
+  },
+  {
+   "id": "gate flight motion after actual recovery",
+   "before": "        if(!debugNoAggro)this.perceive(dt);",
+   "after": "        if(!debugNoAggro)this.perceive(dt);\n        const evading = this.flyingEvasion;\n        if (evading?.step(dt, attackDt, !!this.attackVictim || this.attackWindupT > 0)) { this.tacticalSide = -this.tacticalSide; this.navT = 0; }\n        const flightRole = evading && evading.state.active <= 0 ? { style: 'hold-range' } : this.role;"
+  },
+  {
+   "id": "flight engagement gate",
+   "before": "intent=ChargefrontEnemyTactics.engagement(this.role,this.pos,known,this.rangedRange,stopDist,this.canSeeTarget,this.tacticalSide);",
+   "after": "intent=ChargefrontEnemyTactics.engagement(flightRole,this.pos,known,this.rangedRange,stopDist,this.canSeeTarget,this.tacticalSide);"
+  },
+  {
+   "id": "flight alternate gate",
+   "before": "ChargefrontEnemyTactics.engagement(this.role,this.pos,known,this.rangedRange,stopDist,true,-this.tacticalSide)",
+   "after": "ChargefrontEnemyTactics.engagement(flightRole,this.pos,known,this.rangedRange,stopDist,true,-this.tacticalSide)"
+  },
+  {
+   "id": "drone movement rate",
+   "before": "            const sp = this.scatter ? this.speed * 1.4 : this.speed;",
+   "after": "            const sp = (this.scatter ? this.speed * 1.4 : this.speed) * (attackDt / dt);"
+  },
+  {
+   "id": "drone attack clock",
+   "before": "        this.updateAttack(dt,attackTg,stopDist);",
+   "after": "        this.updateAttack(attackDt,attackTg,stopDist);"
+  },
+  {
+   "id": "drone recovery animation",
+   "before": "    enemy.attackPose *= Math.exp(-8 * dt);",
+   "after": "    enemy.attackPose *= Math.exp(-8 * dt * (enemy.type === 'drone' && enemy.arcSlowT > 0 ? .75 : 1));"
+  },
+  {
+   "id": "destroy status cleanup",
+   "before": "        this.armed = false; this.armT = 0;\n        if (i >= 0) enemies.splice(i, 1);",
+   "after": "        this.armed = false; this.armT = 0;\n        this.arcSlowT=this.arcResistT=0;this.flyingEvasion?.reset();\n        if (i >= 0) enemies.splice(i, 1);"
+  },
+  {
+   "id": "ARC primary status",
+   "before": "    from.stunT = Math.max(from.stunT || 0, 0.65);",
+   "after": "    applyArcStatus(from);"
+  },
+  {
+   "id": "ARC chain status",
+   "before": "next.takeDamage(s.dmg * (0.72 - n * 0.12)); next.stunT = Math.max(next.stunT || 0, 0.65);",
+   "after": "next.takeDamage(s.dmg * (0.72 - n * 0.12)); applyArcStatus(next);"
+  },
+  {
+   "id": "relay sector planner",
+   "before": "class SquadMember extends LJS.ThreeJSObject {",
+   "after": "/* CP4-E-R1: cached relay sectors, independent of travel-formation compression.\n   Uses the CP4-B plan/clear callbacks; never authorizes locomotion itself. */\nfunction createRelayDefense({ free, clear, plan, sight }) {\n    let key = null, slots = [], next = -Infinity;\n    const distance = (a,b) => Math.hypot(a.x-b.x,a.y-b.y);\n    return {\n        reset() { key = null; slots = []; next = -Infinity; },\n        resolve(time, ctx) {\n            if (!ctx) { this.reset(); return []; }\n            const changed = key !== ctx.key;\n            if (changed) { key = ctx.key; slots = []; next = -Infinity; }\n            if (time < next) return slots;\n            next = time + .5;\n            const assigned = slots.slice(), placed = [];\n            for (let i=0;i<ctx.members.length;i++) {\n                const member=ctx.members[i];\n                if (!member.alive) { assigned[i]=null; continue; }\n                const old=assigned[i];\n                if (old && free(old) && !(member.blocked > 1.5) && placed.every(p=>distance(old,p)>=3)) { placed.push(old); continue; }\n                const ideal=ctx.angles[i%ctx.angles.length], radius=Math.max(7,Math.min(15,34-member.preferred))*(ctx.spread?1.2:1);\n                const candidates=[];\n                for (const r of [radius, radius*.65, 4]) for (let j=0;j<16;j++) {\n                    const angle=ideal+j*Math.PI/8, p={x:ctx.center.x+Math.cos(angle)*r,y:ctx.center.y+Math.sin(angle)*r};\n                    if (!free(p) || placed.some(q=>distance(p,q)<3) || assigned.some((q,k)=>k>i&&q&&ctx.members[k].alive&&distance(p,q)<3)) continue;\n                    const separation=placed.length?Math.min(...placed.map(q=>distance(p,q))):radius;\n                    const coverage=ctx.approaches.reduce((sum,q)=>sum+Number(sight(p,q)),0);\n                    const alignment=Math.cos(angle-ideal);\n                    candidates.push({p,score:separation*.5+coverage*3+alignment*4-Math.abs(r-radius)*.5-distance(member.pos,p)*.08});\n                }\n                candidates.sort((a,b)=>b.score-a.score);\n                let pick=null;\n                // At most six bounded CP4-B searches per invalid slot; direct paths are cheap.\n                for (const {p} of candidates.slice(0,6)) {\n                    if (clear(member.pos,p)) { pick=p; break; }\n                    const route=plan(member.pos,p,i);\n                    if (!route.partial && !route.projected && route.path.length) { pick=p; break; }\n                }\n                // Cramped/disconnected geometry: stay at a valid nearby location, never the solid relay centre.\n                if (!pick) for (const r of [2,4,6]) {\n                    for (let j=0;j<8;j++) {\n                        const p={x:member.pos.x+Math.cos(j*Math.PI/4)*r,y:member.pos.y+Math.sin(j*Math.PI/4)*r};\n                        if (free(p)&&clear(member.pos,p)&&placed.every(q=>distance(p,q)>=2)&&assigned.every((q,k)=>k<=i||!q||distance(p,q)>=2)) { pick=p; break; }\n                    }\n                    if (pick) break;\n                }\n                assigned[i]=pick||{x:member.pos.x,y:member.pos.y}; placed.push(assigned[i]);\n            }\n            slots=assigned; return slots;\n        },\n        info() { return slots.map(p=>p?{...p}:null); },\n    };\n}\nconst relayDefense = createRelayDefense({\n    free: p=>p.x>=4&&p.x<=WORLD-4&&p.y>=4&&p.y<=worldMaxY(p.x,4)&&!isInsideSolid(p.x,p.y,.5),\n    clear: squadWalkClear, plan: squadNavigation.plan, sight: (a,b)=>hasLOS(a.x,a.y,b.x,b.y,.6),\n});\nfunction relayDefenseSpot(member) {\n    const relay=mode==='campaign'?relayByPhase():null;\n    const center=mode==='endless'&&endlessRun.waveActive?ENDLESS_RELAY_POS:relay?.powering?relay.pos:null;\n    if (!center) { relayDefense.reset(); return null; }\n    // Retain accepted player support tether and director recovery ownership.\n    if (squadCommand==='hold'||member.aiMode!==SQUAD_AI_MODE.DEFEND_OBJECTIVE||Math.hypot(player.pos.x-center.x,player.pos.y-center.y)>=38) return null;\n    const angles=relay?RELAY_SPAWN_LANES[relay.R.id]:[0,TAU/3,TAU*2/3];\n    const slots=relayDefense.resolve(LJS.time, { key:(relay?'relay-'+relay.R.id:'endless-'+endlessRun.wave)+':'+squadCommand,\n        center, angles, spread:squadCommand==='spread', approaches:angles.map(a=>({x:center.x+Math.cos(a)*32,y:center.y+Math.sin(a)*32})),\n        members:squadMembers.map(m=>({alive:!m.downed,pos:m.pos,preferred:m.def.combat.preferredRange,blocked:m.squadNav?.blockedFor||0})),\n    });\n    return slots[member.slot]||null;\n}\n/* End CP4-E-R1 relay policy. */\nclass SquadMember extends LJS.ThreeJSObject {"
+  },
+  {
+   "id": "relay bypasses travel compression",
+   "before": "        const objective = squadObjectiveAnchor();\n        const defendAtObjective = this.aiMode === SQUAD_AI_MODE.DEFEND_OBJECTIVE && objective && Math.hypot(player.pos.x - objective.x, player.pos.y - objective.y) < 38;\n        const ctx = squadFormationContext;",
+   "after": "        const sector = relayDefenseSpot(this);\n        if (sector) return LJS.vec2(sector.x, sector.y);\n        const objective = squadObjectiveAnchor();\n        const defendAtObjective = this.aiMode === SQUAD_AI_MODE.DEFEND_OBJECTIVE && objective && Math.hypot(player.pos.x - objective.x, player.pos.y - objective.y) < 38;\n        const ctx = squadFormationContext;"
+  },
+  {
+   "id": "sector combat ownership",
+   "before": "        const spot = this.formationSpot();\n        if (this.updateEvasion(dt)) {",
+   "after": "        const spot = this.formationSpot();\n        const defenseSector = relayDefenseSpot(this);\n        if (defenseSector) this.lastSeenTarget = null;\n        if (this.updateEvasion(dt)) {"
+  },
+  {
+   "id": "sector combat leash",
+   "before": "withinLeash: p => Math.hypot(p.x - player.pos.x, p.y - player.pos.y) <= postureLeash,",
+   "after": "withinLeash: p => Math.hypot(p.x - player.pos.x, p.y - player.pos.y) <= postureLeash && (!defenseSector || (Math.hypot(p.x-defenseSector.x,p.y-defenseSector.y)<=5 && relayDefense.info().every((q,i)=>i===this.slot||!q||Math.hypot(p.x-q.x,p.y-q.y)>=3))),"
+  },
+  {
+   "id": "reset campaign activation",
+   "before": "    relay.powering = true;\n    relay.progress = 0;",
+   "after": "    relay.powering = true;\n    relayDefense.reset();\n    relay.progress = 0;"
+  },
+  {
+   "id": "relay lifecycle 20",
+   "before": "resetSquadIntelligence() {\n    squadNavigation.reset();\n    squadFormation.reset();\n    Object.assign(squadNavigationTiming, { frame:",
+   "after": "resetSquadIntelligence() {\n    squadNavigation.reset();\n    squadFormation.reset(); relayDefense.reset();\n    Object.assign(squadNavigationTiming, { frame:"
+  },
+  {
+   "id": "retire evasion waypoint",
+   "before": "        const evading = this.flyingEvasion;\n        if (evading?.step(dt, attackDt, !!this.attackVictim || this.attackWindupT > 0)) { this.tacticalSide = -this.tacticalSide; this.navT = 0; }\n        const flightRole = evading && evading.state.active <= 0 ? { style: 'hold-range' } : this.role;",
+   "after": "        const evading = this.flyingEvasion, wasEvading = evading?.state.active > 0;\n        if (evading?.step(dt, attackDt, !!this.attackVictim || this.attackWindupT > 0)) { this.tacticalSide = -this.tacticalSide; this.navT = 0; }\n        // Retire a cached orbit/strafe waypoint immediately at evasion end.\n        if (wasEvading && evading.state.active <= 0) this.navT = 0;\n        const flightRole = evading && evading.state.active <= 0 ? { style: 'hold-range' } : this.role;"
+  },
+  {
+   "id": "local cover preference",
+   "before": "function createRelayDefense({ free, clear, plan, sight }) {",
+   "after": "function createRelayDefense({ free, clear, plan, sight, cover = () => 0 }) {"
+  },
+  {
+   "id": "score reachable fire cover",
+   "before": "score:separation*.5+coverage*3+alignment*4-Math.abs(r-radius)*.5-distance(member.pos,p)*.08",
+   "after": "score:separation*.5+coverage*3+alignment*4+cover(p)-Math.abs(r-radius)*.5-distance(member.pos,p)*.08"
+  },
+  {
+   "id": "live cover callback",
+   "before": "    clear: squadWalkClear, plan: squadNavigation.plan, sight: (a,b)=>hasLOS(a.x,a.y,b.x,b.y,.6),",
+   "after": "    clear: squadWalkClear, plan: squadNavigation.plan, sight: (a,b)=>hasLOS(a.x,a.y,b.x,b.y,.6),\n    cover: p=>[[2,0],[-2,0],[0,2],[0,-2]].reduce((score,[x,y])=>score+Number(isInsideSolid(p.x+x,p.y+y,.2))*.5,0),"
+  },
+  {
+   "id": "observed approach coverage",
+   "before": "center, angles, spread:squadCommand==='spread', approaches:angles.map(a=>({x:center.x+Math.cos(a)*32,y:center.y+Math.sin(a)*32})),",
+   "after": "center, angles, spread:squadCommand==='spread', approaches:[...angles.map(a=>({x:center.x+Math.cos(a)*32,y:center.y+Math.sin(a)*32})),\n            ...enemies.filter(e=>!e.dead&&!e.dying&&Math.hypot(e.pos.x-center.x,e.pos.y-center.y)<55).slice(0,6).map(e=>e.pos)],"
+  },
+  {
+   "id": "partial route recovery signal",
+   "before": "blocked:m.squadNav?.blockedFor||0",
+   "after": "blocked:Math.max(m.squadNav?.blockedFor||0,m.squadNav?.stalled||0)"
+  },
+  {
+   "id": "bounded local defensive detour",
+   "before": "                    if (!route.partial && !route.projected && route.path.length) { pick=p; break; }",
+   "after": "                    const length=route.path.reduce((sum,q,j)=>sum+distance(j?route.path[j-1]:member.pos,q),0);\n                    // A locally valid slot reached only by a long wall detour is\n                    // poor objective defence. Prefer a nearby reachable fallback.\n                    if (!route.partial && !route.projected && route.path.length && length<=distance(member.pos,p)*1.7+8) { pick=p; break; }"
+  }
+ ]
+}

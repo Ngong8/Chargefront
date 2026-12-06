@@ -1,0 +1,164 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: attack_policy remains unchanged
++ actual - expected
+... Skipped lines
+
+  '    updateAttack(dt,victim,reach) {\n' +
+    '        this.attackT=Math.max(0,this.attackT-dt);this.spitT=Math.max(0,this.spitT-dt);\n' +
+    '        const aligned=!this.dead&&!this.dying&&this.stunT<=0&&aimHostile(this,victim,dt);\n' +
+    '        if(this.droneBurst){\n' +
+    '            const b=this.droneBurst;\n' +
+...
+    '                const m=hostileMuzzle(this),dx=victim.pos.x-m.x,dy=victim.pos.y-m.y,d=Math.hypot(dx,dy)||1,p=this.mortarPitch;\n' +
++   "                spawnEnemyShot(m.x,m.y,m.z,victim,{kind:'mortar',color:0xff8844,dmg:this.dmg,speed:17,size:.34,ring:false,homing:false,splash:5.5,gravity:MORTAR_GRAVITY,flightTime:d/(Math.cos(p)*17),velocity:[dx/d*Math.cos(p)*17,dy/d*Math.cos(p)*17,Math.sin(p)*17]}).source=this;\n" +
+-   "                spawnEnemyShot(m.x,m.y,m.z,victim,{kind:'mortar',color:0xff8844,dmg:this.dmg,speed:17,size:.34,ring:false,homing:false,splash:5.5,gravity:MORTAR_GRAVITY,flightTime:d/(Math.cos(p)*17),velocity:[dx/d*Math.cos(p)*17,dy/d*Math.cos(p)*17,Math.sin(p)*17]});\n" +
+    "                noteInfestedRelease(this,'mortar');playFileSfx('explode',.35,.75,this.pos.x,this.pos.y);\n" +
+    '            }\n' +
++   "            else if(this.type==='spitter'){const m=hostileMuzzle(this);spawnAcid(m.x,m.y,m.z-.9,victim,{homing:false,poolOnGround:true,poolDamage:8}).source=this;noteInfestedRelease(this,'acid');playSnd(sfx.spit,.5,rand(.9,1.1));}\n" +
++   "            else if(this.type==='screecher'){const m=hostileMuzzle(this);spawnEnemyShot(m.x,m.y,m.z,victim,{kind:'screechRing',color:0xff3de8,dmg:this.dmg,speed:20,size:.23,ring:true,homing:false}).source=this;noteInfestedRelease(this,'screech');playFileSfx('screech',.55,rand(.95,1.05),this.pos.x,this.pos.y);}\n" +
+-   "            else if(this.type==='spitter'){const m=hostileMuzzle(this);spawnAcid(m.x,m.y,m.z-.9,victim,{homing:false,poolOnGround:true,poolDamage:8});noteInfestedRelease(this,'acid');playSnd(sfx.spit,.5,rand(.9,1.1));}\n" +
+-   "            else if(this.type==='screecher'){const m=hostileMuzzle(this);spawnEnemyShot(m.x,m.y,m.z,victim,{kind:'screechRing',color:0xff3de8,dmg:this.dmg,speed:20,size:.23,ring:true,homing:false});noteInfestedRelease(this,'screech');playFileSfx('screech',.55,rand(.95,1.05),this.pos.x,this.pos.y);}\n" +
+    "            else if(this.type==='drone'){\n" +
+    "                if(mode==='campaign'&&activeMissionId==='sample_zero'){\n" +
+    '                    const shots=rollDroneBurst();\n' +
+    '                    // Offset the expected 60% extra projectiles by recovery, including the existing wind-up.\n' +
+    '                    this.attackT+=(DRONE_BURST.meanShots-1)*(this.attackCd+.15+this.role.windup);\n' +
+...
+    "            else if(victim===player){playerTakeDamage(this.dmg,true);noteAttacker(this.pos.x,this.pos.y,this.type);noteInfestedRelease(this,'melee');}\n" +
++   "            else if(victim.takeDamage){victim.takeDamage(this.dmg,this);noteInfestedRelease(this,'melee');}\n" +
+-   "            else if(victim.takeDamage){victim.takeDamage(this.dmg);noteInfestedRelease(this,'melee');}\n" +
+    '        }\n' +
+    '        this.attackPose=.35;\n' +
+    '        if(!this.droneBurst)this.flyingEvasion?.fired();\n' +
+    '    }\n'
+
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/cp4h-preservation.mjs:19:87
+    at Array.map (<anonymous>)
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/cp4h-preservation.mjs:19:20
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '    updateAttack(dt,victim,reach) {\n' +
+    '        this.attackT=Math.max(0,this.attackT-dt);this.spitT=Math.max(0,this.spitT-dt);\n' +
+    '        const aligned=!this.dead&&!this.dying&&this.stunT<=0&&aimHostile(this,victim,dt);\n' +
+    '        if(this.droneBurst){\n' +
+    '            const b=this.droneBurst;\n' +
+    "            if(mode!=='campaign'||activeMissionId!=='sample_zero'||this.dead||this.dying||this.stunT>0||this.scatter||!this.canSeeTarget||this.reactionT>0||victim!==b.victim||!enemyTargetAlive(victim)||this.flyingEvasion?.state.active>0||\n" +
+    '                !aligned||Math.hypot(victim.pos.x-this.pos.x,victim.pos.y-this.pos.y)>=this.rangedRange+3||!enemySight(this,victim,true)){\n' +
+    '                this.cancelDroneBurst();this.attackWindupT=0;this.attackVictim=null;return;\n' +
+    '            }\n' +
+    '            b.t-=dt;\n' +
+    '            // Simulation-time accumulator, no setTimeout or wall-clock callbacks; at most one shot per tick.\n' +
+    '            if(b.t<=1e-9){this.fireDroneShot(victim);b.t+=DRONE_BURST.interval;if(--b.remaining===0)this.cancelDroneBurst();}\n' +
+    '            return;\n' +
+    '        }\n' +
+    '        if(this.dead||this.dying||this.stunT>0)return;\n' +
+    '        if(this.flyingEvasion?.state.active>0)return;\n' +
+    "        if(this.scatter||!this.canSeeTarget||!enemyTargetAlive(victim)||this.reactionT>0||RUNNER_ATTACKS[this.type]||this.type==='support'){\n" +
+    '            this.attackWindupT=0;this.attackVictim=null;return;\n' +
+    '        }\n' +
+    '        const distance=Math.hypot(victim.pos.x-this.pos.x,victim.pos.y-this.pos.y);\n' +
+    "        const kind=this.type==='boss'&&((this.attackVictim===victim&&this.attackKind==='slam')||(this.spitT<=0&&distance<7.5))?'slam':'normal';\n" +
+    "        const inRange=kind==='slam'||distance<(this.rangedRange?this.rangedRange+3:reach+.4);\n" +
+    "        if(!inRange||(kind==='slam'?this.spitT:this.attackT)>0){this.attackWindupT=0;this.attackVictim=null;return;}\n" +
+    '        if(!enemySight(this,victim,true)){this.attackWindupT=0;this.attackVictim=null;this.canSeeTarget=false;this.losT=0;this.navT=0;return;}\n' +
+    "        if(kind!=='slam'&&!aligned)return; // retain wind-up while briefly reacquiring aim\n" +
+    "        if(this.type==='artillery'&&!aimMortar(this,victim,dt)){this.attackWindupT=0;this.attackVictim=null;return;}\n" +
+    "        if(this.attackVictim!==victim||this.attackKind!==kind){this.attackVictim=victim;this.attackKind=kind;this.attackWindupDur=kind==='slam'?.95:this.role.windup;this.attackWindupT=this.attackWindupDur;this.attackPose=.45;if(this.type==='brute')this.bruteArm=rollBruteArm();return;}\n" +
+    '        this.attackWindupT=Math.max(0,this.attackWindupT-dt);this.attackPose=Math.max(this.attackPose,.25);\n' +
+    '        if(this.attackWindupT>0)return;\n' +
+    '        this.attackVictim=null;this.attackCount++;\n' +
+    "        if(kind==='slam'){\n" +
+    '            this.spitT=6;this.attackT=Math.max(this.attackT,1.2);\n' +
+    "            harvesterSlam(this);noteInfestedRelease(this,'slam');\n" +
+    '        }else{\n' +
+    '            this.attackT=this.attackCd+rand(.3);\n' +
+    "            if(this.type==='artillery'){\n" +
+    '                const m=hostileMuzzle(this),dx=victim.pos.x-m.x,dy=victim.pos.y-m.y,d=Math.hypot(dx,dy)||1,p=this.mortarPitch;\n' +
+    "                spawnEnemyShot(m.x,m.y,m.z,victim,{kind:'mortar',color:0xff8844,dmg:this.dmg,speed:17,size:.34,ring:false,homing:false,splash:5.5,gravity:MORTAR_GRAVITY,flightTime:d/(Math.cos(p)*17),velocity:[dx/d*Math.cos(p)*17,dy/d*Math.cos(p)*17,Math.sin(p)*17]}).source=this;\n" +
+    "                noteInfestedRelease(this,'mortar');playFileSfx('explode',.35,.75,this.pos.x,this.pos.y);\n" +
+    '            }\n' +
+    "            else if(this.type==='spitter'){const m=hostileMuzzle(this);spawnAcid(m.x,m.y,m.z-.9,victim,{homing:false,poolOnGround:true,poolDamage:8}).source=this;noteInfestedRelease(this,'acid');playSnd(sfx.spit,.5,rand(.9,1.1));}\n" +
+    "            else if(this.type==='screecher'){const m=hostileMuzzle(this);spawnEnemyShot(m.x,m.y,m.z,victim,{kind:'screechRing',color:0xff3de8,dmg:this.dmg,speed:20,size:.23,ring:true,homing:false}).source=this;noteInfestedRelease(this,'screech');playFileSfx('screech',.55,rand(.95,1.05),this.pos.x,this.pos.y);}\n" +
+    "            else if(this.type==='drone'){\n" +
+    "                if(mode==='campaign'&&activeMissionId==='sample_zero'){\n" +
+    '                    const shots=rollDroneBurst();\n' +
+    '                    // Offset the expected 60% extra projectiles by recovery, including the existing wind-up.\n' +
+    '                    this.attackT+=(DRONE_BURST.meanShots-1)*(this.attackCd+.15+this.role.windup);\n' +
+    '                    if(shots>1)this.droneBurst={victim,remaining:shots-1,t:DRONE_BURST.interval};\n' +
+    '                }\n' +
+    '                this.fireDroneShot(victim);\n' +
+    '            }\n' +
+    "            else if(victim===player){playerTakeDamage(this.dmg,true);noteAttacker(this.pos.x,this.pos.y,this.type);noteInfestedRelease(this,'melee');}\n" +
+    "            else if(victim.takeDamage){victim.takeDamage(this.dmg,this);noteInfestedRelease(this,'melee');}\n" +
+    '        }\n' +
+    '        this.attackPose=.35;\n' +
+    '        if(!this.droneBurst)this.flyingEvasion?.fired();\n' +
+    '    }\n',
+  expected: '    updateAttack(dt,victim,reach) {\n' +
+    '        this.attackT=Math.max(0,this.attackT-dt);this.spitT=Math.max(0,this.spitT-dt);\n' +
+    '        const aligned=!this.dead&&!this.dying&&this.stunT<=0&&aimHostile(this,victim,dt);\n' +
+    '        if(this.droneBurst){\n' +
+    '            const b=this.droneBurst;\n' +
+    "            if(mode!=='campaign'||activeMissionId!=='sample_zero'||this.dead||this.dying||this.stunT>0||this.scatter||!this.canSeeTarget||this.reactionT>0||victim!==b.victim||!enemyTargetAlive(victim)||this.flyingEvasion?.state.active>0||\n" +
+    '                !aligned||Math.hypot(victim.pos.x-this.pos.x,victim.pos.y-this.pos.y)>=this.rangedRange+3||!enemySight(this,victim,true)){\n' +
+    '                this.cancelDroneBurst();this.attackWindupT=0;this.attackVictim=null;return;\n' +
+    '            }\n' +
+    '            b.t-=dt;\n' +
+    '            // Simulation-time accumulator, no setTimeout or wall-clock callbacks; at most one shot per tick.\n' +
+    '            if(b.t<=1e-9){this.fireDroneShot(victim);b.t+=DRONE_BURST.interval;if(--b.remaining===0)this.cancelDroneBurst();}\n' +
+    '            return;\n' +
+    '        }\n' +
+    '        if(this.dead||this.dying||this.stunT>0)return;\n' +
+    '        if(this.flyingEvasion?.state.active>0)return;\n' +
+    "        if(this.scatter||!this.canSeeTarget||!enemyTargetAlive(victim)||this.reactionT>0||RUNNER_ATTACKS[this.type]||this.type==='support'){\n" +
+    '            this.attackWindupT=0;this.attackVictim=null;return;\n' +
+    '        }\n' +
+    '        const distance=Math.hypot(victim.pos.x-this.pos.x,victim.pos.y-this.pos.y);\n' +
+    "        const kind=this.type==='boss'&&((this.attackVictim===victim&&this.attackKind==='slam')||(this.spitT<=0&&distance<7.5))?'slam':'normal';\n" +
+    "        const inRange=kind==='slam'||distance<(this.rangedRange?this.rangedRange+3:reach+.4);\n" +
+    "        if(!inRange||(kind==='slam'?this.spitT:this.attackT)>0){this.attackWindupT=0;this.attackVictim=null;return;}\n" +
+    '        if(!enemySight(this,victim,true)){this.attackWindupT=0;this.attackVictim=null;this.canSeeTarget=false;this.losT=0;this.navT=0;return;}\n' +
+    "        if(kind!=='slam'&&!aligned)return; // retain wind-up while briefly reacquiring aim\n" +
+    "        if(this.type==='artillery'&&!aimMortar(this,victim,dt)){this.attackWindupT=0;this.attackVictim=null;return;}\n" +
+    "        if(this.attackVictim!==victim||this.attackKind!==kind){this.attackVictim=victim;this.attackKind=kind;this.attackWindupDur=kind==='slam'?.95:this.role.windup;this.attackWindupT=this.attackWindupDur;this.attackPose=.45;if(this.type==='brute')this.bruteArm=rollBruteArm();return;}\n" +
+    '        this.attackWindupT=Math.max(0,this.attackWindupT-dt);this.attackPose=Math.max(this.attackPose,.25);\n' +
+    '        if(this.attackWindupT>0)return;\n' +
+    '        this.attackVictim=null;this.attackCount++;\n' +
+    "        if(kind==='slam'){\n" +
+    '            this.spitT=6;this.attackT=Math.max(this.attackT,1.2);\n' +
+    "            harvesterSlam(this);noteInfestedRelease(this,'slam');\n" +
+    '        }else{\n' +
+    '            this.attackT=this.attackCd+rand(.3);\n' +
+    "            if(this.type==='artillery'){\n" +
+    '                const m=hostileMuzzle(this),dx=victim.pos.x-m.x,dy=victim.pos.y-m.y,d=Math.hypot(dx,dy)||1,p=this.mortarPitch;\n' +
+    "                spawnEnemyShot(m.x,m.y,m.z,victim,{kind:'mortar',color:0xff8844,dmg:this.dmg,speed:17,size:.34,ring:false,homing:false,splash:5.5,gravity:MORTAR_GRAVITY,flightTime:d/(Math.cos(p)*17),velocity:[dx/d*Math.cos(p)*17,dy/d*Math.cos(p)*17,Math.sin(p)*17]});\n" +
+    "                noteInfestedRelease(this,'mortar');playFileSfx('explode',.35,.75,this.pos.x,this.pos.y);\n" +
+    '            }\n' +
+    "            else if(this.type==='spitter'){const m=hostileMuzzle(this);spawnAcid(m.x,m.y,m.z-.9,victim,{homing:false,poolOnGround:true,poolDamage:8});noteInfestedRelease(this,'acid');playSnd(sfx.spit,.5,rand(.9,1.1));}\n" +
+    "            else if(this.type==='screecher'){const m=hostileMuzzle(this);spawnEnemyShot(m.x,m.y,m.z,victim,{kind:'screechRing',color:0xff3de8,dmg:this.dmg,speed:20,size:.23,ring:true,homing:false});noteInfestedRelease(this,'screech');playFileSfx('screech',.55,rand(.95,1.05),this.pos.x,this.pos.y);}\n" +
+    "            else if(this.type==='drone'){\n" +
+    "                if(mode==='campaign'&&activeMissionId==='sample_zero'){\n" +
+    '                    const shots=rollDroneBurst();\n' +
+    '                    // Offset the expected 60% extra projectiles by recovery, including the existing wind-up.\n' +
+    '                    this.attackT+=(DRONE_BURST.meanShots-1)*(this.attackCd+.15+this.role.windup);\n' +
+    '                    if(shots>1)this.droneBurst={victim,remaining:shots-1,t:DRONE_BURST.interval};\n' +
+    '                }\n' +
+    '                this.fireDroneShot(victim);\n' +
+    '            }\n' +
+    "            else if(victim===player){playerTakeDamage(this.dmg,true);noteAttacker(this.pos.x,this.pos.y,this.type);noteInfestedRelease(this,'melee');}\n" +
+    "            else if(victim.takeDamage){victim.takeDamage(this.dmg);noteInfestedRelease(this,'melee');}\n" +
+    '        }\n' +
+    '        this.attackPose=.35;\n' +
+    '        if(!this.droneBurst)this.flyingEvasion?.fired();\n' +
+    '    }\n',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

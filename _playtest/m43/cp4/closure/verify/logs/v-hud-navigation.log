@@ -1,0 +1,18 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(surgeCd&&parseFloat(surgeCd.value.match(/[\d.]+/)[0])>15)
+
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/hud-navigation.mjs:41:70 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: undefined,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

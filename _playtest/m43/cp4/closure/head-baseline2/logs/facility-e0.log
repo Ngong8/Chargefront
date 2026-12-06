@@ -1,0 +1,17 @@
+node:fs:622
+  return binding.open(
+                 ^
+
+Error: ENOENT: no such file or directory, open 'C:\Users\User\AppData\Local\Temp\claude\s\341787491385\scratchpad\head\Credits.txt'
+    at Object.openSync (node:fs:622:18)
+    at readFileSync (node:fs:488:35)
+    at file:///C:/Users/User/AppData/Local/Temp/claude/s/341787491385/scratchpad/head/tests/facility-e0.mjs:5:151
+    at Array.map (<anonymous>)
+    at file:///C:/Users/User/AppData/Local/Temp/claude/s/341787491385/scratchpad/head/tests/facility-e0.mjs:5:113 {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\User\\AppData\\Local\\Temp\\claude\\s\\341787491385\\scratchpad\\head\\Credits.txt'
+}
+
+Node.js v24.20.0

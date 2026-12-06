@@ -1,0 +1,120 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Exact R2 boundary: m4-ambush-block
+
+1 !== 2
+
+    at file:///C:/Users/User/AppData/Local/Temp/cf-m43-KX647r/tests/cp4er2-state.mjs:16:68
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 1,
+  expected: 2,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: No added/missing product source
++ actual - expected
+... Skipped lines
+
+  [
+    'chargefront.html',
+    'src/combat.js',
+    'src/endless-director.js',
+    'src/enemy-tactics.js',
++   'src/faceted-geometry.js',
+    'src/fps-reload.js',
+    'src/hud-objectives.js',
+    'src/presentation-ribbons.js',
+    'src/progression.js',
+    'src/relay-routing.js',
+...
+    'src/squad-support.js',
++   'src/weapon-models.js',
+    'src/world/campaign-exterior.js',
+    'src/world/campaign-terrain.js',
+    'src/world/endless-terrain.js',
+    'src/world/environment-placement.js',
+    'src/world/facility.js'
+
+    at file:///C:/Users/User/AppData/Local/Temp/cf-m43-KX647r/tests/cp4er2-preservation.mjs:9:8
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: [
+    'chargefront.html',
+    'src/combat.js',
+    'src/endless-director.js',
+    'src/enemy-tactics.js',
+    'src/faceted-geometry.js',
+    'src/fps-reload.js',
+    'src/hud-objectives.js',
+    'src/presentation-ribbons.js',
+    'src/progression.js',
+    'src/relay-routing.js',
+    'src/render-visibility.js',
+    'src/results.js',
+    'src/squad-formation.js',
+    'src/squad-navigation.js',
+    'src/squad-support.js',
+    'src/weapon-models.js',
+    'src/world/campaign-exterior.js',
+    'src/world/campaign-terrain.js',
+    'src/world/endless-terrain.js',
+    'src/world/environment-placement.js',
+    'src/world/facility.js'
+  ],
+  expected: [
+    'chargefront.html',
+    'src/combat.js',
+    'src/endless-director.js',
+    'src/enemy-tactics.js',
+    'src/fps-reload.js',
+    'src/hud-objectives.js',
+    'src/presentation-ribbons.js',
+    'src/progression.js',
+    'src/relay-routing.js',
+    'src/render-visibility.js',
+    'src/results.js',
+    'src/squad-formation.js',
+    'src/squad-navigation.js',
+    'src/squad-support.js',
+    'src/world/campaign-exterior.js',
+    'src/world/campaign-terrain.js',
+    'src/world/endless-terrain.js',
+    'src/world/environment-placement.js',
+    'src/world/facility.js'
+  ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0
+PASS R2-R exact boundary, 18 src modules unchanged, complete R2 gate on exact R2, R2-R candidate manifest
+SOFT-ASSERT-FAILS 14
+ - No added/missing product source  @ tests/cp4er2r-preservation.mjs:10:8
+ - src/faceted-geometry.js unchanged from RC (and R1, R2)  @ tests/cp4er2r-preservation.mjs:11:76
+ - src/fps-reload.js unchanged from RC (and R1, R2)  @ tests/cp4er2r-preservation.mjs:11:76
+ - src/progression.js unchanged from RC (and R1, R2)  @ tests/cp4er2r-preservation.mjs:11:76
+ - src/results.js unchanged from RC (and R1, R2)  @ tests/cp4er2r-preservation.mjs:11:76
+ - src/squad-support.js unchanged from RC (and R1, R2)  @ tests/cp4er2r-preservation.mjs:11:76
+ - src/weapon-models.js unchanged from RC (and R1, R2)  @ tests/cp4er2r-preservation.mjs:11:76
+ - Exact R2-R boundary: 32-endless-help-text  @ tests/helpers/cp4er2r-source.mjs:18:69
+ - Exact R2-R boundary: 15-endless-hud-extraction-row  @ tests/helpers/cp4er2r-source.mjs:18:69
+ - Exact R2-R boundary: 10-endless-unlock-announcement  @ tests/helpers/cp4er2r-source.mjs:18:69
+ - R2-R exact reversion matches the reviewed hash  @ tests/helpers/cp4er2r-source.mjs:19:9
+ - Complete R2 gate tests/cp4er2-state.mjs on the exact-reverted R2 candidate  @ tests/cp4er2r-preservation.mjs:17:50
+ - Complete R2 gate tests/cp4er2-preservation.mjs on the exact-reverted R2 candidate  @ tests/cp4er2r-preservation.mjs:17:50
+ - Reviewed R2-R candidate source hashes  @ tests/cp4er2r-preservation.mjs:22:13

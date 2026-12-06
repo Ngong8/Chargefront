@@ -11,7 +11,7 @@ const page=await browser.newPage({viewport:{width:1280,height:720}}),errors=[];p
 const results={};
 try{
  await page.goto(pathToFileURL(resolve('chargefront.html')).href);await page.waitForFunction(()=>!!window.__cf?.renderer,undefined,{timeout:120000});
- await campaignClick(page);await page.locator('#btn-sound-start').click();await page.waitForFunction(()=>__cf.intro&&!__cf.intro.prewarmPending,undefined,{timeout:120000});await page.keyboard.press('Space');
+ await campaignClick(page);await page.locator('#btn-sound-start').click();await page.waitForFunction(()=>__cf.intro&&!__cf.intro.prewarmPending,undefined,{timeout:120000});await page.keyboard.press('Enter');
  await page.evaluate(()=>{
   __cf.setNoSpawn(true);__cf.setNoAggro(true);__cf.clearTestEnemies();__cf.setInvulnerable(true);
   window.__sprintEvents=[];window.__sprintFrames=[];const p=__cf.player;let value=p.sprinting;

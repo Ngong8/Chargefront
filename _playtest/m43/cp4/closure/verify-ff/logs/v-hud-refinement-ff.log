@@ -1,0 +1,24 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
+    0.45,
++   0.44642857142857145,
+-   0.25,
+    0.4
+  ]
+
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/hud-refinement.mjs:95:16 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [ 0.45, 0.44642857142857145, 0.4 ],
+  expected: [ 0.45, 0.25, 0.4 ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

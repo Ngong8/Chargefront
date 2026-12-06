@@ -1,0 +1,37 @@
+[
+  {
+    "test": "cp4h-endings",
+    "args": [
+      "--matrix",
+      "--video",
+      "--retry"
+    ],
+    "out": "_playtest/m43/cp4/h-20261115/presentation-final-edge",
+    "status": 0
+  },
+  {
+    "test": "cp4h-endings",
+    "args": [
+      "firefox",
+      "--matrix",
+      "--retry"
+    ],
+    "out": "_playtest/m43/cp4/h-20261115/presentation-final-firefox",
+    "status": 0
+  },
+  {
+    "test": "cp4h-review",
+    "args": [],
+    "out": "_playtest/m43/cp4/h-20261115/motion-final-edge",
+    "status": null,
+    "error": "spawnSync C:\\Program Files\\nodejs\\node.exe ETIMEDOUT"
+  },
+  {
+    "test": "cp4h-controls",
+    "args": [
+      "firefox"
+    ],
+    "out": "_playtest/m43/cp4/h-20261115/controls-final-firefox",
+    "status": 0
+  }
+]

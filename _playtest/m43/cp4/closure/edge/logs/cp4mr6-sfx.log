@@ -1,0 +1,20 @@
+PASS generated files {"AcidImpact0.wav":[0.45,-6.4,-21.5],"AcidImpact1.wav":[0.45,-6.3,-21.5],"AmbushAlert.wav":[1.25,-5.2,-13.2]}
+NOMENUWIND edge after {"requests":[{"k":"uiClick","v":0.5,"p":0,"pos":false,"t":3852},{"k":"uiClick","v":0.5,"p":0,"pos":false,"t":5100}],"windFile":false}
+CHECK PASS noMenuWind
+DECODED edge after {"cartridgeGive":3,"acidImpact":2,"runnerArm":3,"tunnelerArm":2,"ambushAlert":1}
+CHECK PASS decoded
+TGIVECARTRIDGE edge after {"give":[{"k":"cartridgeGive","v":0.7,"p":0.9922,"pos":false,"t":31710}],"started":1}
+CHECK PASS tGiveCartridge
+ACIDIMPACT edge after {"acid":[{"k":"acidImpact","v":0.66,"p":0.9871,"pos":false,"t":32807},{"k":"acidImpact","v":0.66,"p":0.985,"pos":false,"t":35284},{"k":"acidImpact","v":0.66,"p":1.0121,"pos":false,"t":37718}]}
+CHECK PASS acidImpact
+RUNNERARM edge after {"arm":[{"k":"runnerArm","v":0.7,"p":1,"pos":false,"t":39710}]}
+CHECK PASS runnerArm
+TUNNELERARM edge after {"tarm":[{"k":"tunnelerArm","v":0.7,"p":1,"pos":false,"t":46362}]}
+CHECK PASS tunnelerArm
+AMBUSH edge after {"alert":[{"k":"ambushAlert","v":0.9,"p":0,"pos":false,"t":52699}],"give":[],"roar":1}
+CHECK PASS ambush
+MODES edge after {"modes":{"music":{"cartridgeGive":false,"acidImpact":false,"runnerArm":false,"tunnelerArm":false,"ambushAlert":false},"highlights":{"cartridgeGive":true,"acidImpact":false,"runnerArm":true,"tunnelerArm":true,"ambushAlert":true},"full":{"cartridgeGive":true,"acidImpact":true,"runnerArm":true,"tunnelerArm":true,"ambushAlert":true}},"priority":{"cartridgeGive":3,"acidImpact":1,"runnerArm":3,"tunnelerArm":3,"ambushAlert":3}}
+CHECK PASS modes
+PAGEERRORS edge after []
+CHECK PASS pageErrors
+PASS CP4-D browser edge after cp4mr6

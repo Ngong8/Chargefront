@@ -3,27 +3,29 @@
     'use strict';
     const missions = ['dead_signal','power_through','sample_zero','break_contact'];
     const reserves = Object.freeze({dead_signal:Object.freeze({player:4,squad:3}),power_through:Object.freeze({player:4,squad:2}),sample_zero:Object.freeze({player:4,squad:2}),break_contact:Object.freeze({player:3,squad:2})});
-    const scrap = Object.freeze(Object.fromEntries(Object.entries({
+    // CP4-H: probabilities only; bundle sizes, dividends and prices stay authored.
+    const scrapTable = (rows, multiplier) => Object.freeze(Object.fromEntries(Object.entries(rows).map(([id,[chance,min,max]])=>[id,Object.freeze({chance:Math.min(1,Math.round(chance*multiplier*10000)/10000),min,max})])));
+    const scrap = scrapTable({
         skitter:[.32,2,3],runner:[.32,2,3],spitter:[.45,3,4],screecher:[.45,3,4],drone:[.45,3,4],
         shielded:[.50,3,5],tunneler:[.60,4,5],support:[.55,4,5],brute:[.65,4,6],
         artillery:[.65,4,6],carrier:[.70,5,6],boss:[1,10,14],
-    }).map(([id,[chance,min,max]])=>[id,Object.freeze({chance,min,max})])));
-    // Existing `scrap` remains the unchanged Endless/default API. Campaign
+    }, .85);
+    // Existing `scrap` remains the Endless/default API. Campaign
     // generation has its own table; saved bundle quantities are never rerolled.
-    const campaignScrap = Object.freeze(Object.fromEntries(Object.entries({
+    const campaignScrap = scrapTable({
         skitter:[.26,1,2],runner:[.26,1,2],spitter:[.34,2,3],screecher:[.34,2,3],drone:[.34,2,3],
         shielded:[.40,2,4],tunneler:[.48,3,4],support:[.44,3,4],brute:[.52,3,5],
         artillery:[.52,3,5],carrier:[.56,4,5],boss:[1,10,14],
-    }).map(([id,[chance,min,max]])=>[id,Object.freeze({chance,min,max})])));
+    }, 1.15);
     // CP3-C: keep introductory and dangerous-role rewards. After the first boss
     // and tier-3 unlock (wave 12), common ranged/fodder bundles are smaller;
     // bonus brood bodies are not another full-priced enemy reward stream.
     const endlessLateScrap = Object.freeze({...scrap,
-        skitter:Object.freeze({chance:.26,min:1,max:2}),
-        spitter:Object.freeze({chance:.38,min:2,max:3}),
-        drone:Object.freeze({chance:.38,min:2,max:3}),
+        skitter:Object.freeze({chance:.221,min:1,max:2}),
+        spitter:Object.freeze({chance:.323,min:2,max:3}),
+        drone:Object.freeze({chance:.323,min:2,max:3}),
     });
-    const broodScrap = Object.freeze({chance:.20,min:1,max:1});
+    const broodScrap = Object.freeze({chance:.17,min:1,max:1});
     const economy = Object.freeze({
         campaign:Object.freeze({scrap:campaignScrap,powerChance:.05,worldScrap:2}),
         endless:Object.freeze({scrap,lateScrap:endlessLateScrap,broodScrap,powerChance:.08,corrosiveBonus:.10,worldScrap:0}),

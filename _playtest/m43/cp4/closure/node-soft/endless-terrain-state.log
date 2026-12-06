@@ -1,0 +1,5 @@
+PASS CP3-A geometry: distinct non-flat smooth profiles, positive troughs, protected relay pad; accepted selection/scenery/movement/waves/saves/restart and protected modules {"geometry":[{"id":"valley","range":13.758522816188284,"stdDev":3.3586978834904584,"maxSlope":0.3301307627936582,"flatFraction":0.018040761036881965},{"id":"crater","range":12.651088644790537,"stdDev":3.424764688130129,"maxSlope":0.2080600987100555,"flatFraction":0.018040761036881965},{"id":"ridges","range":15.136039515888333,"stdDev":3.8059445643226906,"maxSlope":0.506462793390005,"flatFraction":0.018040761036881965}],"means":[[0.2553719214594042,0.24596186871649872,0.3307071731832751],[0.45410131313655694,0.27318180618398014,0.4001214075350918],[0.27338446845941383,0.27176452536559853,0.4373603427570597]]}
+SOFT-ASSERT-FAILS 3
+ - Preserve accepted function buildEndlessRelay  @ tests/endless-terrain-state.mjs:49:10
+ - Preserve accepted function movePlayer  @ tests/endless-terrain-state.mjs:49:10
+ - Protected module src/results.js  @ tests/endless-terrain-state.mjs:69:9

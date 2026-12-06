@@ -17,7 +17,7 @@ const discovered=()=>page.evaluate(()=>__cf.discoveredInfo());
 const near=async(pos)=>page.evaluate(({x,y})=>{const c=__cf;c.player.pos.x=x;c.player.pos.y=y;c.player.zPos=c.terrainHeight(x,y);for(const m of c.squad){m.pos.x=x+1;m.pos.y=y;m.z=c.terrainHeight(x+1,y);}c.advanceObjectiveHUD(0);},pos);
 try{
  await page.goto(url.href);await page.waitForFunction(()=>!!window.__cf?.renderer,undefined,{timeout:120000});
- await campaignClick(page);await page.locator('#btn-sound-start').click();await page.waitForFunction(()=>__cf.intro&&!__cf.intro.prewarmPending,undefined,{timeout:120000});await page.keyboard.press('Space');
+ await campaignClick(page);await page.locator('#btn-sound-start').click();await page.waitForFunction(()=>__cf.intro&&!__cf.intro.prewarmPending,undefined,{timeout:120000});await page.keyboard.press('Enter');
  await page.evaluate(()=>{__cf.setNoSpawn(true);__cf.setNoAggro(true);__cf.clearTestEnemies();__cf.setInvulnerable(true);document.getElementById('cf-perf-diagnostics').style.display='none';});
  await page.waitForFunction(()=>__cf.phaseName==='M1_MOVE_FAC');await page.waitForTimeout(4200);
  await page.evaluate(()=>{__cf.combat.weapons.rifle.mag=42;__cf.combat.weapons.scatter.mag=20;});
@@ -34,7 +34,7 @@ try{
  await page.evaluate(()=>{__cf.pause(true);for(const m of __cf.squad){m.hp=m.maxHp*.5;m.shield=m.maxShield*.3;m.abilityCd=7;}__cf.squad[2].downed=true;});
  const initial=await hud(),operators=initial.text.filter(t=>['ROOK','VEX','KADE'].includes(t.value)),abilities=initial.text.filter(t=>/^\[[ZXY]\]/.test(t.value));
  for(let i=0;i<2;i++)assert(operators[i+1].y-abilities[i].y>=16);
- assert.equal(initial.icons.length,9);assert(initial.text.some(t=>t.value==='DOWN'));results.spacing=operators.map((t,i)=>({name:t.value,y:t.y,abilityY:abilities[i].y}));
+ assert.equal(initial.icons.length,9);assert(initial.text.some(t=>t.value==='DOWNED'));results.spacing=operators.map((t,i)=>({name:t.value,y:t.y,abilityY:abilities[i].y}));
  const main=initial.text.find(t=>t.value==='MAIN OBJECTIVE');assert(main.x===1264&&main.align==='right'&&main.y>=170);
  assert(!initial.text.some(t=>t.value==='OPTIONAL'),'Optional objectives start hidden');
  results.initial=await snapshot();await capture('02-fixed-slots-vitals-objectives');

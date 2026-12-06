@@ -1,0 +1,25 @@
+import assert from 'node:assert/strict';
+import {readFileSync,writeFileSync,readdirSync,statSync,existsSync} from 'node:fs';
+import {spawnSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+const root='_playtest/m43/cp4/h-20261115';
+const git=(...args)=>{const r=spawnSync('git',args,{encoding:'utf8',maxBuffer:32*1024*1024});assert(r.status===0||args.includes('--no-index')&&r.status===1,r.stderr);return r.stdout};
+const walk=p=>readdirSync(p).flatMap(n=>{const f=p+'/'+n;return statSync(f).isDirectory()?walk(f):[f]});
+for(const f of ['changed-files.txt','final-git-status.txt','git-preservation.json'])if(!existsSync(root+'/'+f))writeFileSync(root+'/'+f,'');
+const tests=readdirSync('tests').filter(n=>n.startsWith('cp4h-')).map(n=>'tests/'+n);
+const own=['chargefront.html','src/progression.js','README.md','MILESTONE-4.3-CP4-H.md','tests/results-flow.mjs','tests/helpers/cp4d-session.mjs','tests/helpers/cp4h-endings.js',...tests,...walk(root)].sort();
+writeFileSync(root+'/changed-files.txt',own.join('\n')+'\n');
+for(const [old,current,name] of [['chargefront.html','chargefront.html','html'],['progression.js','src/progression.js','progression'],['README.md','README.md','readme'],['results-flow.mjs','tests/results-flow.mjs','results-test'],['cp4d-session.mjs','tests/helpers/cp4d-session.mjs','browser-helper']])writeFileSync(root+'/'+name+'-only.patch',git('diff','--no-index',root+'/baseline/'+old,current));
+const initial=readFileSync(root+'/baseline/git-status.txt','utf8').split(/\r?\n/).filter(Boolean),status=git('status','--porcelain=v1','-uall'),lines=status.split(/\r?\n/).filter(Boolean),paths=new Set(lines.map(l=>l.slice(3)));
+const missing=initial.filter(l=>!paths.has(l.slice(3)));assert.equal(missing.length,0,'Every incoming status path remains in the working tree inventory');assert(lines.every(l=>l[0]===' '||l[0]==='?'),'Nothing staged');
+const receipt={branch:git('branch','--show-current').trim(),head:git('rev-parse','HEAD').trim(),incomingStatusEntries:initial.length,finalStatusEntries:lines.length,missingIncomingPaths:missing,staged:0,sourceSha256:createHash('sha256').update(readFileSync('chargefront.html')).digest('hex')};
+assert.equal(receipt.branch,'milestone-4.3');writeFileSync(root+'/git-preservation.json',JSON.stringify(receipt,null,2));
+let doc=readFileSync('MILESTONE-4.3-CP4-H.md','utf8');
+const tracked=git('status','--short','--untracked-files=no').trimEnd();
+const body=`**${receipt.branch}**, HEAD \`${receipt.head}\`. Nothing staged, committed or pushed. All **${receipt.incomingStatusEntries} incoming inventory paths** remain; **zero missing**. The final inventory contains ${receipt.finalStatusEntries} entries, including preserved prior work and new evidence.\n\n\`\`\`text\n${tracked}\n\`\`\`\n\n[Exact task file manifest](${root}/changed-files.txt) · [Full final porcelain inventory](${root}/final-git-status.txt) · [Preservation receipt](${root}/git-preservation.json). The candidate-only patches compare against the saved incoming working copies, not against the older committed branch.\n\nStop here for manual review. No CP5 work was started.`;
+const block='<!-- CP4H_GIT_START -->\n'+body+'\n<!-- CP4H_GIT_END -->';
+doc=doc.includes('FINAL_GIT')?doc.replace('FINAL_GIT',block):doc.replace(/<!-- CP4H_GIT_START -->[^]*?<!-- CP4H_GIT_END -->/,block);writeFileSync('MILESTONE-4.3-CP4-H.md',doc);
+// Capture after every handoff file exists; updating these contents adds no paths.
+writeFileSync(root+'/final-git-status.txt',git('status','--porcelain=v1','-uall'));
+writeFileSync(root+'/changed-files.txt',[...new Set([...own,...walk(root)])].sort().join('\n')+'\n');
+console.log('PASS handoff preservation',JSON.stringify(receipt));

@@ -1,0 +1,6 @@
+PASS exact CP4-B source boundary: all accepted non-navigation HTML and all existing src modules unchanged, including combat, commands, abilities, ammo, progression, saves, Director, results, world and CP3-E audio
+SOFT-ASSERT-FAILS 4
+ - Only the reviewed navigation integration regions may differ  @ tests/squad-navigation-preservation.mjs:17:8
+ - src/fps-reload.js accepted module changed  @ tests/squad-navigation-preservation.mjs:19:9
+ - src/progression.js accepted module changed  @ tests/squad-navigation-preservation.mjs:19:9
+ - src/results.js accepted module changed  @ tests/squad-navigation-preservation.mjs:19:9

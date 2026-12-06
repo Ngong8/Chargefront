@@ -11,7 +11,32 @@ const cut=(text,a,b)=>{const i=text.indexOf(a),j=text.indexOf(b,i);assert(i>=0&&
 // CP3-D authorized the supply-drop stream to use the saved event RNG. Retain
 // the historical reward/refresh/price comparison around that substitution.
 const normalizeSupplyDrop=text=>text.replace('                const a = endlessRand(TAU), r = endlessRand(4, 12);','                const a = rand(TAU), r = rand(4, 12);');
-for(const [a,b] of [['        /* COMBAT MEDICS (relay)','/* ── interact (E)'],['    /* relay upgrades that refresh','    saveEndlessBoundary(); // post-refresh'],['const ENDLESS_RELAY_UPGRADES','function endlessRarityColor']])assert.equal(normalizeSupplyDrop(cut(current,a,b)),normalizeSupplyDrop(cut(before,a,b)),'Exact pre-CP3-B rewards/refresh/prices: '+a);
+// CP4-E-R2-R: the fixed wave-6 extraction unlock (flag + toast) was replaced by DNA Milestone 50; everything else in the region stays byte-identical.
+const noWave6Unlock=t=>t.replace(/ {8}if \(endlessRun\.wave % 6 === 0\) \{\n {12}endlessRun\.extractionReady = true;\n[^\n]*\n {8}\}\n/,'');
+// CP4-E-R3: remove exactly the reviewed R3 shop additions (second GRENADE FAB tier, the weapon/ESG/turret upgrade entries, the reworked three-turret
+// RELAY TURRET entry) so every accepted pre-R3 entry, price and rarity still compares byte-for-byte against the pinned pre-CP3-B text.
+const noR3=t=>t
+ .replace("rarity: 'rare', stackable: true, maxStacks: 2, cost: { p: 1 }, waves: [5, 18], costs: [{ p: 1 }, { p: 2 }], apply() { endlessRun.grenadeCap","rarity: 'rare', cost: { p: 1 }, apply() { endlessRun.grenadeCap")   // CP4-E-R3-R: second tier gated on wave 18 at 2 cells
+ .replace(/    \/\* CP4-E-R3 weapon-specific upgrades[\s\S]*?id: 'r_esgdur'[^\n]*\n[^\n]*\n/,'')
+ .replace(/    \{ id: 'r_turret'[\s\S]*?apply\(\) \{ return deployEndlessTurret\(true\); \} \},\n/,"    { id: 'r_turret', name: 'RELAY TURRET',        desc: 'Relay auto-turret (45 m, 14 dmg)', tier: 3, rarity: 'epic', cost: { s: 24 }, apply() { if (!endlessTurret) buildEndlessTurret(); endlessRun.turretOwned = true; } },\n")
+ .replace(/    \{ id: 'r_tdmg'[\s\S]*?id: 'r_trange'[^\n]*\n[^\n]*\n/,'');
+// CP4-M-R1 approved three copy-only edits. Keep the original byte comparison for the surrounding economy.
+const normalizeUpgradeCopy=t=>t
+ .replace("desc: 'Squad +25% damage, +15% fire rate'", "desc: 'Squad +25% dmg & +15% fire rate'")
+ .replace("desc: 'DNA milestone rewards: +50% Scrap and Power Cells'", "desc: 'Milestone rewards +50% scrap/cell'")
+ .replace("desc: 'Medkit: 4 Scrap. Cartridge: 2 Scrap.'", "desc: 'Medkit 4 scrap, ammo 2 scrap'")
+ // CP4-M-R5 approved copy-only edits: percentage wording for the HP/shield/move-speed cards and the NANO REGEN description (its rate and delay live in updateRegen, outside this region).
+ .replace("desc: 'Increase fireteam max health by 20%'", "desc: 'HP +20 (all squad)'")
+ .replace("desc: 'Increase fireteam max shield by 20%'", "desc: 'Shield +20 (all squad)'")
+ .replace("desc: 'Slow continuous health recovery at any threshold, 6 s after the last hit'", "desc: 'Regen +1 HP/s at ANY HP (all squad)'")
+ .replace("desc: 'Increase move speed by 6%'", "desc: 'Move speed +0.3'")
+ .replace("desc: 'Increase move speed by 10%'", "desc: 'Move speed +0.5'")
+ // CP4-M-R5: HARDENED PLATING / CAPACITOR BANK grow each operator by 20% of its own base instead of a flat amount (the Commander still gets +20).
+ .replace("apply() { boostFireteamVitals(0.20, 0); } }", "apply() { player.maxHp += 20; player.hp += 20; for (const m of squadMembers) { m.maxHp += 20; m.hp += 20; } } }")
+ .replace("apply() { boostFireteamVitals(0, 0.20); } }", "apply() { player.maxShield += 20; player.shield += 20; for (const m of squadMembers) { m.maxShield += 15; m.shield += 15; } } }")
+ .replace("desc: 'Commander recovers health on kills'", "desc: 'Kills heal +2 HP (player)'")
+ .replace("notify('COMBAT MEDICS — WAVE CLEAR HEALING'", "notify('COMBAT MEDICS — +' + amt + ' HP'");
+for(const [a,b] of [['        /* COMBAT MEDICS (relay)','/* ── interact (E)'],['    /* relay upgrades that refresh','    saveEndlessBoundary(); // post-refresh'],['const ENDLESS_RELAY_UPGRADES','function endlessRarityColor']])assert.equal(noR3(noWave6Unlock(normalizeSupplyDrop(normalizeUpgradeCopy(cut(current,a,b))))),noR3(noWave6Unlock(normalizeSupplyDrop(cut(before,a,b)))),'Exact pre-CP3-B rewards/refresh/prices: '+a);
 const oldType=before.slice(before.indexOf('function endlessWaveType('),before.indexOf('function spawnEndlessGroup('));
 const count=list=>list.reduce((r,t)=>(r[t]=(r[t]||0)+1,r),{}),rows=[];
 const expectedScrap=counts=>Object.entries(counts).reduce((sum,[type,n])=>{const r=ChargefrontProgression.scrap[type];return sum+n*r.chance*(r.min+r.max)/2;},0);

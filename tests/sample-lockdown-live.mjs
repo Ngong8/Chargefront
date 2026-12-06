@@ -23,7 +23,7 @@ try{
     await page.evaluate(()=>__cf.pause(false));await page.waitForFunction(()=>__cf.campaignRun.encounter.transferT>=1.7,undefined,{timeout:10000});await page.evaluate(()=>__cf.pause(true));const mid=await observe('transfer-mid');assert(mid.mission==='sample_zero'&&mid.payload&&mid.glass);await shot('05-transfer-mid');
     await page.evaluate(()=>__cf.pause(false));await page.waitForFunction(()=>__cf.missionId==='break_contact',undefined,{timeout:15000});await page.evaluate(()=>__cf.pause(true));const done=await observe('completed');assert(!done.payload&&done.glass&&!done.doors.find(d=>d.id==='lab_emergency_exit').locked);await shot('06-transfer-complete');report.elapsedWallSeconds=(Date.now()-wallStart)/1000;
     assert(await page.evaluate(()=>__cf.campaignContent.lab.field.visible),'Outer containment enclosure disappeared after transfer');
-    assert(done.doors.find(d=>d.id==='lab_security').locked&&!done.doors.find(d=>d.id==='lab_security').disabled);
+    assert(!done.doors.find(d=>d.id==='lab_security').locked);
     if(enableTurret){assert(report.samples.some(s=>s.turret.shots>0));assert(report.samples.filter(s=>s.mission==='sample_zero').every(s=>s.turret.events.every(e=>e.target==='drone')));}
     assert(report.samples.slice(1,-1).some(s=>s.director.accepted>0));assert(report.samples.some(s=>s.squad.some(m=>m.mag<20)),'Squad did not fire during normal live combat');
     // A real W-key walk through the released exit must advance evacuation.

@@ -1,0 +1,20 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+306 !== 301
+
+    at metrics (file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/facility-e2.mjs:13:167)
+    at async steady (file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/facility-e2.mjs:19:393)
+    at async file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/facility-e2.mjs:24:85 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 306,
+  expected: 301,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

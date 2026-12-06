@@ -1,0 +1,18 @@
+RUN firefox configuration 1
+moderate {"before":{"hp":100000,"distance":45,"position":[465,450],"mag":18},"after":{"hp":99506,"position":[465,450],"mag":13,"pause":"cf-overlay hidden"},"damage":494}
+RUN firefox configuration 2
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: arc must actually hit
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/endless-hud.mjs:120:45 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

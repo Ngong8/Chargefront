@@ -99,5 +99,30 @@
     }
     const noteClear = mem => { mem.streak = 0; mem.asides = 0; };
     const isSetAside = (mem, target) => mem.asideT > 0 && mem.asideTarget === target;
-    root.ChargefrontSquadSupport = Object.freeze({ AIM, FIRE, tolerancePx, segmentDistance, pickAimed, transferStatus, remoteRecipient, remoteFailure, terrainBlocks, newFireMemory, tickFire, noteBlocked, noteClear, isSetAside });
+    /* CP4-M-R4 self-defence. A squadmate may always answer a threat inside its own weapon range, whatever
+       the command leash says: anything close, whatever just hit it, and a ranged hostile that has spotted
+       the team. Callers still own line of sight, ammunition and movement (a threat never causes a chase). */
+    const DEFENSE = Object.freeze({
+        closeRange: 12,                 // m: any hostile this near is answered
+        retaliate: 4,                   // s a squadmate remembers who hit it
+        spotted: 2,                     // s a spotted ranged hostile stays fair game after it loses sight
+        bonus: Object.freeze({ close: 30, attacker: 30, ranged: 8 }),   // added to the acquisition score
+    });
+    const isRangedHostile = enemy => enemy.rangedRange > 0 && enemy.type !== 'support';   // support mends, it does not shoot
+    /* `memory` is a Map enemy -> {hit, seen} seconds, owned by the squadmate. */
+    function noteHit(memory, enemy) { const row = memory.get(enemy) || { hit: 0, seen: 0 }; row.hit = DEFENSE.retaliate; memory.set(enemy, row); }
+    function tickThreats(memory, dt) {
+        for (const [enemy, row] of memory) {
+            row.hit = Math.max(0, row.hit - dt); row.seen = Math.max(0, row.seen - dt);
+            if (enemy.dead || enemy.dying || (!row.hit && !row.seen)) memory.delete(enemy);
+        }
+    }
+    function threatKind(memory, enemy, distance, weaponRange) {
+        if (distance > weaponRange) return null;
+        if (isRangedHostile(enemy) && enemy.canSeeTarget) { const row = memory.get(enemy) || { hit: 0, seen: 0 }; row.seen = DEFENSE.spotted; memory.set(enemy, row); }
+        if (distance <= DEFENSE.closeRange) return 'close';
+        const row = memory.get(enemy);
+        return row?.hit > 0 ? 'attacker' : row?.seen > 0 ? 'ranged' : null;
+    }
+    root.ChargefrontSquadSupport = Object.freeze({ AIM, FIRE, DEFENSE, isRangedHostile, noteHit, tickThreats, threatKind, tolerancePx, segmentDistance, pickAimed, transferStatus, remoteRecipient, remoteFailure, terrainBlocks, newFireMemory, tickFire, noteBlocked, noteClear, isSetAside });
 })(globalThis);

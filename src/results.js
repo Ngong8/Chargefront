@@ -62,11 +62,13 @@
                 'Eliminations include all neutralized hostiles, including squad support and hostile detonations.'],
             replay:!success,selectMission:true});
     }
-    function endless({success,run,current}) {
+    function endless({success,recovered=false,run,current}) {
         const wave=count(run.wave),cleared=Math.max(0,wave-(run.waveActive?1:0));
         const totals={activeSeconds:number(current.activeSeconds),kills:count(current.kills),cartridgesCrafted:count(current.cartridgesCrafted),medkitsCrafted:count(current.medkitsCrafted)};
-        return freeze({mode:'endless',success,title:'SURVIVAL DEBRIEF',identity:'ENDLESS HORDE / '+run.arena.name,
-            summary:success?'EXTRACTION SECURED':'GAME OVER — COMMANDER DOWN',scope:'Final run statistics',totals,wave,cleared,
+        const emergencyRecovery = !success && recovered;
+        return freeze({mode:'endless',success,recovered:emergencyRecovery,title:'SURVIVAL DEBRIEF',identity:'ENDLESS HORDE / '+run.arena.name,
+            summary:success?'EXTRACTION SECURED':emergencyRecovery?'DNA OBJECTIVE ACHIEVED — COMMANDER LOST':'GAME OVER — COMMANDER DOWN',
+            scope:'Final run statistics',totals,wave,cleared,
             stats:[{id:'wave',label:'Final wave reached',value:integer(wave)},{id:'cleared',label:'Waves cleared',value:integer(cleared)},
                 ...performanceStats(totals,'Survival time'),{id:'dna',label:'DNA banked',value:integer(run.dnaBanked)}],chapters:[],
             notes:['Survival time includes intermissions and excludes pauses.','Eliminations include all neutralized hostiles. Replay retains this deployment and arena with fresh supplies.'],

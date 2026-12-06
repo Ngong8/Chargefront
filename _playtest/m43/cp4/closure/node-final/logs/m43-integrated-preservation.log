@@ -1,0 +1,190 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: src/fps-reload.js (tracked at the baseline) must be byte-identical
++ actual - expected
+... Skipped lines
+
+  '/* Presentation-only cartridge ownership. Combat remains the sole reload clock\n' +
+    '   and ammunition owner. One prepared cartridge is recycled outside the frustum. */\n' +
+    '(function (root) {\n' +
+    "    'use strict';\n" +
+    '    const phases = Object.freeze({ grip:.20, clear:.32, out:.46, replacement:.54, approach:.68, seated:.82, release:.86 });\n' +
+...
+    '        const radius = bounds.getSize(new THREE.Vector3()).length() / 2 + .10;\n' +
++   '        // Slide along the pocket axis until the complete cartridge clears the mount.\n' +
++   '        const pulled = basePosition.clone().add(new THREE.Vector3(config.withdraw, 0, 0));\n' +
+-   '        const pulled = basePosition.clone().add(new THREE.Vector3(config.withdraw, -.025, .015));\n' +
+    '        const out = new THREE.Vector3(), position = new THREE.Vector3(), cameraPosition = new THREE.Vector3();\n' +
+    '        const quaternion = new THREE.Quaternion(), rootQuaternion = new THREE.Quaternion();\n' +
+    "        let visibleInFrustum = true, ownership = 'socket', stage = 'COMPLETE', recycled = false;\n" +
+    '        function outside() {\n' +
+    '            part.getWorldPosition(cameraPosition); camera.worldToLocal(cameraPosition);\n' +
+
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/m43-integrated-preservation.mjs:41:34
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '/* Presentation-only cartridge ownership. Combat remains the sole reload clock\n' +
+    '   and ammunition owner. One prepared cartridge is recycled outside the frustum. */\n' +
+    '(function (root) {\n' +
+    "    'use strict';\n" +
+    '    const phases = Object.freeze({ grip:.20, clear:.32, out:.46, replacement:.54, approach:.68, seated:.82, release:.86 });\n' +
+    '    const ease = t => { t = Math.max(0, Math.min(1, t)); return t * t * (3 - 2 * t); };\n' +
+    '    function phase(progress, active) {\n' +
+    "        if (!active) return 'COMPLETE';\n" +
+    "        if (progress < phases.grip) return 'REACH';\n" +
+    "        if (progress < phases.clear) return 'WITHDRAW';\n" +
+    "        if (progress < phases.out) return 'CARRY_OUT';\n" +
+    "        if (progress < phases.replacement) return 'RETRIEVE';\n" +
+    "        if (progress < phases.approach) return 'BRING_IN';\n" +
+    "        if (progress < phases.seated) return 'INSERT';\n" +
+    "        if (progress < phases.release) return 'LOCK';\n" +
+    "        return 'RETURN';\n" +
+    '    }\n' +
+    '    function create({ THREE, viewModel, camera, model, part, grip, config }) {\n' +
+    '        const basePosition = part.position.clone(), baseQuaternion = part.quaternion.clone();\n' +
+    "        const socket = new THREE.Object3D(); socket.name = model.name + 'CartridgeSocket';\n" +
+    '        socket.position.copy(basePosition); socket.quaternion.copy(baseQuaternion); model.add(socket);\n' +
+    '        const bounds = new THREE.Box3().setFromObject(part);\n' +
+    '        const radius = bounds.getSize(new THREE.Vector3()).length() / 2 + .10;\n' +
+    '        // Slide along the pocket axis until the complete cartridge clears the mount.\n' +
+    '        const pulled = basePosition.clone().add(new THREE.Vector3(config.withdraw, 0, 0));\n' +
+    '        const out = new THREE.Vector3(), position = new THREE.Vector3(), cameraPosition = new THREE.Vector3();\n' +
+    '        const quaternion = new THREE.Quaternion(), rootQuaternion = new THREE.Quaternion();\n' +
+    "        let visibleInFrustum = true, ownership = 'socket', stage = 'COMPLETE', recycled = false;\n" +
+    '        function outside() {\n' +
+    '            part.getWorldPosition(cameraPosition); camera.worldToLocal(cameraPosition);\n' +
+    '            const depth = -cameraPosition.z, tangent = Math.tan(camera.fov * Math.PI / 360);\n' +
+    '            // Conservative bounding sphere, including the glove, fully outside any side plane.\n' +
+    '            return cameraPosition.x + radius < -(depth + radius) * tangent * camera.aspect ||\n' +
+    '                cameraPosition.y + radius < -(depth + radius) * tangent;\n' +
+    '        }\n' +
+    '        function reset() {\n' +
+    '            if (part.parent !== model) model.attach(part);\n' +
+    '            part.position.copy(basePosition); part.quaternion.copy(baseQuaternion); part.scale.setScalar(1);part.visible=true;\n' +
+    "            ownership='socket';stage='COMPLETE';recycled=false;\n" +
+    '        }\n' +
+    '        function update(progress, active, maxFov) {\n' +
+    '            if (!active) { reset(); return; }\n' +
+    '            stage=phase(progress,true);\n' +
+    '            viewModel.updateWorldMatrix(true,true);\n' +
+    '            // An actual camera-space boundary, not a fixed model-local hide offset.\n' +
+    '            const depth=.65, tangent=Math.tan(Math.max(maxFov,camera.fov)*Math.PI/360);\n' +
+    '            socket.getWorldPosition(out);camera.worldToLocal(out);\n' +
+    '            out.set(out.x-.25,-tangent*(depth+radius)-radius-.12,-depth);\n' +
+    '            camera.localToWorld(out);model.worldToLocal(out);\n' +
+    '            position.copy(basePosition);\n' +
+    '            quaternion.copy(baseQuaternion);\n' +
+    '            if(progress>=phases.grip&&progress<phases.seated){\n' +
+    '                if(part.parent!==viewModel)viewModel.attach(part); // preserve pose at acquisition\n' +
+    "                ownership='hand';\n" +
+    '                if(progress<phases.clear)position.lerp(pulled,ease((progress-phases.grip)/(phases.clear-phases.grip)));\n' +
+    '                else if(progress<phases.out)position.copy(pulled).lerp(out,ease((progress-phases.clear)/(phases.out-phases.clear)));\n' +
+    '                else if(progress<phases.replacement)position.copy(out);\n' +
+    '                else if(progress<phases.approach)position.copy(out).lerp(pulled,ease((progress-phases.replacement)/(phases.approach-phases.replacement)));\n' +
+    '                else position.copy(pulled).lerp(basePosition,ease((progress-phases.approach)/(phases.seated-phases.approach)));\n' +
+    '                model.localToWorld(position);viewModel.worldToLocal(position);part.position.copy(position);\n' +
+    '                model.getWorldQuaternion(quaternion);viewModel.getWorldQuaternion(rootQuaternion).invert();\n' +
+    '                part.quaternion.copy(rootQuaternion.multiply(quaternion).multiply(baseQuaternion));\n' +
+    '            }else{\n' +
+    '                if(part.parent!==model)model.attach(part); // exact socket pose at seating\n' +
+    "                ownership='socket';part.position.copy(basePosition);part.quaternion.copy(baseQuaternion);\n" +
+    '            }\n' +
+    '            viewModel.updateWorldMatrix(true,true);visibleInFrustum=!outside();\n' +
+    '            // Both hand and cartridge stay at the same offscreen pose during exchange.\n' +
+    '            // Never hide a seated/on-screen part, including on resize or changing FOV.\n' +
+    '            const exchanging=progress>=phases.out&&progress<phases.replacement;\n' +
+    '            part.visible=!exchanging||visibleInFrustum;\n' +
+    '            recycled=progress>=phases.replacement;\n' +
+    '        }\n' +
+    '        return { update, reset, socket, grip, phases,\n' +
+    '            info() { return {ownership,stage,recycled,visibleInFrustum,radius}; } };\n' +
+    '    }\n' +
+    '    root.ChargefrontFpsReload=Object.freeze({create,phases,phase,ease});\n' +
+    '})(globalThis);\n',
+  expected: '/* Presentation-only cartridge ownership. Combat remains the sole reload clock\n' +
+    '   and ammunition owner. One prepared cartridge is recycled outside the frustum. */\n' +
+    '(function (root) {\n' +
+    "    'use strict';\n" +
+    '    const phases = Object.freeze({ grip:.20, clear:.32, out:.46, replacement:.54, approach:.68, seated:.82, release:.86 });\n' +
+    '    const ease = t => { t = Math.max(0, Math.min(1, t)); return t * t * (3 - 2 * t); };\n' +
+    '    function phase(progress, active) {\n' +
+    "        if (!active) return 'COMPLETE';\n" +
+    "        if (progress < phases.grip) return 'REACH';\n" +
+    "        if (progress < phases.clear) return 'WITHDRAW';\n" +
+    "        if (progress < phases.out) return 'CARRY_OUT';\n" +
+    "        if (progress < phases.replacement) return 'RETRIEVE';\n" +
+    "        if (progress < phases.approach) return 'BRING_IN';\n" +
+    "        if (progress < phases.seated) return 'INSERT';\n" +
+    "        if (progress < phases.release) return 'LOCK';\n" +
+    "        return 'RETURN';\n" +
+    '    }\n' +
+    '    function create({ THREE, viewModel, camera, model, part, grip, config }) {\n' +
+    '        const basePosition = part.position.clone(), baseQuaternion = part.quaternion.clone();\n' +
+    "        const socket = new THREE.Object3D(); socket.name = model.name + 'CartridgeSocket';\n" +
+    '        socket.position.copy(basePosition); socket.quaternion.copy(baseQuaternion); model.add(socket);\n' +
+    '        const bounds = new THREE.Box3().setFromObject(part);\n' +
+    '        const radius = bounds.getSize(new THREE.Vector3()).length() / 2 + .10;\n' +
+    '        const pulled = basePosition.clone().add(new THREE.Vector3(config.withdraw, -.025, .015));\n' +
+    '        const out = new THREE.Vector3(), position = new THREE.Vector3(), cameraPosition = new THREE.Vector3();\n' +
+    '        const quaternion = new THREE.Quaternion(), rootQuaternion = new THREE.Quaternion();\n' +
+    "        let visibleInFrustum = true, ownership = 'socket', stage = 'COMPLETE', recycled = false;\n" +
+    '        function outside() {\n' +
+    '            part.getWorldPosition(cameraPosition); camera.worldToLocal(cameraPosition);\n' +
+    '            const depth = -cameraPosition.z, tangent = Math.tan(camera.fov * Math.PI / 360);\n' +
+    '            // Conservative bounding sphere, including the glove, fully outside any side plane.\n' +
+    '            return cameraPosition.x + radius < -(depth + radius) * tangent * camera.aspect ||\n' +
+    '                cameraPosition.y + radius < -(depth + radius) * tangent;\n' +
+    '        }\n' +
+    '        function reset() {\n' +
+    '            if (part.parent !== model) model.attach(part);\n' +
+    '            part.position.copy(basePosition); part.quaternion.copy(baseQuaternion); part.scale.setScalar(1);part.visible=true;\n' +
+    "            ownership='socket';stage='COMPLETE';recycled=false;\n" +
+    '        }\n' +
+    '        function update(progress, active, maxFov) {\n' +
+    '            if (!active) { reset(); return; }\n' +
+    '            stage=phase(progress,true);\n' +
+    '            viewModel.updateWorldMatrix(true,true);\n' +
+    '            // An actual camera-space boundary, not a fixed model-local hide offset.\n' +
+    '            const depth=.65, tangent=Math.tan(Math.max(maxFov,camera.fov)*Math.PI/360);\n' +
+    '            socket.getWorldPosition(out);camera.worldToLocal(out);\n' +
+    '            out.set(out.x-.25,-tangent*(depth+radius)-radius-.12,-depth);\n' +
+    '            camera.localToWorld(out);model.worldToLocal(out);\n' +
+    '            position.copy(basePosition);\n' +
+    '            quaternion.copy(baseQuaternion);\n' +
+    '            if(progress>=phases.grip&&progress<phases.seated){\n' +
+    '                if(part.parent!==viewModel)viewModel.attach(part); // preserve pose at acquisition\n' +
+    "                ownership='hand';\n" +
+    '                if(progress<phases.clear)position.lerp(pulled,ease((progress-phases.grip)/(phases.clear-phases.grip)));\n' +
+    '                else if(progress<phases.out)position.copy(pulled).lerp(out,ease((progress-phases.clear)/(phases.out-phases.clear)));\n' +
+    '                else if(progress<phases.replacement)position.copy(out);\n' +
+    '                else if(progress<phases.approach)position.copy(out).lerp(pulled,ease((progress-phases.replacement)/(phases.approach-phases.replacement)));\n' +
+    '                else position.copy(pulled).lerp(basePosition,ease((progress-phases.approach)/(phases.seated-phases.approach)));\n' +
+    '                model.localToWorld(position);viewModel.worldToLocal(position);part.position.copy(position);\n' +
+    '                model.getWorldQuaternion(quaternion);viewModel.getWorldQuaternion(rootQuaternion).invert();\n' +
+    '                part.quaternion.copy(rootQuaternion.multiply(quaternion).multiply(baseQuaternion));\n' +
+    '            }else{\n' +
+    '                if(part.parent!==model)model.attach(part); // exact socket pose at seating\n' +
+    "                ownership='socket';part.position.copy(basePosition);part.quaternion.copy(baseQuaternion);\n" +
+    '            }\n' +
+    '            viewModel.updateWorldMatrix(true,true);visibleInFrustum=!outside();\n' +
+    '            // Both hand and cartridge stay at the same offscreen pose during exchange.\n' +
+    '            // Never hide a seated/on-screen part, including on resize or changing FOV.\n' +
+    '            const exchanging=progress>=phases.out&&progress<phases.replacement;\n' +
+    '            part.visible=!exchanging||visibleInFrustum;\n' +
+    '            recycled=progress>=phases.replacement;\n' +
+    '        }\n' +
+    '        return { update, reset, socket, grip, phases,\n' +
+    '            info() { return {ownership,stage,recycled,visibleInFrustum,radius}; } };\n' +
+    '    }\n' +
+    '    root.ChargefrontFpsReload=Object.freeze({create,phases,phase,ease});\n' +
+    '})(globalThis);\n',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

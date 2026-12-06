@@ -31,7 +31,7 @@ try {
     await page.goto(url.href); await page.waitForFunction(()=>!!window.__cf?.renderer,undefined,{timeout:120000});
     await campaignClick(page); await page.locator('#btn-sound-start').click();
     await page.waitForFunction(()=>__cf.intro && !__cf.intro.prewarmPending,undefined,{timeout:120000});
-    await page.keyboard.press('Space');
+    await page.keyboard.press('Enter');
     await page.evaluate(()=>{
         const c=__cf; c.setNoSpawn(true); c.setNoAggro(true); c.clearTestEnemies(); c.setInvulnerable(true);
         c.player.hpDelayT=100; c.player.shieldDelayT=100; c.player.yaw=Math.PI/2; c.player.pitch=0;
@@ -50,7 +50,7 @@ try {
             assert(rows[active].size>rows[1-active].size); assert(rows[active].color[0]>rows[1-active].color[0]);
             assert(h.text.some(t=>t.value==='26 / 50')); assert(h.text.some(t=>t.value==='8 / 20'));
             const y=value=>h.text.find(t=>t.value===value).y;
-            assert(y('MEDKITS')<y('[1/2] EQUIP  [Q] CYCLE  [R] RELOAD')); assert(y('[1/2] EQUIP  [Q] CYCLE  [R] RELOAD')<y('SUPPLIES'));
+            assert(y('MEDKITS')<y('SUPPLIES')); assert(!h.text.some(t=>t.value==='[1/2] EQUIP  [Q] CYCLE  [R] RELOAD'),'CP4-M-R2: the key reference line lives in Controls & Guide, not the Combat HUD');
         };
         checkWeapons(results.slot1,0); await capture('02-slot1-full-vitals');
         await select('2',1); results.slot2=await inspect(); checkWeapons(results.slot2,1);

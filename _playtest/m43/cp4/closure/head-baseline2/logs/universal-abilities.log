@@ -1,0 +1,18 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(results.duplicateSurge.abilities.every(a=>a.cooldown>20&&a.lastSource==='manual'))
+
+    at file:///C:/Users/User/AppData/Local/Temp/claude/s/341787491385/scratchpad/head/tests/universal-abilities.mjs:74:238 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

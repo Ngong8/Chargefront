@@ -1,0 +1,9 @@
+PASS HUD refinement edge {"sprint":{"consumed":47.90000000000063,"recovered":73.5666666666674,"full":100},"layouts":[{"viewport":{"width":1280,"height":720},"panels":[{"x":148,"y":556,"width":264,"height":296},{"x":148,"y":111,"width":264,"height":198}],"icons":9},{"viewport":{"width":1780,"height":832},"panels":[{"x":148,"y":668,"width":264,"height":296},{"x":148,"y":111,"width":264,"height":198}],"icons":9},{"viewport":{"width":1366,"height":768},"panels":[{"x":148,"y":604,"width":264,"height":296},{"x":148,"y":111,"width":264,"height":198}],"icons":9},{"viewport":{"width":1920,"height":1080},"panels":[{"x":148,"y":916,"width":264,"height":296},{"x":148,"y":111,"width":264,"height":198}],"icons":9}]}
+SOFT-ASSERT-FAILS 7
+ - Expected values to be strictly deep-equal:  @ tests/hud-refinement.mjs:95:16
+ - The expression evaluated to a falsy value:  @ tests/hud-refinement.mjs:97:55
+ - The expression evaluated to a falsy value:  @ tests/hud-refinement.mjs:97:55
+ - The expression evaluated to a falsy value:  @ tests/hud-refinement.mjs:140:13
+ - The expression evaluated to a falsy value:  @ tests/hud-refinement.mjs:140:13
+ - The expression evaluated to a falsy value:  @ tests/hud-refinement.mjs:140:13
+ - The expression evaluated to a falsy value:  @ tests/hud-refinement.mjs:140:13

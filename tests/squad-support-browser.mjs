@@ -1,10 +1,11 @@
 // CP4-D browser validation. Sections: fire (terrain-aware authorization), select (native T), ammo, support, perf.
 // `--baseline` serves the pre-CP4-D snapshot and records metrics only. Fresh evidence directory per run.
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
 import {openSession,arg} from './helpers/cp4d-session.mjs';
 import {checks} from './squad-support-checks.mjs';
 const sections=arg('section','fire').split(',');
-const T=await openSession({tag:sections.join('+')});
+const T=await openSession({tag:sections.join('+'),sourceHtml:process.argv.includes('--incoming')?readFileSync('_playtest/m43/cp4/gr2-fr6-20261115/baseline/chargefront.html','utf8'):undefined});
 const {page,baseline,rec}=T;
 const only=k=>!arg('only','')||arg('only','').split(',').includes(k);
 try{
@@ -40,6 +41,9 @@ try{
   const {runPerf}=await import('./squad-support-perf.mjs');await runPerf(T);
  }
  if(sections.includes('support')){
+  // Ammo Continue cases reload the page: restore test-only helpers before the
+  // next section. This does not alter product code or any assertion.
+  await T.installSim();await page.evaluate(T.helper('squad-support-scenarios.js'));
   const {runSupport}=await import('./squad-support-combat.mjs');await runSupport(T,only);
  }
 }catch(e){T.report.failure=e.stack;process.exitCode=1;console.log(e.stack);}finally{await T.close();}

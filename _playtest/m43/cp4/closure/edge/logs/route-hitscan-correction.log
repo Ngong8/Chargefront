@@ -1,0 +1,26 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
++   0,
++   0,
++   0
+-   0.65,
+-   0.65,
+-   0.65
+  ]
+
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/route-hitscan-correction.mjs:56:572 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [ 0, 0, 0 ],
+  expected: [ 0.65, 0.65, 0.65 ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

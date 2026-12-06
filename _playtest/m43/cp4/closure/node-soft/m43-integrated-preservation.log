@@ -1,0 +1,44 @@
+PASS source inventory — 14 baseline modules unchanged; new modules = render-visibility.js, squad-formation.js, squad-navigation.js, squad-support.js
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: occurrences of   •  RES ' + m.reserve + '/' + m.def.reserve,
+
+0 !== 1
+
+    at replaceExact (file:///C:/Users/User/AppData/Local/Temp/cf-m43-TNkaTD/tests/squad-support-preservation.mjs:22:91)
+    at file:///C:/Users/User/AppData/Local/Temp/cf-m43-TNkaTD/tests/squad-support-preservation.mjs:36:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 0,
+  expected: 1,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0
+PASS HTML change set — final chargefront.html = baseline + reviewed CP4-B/B-P/C/D regions only (chain of 4 exact-revert gates; gate mode: normalized = raw-hash pins replaced by LF-normalized pins in temporary copies, because this checkout cannot reproduce the recorded raw bytes)
+PASS layer anchoring — CP4-D/C/B-P pre-change snapshots equal the sources of the preceding checkpoint receipts
+PASS CP4-D squad-formation.js — two-line fire-lane `clear` flag change only (1 line replaced, 2 added)
+PASS CP3-E audio — audio admission/playback regions byte-identical to the baseline; behavioural assertions of cp3ea-state and cp3ea2-state pass on the final source
+PASS release manifest — 21 files match the CP4-E manifest
+PASS M4.3 integrated preservation (6 sections)
+SOFT-ASSERT-FAILS 14
+ - src/fps-reload.js (tracked at the baseline) must be byte-identical  @ tests/m43-integrated-preservation.mjs:41:34
+ - src/progression.js (tracked at the baseline) must be byte-identical  @ tests/m43-integrated-preservation.mjs:41:34
+ - src/results.js (tracked at the baseline) must be byte-identical  @ tests/m43-integrated-preservation.mjs:41:34
+ - src/ contains exactly the baseline modules plus the four authorized new modules  @ tests/m43-integrated-preservation.mjs:43:8
+ - CP4-D -> CP4-C -> CP4-B-P -> CP4-B boundary chain must pass  @ tests/m43-integrated-preservation.mjs:54:9
+ - chain did not report: PASS exact CP4-B source boundary  @ tests/m43-integrated-preservation.mjs:56:3
+ - chain did not report: PASS CP4-B-P boundary  @ tests/m43-integrated-preservation.mjs:56:3
+ - chain did not report: PASS CP4-C boundary  @ tests/m43-integrated-preservation.mjs:56:3
+ - chain did not report: PASS CP4-D boundary  @ tests/m43-integrated-preservation.mjs:56:3
+ - chain did not report: PASS CP4-D preservation  @ tests/m43-integrated-preservation.mjs:56:3
+ - audio region unchanged: const SFX_MAX_ACTIVE =  @ tests/m43-integrated-preservation.mjs:85:9
+ - audio region unchanged: function playFileSfxAudio(  @ tests/m43-integrated-preservation.mjs:85:9
+ - audio region unchanged: function playSnd(  @ tests/m43-integrated-preservation.mjs:85:9
+ - source differs from the CP4-E release-candidate manifest (authorized layers above are intact; re-review and regenerate the manifest): chargefront.html, src/fps-reload.js, src/progression.js, src/results.js, src/squad-sup  @ tests/m43-integrated-preservation.mjs:104:9

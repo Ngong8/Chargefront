@@ -6,13 +6,14 @@ import {resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
 const {chromium,firefox}=await import(process.env.PLAYWRIGHT_PACKAGE?pathToFileURL(resolve(process.env.PLAYWRIGHT_PACKAGE)).href:'playwright');
 const ff=process.argv.includes('firefox'),name=ff?'firefox':'edge',out=resolve(process.env.CF_ARTIFACT_DIR||'_playtest/m41/arc');mkdirSync(out,{recursive:true});
-const browser=await(ff?firefox:chromium).launch(ff?{headless:true}:{headless:!process.argv.includes('--headed'),executablePath:'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',args:['--enable-unsafe-swiftshader','--allow-file-access-from-files']});
-const page=await browser.newPage({viewport:{width:1280,height:720}}),errors=[],consoles=[],results={};
+const browser=await(ff?firefox:chromium).launch(ff?{headless:true,...(process.env.FIREFOX_PATH?{executablePath:process.env.FIREFOX_PATH}:{})}:{headless:!process.argv.includes('--headed'),executablePath:'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',args:['--enable-unsafe-swiftshader','--allow-file-access-from-files']});
+const page=await browser.newPage({viewport:{width:1280,height:720}}),errors=[],consoles=[],missing=[],results={};
+page.on('response',r=>{if(r.status()===404)missing.push(new URL(r.url()).pathname);});
 page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')consoles.push(m.text());});
-const url=pathToFileURL(resolve('chargefront.html'));url.searchParams.set('perfDiagnostics','1');
+const url=process.env.CF_ARC_URL?new URL(process.env.CF_ARC_URL):pathToFileURL(resolve('chargefront.html'));url.searchParams.set('perfDiagnostics','1');
 url.searchParams.set('endlessFixture','1'); // Explicit isolated Endless fixture.
 const info=()=>page.evaluate(()=>__cf.arcInfo());
-const sampleChannel=async(n=6)=>{let maxC=0,energy=0;for(let i=0;i<n;i++){const a=await info();maxC=Math.max(maxC,...a.channelOpacity);energy=Math.max(energy,a.reloadEnergy);await page.waitForTimeout(60);}return{maxChannel:maxC,energy};};
+const sampleChannel=async(n=6)=>{let maxC=0,energy=0;for(let i=0;i<n;i++){const a=await info();maxC=Math.max(maxC,...a.channelIntensity);energy=Math.max(energy,a.reloadEnergy);await page.waitForTimeout(60);}return{maxChannel:maxC,energy};};
 const capture=async label=>{if(!ff){await page.locator('#cf-perf-diagnostics').evaluate(el=>el.style.display='none');await page.screenshot({path:resolve(out,label+'.png')});}};
 try{
  await page.goto(url.href);await page.waitForFunction(()=>!!window.__cf?.renderer,undefined,{timeout:120000});
@@ -23,7 +24,7 @@ try{
  assert.equal(await page.evaluate(()=>__cf.player.weapon.id),'arc');
  // 1) Magazine glow is static (red-box area no longer pulses); channel pulses when ready.
  const mag=[],chanReady=[];
- for(let i=0;i<5;i++){const a=await info();mag.push(a.magazineBoltOpacity);chanReady.push(a.channelOpacity[0]);await page.waitForTimeout(90);}
+ for(let i=0;i<5;i++){const a=await info();mag.push(a.magazineBoltOpacity);chanReady.push(a.channelIntensity[0]);await page.waitForTimeout(90);}
  assert(new Set(mag).size===1&&mag[0]===1,'Magazine glow must stay static');assert(Math.max(...chanReady)-Math.min(...chanReady)>0.15,'Ready channel must pulse');
  assert.equal((await info()).magazineWindowOpacity,1);assert.equal((await info()).magazineTransparent,false);results.magazine={bolt:mag[0],window:1};results.channelReady={min:Math.min(...chanReady),max:Math.max(...chanReady)};
   // 2) Firing produces muzzle lightning without creating a damaging projectile.
@@ -50,7 +51,7 @@ try{
  await page.evaluate(()=>{__cf.combat.weapons.arc.mag=4;});
  await page.keyboard.press('r');await page.waitForFunction(()=>__cf.player.weapon.reloading);
  await page.waitForTimeout(900);const mid=await info();
- assert(mid.reloadEnergy<0.4&&Math.max(...mid.channelOpacity)<0.35,'Channel powers down during reload');results.reloadMid=mid;
+ assert(mid.reloadEnergy<0.4&&Math.max(...mid.channelIntensity)<0.35,'Channel powers down during reload');results.reloadMid=mid;
  if(!ff)await page.screenshot({path:resolve(out,'07-arc-reload-energy-off.png')});
  await page.waitForFunction(()=>!__cf.player.weapon.reloading);const done=await sampleChannel();
  assert(done.energy>0.9&&done.maxChannel>0.5,'Channel powers back up after reload');results.reloadDone=done;
@@ -70,5 +71,5 @@ try{
  results.passed=true;console.log('PASS ARC-9 lightning presentation',name,JSON.stringify({chain:results.chain,reload:{mid:results.reloadMid.reloadEnergy,done:results.reloadDone.reloadEnergy}}));
 }finally{
  for(const key of ['r'])await page.keyboard.up(key).catch(()=>{});
- writeFileSync(resolve(out,'arc-'+name+'.json'),JSON.stringify({results,errors,consoles},null,2));await browser.close();
+ writeFileSync(resolve(out,'arc-'+name+'.json'),JSON.stringify({results,errors,consoles,missing},null,2));await browser.close();
 }

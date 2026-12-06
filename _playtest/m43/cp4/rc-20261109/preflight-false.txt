@@ -1,0 +1,25 @@
+PASS source inventory — 14 baseline modules unchanged; new modules = render-visibility.js, squad-formation.js, squad-navigation.js, squad-support.js
+PASS HTML change set — final chargefront.html = baseline + reviewed CP4-B/B-P/C/D regions only (chain of 4 exact-revert gates; gate mode: normalized = raw-hash pins replaced by LF-normalized pins in temporary copies, because this checkout cannot reproduce the recorded raw bytes)
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: CP4-D pre-change HTML == CP4-C final receipt source
++ actual - expected
+
++ 'af36e2ce7beb71cf1673ba6dd15be405771153edb9d5c882c478b26055f17c0e'
+- '89f23d3fe8503f519cd47346fe5472506699e5c4d7971add4a206d01b8487ffa'
+
+    at file:///C:/Users/User/AppData/Local/Temp/chargefront-rc-kH2NyY/tests/m43-integrated-preservation.mjs:64:8
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 'af36e2ce7beb71cf1673ba6dd15be405771153edb9d5c882c478b26055f17c0e',
+  expected: '89f23d3fe8503f519cd47346fe5472506699e5c4d7971add4a206d01b8487ffa',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

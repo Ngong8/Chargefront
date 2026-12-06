@@ -1,0 +1,29 @@
+BASELINE edge after {"craft":{"s":0,"p":0},"turrets":[],"shop":{"turrets":0,"max":3,"offers":[],"stacks":{},"slots":[]},"run":{"slots":[],"owned":false}}
+CHECK PASS baseline
+FIRST-PURCHASE edge after {"craft":{"s":0,"p":0},"turrets":[{"x":400,"y":391,"ground":0,"fireT":0,"shots":0,"target":null,"yaw":-1.5707963267948966,"visible":true,"scale":1,"muzzle":{"x":0,"y":0,"z":0}}],"shop":{"turrets":1,"max":3,"offers":[{"id":"r_crit","name":"TARGETING COMP","cost":{"s":11,"p":0},"costText":"11 SCRAP","count":0,"max":2,"text":"Crit chance +8% (player + squad)"},{"id":"r_scmag","name":"SHELL BANDOLIER","cost":{"s":12,"p":0},"costText":"12 SCRAP","count":0,"max":2,"text":"CRW-8 magazine 20 to 26"}],"stacks":{"r_turret":1},"slots":[{"x":400,"y":391}]},"run":{"slots":[{"x":400,"y":391}],"owned":true},"geometry":[{"x":400,"y":391,"fromRelay":9,"insideSolid":false,"visible":true,"scale":1,"onGround":t
+CHECK PASS first-purchase
+HUD-COUNTER edge after {"hud":["EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)","WAVE 11 READY — HOLD E AT THE RELAY","RELAY TURRETS — 1/3 DEPLOYED"]}
+CHECK PASS hud-counter
+SECOND-PURCHASE edge after {"shopText":{"id":"r_turret","name":"RELAY TURRET","cost":{"s":50,"p":3},"costText":"50 SCRAP + 3 POWER CELLS","count":1,"max":3,"text":"DEPLOY TURRET 2/3 (45 m, 14 dmg)"},"noCells":{"n":1,"craft":{"s":200,"p":2}},"noScrap":{"n":1,"craft":{"s":49,"p":10}},"second":{"n":2,"craft":{"s":0,"p":0},"geometry":[{"x":400,"y":391,"fromRelay":9,"insideSolid":false,"visible":true,"scale":1,"onGround":true},{"x":405.63,"y":403.25,"fromRelay":6.5,"insideSolid":false,"visible":true,"scale":0.05,"onGround":true}]}}
+CHECK PASS second-purchase
+FAILED-PLACEMENT edge after {"n":2,"craft":{"s":100,"p":10},"stacks":2,"toast":"NO CLEAR TURRET SLOT AT THE RELAY — nothing charged"}
+CHECK PASS failed-placement
+CONTINUE-TWO-TURRETS edge after {"reopened":{"id":"r_turret","name":"RELAY TURRET","cost":{"s":80,"p":5},"costText":"80 SCRAP + 5 POWER CELLS","count":2,"max":3,"text":"DEPLOY TURRET 3/3 (45 m, 14 dmg)"},"contOk":true,"afterContinue":{"craft":{"s":100,"p":10},"turrets":[{"x":400,"y":391,"ground":0,"fireT":0.3,"shots":0,"target":null,"yaw":-1.5707963267948966,"visible":true,"scale":1,"muzzle":{"x":0,"y":0,"z":0}},{"x":405.63,"y":403.25,"ground":0,"fireT":0.47,"shots":0,"target":null,"yaw":0.5235345615564913,"visible":true,"scale":1,"muzzle":{"x":0,"y":0,"z":0}}],"shop":{"turrets":2,"max":3,"offers":[{"id":"r_turret","name":"RELAY TURRET","cost":{"s":80,"p":5},"costText":"80 SCRAP + 5 POWER CELLS","count":2,"max":3,"text":"D
+CHECK PASS continue-two-turrets
+THIRD-AND-MAX edge after {"n":3,"craft":{"s":0,"p":0},"minSep":11.259999999999991,"gapsDeg":[120,120,120],"direct":{"offered":false,"stacks":3,"turrets":3},"fourthCraft":{"s":300,"p":29},"fourthN":3,"geometry":[{"x":400,"y":391,"fromRelay":9,"insideSolid":false,"visible":true,"scale":1,"onGround":true},{"x":405.63,"y":403.25,"fromRelay":6.5,"insideSolid":false,"visible":true,"scale":1,"onGround":true},{"x":394.37,"y":403.25,"fromRelay":6.5,"insideSolid":false,"visible":true,"scale":0.05,"onGround":true}]}
+CHECK PASS third-and-max
+THREE-TURRET-COMBAT edge after {"shots":[6,6,6],"targets":["skitter","skitter","skitter"],"dmg":[104,204,305],"fireTs":[0.08,0.25,0.42],"stats":{"dmg":14,"cd":0.8,"range":45},"muzzle":[{"x":400,"y":390.1000885998096,"z":1.7373717852641868},{"x":406.40931949035183,"y":403.6998735956738,"z":1.7334204984019486},{"x":393.59166175891033,"y":403.69985580855126,"z":1.727218295702665}]}
+CHECK PASS three-turret-combat
+WAVE-TRANSITIONS edge after {"before":3,"after":3,"visible":true,"stacks":3}
+CHECK PASS wave-transitions
+FRESH-RUN-RESET edge after {"turrets":0,"owned":false,"slots":0,"stacks":0}
+CHECK PASS fresh-run-reset
+FRESH-RUN-PRICE edge after {"priceFresh":"24 SCRAP"}
+CHECK PASS fresh-run-price
+RETRY-AND-LEGACY-SAVE edge after {"preRetry":2,"retried":{"n":0,"slots":0,"stacks":0},"legacy":{"savedSlots":2,"restored":2,"stacks":2,"geometry":[{"x":400,"y":406.5,"fromRelay":6.5,"insideSolid":false,"visible":true,"scale":1,"onGround":true},{"x":405.63,"y":396.75,"fromRelay":6.5,"insideSolid":false,"visible":true,"scale":1,"onGround":true}]}}
+CHECK PASS retry-and-legacy-save
+ARENA-LAYOUTS edge after {"crater":{"crowd":{"first":{"x":400,"y":391},"again":{"x":400,"y":388},"sepSquad":3},"n":3,"geometry":[{"x":400,"y":391,"fromRelay":9,"insideSolid":false,"visible":true,"scale":0.05,"onGround":true},{"x":405.63,"y":403.25,"fromRelay":6.5,"insideSolid":false,"visible":true,"scale":0.05,"onGround":true},{"x":394.37,"y":403.25,"fromRelay":6.5,"insideSolid":false,"visible":true,"scale":0.05,"onGround":true}],"rel":[0,0,0],"gapsDeg":[120,120,120],"minSep":11.3},"ridges":{"crowd":{"first":{"x":400,"y":391},"again":{"x":400,"y":388},"sepSquad":3},"n":3,"geometry":[{"x":400,"y":391,"fromRelay":9,"insideSolid":false,"visible":true,"scale":0.05,"onGround":true},{"x":405.63,"y":403.25,"fromRelay":6.5,
+CHECK PASS arena-layouts
+CONSTRAINED-LAYOUTS edge after {"west-half-blocked":{"n":3,"geometry":[[398.32,406.28,6.5],[394.7,394.7,7.5],[397.28,389.86,10.5]],"minSep":5.5,"allValid":true},"strict-terrain-fails":{"n":3,"geometry":[[400,406.5,6.5],[405.63,396.75,6.5],[394.37,396.75,6.5]],"minSep":11.3,"allValid":true}}
+CHECK PASS constrained-layouts
+PASS CP4-D browser edge after r3r-turret

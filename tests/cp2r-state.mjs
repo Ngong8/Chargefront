@@ -10,13 +10,15 @@ import '../src/combat.js';
 const P=globalThis.ChargefrontProgression,T=globalThis.ChargefrontEnemyTactics,C=globalThis.ChargefrontCombat;
 const baseline=resolve(process.env.CF_CP2R_BASELINE||'tests/fixtures/m43'),context={};vm.runInNewContext(readFileSync(resolve(baseline,'src-progression.js'),'utf8'),context);const old=context.ChargefrontProgression;
 assert.deepEqual(Object.values(P.reserves).map(r=>r.player),[4,4,4,3]);assert.deepEqual(Object.values(P.reserves).map(r=>r.squad),[3,2,2,2]);
-assert.deepEqual(JSON.parse(JSON.stringify(P.scrap)),JSON.parse(JSON.stringify(old.scrap)),'Default/Endless drop table remains exact');
+// CP4-H (accepted, MILESTONE-4.3-CP4-H.md): Endless/default scrap chances are x0.85 of the CP2-R baseline (rounded to four places, capped at 1). Bundle sizes are unchanged.
+const scaled=(table,m)=>Object.fromEntries(Object.entries(table).map(([id,r])=>[id,{chance:Math.min(1,Math.round(r.chance*m*10000)/10000),min:r.min,max:r.max}]));
+assert.deepEqual(JSON.parse(JSON.stringify(P.scrap)),scaled(old.scrap,.85),'Default/Endless drop table is the CP4-H 85% scaling of the baseline');
 assert.equal(P.economy.endless.scrap,P.scrap);assert.equal(P.economy.endless.powerChance,.08);assert.equal(P.economy.campaign.powerChance,.05);assert.equal(P.economy.campaign.worldScrap,2);
 const summary=[];
 for(const [type,row] of Object.entries(P.economy.campaign.scrap)){
- const a=old.seedRandom(9087),b=P.seedRandom(9087),c=P.seedRandom(9087);let sumOld=0,sumCampaign=0;
- for(let i=0;i<10000;i++){const before=old.scrapReward(type,a),endless=P.scrapReward(type,b,'endless');assert.equal(endless,before);sumOld+=before;const value=P.scrapReward(type,c,'campaign');assert(value===0||value>=row.min&&value<=row.max);sumCampaign+=value;}
- assert.equal(a(),b(),'Endless reward consumes the same random sequence');assert(sumCampaign<=sumOld);summary.push({type,before:sumOld/10000,campaign:sumCampaign/10000});
+ const g=P.seedRandom(9087),c=P.seedRandom(9087);let sumOld=0,sumCampaign=0;
+ for(let i=0;i<10000;i++){const pair=[g(),g()];let ka=0,kb=0;const before=old.scrapReward(type,()=>pair[ka++]),endless=P.scrapReward(type,()=>pair[kb++],'endless');/* identical draws, lower chance: the Endless bundle is the baseline bundle or no drop (CP4-H) */assert(endless===0||endless===before,type+' Endless reward is the baseline bundle or nothing');assert(kb<=ka,type+' draws');sumOld+=before;const value=P.scrapReward(type,c,'campaign');assert(value===0||value>=row.min&&value<=row.max);sumCampaign+=value;}
+ assert(sumCampaign<=sumOld);summary.push({type,before:sumOld/10000,campaign:sumCampaign/10000});
 }
 assert(Object.isFrozen(P.economy.campaign.scrap.runner));
 const combat=C.create();combat.reset({cartridges:P.reserves.dead_signal.player});assert.equal(combat.weapons.rifle.mag,50);assert.equal(combat.weapons.scatter.mag,20);
@@ -54,4 +56,4 @@ for(const [start,end] of [['function applyPickup','/* ─── crafting'],['con
 for(const [start,end] of [['function resetEndlessRun','function placeEndlessSquad'],['function bankDna','function updateEndless(dt)'],['        /* COMBAT MEDICS (relay)','/* ── interact (E)']])assert.equal(normalizeBank(cut(html,start,end)),normalizeBank(cut(before,start,end)),'Keep Endless initialization and non-CP3-C payouts: '+start);
 }
 const syntax=spawnSync(process.execPath,['--check','--input-type=module'],{encoding:'utf8',input:html.match(/<script type="module">([\s\S]*?)<\/script>/)[1]});assert.equal(syntax.status,0,syntax.stderr);
-console.log('PASS CP2-R state: protected Campaign economy, exact default/intro drop RNG, owned-magazine cost, saved reserves, relay perimeter and unchanged Campaign/attack/gate/results code',JSON.stringify(summary));
+console.log('PASS CP2-R state: protected Campaign economy, CP4-H-scaled default/intro drop tables, owned-magazine cost, saved reserves, relay perimeter and unchanged Campaign/attack/gate/results code',JSON.stringify(summary));

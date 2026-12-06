@@ -1,0 +1,17 @@
+PASS audio behavioral assertions: cp3ea-state.mjs
+PASS audio behavioral assertions: cp3ea2-state.mjs
+PASS CP4-B-P boundary: stripping the reviewed rendering regions reproduces the pre-change candidate exactly; existing src modules unchanged; CP4-B navigation and CP3-E audio gates pass on the stripped source
+SOFT-ASSERT-FAILS 13
+ - Only the reviewed CP4-B-P rendering regions may differ from the pre-change candidate  @ tests/render-performance-preservation.mjs:26:8
+ - unexpected new module src/faceted-geometry.js  @ tests/render-performance-preservation.mjs:32:2
+ - src/faceted-geometry.js changed  @ tests/render-performance-preservation.mjs:33:9
+ - src/fps-reload.js changed  @ tests/render-performance-preservation.mjs:33:9
+ - src/progression.js changed  @ tests/render-performance-preservation.mjs:33:9
+ - src/results.js changed  @ tests/render-performance-preservation.mjs:33:9
+ - unexpected new module src/squad-formation.js  @ tests/render-performance-preservation.mjs:32:2
+ - src/squad-formation.js changed  @ tests/render-performance-preservation.mjs:33:9
+ - unexpected new module src/squad-support.js  @ tests/render-performance-preservation.mjs:32:2
+ - src/squad-support.js changed  @ tests/render-performance-preservation.mjs:33:9
+ - unexpected new module src/weapon-models.js  @ tests/render-performance-preservation.mjs:32:2
+ - src/weapon-models.js changed  @ tests/render-performance-preservation.mjs:33:9
+ - node:internal/modules/run_main:107  @ tests/render-performance-preservation.mjs:41:8

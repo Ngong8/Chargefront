@@ -1,0 +1,8 @@
+edge after click {"before":{"track":"safe","music":[],"ctx":["suspended"]},"after":{"track":"safe","music":[{"paused":false,"t":3.1,"vol":0.486,"ready":4}],"ctx":["running","running"],"ms":4771},"laterPlaying":1}
+edge after key {"before":{"track":"safe","music":[],"ctx":["suspended"]},"after":{"track":"safe","music":[{"paused":false,"t":3.84,"vol":0.486,"ready":4}],"ctx":["running","running"],"ms":6609},"laterPlaying":1}
+edge after PASS
+SOFT-ASSERT-FAILS 4
+ - click: autoplay refused but no hint shown  @ tests/audio-unlock.mjs:60:39
+ - click: hint hidden after unlock  @ tests/audio-unlock.mjs:66:10
+ - key: autoplay refused but no hint shown  @ tests/audio-unlock.mjs:60:39
+ - key: hint hidden after unlock  @ tests/audio-unlock.mjs:66:10

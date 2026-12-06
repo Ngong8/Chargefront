@@ -114,7 +114,7 @@ try {
     await guideChecks('#btn-guide','main-guide');
     await fullscreenChecks('#btn-options','main-options');
     await campaignClick(page); await page.locator('#btn-sound-start').click();
-    await page.waitForFunction(()=>__cf.intro&&!__cf.intro.prewarmPending,undefined,{timeout:120000}); await page.keyboard.press('Space');
+    await page.waitForFunction(()=>__cf.intro&&!__cf.intro.prewarmPending,undefined,{timeout:120000}); await page.keyboard.press('Enter');
     await page.waitForFunction(()=>__cf.phaseName==='M1_MOVE_FAC');
     await page.evaluate(()=>{const c=__cf;c.setNoSpawn(true);c.setNoAggro(true);c.clearTestEnemies();c.setInvulnerable(true);});
     await page.mouse.click(890,416);
@@ -159,9 +159,9 @@ try {
     await page.evaluate(()=>__cf.setPhase(14));
     // Actual squad reload/resupply feeds restored labels without a second cache.
     await page.evaluate(()=>{const c=__cf;c.pause(true);for(let i=0;i<3;i++){c.squad[i].reserve=i;c.squad[i].mag=0;}});
-    let labels=(await hud()).text.filter(t=>/^RES \d+$/.test(t.value)); assert.deepEqual(labels.map(t=>t.value),['RES 0','RES 1','RES 2']);
-    await page.evaluate(()=>{const c=__cf;c.giveSquadAmmo(0);const m=c.squad[1];m.reloading=true;m.reloadT=.001;m.update();});
-    labels=(await hud()).text.filter(t=>/^RES \d+$/.test(t.value)); assert.deepEqual(labels.map(t=>t.value),['RES 1','RES 0','RES 2']);
+    let labels=(await hud()).text.filter(t=>/^RESERVE \d+$/.test(t.value)); assert.deepEqual(labels.map(t=>t.value),['RESERVE 0','RESERVE 1','RESERVE 2']);
+    await page.evaluate(()=>{const c=__cf;{const m0=c.squad[0];m0.pos.x=c.player.pos.x+2;m0.pos.y=c.player.pos.y;m0.z=c.terrainHeight(m0.pos.x,m0.pos.y);}c.giveSquadAmmo(0);const m=c.squad[1];m.reloading=true;m.reloadT=.001;m.update();});
+    labels=(await hud()).text.filter(t=>/^RESERVE \d+$/.test(t.value)); assert.deepEqual(labels.map(t=>t.value),['RESERVE 1','RESERVE 0','RESERVE 2']);
     results.layouts=[];
     for (const viewport of viewports) {
         await page.setViewportSize(viewport); await page.waitForTimeout(150); const h=await hud();

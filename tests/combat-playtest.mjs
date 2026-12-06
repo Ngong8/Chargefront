@@ -38,7 +38,7 @@ const setup = async (x, y, yaw, contacts = 3) => {
 try {
     await page.goto(url.href); await ready();
     await campaignClick(page); await page.locator('[data-sound-mode="full"]').click(); await page.locator('#btn-sound-start').click();
-    await page.waitForFunction(() => __cf.intro && !__cf.intro.prewarmPending, undefined, { timeout: 120000 }); await page.keyboard.press('Space');
+    await page.waitForFunction(() => __cf.intro && !__cf.intro.prewarmPending, undefined, { timeout: 120000 }); await page.keyboard.press('Enter');
     await setup(360,604,Math.PI/2);
     await page.mouse.down(); await page.waitForTimeout(700); await page.mouse.up(); await capture('01-weapon1-campaign');
     await select(1); await page.mouse.down(); await page.waitForTimeout(900); await page.mouse.up(); await capture('02-weapon2-campaign');

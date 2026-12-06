@@ -10,10 +10,10 @@ export function economyContext(html,progression,seed=430012,loadout={},options={
  const math=Object.create(Math),pending=[];let ledger=null;
  const vec2=(x=0,y=0)=>({x,y,copy(){return vec2(this.x,this.y);},add(v){this.x+=v.x;this.y+=v.y;return this;}});
  const config=ChargefrontCombat.endlessConfig(loadout),combat=ChargefrontCombat.create();combat.reset({loadout:config.player,cartridges:8});
- const player={maxHp:100,hp:100,maxShield:100,shield:100,grenades:3,speed:5.2,staminaDrainMult:1,critChance:0,critMult:2,grenadeDmgMult:1,reloadMult:1,dmgTakenMult:1};
+ const player={pos:{x:0,y:0},maxHp:100,hp:100,maxShield:100,shield:100,grenades:3,speed:5.2,staminaDrainMult:1,critChance:0,critMult:2,grenadeDmgMult:1,reloadMult:1,dmgTakenMult:1};
  Object.defineProperty(player,'weapon',{get:()=>combat.active});
  const c={Math:math,ChargefrontCombat,playerCombat:combat,player,squadMembers:[],mode:'endless',craft:{scraps:0,powerCells:0,medkits:3},
-  cacheFound:0,totalAmmoCrafted:0,totalMedkitsCrafted:0,endlessTurret:null,endlessUpgradeOffers:[],upgradeMenu:false,
+  COMMANDER_VITALS:{maxHp:100,maxShield:100},cacheFound:0,totalAmmoCrafted:0,totalMedkitsCrafted:0,endlessTurret:null,hasLOS:()=>true,chapterDialogue:null,matchMedia:()=>({matches:true}),endlessTurrets:[],planEndlessTurretSlot:()=>({x:0,y:0}),deployEndlessTurret:()=>{c.endlessTurrets.push({});return true;},endlessUpgradeOffers:[],upgradeMenu:false,
   TAU:Math.PI*2,ENDLESS_RELAY_POS:vec2(400,400),LJS:{vec2,rgb:()=>null},rand:(a=1,b=0)=>b+math.random()*(a-b),randInt:(a,b=0)=>Math.floor(b+math.random()*(a-b)),
   notify(){},playSnd(){},playFileSfx(){},saveEndlessBoundary(){},sfx:{vial:0,pickup:0,command:0},
   buildEndlessTurret(){c.endlessTurret={};},
@@ -34,9 +34,10 @@ export function economyContext(html,progression,seed=430012,loadout={},options={
   cut(html,'const ENEMY_STATS =','/* Kamikaze runner'),
   // CP4-E compatibility: since CP4-C the span up to SQUAD_AI_MODE also contains the formation module wiring; the ledger only needs the SQUAD_DEFS table.
   cut(html,'const SQUAD_DEFS =',html.includes('/* CP4-C: formation geometry')?'/* CP4-C: formation geometry':'const SQUAD_AI_MODE'),
+  ...(html.includes('function boostFireteamVitals')?[cut(html,'function boostFireteamVitals','/* ═══ DNA VIAL — FIXED MILESTONE LADDER')]:[]),   // CP4-M-R5: percentage vitals helper
   cut(html,'const ENDLESS_DNA_LADDER =','/* ═══ RELAY — tiered purchasable'),
   cut(html,'const ENDLESS_RELAY_UPGRADES =','function endlessRarityColor'),
-  cut(html,'function upgradeCount','/* relay auto-turret'),
+  cut(html,'function upgradeCount',html.includes('/* CP4-E-R3 relay auto-turrets')?'/* CP4-E-R3 relay auto-turrets':'/* relay auto-turret'),   // CP4-E-R3: the turret actor code moved behind a new marker
   cut(html,'function refreshEndlessUpgradeOffers','function openEndlessUpgradeMenu'),
   cut(html,'function buyEndlessUpgrade','/* ── waves ── */'),
   cut(html,'function bankDna','/* per-frame endless update'),
@@ -56,7 +57,7 @@ export function economyContext(html,progression,seed=430012,loadout={},options={
  const clear=cut(html,'        /* COMBAT MEDICS (relay)','/* ── interact (E)');vm.runInContext('function economyClear(){if(true){'+clear,c);
  vm.runInContext('this.model={run:endlessRun,stats:ENEMY_STATS,baseSquad:SQUAD_DEFS,upgrades:ENDLESS_RELAY_UPGRADES,mutators:ENDLESS_MUTATORS,bank:bankDna,pickup:applyPickup,ammo:craftAmmo,medkit:craftMedkit,useMedkit,share:giveSquadAmmo,grenade:craftGrenade,offers:refreshEndlessUpgradeOffers,buy:buyEndlessUpgrade,refresh:economyRefresh,clear:economyClear,drops:economyDeath,ammoCost,medkitCost,cap:reserveCap,get offersNow(){return endlessUpgradeOffers;}};',c);
  const m=c.model;
- c.squadMembers.push(...m.baseSquad.map((base,i)=>{const def=ChargefrontCombat.squadLoadout(base,config.squad[['rook','vex','kade'][i]]);return {def,maxHp:def.hp,hp:def.hp,maxShield:Math.round(def.hp*.8),shield:Math.round(def.hp*.8),mag:def.magSize,magSize:def.magSize,reserve:options.current?3:def.reserve,dmgMult:1,rateMult:1,critChance:0,critMult:2,reloadMult:1,speedMult:1,dmgTakenMult:1};}));
+ c.squadMembers.push(...m.baseSquad.map((base,i)=>{const def=ChargefrontCombat.squadLoadout(base,config.squad[['rook','vex','kade'][i]]);return {pos:{x:0,y:0},def,maxHp:def.hp,hp:def.hp,maxShield:Math.round(def.hp*.8),shield:Math.round(def.hp*.8),mag:def.magSize,magSize:def.magSize,reserve:options.current?3:def.reserve,dmgMult:1,rateMult:1,critChance:0,critMult:2,reloadMult:1,speedMult:1,dmgTakenMult:1};}));
  return {c,m,pending,config,setLedger(value){ledger=value;}};
 }
 const add=(a,b)=>{for(const [k,v] of Object.entries(b))a[k]=(a[k]||0)+v;};
@@ -119,6 +120,7 @@ export function simulate(html,progression,seed,scenario,waves=40,options={}) {
   }
   row.inventory={scrap:c.craft.scraps,cells:c.craft.powerCells,cartridges:c.playerCombat.cartridges,medkits:c.craft.medkits,grenades:c.player.grenades,uncollected:pending.length,milestone:m.run.milestone};
   row.netScrap=(wave===1?row.inventory.scrap:row.inventory.scrap-rows.at(-1).inventory.scrap)-row.shortfallScrap;
+  if(options.observe)options.observe(row,m,c);   // CP4-E-R3-R: optional read-only probe (affordability measurements)
   rows.push(row);add(sum.generated,row.generated);add(sum.collected,row.collected);
   for(const k of Object.keys(sum))if(typeof sum[k]==='number')sum[k]+=row[k]||0;
  }

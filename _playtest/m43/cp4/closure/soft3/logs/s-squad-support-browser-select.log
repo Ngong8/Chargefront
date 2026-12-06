@@ -1,0 +1,29 @@
+TSELECT edge after [{"label":"centered","W":1280,"H":720,"fov":75,"dist":3,"offsetPx":[0,0],"gapPx":0,"tolPx":59.5,"legacyHit":true,"candidateAim":0,"recipient":0,"spent":1,"toast":"Gave 1 cartridge to ROOK","delta":[1,0,0]},{"label":"offset-inside-legacy","W":1280,"H":720,"fov":75,"dist":3,"offsetPx":[21.8,0.1],"gapPx":0,"tolPx":59.5,"legacyHit":true,"candidateAim":0,"recipient":0,"spent":1,"toast":"Gave 1 cartridge to ROOK | Move out — Enter the unlocked bio-lab from command","delta":[1,0,0]},{"label":"offset-beyond-legacy-inside-new","W":1280,"H":720,"fov":75,"dist":3,"offsetPx":[105.8,0],"gapPx":51.5,"tolPx":59.5,"legacyHit":false,"candidateAim":0,"recipient":0,"spent":1,"toast":"Gave 1 cartridge to ROOK",
+CHECK PASS tSelect
+PASS CP4-D browser edge after select
+SOFT-ASSERT-FAILS 25
+ - beyond 5 m an aimed transfer is not made; the intentional remote fallback applies  @ tests/squad-support-select.mjs:116:30
+ - no aimed squadmate: lowest-reserve remote fallback {"label":"remote-fallback","W":1280,"H":720,"fov":75,"dist":3,"offsetPx":[293.9,0.3],"gapPx":238.3,"tolPx":59.5,"legacyHit":false,"candidateAim":null,"recipient":0,"spen  @ tests/squad-support-select.mjs:120:35
+ - The input did not match the regular expression /remote/i. Input:  @ tests/squad-support-select.mjs:120:159
+ - off-screen squadmate is never aimed: the remote fallback picks the lowest reserve  @ tests/squad-support-select.mjs:109:94
+ - no selection through a wall: fallback, not the occluded squadmate {"label":"occluded-by-wall","W":1280,"H":720,"fov":75,"dist":4,"offsetPx":[0,0],"gapPx":0,"tolPx":59.5,"legacyHit":true,"candidateAim":null,"recipient":-1  @ tests/squad-support-select.mjs:121:36
+ - beyond 5 m an aimed transfer is not made; the intentional remote fallback applies  @ tests/squad-support-select.mjs:116:30
+ - no aimed squadmate: lowest-reserve remote fallback {"label":"remote-fallback","W":1920,"H":1080,"fov":65,"dist":3,"offsetPx":[426.8,0.3],"gapPx":327.6,"tolPx":89.3,"legacyHit":false,"candidateAim":null,"recipient":0,"spe  @ tests/squad-support-select.mjs:120:35
+ - The input did not match the regular expression /remote/i. Input:  @ tests/squad-support-select.mjs:120:159
+ - off-screen squadmate is never aimed: the remote fallback picks the lowest reserve  @ tests/squad-support-select.mjs:109:94
+ - no selection through a wall: fallback, not the occluded squadmate {"label":"occluded-by-wall","W":1920,"H":1080,"fov":65,"dist":4,"offsetPx":[0,0],"gapPx":0,"tolPx":89.3,"legacyHit":true,"candidateAim":null,"recipient":-  @ tests/squad-support-select.mjs:121:36
+ - beyond 5 m an aimed transfer is not made; the intentional remote fallback applies  @ tests/squad-support-select.mjs:116:30
+ - no aimed squadmate: lowest-reserve remote fallback {"label":"remote-fallback","W":1024,"H":576,"fov":100,"dist":3,"offsetPx":[228.9,-0.4],"gapPx":197.6,"tolPx":47.6,"legacyHit":false,"candidateAim":null,"recipient":0,"sp  @ tests/squad-support-select.mjs:120:35
+ - The input did not match the regular expression /remote/i. Input:  @ tests/squad-support-select.mjs:120:159
+ - off-screen squadmate is never aimed: the remote fallback picks the lowest reserve  @ tests/squad-support-select.mjs:109:94
+ - no selection through a wall: fallback, not the occluded squadmate {"label":"occluded-by-wall","W":1024,"H":576,"fov":100,"dist":4,"offsetPx":[0,0],"gapPx":0,"tolPx":47.6,"legacyHit":true,"candidateAim":null,"recipient":-  @ tests/squad-support-select.mjs:121:36
+ - beyond 5 m an aimed transfer is not made; the intentional remote fallback applies  @ tests/squad-support-select.mjs:116:30
+ - no aimed squadmate: lowest-reserve remote fallback {"label":"remote-fallback","W":1366,"H":768,"fov":75,"dist":3,"offsetPx":[309.5,0.3],"gapPx":250.2,"tolPx":63.5,"legacyHit":false,"candidateAim":null,"recipient":0,"spen  @ tests/squad-support-select.mjs:120:35
+ - The input did not match the regular expression /remote/i. Input:  @ tests/squad-support-select.mjs:120:159
+ - off-screen squadmate is never aimed: the remote fallback picks the lowest reserve  @ tests/squad-support-select.mjs:109:94
+ - no selection through a wall: fallback, not the occluded squadmate {"label":"occluded-by-wall","W":1366,"H":768,"fov":75,"dist":4,"offsetPx":[0,0],"gapPx":0,"tolPx":63.5,"legacyHit":true,"candidateAim":null,"recipient":-1  @ tests/squad-support-select.mjs:121:36
+ - beyond 5 m an aimed transfer is not made; the intentional remote fallback applies  @ tests/squad-support-select.mjs:116:30
+ - no aimed squadmate: lowest-reserve remote fallback {"label":"remote-fallback","W":800,"H":600,"fov":90,"dist":3,"offsetPx":[242.3,-0.3],"gapPx":205.3,"tolPx":49.6,"legacyHit":false,"candidateAim":null,"recipient":0,"spen  @ tests/squad-support-select.mjs:120:35
+ - The input did not match the regular expression /remote/i. Input:  @ tests/squad-support-select.mjs:120:159
+ - off-screen squadmate is never aimed: the remote fallback picks the lowest reserve  @ tests/squad-support-select.mjs:109:94
+ - no selection through a wall: fallback, not the occluded squadmate {"label":"occluded-by-wall","W":800,"H":600,"fov":90,"dist":4,"offsetPx":[0,0],"gapPx":0,"tolPx":49.6,"legacyHit":true,"candidateAim":null,"recipient":-1,  @ tests/squad-support-select.mjs:121:36

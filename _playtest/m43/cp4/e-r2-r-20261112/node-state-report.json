@@ -1,0 +1,238 @@
+{
+ "checks": [
+  {
+   "k": "boundary",
+   "edits": 36,
+   "categories": [
+    "m4-pre-ambush-text",
+    "m4-node-removal",
+    "endless-extraction",
+    "m4-spawn-visibility",
+    "m4-dialogue",
+    "m4-node-removal+m4-dialogue",
+    "m4-persistence",
+    "test-hook"
+   ]
+  },
+  {
+   "k": "m4-text",
+   "strings": 14
+  },
+  {
+   "k": "m4-dialogue"
+  },
+  {
+   "k": "m4-visible-spawn",
+   "rows": [
+    {
+     "bearing": 0,
+     "site": [
+      424,
+      90
+     ],
+     "view": "visible",
+     "authored": true,
+     "distance": 42.2
+    },
+    {
+     "bearing": 30,
+     "site": [
+      424,
+      90
+     ],
+     "view": "visible",
+     "authored": true,
+     "distance": 39.1
+    },
+    {
+     "bearing": 60,
+     "site": [
+      426,
+      68
+     ],
+     "view": "visible",
+     "authored": true,
+     "distance": 40.2
+    },
+    {
+     "bearing": 90,
+     "site": [
+      434,
+      64
+     ],
+     "view": "visible",
+     "authored": true,
+     "distance": 34.9
+    },
+    {
+     "bearing": 120,
+     "site": [
+      474,
+      68
+     ],
+     "view": "visible",
+     "authored": true,
+     "distance": 40.2
+    },
+    {
+     "bearing": 150,
+     "site": [
+      476,
+      90
+     ],
+     "view": "visible",
+     "authored": true,
+     "distance": 39.1
+    },
+    {
+     "bearing": 180,
+     "site": [
+      476,
+      90
+     ],
+     "view": "visible",
+     "authored": true,
+     "distance": 42.2
+    },
+    {
+     "bearing": 210,
+     "site": [
+      472,
+      102
+     ],
+     "view": "visible",
+     "authored": true,
+     "distance": 45.8
+    },
+    {
+     "bearing": 240,
+     "site": [
+      440,
+      108
+     ],
+     "view": "visible",
+     "authored": true,
+     "distance": 41.1
+    },
+    {
+     "bearing": 270,
+     "site": [
+      424,
+      90
+     ],
+     "view": "partial",
+     "authored": true,
+     "distance": 36.1
+    },
+    {
+     "bearing": 300,
+     "site": [
+      468,
+      106
+     ],
+     "view": "partial",
+     "authored": true,
+     "distance": 40.4
+    },
+    {
+     "bearing": 330,
+     "site": [
+      432,
+      104
+     ],
+     "view": "visible",
+     "authored": true,
+     "distance": 44.2
+    }
+   ]
+  },
+  {
+   "k": "endless-eligibility",
+   "table": 42
+  },
+  {
+   "k": "reachability",
+   "dropChance": 0.14,
+   "dnaForMilestone50": 150,
+   "expectedWave": {
+    "wave": 28,
+    "kills": 1083
+   },
+   "checkpoints": {
+    "5": {
+     "kills": 78,
+     "expectedDna": 10.9,
+     "milestone": 3
+    },
+    "10": {
+     "kills": 219,
+     "expectedDna": 30.7,
+     "milestone": 10
+    },
+    "15": {
+     "kills": 409,
+     "expectedDna": 57.3,
+     "milestone": 19
+    },
+    "20": {
+     "kills": 650,
+     "expectedDna": 91,
+     "milestone": 30
+    },
+    "25": {
+     "kills": 921,
+     "expectedDna": 128.9,
+     "milestone": 42
+    },
+    "30": {
+     "kills": 1191,
+     "expectedDna": 166.7,
+     "milestone": 55
+    }
+   },
+   "meanKills": 1072
+  }
+ ],
+ "reachability": {
+  "expectedWave": {
+   "wave": 28,
+   "kills": 1083
+  },
+  "checkpoints": {
+   "5": {
+    "kills": 78,
+    "expectedDna": 10.9,
+    "milestone": 3
+   },
+   "10": {
+    "kills": 219,
+    "expectedDna": 30.7,
+    "milestone": 10
+   },
+   "15": {
+    "kills": 409,
+    "expectedDna": 57.3,
+    "milestone": 19
+   },
+   "20": {
+    "kills": 650,
+    "expectedDna": 91,
+    "milestone": 30
+   },
+   "25": {
+    "kills": 921,
+    "expectedDna": 128.9,
+    "milestone": 42
+   },
+   "30": {
+    "kills": 1191,
+    "expectedDna": 166.7,
+    "milestone": 55
+   }
+  }
+ },
+ "hashes": {
+  "r2": "8783525e9d688b761395264fb5e28f7b984ed3eae54a876082671e2d0cfa4b0a",
+  "r2r": "626ae8175a6a8e6c469c5551d2655f5645c6647b17fc60bbb6887641c81b49ed"
+ }
+}

@@ -1,0 +1,10 @@
+SOFT-ASSERT-FAILS 1
+ - The expression evaluated to a falsy value:  @ tests/hud-navigation.mjs:39:63
+file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/hud-navigation.mjs:39
+ const surgeReady=h.text.find(t=>t.value==='[F] SURGE READY');assert(surgeReady);assert.equal(surgeReady.size,h.text.find(t=>/^\[[ZXY]\]/.test(t.value)).size);
+                                                                                                         ^
+
+TypeError: Cannot read properties of undefined (reading 'size')
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/hud-navigation.mjs:39:106
+
+Node.js v24.20.0

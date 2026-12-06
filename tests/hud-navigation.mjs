@@ -16,7 +16,7 @@ const capture=async label=>{if(!ff){await page.locator('#cf-perf-diagnostics').e
 const W=1280;
 try{
  await page.goto(url.href);await page.waitForFunction(()=>!!window.__cf?.renderer,undefined,{timeout:120000});
- await campaignClick(page);await page.locator('#btn-sound-start').click();await page.waitForFunction(()=>__cf.intro&&!__cf.intro.prewarmPending,undefined,{timeout:120000});await page.keyboard.press('Space');
+ await campaignClick(page);await page.locator('#btn-sound-start').click();await page.waitForFunction(()=>__cf.intro&&!__cf.intro.prewarmPending,undefined,{timeout:120000});await page.keyboard.press('Enter');
  await page.evaluate(()=>{__cf.setNoSpawn(true);__cf.setNoAggro(true);__cf.clearTestEnemies();__cf.setInvulnerable(true);});
  await page.waitForFunction(()=>__cf.phaseName==='M1_MOVE_FAC');await page.waitForTimeout(4300);
  // 1) Compass-adjacent status strip.
@@ -36,9 +36,9 @@ try{
  const rightRows=h.text.filter(t=>/Reach the abandoned|Scan Infested/.test(t.value));assert(rightRows.length>=1);assert(rightRows.every(t=>t.x===W-16&&t.align==='right'));
  results.objectiveRight=rightRows.map(t=>({value:t.value,x:t.x,align:t.align}));await capture('02-objectives-right-aligned');
  // 3) Commander ability line, READY then cooldown, behind the same visual language.
- const surgeReady=h.text.find(t=>t.value==='[F] SURGE READY');assert(surgeReady);assert.equal(surgeReady.size,h.text.find(t=>/^\[[ZXY]\]/.test(t.value)).size);
+ const surgeReady=h.text.find(t=>t.value==='[F] SURGE PULSE READY');assert(surgeReady);assert.equal(surgeReady.size,h.text.find(t=>/^\[[ZXY]\]/.test(t.value)).size);
  await page.keyboard.press('f');await page.waitForTimeout(120);h=await hud();
- const surgeCd=h.text.find(t=>/^\[F\] SURGE [\d.]+s$/.test(t.value));assert(surgeCd&&parseFloat(surgeCd.value.match(/[\d.]+/)[0])>15);
+ const surgeCd=h.text.find(t=>/^\[F\] SURGE PULSE [\d.]+s$/.test(t.value));assert(surgeCd&&parseFloat(surgeCd.value.match(/[\d.]+/)[0])>15);
  results.surge={ready:surgeReady.value,cooldown:surgeCd.value};await capture('03-commander-ability');
  // 4) Optional-marker proximity + hysteresis (near 100, far 110).
  const place=dist=>page.evaluate(d=>{

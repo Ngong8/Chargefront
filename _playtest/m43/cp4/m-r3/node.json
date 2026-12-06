@@ -1,0 +1,62 @@
+[
+ {
+  "test": "combat-state",
+  "code": 0,
+  "output": "PASS combat state: ordered pairs, four universal abilities/defaults, 15-shot PX accounting, unchanged PX tuning, shared ammo, migration, mutators and cadence\n"
+ },
+ {
+  "test": "progression-state",
+  "code": 0,
+  "output": "PASS Campaign completion authority: canonical flag/final record, all-four legacy derivation, locked replay entries and invalid/ambiguous saves\nPASS progression state: reserves, bounded difficulty drops, atomic replacement/backup, legacy validation, quota failure, durable actor ownership\n"
+ },
+ {
+  "test": "results-state",
+  "code": 0,
+  "output": "PASS results-state: aggregation, history, partial saves, identity, immutability, wave semantics and finite formatting\n"
+ },
+ {
+  "test": "squad-navigation-state",
+  "code": 0,
+  "output": "{\n  \"passed\": true,\n  \"results\": [\n    {\n      \"case\": \"moving formation does not trigger false stuck recovery\",\n      \"plans\": 1\n    },\n    {\n      \"case\": \"small moving destination without graph replanning\",\n      \"plans\": 1\n    },\n    {\n      \"case\": \"closed automatic door approach and replan\",\n      \"end\": {\n        \"x\": 120,\n        \"y\": 100\n      },\n      \"plans\": 2\n    },\n    {\n      \"case\": \"wall detour\",\n      \"end\": {\n        \"x\": 125,\n        \"y\": 100\n      },\n      \"stats\": {\n        \"plans\": 1,\n        \"failedPlans\": 0,\n        \"partialPlans\": 0,\n        \"queued\": 0,\n        \"blocked\": 0,\n        \"projections\": 0,\n        \"invalidations\": 1,\n        \"edges\": 56,\n        \"maxEdges\": 56,\n        \"maxNodes\": 22,\n        \"maxExpanded\": 15,\n        \"planMs\": 1.4080000000000155,\n        \"maxPlanMs\": 1.4080000000000155\n      }\n    },\n    {\n      \"case\": \"solid destination projection\",\n      \"goal\": {\n        \"x\": 109.4,\n        \"y\": 100\n      }\n    },\n    {\n      \"case\": \"narrow doorway, live close/open, reversal\",\n      \"stats\": {\n        \"plans\": 6,\n        \"failedPlans\": 2,\n        \"partialPlans\": 4,\n        \"queued\": 30,\n        \"blocked\": 0,\n        \"projections\": 0,\n        \"invalidations\": 4,\n        \"edges\": 546,\n        \"maxEdges\": 152,\n        \"maxNodes\": 26,\n        \"maxExpanded\": 21,\n        \"planMs\": 5.607000000000028,\n        \"maxPlanMs\": 1.9490999999999872\n      }\n    },\n    {\n      \"case\": \"three actors and repeated interruptions\",\n      \"stats\": {\n        \"plans\": 30,\n        \"failedPlans\": 0,\n        \"partialPlans\": 0,\n        \"queued\": 30,\n        \"blocked\": 0,\n        \"projections\": 0,\n        \"invalidations\": 30,\n        \"edges\": 858,\n        \"maxEdges\": 56,\n        \"maxNodes\": 22,\n        \"maxExpanded\": 15,\n        \"planMs\": 8.783700000000067,\n        \"maxPlanMs\": 1.052599999999984\n      }\n    },\n    {\n      \"case\": \"progress watchdog and shared frame budget\",\n      \"recoveries\": 1\n    },\n    {\n      \"case\": \"hard search limits\",\n      \"nodes\": 66,\n      \"edges\": 202,\n      \"expanded\": 64\n    },\n    {\n      \"case\": \"actual runtime contact clearance and terrain-step detour\",\n      \"end\": {\n        \"x\": 120,\n        \"y\": 100\n      }\n    },\n    {\n      \"case\": \"actual runtime concave prop collector\",\n      \"end\": {\n        \"x\": 125,\n        \"y\": 100\n      },\n      \"stats\": {\n        \"plans\": 1,\n        \"failedPlans\": 0,\n        \"partialPlans\": 0,\n        \"queued\": 0,\n        \"blocked\": 0,\n        \"projections\": 0,\n        \"invalidations\": 1,\n        \"edges\": 137,\n        \"maxEdges\": 137,\n        \"maxNodes\": 25,\n        \"maxExpanded\": 19,\n        \"planMs\": 5.263299999999987,\n        \"maxPlanMs\": 5.263299999999987\n      }\n    }\n  ]\n}\nPASS squad navigation: physical detours, projected goals, door transitions, three actors, reversals, interruptions, watchdog, frame/search budgets and HTML syntax\n"
+ },
+ {
+  "test": "squad-formation-state",
+  "code": 0,
+  "output": "PASS open ground stays wide; evaluations 24 checks/eval max 12\nPASS corridor compression ahead of entry (x=16.0), level 3 slot-in-solid ticks 0 max slot jump 3.68\nPASS expansion after a passage is stepwise and delayed [[0,0],[3.2,3],[13.37,2],[14.37,1],[15.37,0]]\nPASS single-file ranks stable 0,1,2\nPASS degraded single file stays outside solids -1.0,0.0 0.0,0.0 0.0,0.0\nPASS formation heading slews at <= 2.4 rad/s\nPASS arbitration: priorities, ENGAGE hold, regroup latch, HOLD rules, dwell (changes 1 )\nPASS evasion tether and duty cycle 0.37\nPASS role-aware combat spot\nPASS bounded: evaluations 142 over 1801 ticks; max geometry checks per evaluation 35 (~73/s)\nPASS stationary commander does not trigger look-ahead compression\nPASS CP4-C formation state tests\n"
+ },
+ {
+  "test": "squad-support-state",
+  "code": 0,
+  "output": "PASS tolerance 59.5 px at 720p, 89.3 px at 1080p\nPASS selection: widened body, closest wins, nearer breaks ties\nPASS transfer eligibility matrix (no FULL label while a cartridge can still be accepted)\nPASS remote fallback selection and failure messages\nPASS terrain lane: ridge/slope/hill block, clear lane and ramp pass, eye-LOS gap documented, <= 64 samples\nPASS blocked-fire memory\nPASS CP4-D squad support state tests\n"
+ },
+ {
+  "test": "endless-director-state",
+  "code": 0,
+  "output": "PASS CP3-B: 72 old/new seeded compositions, anti-repeat/unlocks/role limits, live/cost/brood bounds, spawn retry/boss pending/cooldown/reward-once lifecycle, module syntax\n"
+ },
+ {
+  "test": "cp4er3r-economy",
+  "code": 0,
+  "output": "{\"r3\":{\"runs\":80,\"turret\":{\"reachedPct\":[84,83,81],\"medianWave\":[10,10,11],\"p10p90\":[[10,14],[10,15],[10,23]]},\"unspentStock\":{\"10\":{\"scrap\":60,\"cells\":6.3},\"18\":{\"scrap\":200.9,\"cells\":19.9},\"25\":{\"scrap\":445.9,\"cells\":38.1},\"30\":{\"scrap\":720.8,\"cells\":52.4},\"40\":{\"scrap\":1469.5,\"cells\":91}},\"final\":{\"scrap\":1469.5,\"cells\":91}},\"r3r\":{\"runs\":80,\"turret\":{\"reachedPct\":[84,81,80],\"medianWave\":[10,18,30],\"p10p90\":[[10,13],[18,18],[30,30]]},\"unspentStock\":{\"10\":{\"scrap\":80.2,\"cells\":8.9},\"18\":{\"scrap\":230.7,\"cells\":23.3},\"25\":{\"scrap\":489.6,\"cells\":39.5},\"30\":{\"scrap\":697.4,\"cells\":48.9},\"40\":{\"scrap\":1396.1,\"cells\":84.1}},\"final\":{\"scrap\":1396.1,\"cells\":84.1}}}\nPASS CP4-E-R3-R economy measurements\n"
+ },
+ {
+  "test": "cp4h-economy",
+  "code": 0,
+  "output": "PASS CP4-H probability tables, bundles, cells, reserves, dividends; expected income [{\"id\":\"m1\",\"before\":2.02,\"after\":2.323},{\"id\":\"relay\",\"before\":7.430000000000001,\"after\":8.5445},{\"id\":\"m3\",\"before\":10.199999999999998,\"after\":11.729999999999997},{\"id\":\"m4\",\"before\":17.830000000000005,\"after\":18.7045},{\"id\":\"wave1\",\"meanEnemies\":8,\"before\":6.400000000000005,\"after\":5.440000000000027},{\"id\":\"wave6\",\"meanEnemies\":24,\"before\":39.76287500000001,\"after\":33.798443750000025},{\"id\":\"wave12\",\"meanEnemies\":36,\"before\":50.75322499999999,\"after\":43.14024125},{\"id\":\"wave20\",\"meanEnemies\":52,\"before\":78.67247500000006,\"after\":66.87160375000003},{\"id\":\"wave30\",\"meanEnemies\":54,\"before\":79.65405000000004,\"after\":67.70594249999998},{\"id\":\"wave40\",\"meanEnemies\":55,\"before\":92.24847500000001,\"after\":78.41120375000001},{\"id\":\"wave60\",\"meanEnemies\":54,\"before\":80.64030000000005,\"after\":68.544255}]\n"
+ },
+ {
+  "test": "cp4h-ending-state",
+  "code": 0,
+  "output": "PASS 32 terminal selection combinations; only confirmed eligible Endless defeat selects emergency recovery\n"
+ },
+ {
+  "test": "endless-debug-hotkeys",
+  "code": 0,
+  "output": "PASS six wave presets, reversible DNA/turret toggles, Campaign/death/results guards\n"
+ },
+ {
+  "test": "cp4er3r-preservation",
+  "code": 1,
+  "output": "node:internal/modules/run_main:107\r\n    triggerUncaughtException(\r\n    ^\r\n\r\nAssertionError [ERR_ASSERTION]: No added/missing product source\r\n+ actual - expected\r\n... Skipped lines\r\n\r\n  [\r\n    'chargefront.html',\r\n    'src/combat.js',\r\n    'src/endless-director.js',\r\n    'src/enemy-tactics.js',\r\n+   'src/faceted-geometry.js',\r\n    'src/fps-reload.js',\r\n    'src/hud-objectives.js',\r\n    'src/presentation-ribbons.js',\r\n    'src/progression.js',\r\n    'src/relay-routing.js',\r\n...\r\n    'src/squad-support.js',\r\n+   'src/weapon-models.js',\r\n    'src/world/campaign-exterior.js',\r\n    'src/world/campaign-terrain.js',\r\n    'src/world/endless-terrain.js',\r\n    'src/world/environment-placement.js',\r\n    'src/world/facility.js'\r\n\r\n    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/cp4er3r-preservation.mjs:9:8\r\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)\r\n    at async node:internal/modules/esm/loader:647:26\r\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {\r\n  generatedMessage: false,\r\n  code: 'ERR_ASSERTION',\r\n  actual: [\r\n    'chargefront.html',\r\n    'src/combat.js',\r\n    'src/endless-director.js',\r\n    'src/enemy-tactics.js',\r\n    'src/faceted-geometry.js',\r\n    'src/fps-reload.js',\r\n    'src/hud-objectives.js',\r\n    'src/presentation-ribbons.js',\r\n    'src/progression.js',\r\n    'src/relay-routing.js',\r\n    'src/render-visibility.js',\r\n    'src/results.js',\r\n    'src/squad-formation.js',\r\n    'src/squad-navigation.js',\r\n    'src/squad-support.js',\r\n    'src/weapon-models.js',\r\n    'src/world/campaign-exterior.js',\r\n    'src/world/campaign-terrain.js',\r\n    'src/world/endless-terrain.js',\r\n    'src/world/environment-placement.js',\r\n    'src/world/facility.js'\r\n  ],\r\n  expected: [\r\n    'chargefront.html',\r\n    'src/combat.js',\r\n    'src/endless-director.js',\r\n    'src/enemy-tactics.js',\r\n    'src/fps-reload.js',\r\n    'src/hud-objectives.js',\r\n    'src/presentation-ribbons.js',\r\n    'src/progression.js',\r\n    'src/relay-routing.js',\r\n    'src/render-visibility.js',\r\n    'src/results.js',\r\n    'src/squad-formation.js',\r\n    'src/squad-navigation.js',\r\n    'src/squad-support.js',\r\n    'src/world/campaign-exterior.js',\r\n    'src/world/campaign-terrain.js',\r\n    'src/world/endless-terrain.js',\r\n    'src/world/environment-placement.js',\r\n    'src/world/facility.js'\r\n  ],\r\n  operator: 'deepStrictEqual',\r\n  diff: 'simple'\r\n}\r\n\r\nNode.js v24.20.0\r\n"
+ }
+]

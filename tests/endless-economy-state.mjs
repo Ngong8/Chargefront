@@ -8,15 +8,23 @@ import '../src/progression.js';
 const root='_playtest/m43/cp3/c',html=readFileSync('chargefront.html','utf8').replaceAll('\r\n','\n'),source=readFileSync('src/progression.js','utf8'),oldSource=readFileSync(root+'/baseline-progression.js','utf8');
 const context={};vm.runInNewContext(oldSource,context);const old=context.ChargefrontProgression,P=ChargefrontProgression;
 const serial=x=>JSON.parse(JSON.stringify(x));
-assert.deepEqual(serial(P.reserves),serial(old.reserves));assert.deepEqual(serial(P.economy.campaign),serial(old.economy.campaign));assert.deepEqual(serial(P.scrap),serial(old.scrap));
+// CP4-H (accepted, MILESTONE-4.3-CP4-H.md): only scrap probabilities changed. Endless/default chances are x0.85 and Campaign chances x1.15 of the CP3-C baseline
+// (rounded to four places, capped at 1). Bundle sizes, power chance and world scrap are unchanged, so the expectation below is the baseline scaled, not a copy of it.
+const scaled=(table,m)=>Object.fromEntries(Object.entries(table).map(([id,r])=>[id,{chance:Math.min(1,Math.round(r.chance*m*10000)/10000),min:r.min,max:r.max}]));
+const expectScrap=scaled(old.scrap,.85),expectCampaign={...serial(old.economy.campaign),scrap:scaled(old.economy.campaign.scrap,1.15)};
+assert.deepEqual(serial(P.reserves),serial(old.reserves));assert.deepEqual(serial(P.economy.campaign),expectCampaign);assert.deepEqual(serial(P.scrap),expectScrap);
+// Reward model check: feed one fixed pair of draws to the real scrapReward and compare with the scaled table. The first draw gates the drop, the second sizes the bundle,
+// and the second draw is consumed only when the first one passes.
+const reward=(row,r1,r2)=>r1<row.chance?row.min+Math.min(row.max-row.min,Math.floor(r2*(row.max-row.min+1))):0;
+const checkRolls=(type,row,rolls,seed,call)=>{const g=P.seedRandom(seed);for(let i=0;i<rolls;i++){const pair=[g(),g()];let k=0;const got=call(()=>pair[k++]);assert.equal(got,reward(row,pair[0],pair[1]),type+' reward');assert.equal(k,pair[0]<row.chance?2:1,type+' draw count');}};
 let campaignRolls=0,introRolls=0,heavyRolls=0;
 for(const type of Object.keys(P.scrap)){
- const a=old.seedRandom(3437),b=P.seedRandom(3437);for(let i=0;i<10000;i++){assert.equal(P.scrapReward(type,b,'campaign',9999,'carrier_spawn'),old.scrapReward(type,a,'campaign'));campaignRolls++;}assert.equal(a(),b());
- for(const wave of [1,5,6,11]){const a=old.seedRandom(3437),b=P.seedRandom(3437);for(let i=0;i<500;i++){assert.equal(P.scrapReward(type,b,'endless',wave,'endless_wave'),old.scrapReward(type,a,'endless'));introRolls++;}assert.equal(a(),b());}
- if(!['skitter','spitter','drone'].includes(type)){const a=old.seedRandom(3437),b=P.seedRandom(3437);for(let i=0;i<1000;i++){assert.equal(P.scrapReward(type,b,'endless',40,'endless_wave'),old.scrapReward(type,a,'endless'));heavyRolls++;}assert.equal(a(),b());}
+ checkRolls(type,expectCampaign.scrap[type],10000,3437,random=>P.scrapReward(type,random,'campaign',9999,'carrier_spawn'));campaignRolls+=10000;
+ for(const wave of [1,5,6,11]){checkRolls(type,expectScrap[type],500,3437,random=>P.scrapReward(type,random,'endless',wave,'endless_wave'));introRolls+=500;}
+ if(!['skitter','spitter','drone'].includes(type)){checkRolls(type,expectScrap[type],1000,3437,random=>P.scrapReward(type,random,'endless',40,'endless_wave'));heavyRolls+=1000;}
 }
-assert.deepEqual(serial(P.economy.endless.lateScrap.skitter),{chance:.26,min:1,max:2});
-for(const type of ['spitter','drone'])assert.deepEqual(serial(P.economy.endless.lateScrap[type]),{chance:.38,min:2,max:3});
+assert.deepEqual(serial(P.economy.endless.lateScrap.skitter),scaled({skitter:{chance:.26,min:1,max:2}},.85).skitter);
+for(const type of ['spitter','drone'])assert.deepEqual(serial(P.economy.endless.lateScrap[type]),scaled({[type]:{chance:.38,min:2,max:3}},.85)[type]);
 assert.equal(P.scrapReward('skitter',()=>.1,'endless',12,'carrier_spawn'),1);assert.equal(P.scrapReward('skitter',()=>.2,'endless',12,'carrier_spawn'),0);
 assert.equal(P.economy.endless.powerChance,.08);assert.equal(.32*P.economy.endless.powerChance,.0256);assert.equal(P.economy.endless.corrosiveBonus,.10);
 const rates={ordinary:.32*.08,refinery:.32*(.08+.08),rainBefore:.32*(.08+.22),rainAfter:.32*(.08+.10),rainRefineryBefore:.32*(.08+.22+.08),rainRefineryAfter:.32*(.08+.10+.08)};
@@ -49,4 +57,4 @@ for(const sync of [1,1.5]){
 for(const file of ['src/progression.js','tests/helpers/endless-economy-model.mjs','tests/endless-economy.mjs']){const result=spawnSync(process.execPath,['--check',file],{encoding:'utf8'});assert.equal(result.status,0,result.stderr);}
 const syntax=spawnSync(process.execPath,['--check','--input-type=module'],{input:html.match(/<script type="module">([\s\S]*?)<\/script>/)[1],encoding:'utf8'});assert.equal(syntax.status,0,syntax.stderr);
 writeFileSync((process.env.CF_ARTIFACT_DIR||root)+'/state.json',JSON.stringify({passed:true,campaignRolls,introRolls,heavyRolls,rates,bankSplittingCases:800,htmlAllowedEdits:3,savedQuantities:'No clamps, migrations or rerolls; material and passive bulk/split results match'},null,2));
-console.log('PASS CP3-C economy: Campaign/intro/heavy drop streams exact, staged fodder/brood rewards, power modifiers, bank batching invariant, prior balances preserved, exact CP3-C HTML call sites and syntax');
+console.log('PASS CP3-C economy (CP4-H scaled drop tables): Campaign/intro/heavy drop rolls match the scaled tables, staged fodder/brood rewards, power modifiers, bank batching invariant, prior balances preserved, exact CP3-C HTML call sites and syntax');

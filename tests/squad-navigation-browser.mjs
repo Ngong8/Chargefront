@@ -35,7 +35,7 @@ async function boot(){await page.goto(url);await page.waitForFunction(()=>!!wind
 async function capture(label){await page.screenshot({path:resolve(out,label+'.png')});}
 try{
  await boot();await campaignClick(page);await page.locator('[data-sound-mode="full"]').click();await page.locator('#btn-sound-start').click();
- await page.waitForFunction(()=>__cf.intro&&!__cf.intro.prewarmPending,undefined,{timeout:120000});await page.keyboard.press('Space');await quiet();
+ await page.waitForFunction(()=>__cf.intro&&!__cf.intro.prewarmPending,undefined,{timeout:120000});await page.keyboard.press('Enter');await quiet();
  report.nativeDeployment=await page.evaluate(()=>({mission:__cf.missionId,phase:__cf.phaseName,squad:__cf.squad.length}));
  // Unlock the authored mission-select fixtures through existing completion hooks.
  await page.evaluate(()=>{for(let i=0;i<3;i++)__cf.completeMission();});await quiet();
@@ -105,7 +105,7 @@ try{
   }
  }
  if(section==='all'||section==='protected'){
-  await page.evaluate(()=>{const c=__cf;c.startMission('sample_zero','new_campaign');c.skipIntro();c.setNoSpawn(true);c.setNoAggro(true);c.clearTestEnemies();c.suppressAbilityAutonomy(1e6);c.move(360-c.player.pos.x,644-c.player.pos.y);c.player.yaw=Math.PI/2;c.player.pitch=0;c.combat.cartridges=3;for(const m of c.squad){m.reserve=1;m.hp=m.maxHp;m.shield=m.maxShield;}c.pause(false);});
+  await page.evaluate(()=>{const c=__cf;c.startMission('sample_zero','new_campaign');c.skipIntro();c.setNoSpawn(true);c.setNoAggro(true);c.clearTestEnemies();c.suppressAbilityAutonomy(1e6);c.move(360-c.player.pos.x,644-c.player.pos.y);c.player.yaw=Math.PI/2;c.player.pitch=0;c.combat.cartridges=3;c.squad.forEach((m,i)=>{m.pos.x=c.player.pos.x+[2,-2,0][i];m.pos.y=c.player.pos.y+[-2,-2,-3][i];m.z=c.terrainHeight(m.pos.x,m.pos.y);m.reserve=1;m.hp=m.maxHp;m.shield=m.maxShield;});c.pause(false);});   // CP4-M-R1: T serves only a squadmate within 5 m and in sight
   for(const [key,command] of [['5','spread'],['6','hold'],['4','assist']]){await page.keyboard.down(key);await page.waitForTimeout(180);await page.keyboard.up(key);assert.equal(await page.evaluate(()=>__cf.command),command);}
   const before=await page.evaluate(()=>({player:__cf.combat.cartridges,squad:__cf.squad.map(m=>m.reserve)}));await page.keyboard.down('t');await page.waitForTimeout(180);await page.keyboard.up('t');
   const after=await page.evaluate(()=>({player:__cf.combat.cartridges,squad:__cf.squad.map(m=>m.reserve)}));assert.equal(before.player-after.player,1);assert.equal(after.squad.reduce((a,b)=>a+b)-before.squad.reduce((a,b)=>a+b),1);report.protected.transfer={before,after};

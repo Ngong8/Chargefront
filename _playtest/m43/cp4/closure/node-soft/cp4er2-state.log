@@ -1,0 +1,22 @@
+PASS R2 exact boundary, protected regions, M4 contract, Endless roar behaviour (waves 1-40)
+SOFT-ASSERT-FAILS 20
+ - Exact R2 boundary: debug-start  @ tests/cp4er2-state.mjs:16:68
+ - Exact R2 boundary: debug-info  @ tests/cp4er2-state.mjs:16:68
+ - Exact R2 boundary: restore-state  @ tests/cp4er2-state.mjs:16:68
+ - Exact R2 boundary: save-harvester  @ tests/cp4er2-state.mjs:16:68
+ - Exact R2 boundary: marker-call  @ tests/cp4er2-state.mjs:16:68
+ - Exact R2 boundary: m4-ambush-block  @ tests/cp4er2-state.mjs:16:68
+ - Exact R2 boundary: m4-arm  @ tests/cp4er2-state.mjs:16:68
+ - Exact R2 boundary: objective-text  @ tests/cp4er2-state.mjs:16:68
+ - Exact R2 boundary: director-source-active  @ tests/cp4er2-state.mjs:16:68
+ - Exact R2 boundary: m4-copy-briefing  @ tests/cp4er2-state.mjs:16:68
+ - Exact R2 boundary: m4-copy-objectives  @ tests/cp4er2-state.mjs:16:68
+ - Exact R2 boundary: m4-copy-description  @ tests/cp4er2-state.mjs:16:68
+ - R2 reversion reproduces the R1 candidate  @ tests/cp4er2-state.mjs:17:8
+ - Reverted source equals the preserved R1 snapshot  @ tests/cp4er2-state.mjs:21:32
+ - Current source is the reviewed R2 result (re-run r2_edits to regenerate)  @ tests/cp4er2-state.mjs:22:8
+ - src/fps-reload.js unchanged from RC  @ tests/cp4er2-state.mjs:25:85
+ - src/progression.js unchanged from RC  @ tests/cp4er2-state.mjs:25:85
+ - src/results.js unchanged from RC  @ tests/cp4er2-state.mjs:25:85
+ - src/squad-support.js unchanged from RC  @ tests/cp4er2-state.mjs:25:85
+ - The expression evaluated to a falsy value:  @ tests/cp4er2-state.mjs:37:1

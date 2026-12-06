@@ -1,0 +1,372 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Only the reviewed navigation integration regions may differ
++ actual - expected
+... Skipped lines
+
+  '<!DOCTYPE html>\n' +
+    '<html lang="en">\n' +
+    '<head>\n' +
+    '<meta charset="utf-8">\n' +
+    '<meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, maximum-scale=1">\n' +
+...
+    '    .cf-credit { position:absolute; bottom:10px; width:100%; font-size:11px; color:#7c6a90; pointer-events:none; }\n' +
+-   '    .cf-sound-hint { bottom:auto; top:12px; text-align:center; letter-spacing:.2em; color:#b99be0; }\n' +
+    '\n' +
+    '    .hidden { display:none !important; }\n' +
+    '\n' +
+    '    /* ── Main menu ────────────────────────────── */\n' +
+    '    .cf-menu { display:flex; flex-direction:column; align-items:stretch; gap:13px; width:320px; margin-top:20px; }\n' +
+    '    .cf-menu-btn {\n' +
+    "        font-family:'Glitch Slap','Segoe UI',Arial,sans-serif; letter-spacing:.18em;\n" +
++   '        font-size:clamp(14px,2vw,20px); font-weight:400; line-height:1.15; text-align:center;\n' +
++   '        color:#e6d0ff; background:rgba(60,24,110,.35);\n' +
++   '        box-sizing:border-box; width:320px; min-width:320px; min-height:48px; padding:7px 18px; cursor:pointer;\n' +
+-   '        font-size:clamp(14px,2vw,20px); color:#e6d0ff; background:rgba(60,24,110,.35);\n' +
+-   '        box-sizing:border-box; width:320px; min-width:320px; height:48px; padding:0 24px; cursor:pointer;\n' +
+    '        border:1px solid rgba(160,100,255,.45); border-radius:8px; transition:background .12s, transform .12s, box-shadow .12s;\n' +
+    '    }\n' +
+    '    .cf-menu-btn:hover { background:rgba(120,60,220,.5); transform:translateY(-1px); box-shadow:0 0 22px rgba(150,70,255,.55); }\n' +
+    '    .cf-menu-btn.danger { color:#ffc9c9; border-color:rgba(255,90,110,.5); }\n' +
+    '    .cf-menu-btn.danger:hover { background:rgba(150,30,60,.45); box-shadow:0 0 22px rgba(255,70,100,.45); }\n' +
+    '    #btn-endless:disabled { opacity:.55; color:#a698b5; border-color:#5d526b; background:rgba(40,30,55,.4); cursor:not-allowed; transform:none; box-shadow:none; }\n' +
+    "    .cf-endless-requirement { font:12px/1.45 'Segoe UI',Arial,sans-serif; color:#c1b1cf; margin:-7px 0 0; max-width:320px; }\n" +
+-   '    #btn-endless-legacy-continue { font-size:12px; letter-spacing:.06em; }\n' +
+    '    .cf-menu-btn.back { width:320px; min-width:320px; margin:22px auto 0; display:block; }\n' +
+    '\n' +
+    '    .cf-panel-box {\n' +
+    '        background:rgba(12,6,22,.9); border:1px solid rgba(150,90,255,.4); border-radius:12px;\n' +
+    '        padding:22px 30px; max-width:560px; width:92%; text-align:left; color:#c9b8d8;\n' +
+...
+    '    #pause-screen p { color:#c9b8d8; margin:4px 0; }\n' +
++   '    #confirm-screen { z-index:24; background:rgba(7,3,13,.96); padding:16px; }\n' +
++   '    #confirm-panel, #credits-panel { box-sizing:border-box; max-height:calc(100dvh - 32px); overflow:auto; }\n' +
++   '    #confirm-panel .cf-menu, #confirm-panel .cf-menu-btn, #credits-panel .cf-menu-btn { width:min(320px,100%); min-width:0; }\n' +
++   '    #confirm-panel .cf-menu-btn.back { margin:0; }\n' +
++   '    #confirm-message { line-height:1.55; margin:0 0 18px; }\n' +
++   '    .cf-credits p { margin:0 0 9px; }\n' +
+    '    #pause-screen .cf-pause-sub { color:#a99cc0; font-size:13px; margin:0 0 18px; }\n' +
+    '    #pause-screen .cf-pause-buttons { display:flex; flex-direction:column; align-items:stretch; gap:13px; width:320px; }\n' +
++   '    #pause-screen .cf-pause-buttons .cf-menu-btn { min-width:320px; }\n' +
+-   '    #pause-screen .cf-pause-buttons .cf-menu-btn { min-width:320px; padding:0 24px; }\n' +
+    '    @media (max-width: 520px) {\n' +
+    '        .cf-menu, #pause-screen .cf-pause-buttons { width:min(320px, calc(100vw - 40px)); }\n' +
+    '        .cf-menu-btn, .cf-menu-btn.back, #pause-screen .cf-pause-buttons .cf-menu-btn { width:100%; min-width:0; }\n' +
+    '        #start-screen .cf-title, #start-screen #menu-buttons { margin-left:20px; }\n' +
++   '        .cf-submenu, #credits-panel { padding-inline:16px; }\n' +
++   '        .cf-submenu .cf-menu, #pause-screen .cf-pause-buttons { width:min(320px,100%); }\n' +
++   '        #pause-screen .cf-panel { box-sizing:border-box; width:calc(100% - 24px); padding:20px 16px; }\n' +
++   '        #guide-panel .back { width:min(320px,100%); }\n' +
+    '    }\n' +
+    '    .cf-panel-box select { background:#1a0e2e; color:#e6d0ff; border:1px solid rgba(160,100,255,.45); border-radius:6px; padding:6px 10px; font-size:14px; width:220px; }\n' +
+    '    .cf-submenu { text-align:center;box-sizing:border-box; }\n' +
++   '    .cf-submenu .cf-menu { margin:0 auto; width:min(440px,100%); }\n' +
++   '    .cf-submenu .cf-menu-btn { width:100%; min-width:0; }\n' +
+-   '    .cf-submenu .cf-menu { margin:0 auto; }\n' +
+    '    .cf-menu-btn:disabled { opacity:.45;cursor:not-allowed;transform:none;box-shadow:none; }\n' +
+    '    #save-status { color:#9adcff;font-size:12px;line-height:1.5;max-width:460px;margin:12px auto; }\n' +
+    '    #endless-save-status:empty { display:none; }\n' +
+    "    .cf-overlay button, .cf-overlay input, .cf-overlay select, .cf-guide .key { font-family:'Glitch Slap'; }\n" +
+    '    #start-screen.panel-open { padding:32px 16px; overflow:hidden; }\n' +
+...
+    '    }\n' +
++   '    @media (max-width:650px) { #guide-panel .cf-guide { g'... 1084025 more characters
+-   '    @media (max-width:650px) { #guide-panel .cf-guide { grid-template-columns:1fr; } .cf-panel-box .row { flex-wrap:wrap; } }\n' +
+-   '    #endless-setup-panel { max-width:850px; width:calc(100% - 48px); box-sizing:border-box; padding:20px 24px; }\n' +
+-   '    #endless-setup-panel p { font-size:12px; line-height:1.45; margin:8px 0 12px; }\n' +
+-   '    .cf-loadout-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }\n' +
+-   '    .cf-loadout-group { border:1px solid rgba(150,90,255,.25); border-radius:8px; padding:10px 14px; min-width:0; }\n' +
+-   "    .cf-loadout-group h3 { margin:0 0 8px; font:14px 'Glitch Slap','Segoe UI',sans-serif; color:#9adcff; letter-spacing:.14em; }\n" +
+-   '    #endless-setup-panel .row { margin:7px 0; font-size:12px; gap:8px; }\n' +
+-   '    #endless-setup-panel select { width:210px; max-width:65%; f'... 876047 more characters
+
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/squad-navigation-preservation.mjs:17:8
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '<!DOCTYPE html>\n' +
+    '<html lang="en">\n' +
+    '<head>\n' +
+    '<meta charset="utf-8">\n' +
+    '<meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, maximum-scale=1">\n' +
+    '<title>CHARGE FRONT</title>\n' +
+    '<style>\n' +
+    "    @font-face { font-family: 'Glitch Slap'; src: url('Glitch Slap.otf') format('opentype'); }\n" +
+    '\n' +
+    '    html, body { margin:0; padding:0; width:100%; height:100%; overflow:hidden; background:#0d0514; color:#e8dcf2; }\n' +
+    '    #cf-root { position:fixed !important; inset:0 !important; }\n' +
+    '    #cf-root canvas { z-index:1 !important; }\n' +
+    '\n' +
+    '    /* ── Overlays ─────────────────────────────── */\n' +
+    '    .cf-overlay {\n' +
+    '        position:fixed; inset:0; z-index:20;\n' +
+    '        display:flex; flex-direction:column; align-items:center; justify-content:center;\n' +
+    '        background: radial-gradient(ellipse at 50% 30%, rgba(70,20,90,.55), rgba(8,3,14,.96) 70%);\n' +
+    "        text-align:center; font-family:'Glitch Slap'; user-select:none;\n" +
+    '        box-sizing:border-box; overflow-y:auto; padding:20px 0;\n' +
+    '    }\n' +
+    '    .cf-overlay.hidden { display:none; }\n' +
+    '\n' +
+    '    .cf-title {\n' +
+    "        font-family:'Glitch Slap','Segoe UI',Arial,sans-serif;\n" +
+    '        font-size: clamp(42px, 9vw, 120px);\n' +
+    '        letter-spacing:.12em; color:#d6a6ff; text-shadow:0 0 24px rgba(160,60,255,.8), 0 0 60px rgba(120,20,220,.5);\n' +
+    '        margin:0 0 6px; line-height:1;\n' +
+    '    }\n' +
+    "    .cf-sub { font-family:'Glitch Slap','Segoe UI',Arial,sans-serif; letter-spacing:.5em; color:#9c6ad6; font-size:clamp(11px,2vw,18px); margin-bottom:26px; }\n" +
+    '    .cf-brief { max-width:640px; margin:0 22px 26px; color:#c9b8d8; font-size:clamp(12px,1.7vw,16px); line-height:1.6; text-shadow:0 2px 8px #000; }\n' +
+    '    .cf-brief b { color:#e6c8ff; }\n' +
+    '    .cf-briefing { min-height:120px; margin:6px 0 16px; color:#e6d0ff; font-size:clamp(14px,2vw,18px); line-height:1.7; font-style:italic; text-shadow:0 2px 8px #000; }\n' +
+    '    .cf-briefing-sub { color:#8a7aa0; font-size:12px; letter-spacing:.25em; margin-bottom:12px; }\n' +
+    '    .cf-credit { position:absolute; bottom:10px; width:100%; font-size:11px; color:#7c6a90; pointer-events:none; }\n' +
+    '\n' +
+    '    .hidden { display:none !important; }\n' +
+    '\n' +
+    '    /* ── Main menu ────────────────────────────── */\n' +
+    '    .cf-menu { display:flex; flex-direction:column; align-items:stretch; gap:13px; width:320px; margin-top:20px; }\n' +
+    '    .cf-menu-btn {\n' +
+    "        font-family:'Glitch Slap','Segoe UI',Arial,sans-serif; letter-spacing:.18em;\n" +
+    '        font-size:clamp(14px,2vw,20px); font-weight:400; line-height:1.15; text-align:center;\n' +
+    '        color:#e6d0ff; background:rgba(60,24,110,.35);\n' +
+    '        box-sizing:border-box; width:320px; min-width:320px; min-height:48px; padding:7px 18px; cursor:pointer;\n' +
+    '        border:1px solid rgba(160,100,255,.45); border-radius:8px; transition:background .12s, transform .12s, box-shadow .12s;\n' +
+    '    }\n' +
+    '    .cf-menu-btn:hover { background:rgba(120,60,220,.5); transform:translateY(-1px); box-shadow:0 0 22px rgba(150,70,255,.55); }\n' +
+    '    .cf-menu-btn.danger { color:#ffc9c9; border-color:rgba(255,90,110,.5); }\n' +
+    '    .cf-menu-btn.danger:hover { background:rgba(150,30,60,.45); box-shadow:0 0 22px rgba(255,70,100,.45); }\n' +
+    '    #btn-endless:disabled { opacity:.55; color:#a698b5; border-color:#5d526b; background:rgba(40,30,55,.4); cursor:not-allowed; transform:none; box-shadow:none; }\n' +
+    "    .cf-endless-requirement { font:12px/1.45 'Segoe UI',Arial,sans-serif; color:#c1b1cf; margin:-7px 0 0; max-width:320px; }\n" +
+    '    .cf-menu-btn.back { width:320px; min-width:320px; margin:22px auto 0; display:block; }\n' +
+    '\n' +
+    '    .cf-panel-box {\n' +
+    '        background:rgba(12,6,22,.9); border:1px solid rgba(150,90,255,.4); border-radius:12px;\n' +
+    '        padding:22px 30px; max-width:560px; width:92%; text-align:left; color:#c9b8d8;\n' +
+    '    }\n' +
+    "    .cf-panel-box h2 { font-family:'Glitch Slap','Segoe UI',Arial,sans-serif; letter-spacing:.18em; color:#d6a6ff; margin:0 0 14px; text-align:center; }\n" +
+    '    .cf-panel-box .row { display:flex; align-items:center; justify-content:space-between; gap:14px; margin:12px 0; font-size:14px; }\n' +
+    '    .cf-panel-box input[type=range] { width:220px; accent-color:#9c4dff; }\n' +
+    '    .cf-panel-box input[type=checkbox] { width:20px; height:20px; accent-color:#9c4dff; }\n' +
+    '    .cf-credits { font-size:13px; line-height:1.7; }\n' +
+    '    .cf-credits a { color:#d6a6ff; }\n' +
+    '    .cf-quit-note { color:#e6d0ff; font-size:14px; max-width:420px; text-align:center; margin-top:14px; }\n' +
+    '\n' +
+    '    /* ── Controls & Guide panel ───────────────── */\n' +
+    '    .cf-guide { display:grid; grid-template-columns:1fr 1fr; gap:0 32px; font-size:13px; line-height:1.75; }\n' +
+    "    .cf-guide h3 { font-family:'Glitch Slap','Segoe UI',Arial,sans-serif; letter-spacing:.14em; color:#d6a6ff; margin:16px 0 8px; font-size:15px; }\n" +
+    '    .cf-guide h3:first-child { margin-top:0; }\n' +
+    "    .cf-guide .key { display:inline-block; min-width:96px; color:#9adcff; font-family:Consolas,'Courier New',monospace; font-size:12px; }\n" +
+    '    .cf-guide .sub { color:#9a8ab0; font-size:12px; }\n' +
+    '    .cf-guide .cost { color:#e6c8ff; }\n' +
+    '    .cf-guide b { color:#e6c8ff; }\n' +
+    '    #guide-panel { max-width:780px; width:94%; }\n' +
+    '\n' +
+    '    /* main menu: the Three.js vault scene remains visible behind a quiet UI gradient */\n' +
+    '    #start-screen {\n' +
+    '        align-items:flex-start;\n' +
+    '        text-align:left;\n' +
+    '        background:linear-gradient(90deg, rgba(8,3,15,.92) 0%, rgba(12,5,23,.76) 34%, rgba(13,5,24,.28) 65%, rgba(8,3,15,.14) 100%);\n' +
+    '    }\n' +
+    '    #start-screen .cf-title { align-self:flex-start; margin:10vh 0 0 8vw; text-align:left; transform:translateY(-4vh); }\n' +
+    '    #start-screen #menu-buttons { align-self:flex-start; align-items:stretch; margin:3vh 0 0 8vw; }\n' +
+    '    #start-screen .cf-panel-box, #start-screen .cf-quit-note { align-self:center; }\n' +
+    '    #start-screen .cf-credit { text-align:center; }\n' +
+    '\n' +
+    '    /* pause menu: fully opaque so the frozen gameplay HUD is hidden behind it */\n' +
+    '    #pause-screen { background: rgba(7,3,13,0.97); }\n' +
+    '\n' +
+    '    #pause-screen .cf-panel { background:rgba(12,6,22,.92); border:1px solid rgba(150,90,255,.4); border-radius:12px; padding:38px 52px 42px; }\n' +
+    "    #pause-screen h2 { font-family:'Glitch Slap','Segoe UI',Arial,sans-serif; letter-spacing:.2em; color:#d6a6ff; margin:0 0 22px; text-align:center; }\n" +
+    '    #pause-screen p { color:#c9b8d8; margin:4px 0; }\n' +
+    '    #confirm-screen { z-index:24; background:rgba(7,3,13,.96); padding:16px; }\n' +
+    '    #confirm-panel, #credits-panel { box-sizing:border-box; max-height:calc(100dvh - 32px); overflow:auto; }\n' +
+    '    #confirm-panel .cf-menu, #confirm-panel .cf-menu-btn, #credits-panel .cf-menu-btn { width:min(320px,100%); min-width:0; }\n' +
+    '    #confirm-panel .cf-menu-btn.back { margin:0; }\n' +
+    '    #confirm-message { line-height:1.55; margin:0 0 18px; }\n' +
+    '    .cf-credits p { margin:0 0 9px; }\n' +
+    '    #pause-screen .cf-pause-sub { color:#a99cc0; font-size:13px; margin:0 0 18px; }\n' +
+    '    #pause-screen .cf-pause-buttons { display:flex; flex-direction:column; align-items:stretch; gap:13px; width:320px; }\n' +
+    '    #pause-screen .cf-pause-buttons .cf-menu-btn { min-width:320px; }\n' +
+    '    @media (max-width: 520px) {\n' +
+    '        .cf-menu, #pause-screen .cf-pause-buttons { width:min(320px, calc(100vw - 40px)); }\n' +
+    '        .cf-menu-btn, .cf-menu-btn.back, #pause-screen .cf-pause-buttons .cf-menu-btn { width:100%; min-width:0; }\n' +
+    '        #start-screen .cf-title, #start-screen #menu-buttons { margin-left:20px; }\n' +
+    '        .cf-submenu, #credits-panel { padding-inline:16px; }\n' +
+    '        .cf-submenu .cf-menu, #pause-screen .cf-pause-buttons { width:min(320px,100%); }\n' +
+    '        #pause-screen .cf-panel { box-sizing:border-box; width:calc(100% - 24px); padding:20px 16px; }\n' +
+    '        #guide-panel .back { width:min(320px,100%); }\n' +
+    '    }\n' +
+    '    .cf-panel-box select { background:#1a0e2e; color:#e6d0ff; border:1px solid rgba(160,100,255,.45); border-radius:6px; padding:6px 10px; font-size:14px; width:220px; }\n' +
+    '    .cf-submenu { text-align:center;box-sizing:border-box; }\n' +
+    '    .cf-submenu .cf-menu { margin:0 auto; width:min(440px,100%); }\n' +
+    '    .cf-submenu .cf-menu-btn { width:100%; min-width:0; }\n' +
+    '    .cf-menu-btn:disabled { opacity:.45;cursor:not-allowed;transform:none;box-shadow:none; }\n' +
+    '    #save-status { color:#9adcff;font-size:12px;line-height:1.5;max-width:460px;margin:12px auto; }\n' +
+    '    #endless-save-status:empty { display:none; }\n' +
+    "    .cf-overlay button, .cf-overlay input, .cf-overlay select, .cf-guide .key { font-family:'Glitch Slap'; }\n" +
+    '    #start-screen.panel-open { padding:32px 16px; overflow:hidden; }\n' +
+    '    #start-screen.panel-open .cf-credit { display:none; }\n' +
+    '    #guide-panel, #options-panel { box-sizing:border-box; max-height:calc(100dvh - 64px); min-height:0; flex-shrink:1; }\n' +
+    '    #guide-panel { display:flex; flex-direction:column; width:min(780px, 100%); overflow:hidden; }\n' +
+    '    #guide-panel h2, #guide-panel .back { flex-shrink:0; }\n' +
+    '    #guide-panel .cf-guide { min-height:0; grid-template-columns:minmax(0,1fr) minmax(0,1fr); overflow-y:auto; overscroll-behavior:contain; scrollbar-gutter:stable; padding:2px 12px 2px 2px; }\n' +
+    '    #guide-panel .cf-guide > div { min-width:0; }\n' +
+    '    #guide-panel .cf-guide:focus-visible { outline:1px solid #9adcff; outline-offset:-1px; }\n' +
+    '    #options-panel { overflow-y:auto; width:min(620px, 100%); }\n' +
+    '    #opt-fullscreen { min-width:0; width:220px; height:36px; font-size:13px; letter-spacing:.08em; padding:0 8px; }\n' +
+    '    #fullscreen-status { font-size:12px; line-height:1.5; color:#9adcff; min-height:18px; }\n' +
+    "    #cf-intro-loading { position:fixed;inset:0;z-index:45;display:grid;place-items:center;background:#0d0514;font:22px 'Glitch Slap';letter-spacing:.2em; }\n" +
+    '    #cf-intro-loading span { color:#aa82ca;animation:cf-preparing-glow 2.8s ease-in-out infinite; }\n' +
+    '    @keyframes cf-preparing-glow { 0%,100% { color:#aa82ca;text-shadow:0 0 2px #8c52b533; } 50% { color:#d6a6ff;text-shadow:0 0 5px #a675d966; } }\n' +
+    '    @media (prefers-reduced-motion:reduce) { #cf-intro-loading span { animation:none;color:#c294e8; } }\n' +
+    '    @media (max-height:600px) {\n' +
+    '        #start-screen.panel-open { padding:16px; }\n' +
+    '        #guide-panel, #options-panel { max-height:calc(100dvh - 32px); padding:16px 22px; }\n' +
+    '        #guide-panel .back { margin-top:12px; }\n' +
+    '    }\n' +
+    '    @media (max-width:650px) { #guide-panel .cf-guide { g'... 1084025 more characters,
+  expected: '<!DOCTYPE html>\n' +
+    '<html lang="en">\n' +
+    '<head>\n' +
+    '<meta charset="utf-8">\n' +
+    '<meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, maximum-scale=1">\n' +
+    '<title>CHARGE FRONT</title>\n' +
+    '<style>\n' +
+    "    @font-face { font-family: 'Glitch Slap'; src: url('Glitch Slap.otf') format('opentype'); }\n" +
+    '\n' +
+    '    html, body { margin:0; padding:0; width:100%; height:100%; overflow:hidden; background:#0d0514; color:#e8dcf2; }\n' +
+    '    #cf-root { position:fixed !important; inset:0 !important; }\n' +
+    '    #cf-root canvas { z-index:1 !important; }\n' +
+    '\n' +
+    '    /* ── Overlays ─────────────────────────────── */\n' +
+    '    .cf-overlay {\n' +
+    '        position:fixed; inset:0; z-index:20;\n' +
+    '        display:flex; flex-direction:column; align-items:center; justify-content:center;\n' +
+    '        background: radial-gradient(ellipse at 50% 30%, rgba(70,20,90,.55), rgba(8,3,14,.96) 70%);\n' +
+    "        text-align:center; font-family:'Glitch Slap'; user-select:none;\n" +
+    '        box-sizing:border-box; overflow-y:auto; padding:20px 0;\n' +
+    '    }\n' +
+    '    .cf-overlay.hidden { display:none; }\n' +
+    '\n' +
+    '    .cf-title {\n' +
+    "        font-family:'Glitch Slap','Segoe UI',Arial,sans-serif;\n" +
+    '        font-size: clamp(42px, 9vw, 120px);\n' +
+    '        letter-spacing:.12em; color:#d6a6ff; text-shadow:0 0 24px rgba(160,60,255,.8), 0 0 60px rgba(120,20,220,.5);\n' +
+    '        margin:0 0 6px; line-height:1;\n' +
+    '    }\n' +
+    "    .cf-sub { font-family:'Glitch Slap','Segoe UI',Arial,sans-serif; letter-spacing:.5em; color:#9c6ad6; font-size:clamp(11px,2vw,18px); margin-bottom:26px; }\n" +
+    '    .cf-brief { max-width:640px; margin:0 22px 26px; color:#c9b8d8; font-size:clamp(12px,1.7vw,16px); line-height:1.6; text-shadow:0 2px 8px #000; }\n' +
+    '    .cf-brief b { color:#e6c8ff; }\n' +
+    '    .cf-briefing { min-height:120px; margin:6px 0 16px; color:#e6d0ff; font-size:clamp(14px,2vw,18px); line-height:1.7; font-style:italic; text-shadow:0 2px 8px #000; }\n' +
+    '    .cf-briefing-sub { color:#8a7aa0; font-size:12px; letter-spacing:.25em; margin-bottom:12px; }\n' +
+    '    .cf-credit { position:absolute; bottom:10px; width:100%; font-size:11px; color:#7c6a90; pointer-events:none; }\n' +
+    '    .cf-sound-hint { bottom:auto; top:12px; text-align:center; letter-spacing:.2em; color:#b99be0; }\n' +
+    '\n' +
+    '    .hidden { display:none !important; }\n' +
+    '\n' +
+    '    /* ── Main menu ────────────────────────────── */\n' +
+    '    .cf-menu { display:flex; flex-direction:column; align-items:stretch; gap:13px; width:320px; margin-top:20px; }\n' +
+    '    .cf-menu-btn {\n' +
+    "        font-family:'Glitch Slap','Segoe UI',Arial,sans-serif; letter-spacing:.18em;\n" +
+    '        font-size:clamp(14px,2vw,20px); color:#e6d0ff; background:rgba(60,24,110,.35);\n' +
+    '        box-sizing:border-box; width:320px; min-width:320px; height:48px; padding:0 24px; cursor:pointer;\n' +
+    '        border:1px solid rgba(160,100,255,.45); border-radius:8px; transition:background .12s, transform .12s, box-shadow .12s;\n' +
+    '    }\n' +
+    '    .cf-menu-btn:hover { background:rgba(120,60,220,.5); transform:translateY(-1px); box-shadow:0 0 22px rgba(150,70,255,.55); }\n' +
+    '    .cf-menu-btn.danger { color:#ffc9c9; border-color:rgba(255,90,110,.5); }\n' +
+    '    .cf-menu-btn.danger:hover { background:rgba(150,30,60,.45); box-shadow:0 0 22px rgba(255,70,100,.45); }\n' +
+    '    #btn-endless:disabled { opacity:.55; color:#a698b5; border-color:#5d526b; background:rgba(40,30,55,.4); cursor:not-allowed; transform:none; box-shadow:none; }\n' +
+    "    .cf-endless-requirement { font:12px/1.45 'Segoe UI',Arial,sans-serif; color:#c1b1cf; margin:-7px 0 0; max-width:320px; }\n" +
+    '    #btn-endless-legacy-continue { font-size:12px; letter-spacing:.06em; }\n' +
+    '    .cf-menu-btn.back { width:320px; min-width:320px; margin:22px auto 0; display:block; }\n' +
+    '\n' +
+    '    .cf-panel-box {\n' +
+    '        background:rgba(12,6,22,.9); border:1px solid rgba(150,90,255,.4); border-radius:12px;\n' +
+    '        padding:22px 30px; max-width:560px; width:92%; text-align:left; color:#c9b8d8;\n' +
+    '    }\n' +
+    "    .cf-panel-box h2 { font-family:'Glitch Slap','Segoe UI',Arial,sans-serif; letter-spacing:.18em; color:#d6a6ff; margin:0 0 14px; text-align:center; }\n" +
+    '    .cf-panel-box .row { display:flex; align-items:center; justify-content:space-between; gap:14px; margin:12px 0; font-size:14px; }\n' +
+    '    .cf-panel-box input[type=range] { width:220px; accent-color:#9c4dff; }\n' +
+    '    .cf-panel-box input[type=checkbox] { width:20px; height:20px; accent-color:#9c4dff; }\n' +
+    '    .cf-credits { font-size:13px; line-height:1.7; }\n' +
+    '    .cf-credits a { color:#d6a6ff; }\n' +
+    '    .cf-quit-note { color:#e6d0ff; font-size:14px; max-width:420px; text-align:center; margin-top:14px; }\n' +
+    '\n' +
+    '    /* ── Controls & Guide panel ───────────────── */\n' +
+    '    .cf-guide { display:grid; grid-template-columns:1fr 1fr; gap:0 32px; font-size:13px; line-height:1.75; }\n' +
+    "    .cf-guide h3 { font-family:'Glitch Slap','Segoe UI',Arial,sans-serif; letter-spacing:.14em; color:#d6a6ff; margin:16px 0 8px; font-size:15px; }\n" +
+    '    .cf-guide h3:first-child { margin-top:0; }\n' +
+    "    .cf-guide .key { display:inline-block; min-width:96px; color:#9adcff; font-family:Consolas,'Courier New',monospace; font-size:12px; }\n" +
+    '    .cf-guide .sub { color:#9a8ab0; font-size:12px; }\n' +
+    '    .cf-guide .cost { color:#e6c8ff; }\n' +
+    '    .cf-guide b { color:#e6c8ff; }\n' +
+    '    #guide-panel { max-width:780px; width:94%; }\n' +
+    '\n' +
+    '    /* main menu: the Three.js vault scene remains visible behind a quiet UI gradient */\n' +
+    '    #start-screen {\n' +
+    '        align-items:flex-start;\n' +
+    '        text-align:left;\n' +
+    '        background:linear-gradient(90deg, rgba(8,3,15,.92) 0%, rgba(12,5,23,.76) 34%, rgba(13,5,24,.28) 65%, rgba(8,3,15,.14) 100%);\n' +
+    '    }\n' +
+    '    #start-screen .cf-title { align-self:flex-start; margin:10vh 0 0 8vw; text-align:left; transform:translateY(-4vh); }\n' +
+    '    #start-screen #menu-buttons { align-self:flex-start; align-items:stretch; margin:3vh 0 0 8vw; }\n' +
+    '    #start-screen .cf-panel-box, #start-screen .cf-quit-note { align-self:center; }\n' +
+    '    #start-screen .cf-credit { text-align:center; }\n' +
+    '\n' +
+    '    /* pause menu: fully opaque so the frozen gameplay HUD is hidden behind it */\n' +
+    '    #pause-screen { background: rgba(7,3,13,0.97); }\n' +
+    '\n' +
+    '    #pause-screen .cf-panel { background:rgba(12,6,22,.92); border:1px solid rgba(150,90,255,.4); border-radius:12px; padding:38px 52px 42px; }\n' +
+    "    #pause-screen h2 { font-family:'Glitch Slap','Segoe UI',Arial,sans-serif; letter-spacing:.2em; color:#d6a6ff; margin:0 0 22px; text-align:center; }\n" +
+    '    #pause-screen p { color:#c9b8d8; margin:4px 0; }\n' +
+    '    #pause-screen .cf-pause-sub { color:#a99cc0; font-size:13px; margin:0 0 18px; }\n' +
+    '    #pause-screen .cf-pause-buttons { display:flex; flex-direction:column; align-items:stretch; gap:13px; width:320px; }\n' +
+    '    #pause-screen .cf-pause-buttons .cf-menu-btn { min-width:320px; padding:0 24px; }\n' +
+    '    @media (max-width: 520px) {\n' +
+    '        .cf-menu, #pause-screen .cf-pause-buttons { width:min(320px, calc(100vw - 40px)); }\n' +
+    '        .cf-menu-btn, .cf-menu-btn.back, #pause-screen .cf-pause-buttons .cf-menu-btn { width:100%; min-width:0; }\n' +
+    '        #start-screen .cf-title, #start-screen #menu-buttons { margin-left:20px; }\n' +
+    '    }\n' +
+    '    .cf-panel-box select { background:#1a0e2e; color:#e6d0ff; border:1px solid rgba(160,100,255,.45); border-radius:6px; padding:6px 10px; font-size:14px; width:220px; }\n' +
+    '    .cf-submenu { text-align:center;box-sizing:border-box; }\n' +
+    '    .cf-submenu .cf-menu { margin:0 auto; }\n' +
+    '    .cf-menu-btn:disabled { opacity:.45;cursor:not-allowed;transform:none;box-shadow:none; }\n' +
+    '    #save-status { color:#9adcff;font-size:12px;line-height:1.5;max-width:460px;margin:12px auto; }\n' +
+    '    #endless-save-status:empty { display:none; }\n' +
+    "    .cf-overlay button, .cf-overlay input, .cf-overlay select, .cf-guide .key { font-family:'Glitch Slap'; }\n" +
+    '    #start-screen.panel-open { padding:32px 16px; overflow:hidden; }\n' +
+    '    #start-screen.panel-open .cf-credit { display:none; }\n' +
+    '    #guide-panel, #options-panel { box-sizing:border-box; max-height:calc(100dvh - 64px); min-height:0; flex-shrink:1; }\n' +
+    '    #guide-panel { display:flex; flex-direction:column; width:min(780px, 100%); overflow:hidden; }\n' +
+    '    #guide-panel h2, #guide-panel .back { flex-shrink:0; }\n' +
+    '    #guide-panel .cf-guide { min-height:0; grid-template-columns:minmax(0,1fr) minmax(0,1fr); overflow-y:auto; overscroll-behavior:contain; scrollbar-gutter:stable; padding:2px 12px 2px 2px; }\n' +
+    '    #guide-panel .cf-guide > div { min-width:0; }\n' +
+    '    #guide-panel .cf-guide:focus-visible { outline:1px solid #9adcff; outline-offset:-1px; }\n' +
+    '    #options-panel { overflow-y:auto; width:min(620px, 100%); }\n' +
+    '    #opt-fullscreen { min-width:0; width:220px; height:36px; font-size:13px; letter-spacing:.08em; padding:0 8px; }\n' +
+    '    #fullscreen-status { font-size:12px; line-height:1.5; color:#9adcff; min-height:18px; }\n' +
+    "    #cf-intro-loading { position:fixed;inset:0;z-index:45;display:grid;place-items:center;background:#0d0514;font:22px 'Glitch Slap';letter-spacing:.2em; }\n" +
+    '    #cf-intro-loading span { color:#aa82ca;animation:cf-preparing-glow 2.8s ease-in-out infinite; }\n' +
+    '    @keyframes cf-preparing-glow { 0%,100% { color:#aa82ca;text-shadow:0 0 2px #8c52b533; } 50% { color:#d6a6ff;text-shadow:0 0 5px #a675d966; } }\n' +
+    '    @media (prefers-reduced-motion:reduce) { #cf-intro-loading span { animation:none;color:#c294e8; } }\n' +
+    '    @media (max-height:600px) {\n' +
+    '        #start-screen.panel-open { padding:16px; }\n' +
+    '        #guide-panel, #options-panel { max-height:calc(100dvh - 32px); padding:16px 22px; }\n' +
+    '        #guide-panel .back { margin-top:12px; }\n' +
+    '    }\n' +
+    '    @media (max-width:650px) { #guide-panel .cf-guide { grid-template-columns:1fr; } .cf-panel-box .row { flex-wrap:wrap; } }\n' +
+    '    #endless-setup-panel { max-width:850px; width:calc(100% - 48px); box-sizing:border-box; padding:20px 24px; }\n' +
+    '    #endless-setup-panel p { font-size:12px; line-height:1.45; margin:8px 0 12px; }\n' +
+    '    .cf-loadout-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }\n' +
+    '    .cf-loadout-group { border:1px solid rgba(150,90,255,.25); border-radius:8px; padding:10px 14px; min-width:0; }\n' +
+    "    .cf-loadout-group h3 { margin:0 0 8px; font:14px 'Glitch Slap','Segoe UI',sans-serif; color:#9adcff; letter-spacing:.14em; }\n" +
+    '    #endless-setup-panel .row { margin:7px 0; font-size:12px; gap:8px; }\n' +
+    '    #endless-setup-panel select { width:210px; max-width:65%; f'... 876047 more characters,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

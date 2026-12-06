@@ -7,16 +7,17 @@ import {pathToFileURL} from 'node:url';
 const {chromium,firefox}=await import(process.env.PLAYWRIGHT_PACKAGE?pathToFileURL(resolve(process.env.PLAYWRIGHT_PACKAGE)).href:'playwright');
 const name=process.argv.includes('firefox')?'firefox':'edge',out=resolve(process.env.CF_ARTIFACT_DIR||'_playtest/m43/results',name);
 assert(!existsSync(out),'Use a fresh evidence destination');mkdirSync(out,{recursive:true});
-const browser=await(name==='firefox'?firefox:chromium).launch(name==='firefox'?{headless:true}:{headless:true,executablePath:process.env.CHROME_PATH||'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',args:['--enable-unsafe-swiftshader','--allow-file-access-from-files']});
+const browser=await(name==='firefox'?firefox:chromium).launch(name==='firefox'?{headless:true,...(process.env.FIREFOX_PATH?{executablePath:process.env.FIREFOX_PATH}:{})}:{headless:true,executablePath:process.env.CHROME_PATH||'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',args:['--enable-unsafe-swiftshader','--allow-file-access-from-files']});
 const page=await browser.newPage({viewport:{width:1280,height:720}}),report={browser:name,states:[],layouts:[],errors:[]};
 page.on('pageerror',e=>report.errors.push(e.message));
-const url=pathToFileURL(resolve('chargefront.html'));url.searchParams.set('perfDiagnostics','1');
+const url=process.env.CF_RESULTS_URL?new URL(process.env.CF_RESULTS_URL):pathToFileURL(resolve('chargefront.html'));url.searchParams.set('perfDiagnostics','1');
 const ready=()=>page.waitForFunction(()=>window.__cf?.renderer,undefined,{timeout:120000});
 async function boot(){await page.goto(url.href,{waitUntil:'domcontentloaded',timeout:120000});await ready();}
 async function quiet(){await page.evaluate(()=>{__cf.setNoSpawn(true);__cf.setNoAggro(true);__cf.clearTestEnemies();__cf.pause(true);});}
 async function capture(label){await page.locator('#cf-perf-diagnostics').evaluate(el=>el.style.display='none');await page.screenshot({path:resolve(out,label+'.png')});}
 async function observe(label){const row=await page.evaluate(()=>({mission:__cf.missionId,phase:__cf.phaseName,...__cf.resultInfo(),chapters:structuredClone(__cf.campaignRun.chapterStats||[]),save:localStorage.cf_campaign_v1||null,endless:localStorage.cf_endless_v1||null,dom:document.querySelector('#campaign-result-screen').innerText}));report.states.push({label,...row});console.log('RESULTS',name,label,row.phase);return row;}
 async function validateResult(){
+ await page.waitForFunction(()=>window.__cf&&!__cf.endingInfo?.(),undefined,{timeout:30000}); // CP4-H: await the terminal presentation; all debrief assertions remain.
  const r=await page.evaluate(()=>__cf.resultInfo().payload);assert(r);
  assert(await page.locator('#campaign-result-screen').isVisible());assert.equal(await page.locator('#campaign-result-title').innerText(),r.title);
  for(const s of r.stats)assert.equal(await page.locator(`[data-stat="${s.id}"] dd`).innerText(),s.value);
@@ -84,8 +85,8 @@ try{
  await page.evaluate(()=>{__cf.setInvulnerable(false);__cf.player.shield=0;__cf.damagePlayer(10000);});const gameOver=await validateResult();assert.equal(gameOver.wave,1);assert.equal(gameOver.cleared,0);assert.equal(gameOver.totals.kills,1);assert.equal(gameOver.stats.find(s=>s.id==='time').value,'1:01:15');assert.equal(await page.evaluate(()=>localStorage.getItem('cf_endless_v1')),null);assert.equal(await page.evaluate(()=>localStorage.getItem('cf_endless_v1.backup')),null);
  assert.equal(await page.evaluate(()=>localStorage.cf_campaign_v1),completedBytes);await observe('Endless resumed Game Over');await layouts('endless-game-over');
  await page.locator('#btn-result-retry').click();await page.waitForFunction(()=>__cf.phaseName==='ENDLESS');await quiet();const restarted=await page.evaluate(()=>__cf.resultInfo().current);assert.deepEqual({...restarted,activeSeconds:0},{activeSeconds:0,kills:0,cartridgesCrafted:0,medkitsCrafted:0});assert(restarted.activeSeconds<1);assert.equal(await page.evaluate(()=>__cf.endless.wave),0);assert.equal(await page.evaluate(()=>__cf.endless.arena.id),waveSave.arena);assert.equal(await page.evaluate(()=>__cf.resultInfo().payload),null);
- // Successful Endless extraction at six-wave milestone through real K input.
-  await page.evaluate(()=>{const c=__cf;for(let wave=0;wave<6;wave++){c.advanceEncounterSystems(12);c.startWave();c.endless.budgetLeft=0;c.advanceEncounterSystems(0);}c.move(406-c.player.pos.x,400-c.player.pos.y);c.pause(false);});
+ // Successful Endless extraction at DNA Milestone 50 (CP4-E-R2-R; was a six-wave milestone) through real K input.
+  await page.evaluate(()=>{const c=__cf;for(let wave=0;wave<6;wave++){c.advanceEncounterSystems(12);c.startWave();c.endless.budgetLeft=0;c.advanceEncounterSystems(0);}c.giveDna(150);c.bankDna();c.move(406-c.player.pos.x,400-c.player.pos.y);c.pause(false);});   // CP4-E-R2-R: extraction needs DNA Milestone 50 (150 banked), not wave 6
  await page.keyboard.press('k');await page.waitForFunction(()=>__cf.phaseName==='DONE');const extracted=await validateResult();assert.equal(extracted.wave,6);assert.equal(extracted.cleared,6);assert.equal(extracted.success,true);await observe('Endless successful extraction');await capture('endless-extracted');
  await page.waitForTimeout(2100);await page.keyboard.press('Space');await page.waitForFunction(()=>__cf.phaseName==='ENDLESS');await quiet();assert.equal(await page.evaluate(()=>__cf.resultInfo().current.kills),0);await page.evaluate(()=>{__cf.player.shield=0;__cf.damagePlayer(10000);});await validateResult();await page.locator('#btn-result-menu').click();await ready();assert(await page.locator('#menu-buttons').isVisible());assert.equal(await page.evaluate(()=>localStorage.cf_campaign_v1),completedBytes);
  // Restore an existing living Campaign checkpoint, then native Continue and finish.

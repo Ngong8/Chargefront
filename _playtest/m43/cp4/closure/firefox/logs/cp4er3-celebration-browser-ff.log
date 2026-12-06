@@ -1,0 +1,30 @@
+GENUINE-49-TO-50 firefox after {"b49":{"m":49,"plays":0,"active":false},"timeline":[{"ms":5,"t":0.08,"active":true,"beam":false,"ring":true,"rr":false,"light":6.28,"core":0.6,"dlg":"extraction_unlocked","dt":-0.33},{"ms":136,"t":0.18,"active":true,"beam":false,"ring":true,"rr":false,"light":9.07,"core":0.6,"dlg":"extraction_unlocked","dt":-0.23},{"ms":265,"t":0.3,"active":true,"beam":false,"ring":true,"rr":false,"light":11.49,"core":0.6,"dlg":"extraction_unlocked","dt":-0.12},{"ms":426,"t":0.43,"active":true,"beam":false,"ring":true,"rr":false,"light":12.68,"core":0.6,"dlg":"extraction_unlocked","dt":0.02},{"ms":862,"t":0.8,"active":true,"beam":true,"ring":true,"rr":true,"light":6.78,"core":1.5,"dlg":"extraction_unlocked"
+CHECK FAIL genuine-49-to-50 No new SFX voices beyond the existing milestone cue: ["sampleOnline","accessOk"]
++ actual - expected
+
+  [
+    'accessOk',
++   'sampleOnline'
+  ]
+
+NO-REPLAY-AFTER-50 firefox after {"p1":1,"d1":2.5999999999999956,"p2":1,"p3":1,"active":false,"m":61,"dialogue":{"source":"extraction_unlocked","lines":["VEX: DNA threshold reached. Extraction is now available.","ROOK: Your call, Commander. We can pull out or keep fighting."],"t":4.8333333333333215}}
+CHECK PASS no-replay-after-50
+SKIP-ACROSS-50 firefox after {"pre":1,"post":2,"m":52,"active":true}
+CHECK PASS skip-across-50
+FRESH-RUN firefox after {"reset":{"active":false,"t":-1,"fx":null,"dialogue":null},"mid":0,"after":1}
+CHECK PASS fresh-run
+DIALOGUE-TEXT firefox after {"lines":["VEX: DNA threshold reached. Extraction is now available.","ROOK: Your call, Commander. We can pull out or keep fighting."]}
+CHECK PASS dialogue-text
+RETRY firefox after {"reset":{"active":false,"t":-1,"fx":null,"dialogue":null},"mid":0,"after":1,"m":50}
+CHECK PASS retry
+DIALOGUE-QUEUE firefox after {"lines":["KADE: Another important line.","VEX: DNA threshold reached. Extraction is now available.","ROOK: Your call, Commander. We can pull out or keep fighting."],"t":1.100000000000001}
+CHECK PASS dialogue-queue
+INPUT-LIVE firefox after {"inputBefore":{"x":415,"y":400,"mag":50,"active":true},"inputAfter":{"x":415.5,"y":400,"mag":49,"active":true}}
+CHECK PASS input-live
+CONTINUE firefox after {"m49":49,"c49":{"plays":0,"active":false,"dialogue":null},"cb":{"plays":1,"active":true},"m50":50,"c50":{"plays":0,"active":false,"dialogue":null,"fx":null},"c50b":{"active":false,"dialogue":null}}
+CHECK PASS continue
+REDUCED-MOTION firefox after {"rmc":{"reduced":true,"active":true,"fx":null,"dialogue":"extraction_unlocked","plays":1}}
+CHECK PASS reduced-motion
+FRAME-COST firefox after {"idle":{"avg":64.03,"p95":116.42,"max":140},"during":{"avg":68.67,"p95":110.12,"max":212.66},"stillActiveAtStart":2}
+CHECK PASS frame-cost
+FAIL CP4-D browser firefox after r3-celebration

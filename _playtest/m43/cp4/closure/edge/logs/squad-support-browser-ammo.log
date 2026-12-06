@@ -1,0 +1,32 @@
+AMMOELIGIBILITYMATRIX edge after {"rows":24,"failures":0,"sample":[{"downed":false,"reserve":0,"cap":4,"cartridges":0,"dCart":0,"dReserve":0,"notes":"No reserve cartridges to give","promptOk":false,"promptCode":"no_cartridges","promptLabel":"NO CARTRIDGES"},{"downed":false,"reserve":0,"cap":4,"cartridges":1,"dCart":1,"dReserve":1,"notes":"Gave 1 cartridge to ROOK","promptOk":true,"promptCode":"eligible","promptLabel":"[T] GIVE CARTRIDGE (RES 0/4)"},{"downed":false,"reserve":0,"cap":4,"cartridges":5,"dCart":1,"dReserve":1,"notes":"Gave 1 cartridge to ROOK","promptOk":true,"promptCode":"eligible","promptLabel":"[T] GIVE CARTRIDGE (RES 0/4)"}]}
+CHECK PASS ammoEligibilityMatrix
+AMMORAPIDREMOTE edge after {"res":[1,2,0],"cart":6,"caps":[4,4,4],"notes":[]}
+CHECK FAIL ammoRapidRemote Expected values to be strictly equal:
+
+6 !== 0
+
+AMMOREMOTEORDER edge after {"res":[2,2,1],"cart":4,"notes":[]}
+CHECK FAIL ammoRemoteOrder lowest reserve first, ties in squad order: 
++ actual - expected
+
++ []
+- [
+-   'KADE',
+-   'ROOK',
+-   'VEX',
+-   'KADE'
+- ]
+
+AMMOAIMEDFULLREPEAT edge after {"res":[4,0,1],"cart":5,"aim":0}
+CHECK PASS ammoAimedFullRepeat
+AMMORELOADLIFECYCLE edge after {"transferDuringReload":{"mid":{"reserve":2,"cart":2},"after":{"mag":50,"reserve":1,"reloading":false,"cart":2},"magSize":50},"downedMidReload":{"downBefore":2,"downAfter":{"reserve":2,"mag":0,"reloading":true},"afterRevive":{"mag":70,"reserve":1,"reloading":false},"magSize":70},"reviveKeepsAmmo":{"mag":17,"reserve":3},"combatReloads":{"reloadsDone":2,"fired":126,"finalMag":24,"finalReserve":0,"magSize":50,"badDelta":0,"emptyTicks":0,"expectedFired":126}}
+CHECK PASS ammoReloadLifecycle
+AMMOCRAFTANDNOREFILL edge after {"craft":{"cart":12,"scraps":84,"crafted":84},"idle0":{"cart":12,"res":[0,0,0]},"idle1":{"cart":12,"res":[0,0,0]}}
+CHECK PASS ammoCraftAndNoRefill
+AMMOCONTINUEINTEGRITY edge after {"saved":{"cart":3,"squad":[{"mag":17,"reserve":1,"downed":false},{"mag":0,"reserve":3,"downed":false},{"mag":31,"reserve":0,"downed":true}]},"restored":{"cart":3,"squad":[{"mag":17,"reserve":1,"downed":false},{"mag":0,"reserve":3,"downed":false},{"mag":31,"reserve":0,"downed":true}],"reloading":[false,false,false]}}
+CHECK PASS ammoContinueIntegrity
+AMMOTAMPEREDSAVEBOUNDS edge after {"tamper":1,"bounded":[{"mag":30,"reserve":4,"magSize":30,"cap":4},{"mag":0,"reserve":0,"magSize":70,"cap":4},{"mag":31,"reserve":2,"magSize":50,"cap":4}]}
+CHECK PASS ammoTamperedSaveBounds
+AMMOENDLESSCONTINUE edge after {"endlessLegit":{"cart":5,"squad":[{"mag":17,"reserve":1,"magSize":20,"cap":4},{"mag":3,"reserve":3,"magSize":32,"cap":4},{"mag":31,"reserve":0,"magSize":50,"cap":4}]},"endlessTamper":{"cart":12,"squad":[{"mag":20,"reserve":4,"magSize":20,"cap":4},{"mag":0,"reserve":0,"magSize":32,"cap":4},{"mag":31,"reserve":2,"magSize":50,"cap":4}]}}
+CHECK PASS ammoEndlessContinue
+FAIL CP4-D browser edge after ammo

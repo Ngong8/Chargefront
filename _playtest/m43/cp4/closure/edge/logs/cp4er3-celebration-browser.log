@@ -1,0 +1,30 @@
+GENUINE-49-TO-50 edge after {"b49":{"m":49,"plays":0,"active":false},"timeline":[{"ms":29,"t":0.2,"active":true,"beam":false,"ring":true,"rr":false,"light":9.49,"core":0.6,"dlg":"extraction_unlocked","dt":-0.22},{"ms":221,"t":0.27,"active":true,"beam":false,"ring":true,"rr":false,"light":10.92,"core":0.6,"dlg":"extraction_unlocked","dt":-0.15},{"ms":355,"t":0.45,"active":true,"beam":false,"ring":true,"rr":false,"light":12.7,"core":0.6,"dlg":"extraction_unlocked","dt":0.03},{"ms":1407,"t":1.25,"active":true,"beam":true,"ring":false,"rr":true,"light":3.7,"core":2.16,"dlg":"extraction_unlocked","dt":0.83},{"ms":1999,"t":1.83,"active":true,"beam":true,"ring":false,"rr":false,"light":3.7,"core":1.74,"dlg":"extraction_unlock
+CHECK FAIL genuine-49-to-50 No new SFX voices beyond the existing milestone cue: ["sampleOnline","accessOk"]
++ actual - expected
+
+  [
+    'accessOk',
++   'sampleOnline'
+  ]
+
+NO-REPLAY-AFTER-50 edge after {"p1":1,"d1":2.583333333333329,"p2":1,"p3":1,"active":false,"m":61,"dialogue":{"source":"extraction_unlocked","lines":["VEX: DNA threshold reached. Extraction is now available.","ROOK: Your call, Commander. We can pull out or keep fighting."],"t":4.899999999999988}}
+CHECK PASS no-replay-after-50
+SKIP-ACROSS-50 edge after {"pre":1,"post":2,"m":52,"active":true}
+CHECK PASS skip-across-50
+FRESH-RUN edge after {"reset":{"active":false,"t":-1,"fx":null,"dialogue":null},"mid":0,"after":1}
+CHECK PASS fresh-run
+DIALOGUE-TEXT edge after {"lines":["VEX: DNA threshold reached. Extraction is now available.","ROOK: Your call, Commander. We can pull out or keep fighting."]}
+CHECK PASS dialogue-text
+RETRY edge after {"reset":{"active":false,"t":-1,"fx":null,"dialogue":null},"mid":0,"after":1,"m":50}
+CHECK PASS retry
+DIALOGUE-QUEUE edge after {"lines":["KADE: Another important line.","VEX: DNA threshold reached. Extraction is now available.","ROOK: Your call, Commander. We can pull out or keep fighting."],"t":1.100000000000001}
+CHECK PASS dialogue-queue
+INPUT-LIVE edge after {"inputBefore":{"x":415,"y":400,"mag":50,"active":false},"inputAfter":{"x":415.5,"y":400,"mag":48,"active":false}}
+CHECK FAIL input-live Celebrating while input is tested
+CONTINUE edge after {"m49":49,"c49":{"plays":0,"active":false,"dialogue":null},"cb":{"plays":1,"active":true},"m50":50,"c50":{"plays":0,"active":false,"dialogue":null,"fx":null},"c50b":{"active":false,"dialogue":null}}
+CHECK PASS continue
+REDUCED-MOTION edge after {"rmc":{"reduced":true,"active":true,"fx":null,"dialogue":"extraction_unlocked","plays":1}}
+CHECK PASS reduced-motion
+FRAME-COST edge after {"idle":{"avg":44.82,"p95":54.3,"max":71.9},"during":{"avg":42,"p95":54.6,"max":142},"stillActiveAtStart":2}
+CHECK PASS frame-cost
+FAIL CP4-D browser edge after r3-celebration

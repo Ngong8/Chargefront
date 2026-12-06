@@ -1,0 +1,27 @@
+M3_MISSION_SELECT edge after {"drones":[{"x":372,"y":708,"sky":0,"src":"authored","ambient":true},{"x":349,"y":728,"sky":0,"src":"authored","ambient":true},{"x":336,"y":716,"sky":0,"src":"authored","ambient":true},{"x":348,"y":706,"sky":0,"src":"authored","ambient":true}],"runners":0,"total":4,"flag":true,"mission":"sample_zero","phase":"M3_ENTER_LAB","sky":{"max":0,"ever":0}}
+CHECK PASS m3_mission_select
+M3_GARRISON_POSITIONS edge after {"spots":[[372,708],[349,728],[336,716],[348,706]]}
+CHECK PASS m3_garrison_positions
+M3_RETRY edge after {"drones":[{"x":372,"y":708,"sky":0,"src":"authored","ambient":true},{"x":349,"y":728,"sky":0,"src":"authored","ambient":true},{"x":336,"y":716,"sky":0,"src":"authored","ambient":true},{"x":348,"y":706,"sky":0,"src":"authored","ambient":true}],"runners":0,"total":4,"flag":true,"mission":"sample_zero","phase":"M3_ENTER_LAB","sky":{"max":0,"ever":0}}
+CHECK PASS m3_retry
+M3_CONTINUE edge after {"drones":[{"x":349,"y":728,"sky":0,"src":"authored","ambient":true},{"x":336,"y":716,"sky":0,"src":"authored","ambient":true},{"x":348,"y":706,"sky":0,"src":"authored","ambient":true}],"runners":0,"total":3,"flag":true,"mission":"sample_zero","phase":"M3_ENTER_LAB"}
+CHECK PASS m3_continue
+M3_FROM_M2 edge after {"drones":[{"x":372,"y":708,"sky":0,"src":"authored","ambient":true},{"x":349,"y":728,"sky":0,"src":"authored","ambient":true},{"x":336,"y":716,"sky":0,"src":"authored","ambient":true},{"x":348,"y":706,"sky":0,"src":"authored","ambient":true}],"runners":0,"total":4,"flag":true,"mission":"sample_zero","phase":"M3_ENTER_LAB","sky":{"max":0,"ever":0}}
+CHECK PASS m3_from_m2
+RUNNER_STILL_AVAILABLE edge after {"ok":true}
+CHECK PASS runner_still_available
+TURRET_LAYOUT edge after [{"pos":[355,762],"hp":120,"destroyed":false,"active":false,"shots":0},{"pos":[372,764],"hp":120,"destroyed":false,"active":false,"shots":0}]
+CHECK PASS turret_layout
+TURRETS_RESTORED edge after [{"pos":[355,762],"hp":120,"destroyed":false,"active":true,"shots":0},{"pos":[372,764],"hp":120,"destroyed":false,"active":true,"shots":0}]
+CHECK PASS turrets_restored
+TURRET_BALANCE_AND_PRIORITY edge after {"hp":235.50000000000009,"focus":"t1","shots":10,"dmg":[14,14,14,14,14,14,14,14,14,14],"turretHp":[36,120],"attacks":3}
+CHECK PASS turret_balance_and_priority
+DRONE_PRIORITISES_TURRET edge after {"focusTurret":true,"hpBefore":[36,120],"hpAfter":[36,48]}
+CHECK PASS drone_prioritises_turret
+TURRET_DESTRUCTION edge after {"destroyed":{"r0":{"hp":0,"destroyed":true,"active":false},"states":[{"pos":[355,762],"hp":0,"destroyed":true,"active":false,"shots":13},{"pos":[372,764],"hp":120,"destroyed":false,"active":true,"shots":13}],"shotsBefore":13},"afterKill":{"states":[{"pos":[355,762],"hp":0,"destroyed":true,"active":false,"shots":13},{"pos":[372,764],"hp":120,"destroyed":false,"active":true,"shots":16}],"focus0":false}}
+CHECK PASS turret_destruction
+TURRET_DESTROYED_PERSISTS edge after [{"pos":[355,762],"hp":0,"destroyed":true,"active":false,"shots":13},{"pos":[372,764],"hp":120,"destroyed":false,"active":true,"shots":16}]
+CHECK PASS turret_destroyed_persists
+TURRET_HP_RESET_ON_NEW_RUN edge after [{"pos":[355,762],"hp":120,"destroyed":false,"active":false,"shots":13},{"pos":[372,764],"hp":120,"destroyed":false,"active":false,"shots":16}]
+CHECK PASS turret_hp_reset_on_new_run
+PASS CP4-D browser edge after fr3-state

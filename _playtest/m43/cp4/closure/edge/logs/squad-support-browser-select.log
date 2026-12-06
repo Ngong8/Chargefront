@@ -1,0 +1,6 @@
+TSELECT edge after [{"label":"centered","W":1280,"H":720,"fov":75,"dist":3,"offsetPx":[0,0],"gapPx":0,"tolPx":59.5,"legacyHit":true,"candidateAim":0,"recipient":0,"spent":1,"toast":"Gave 1 cartridge to ROOK","delta":[1,0,0]},{"label":"offset-inside-legacy","W":1280,"H":720,"fov":75,"dist":3,"offsetPx":[21.8,0.1],"gapPx":0,"tolPx":59.5,"legacyHit":true,"candidateAim":0,"recipient":0,"spent":1,"toast":"Gave 1 cartridge to ROOK","delta":[1,0,0]},{"label":"offset-beyond-legacy-inside-new","W":1280,"H":720,"fov":75,"dist":3,"offsetPx":[105.8,0],"gapPx":51.5,"tolPx":59.5,"legacyHit":false,"candidateAim":0,"recipient":0,"spent":1,"toast":"Gave 1 cartridge to ROOK","delta":[1,0,0]},{"label":"offset-just-outside-new","
+CHECK FAIL tSelect outside the tolerance falls back to the remote recipient, never a wrong aimed one {"label":"offset-just-outside-new","W":1280,"H":720,"fov":75,"dist":3,"offsetPx":[123.8,0],"gapPx":69.5,"tolPx":59.5,"legacyHit":false,"candidateAim":null,"recipient":0,"spent":1,"toast":"Gave 1 cartridge to ROOK (lowest reserve within 5 m)","delta":[1,0,0]}
+
+0 !== 2
+
+FAIL CP4-D browser edge after select

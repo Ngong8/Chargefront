@@ -1,0 +1,17 @@
+edge after click {"before":{"track":"safe","music":[],"ctx":["suspended"],"hint":true},"after":{"track":"safe","music":[{"paused":false,"t":3.8,"vol":0.486,"ready":4}],"ctx":["suspended","running"],"hint":false,"ms":10076},"laterPlaying":1}
+edge after key {"before":{"track":"safe","music":[],"ctx":["suspended"],"hint":true},"after":{"track":"safe","music":[{"paused":false,"t":3.91,"vol":0.486,"ready":4}],"ctx":["suspended","running"],"hint":false,"ms":10068},"laterPlaying":1}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: click: every AudioContext running: suspended,running
+    at file:///C:/Users/User/AppData/Local/Temp/claude/s/341787491385/scratchpad/head/tests/audio-unlock.mjs:65:10 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

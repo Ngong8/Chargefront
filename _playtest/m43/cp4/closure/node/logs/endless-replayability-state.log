@@ -1,0 +1,17 @@
+node:fs:2483
+    return binding.writeFileUtf8(
+                   ^
+
+Error: ENOENT: no such file or directory, open 'C:\Users\User\AppData\Local\Temp\claude\s\341787491385\scratchpad\art\endless-replayability-state-1796567548713\seeded.json'
+    at writeFileSync (node:fs:2483:20)
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/endless-replayability-state.mjs:76:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\User\\AppData\\Local\\Temp\\claude\\s\\341787491385\\scratchpad\\art\\endless-replayability-state-1796567548713\\seeded.json'
+}
+
+Node.js v24.20.0

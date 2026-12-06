@@ -1,0 +1,121 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Default/Endless drop table remains exact
++ actual - expected
+
+  {
+    artillery: {
++     chance: 0.5525,
+-     chance: 0.65,
+      max: 6,
+      min: 4
+    },
+    boss: {
++     chance: 0.85,
+-     chance: 1,
+      max: 14,
+      min: 10
+    },
+    brute: {
++     chance: 0.5525,
+-     chance: 0.65,
+      max: 6,
+      min: 4
+    },
+    carrier: {
++     chance: 0.595,
+-     chance: 0.7,
+      max: 6,
+      min: 5
+    },
+    drone: {
++     chance: 0.3825,
+-     chance: 0.45,
+      max: 4,
+      min: 3
+    },
+    runner: {
++     chance: 0.272,
+-     chance: 0.32,
+      max: 3,
+      min: 2
+    },
+    screecher: {
++     chance: 0.3825,
+-     chance: 0.45,
+      max: 4,
+      min: 3
+    },
+    shielded: {
++     chance: 0.425,
+-     chance: 0.5,
+      max: 5,
+      min: 3
+    },
+    skitter: {
++     chance: 0.272,
+-     chance: 0.32,
+      max: 3,
+      min: 2
+    },
+    spitter: {
++     chance: 0.3825,
+-     chance: 0.45,
+      max: 4,
+      min: 3
+    },
+    support: {
++     chance: 0.4675,
+-     chance: 0.55,
+      max: 5,
+      min: 4
+    },
+    tunneler: {
++     chance: 0.51,
+-     chance: 0.6,
+      max: 5,
+      min: 4
+    }
+  }
+
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/cp2r-state.mjs:13:8
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: {
+    skitter: { chance: 0.272, min: 2, max: 3 },
+    runner: { chance: 0.272, min: 2, max: 3 },
+    spitter: { chance: 0.3825, min: 3, max: 4 },
+    screecher: { chance: 0.3825, min: 3, max: 4 },
+    drone: { chance: 0.3825, min: 3, max: 4 },
+    shielded: { chance: 0.425, min: 3, max: 5 },
+    tunneler: { chance: 0.51, min: 4, max: 5 },
+    support: { chance: 0.4675, min: 4, max: 5 },
+    brute: { chance: 0.5525, min: 4, max: 6 },
+    artillery: { chance: 0.5525, min: 4, max: 6 },
+    carrier: { chance: 0.595, min: 5, max: 6 },
+    boss: { chance: 0.85, min: 10, max: 14 }
+  },
+  expected: {
+    skitter: { chance: 0.32, min: 2, max: 3 },
+    runner: { chance: 0.32, min: 2, max: 3 },
+    spitter: { chance: 0.45, min: 3, max: 4 },
+    screecher: { chance: 0.45, min: 3, max: 4 },
+    drone: { chance: 0.45, min: 3, max: 4 },
+    shielded: { chance: 0.5, min: 3, max: 5 },
+    tunneler: { chance: 0.6, min: 4, max: 5 },
+    support: { chance: 0.55, min: 4, max: 5 },
+    brute: { chance: 0.65, min: 4, max: 6 },
+    artillery: { chance: 0.65, min: 4, max: 6 },
+    carrier: { chance: 0.7, min: 5, max: 6 },
+    boss: { chance: 1, min: 10, max: 14 }
+  },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

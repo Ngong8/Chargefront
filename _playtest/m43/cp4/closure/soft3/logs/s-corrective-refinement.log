@@ -1,0 +1,9 @@
+SOFT-ASSERT-FAILS 0
+file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/corrective-refinement.mjs:172
+        assert(resources.y<crafting.y&&crafting.y<keys.y); assert(keys.y<274-8);
+                                    ^
+
+TypeError: Cannot read properties of undefined (reading 'y')
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/corrective-refinement.mjs:172:37
+
+Node.js v24.20.0

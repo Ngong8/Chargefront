@@ -1,0 +1,60 @@
+[
+  {
+    "test": "cp4h-extraction-perf",
+    "args": [
+      "--persistent",
+      "--incoming"
+    ],
+    "name": "persistent-edge-before",
+    "out": "_playtest/m43/cp4/h-20261115/persistent-edge-before",
+    "status": 0
+  },
+  {
+    "test": "cp4h-extraction-perf",
+    "args": [
+      "--persistent"
+    ],
+    "name": "persistent-edge-after",
+    "out": "_playtest/m43/cp4/h-20261115/persistent-edge-after",
+    "status": 0
+  },
+  {
+    "test": "cp4h-extraction-perf",
+    "args": [
+      "firefox",
+      "--persistent",
+      "--incoming"
+    ],
+    "name": "persistent-firefox-before",
+    "out": "_playtest/m43/cp4/h-20261115/persistent-firefox-before",
+    "status": 0
+  },
+  {
+    "test": "cp4h-extraction-perf",
+    "args": [
+      "firefox",
+      "--persistent"
+    ],
+    "name": "persistent-firefox-after",
+    "out": "_playtest/m43/cp4/h-20261115/persistent-firefox-after",
+    "status": 0
+  },
+  {
+    "test": "cp4gr2-aim",
+    "args": [
+      "firefox"
+    ],
+    "name": "aim-retest-firefox",
+    "out": "_playtest/m43/cp4/h-20261115/aim-retest-firefox",
+    "status": 0
+  },
+  {
+    "test": "cp4h-results-flow",
+    "args": [
+      "firefox"
+    ],
+    "name": "results-retest-firefox",
+    "out": "_playtest/m43/cp4/h-20261115/results-retest-firefox",
+    "status": 0
+  }
+]

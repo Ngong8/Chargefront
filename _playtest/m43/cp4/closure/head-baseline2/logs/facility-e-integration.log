@@ -1,0 +1,23 @@
+INTEGRATION edge M1-to-M2-carried {"mission":"power_through","phase":"MOVE_R1","command":"assist","chapters":[{"missionId":"dead_signal","kills":7,"activeSeconds":111,"cartridgesCrafted":2,"medkitsCrafted":1,"mainCompleted":8,"optionalCount":0}]}
+INTEGRATION edge M2-to-M3-carried {"mission":"sample_zero","phase":"M3_ENTER_LAB","command":"assist","chapters":[{"missionId":"dead_signal","mainCompleted":8,"optionalCount":0,"activeSeconds":111,"kills":7,"cartridgesCrafted":2,"medkitsCrafted":1},{"missionId":"power_through","kills":9,"activeSeconds":222,"cartridgesCrafted":0,"medkitsCrafted":0,"mainCompleted":6,"optionalCount":0}]}
+INTEGRATION edge cold-M3-geometry-and-chapters {"mission":"sample_zero","phase":"M3_OVERRIDE","command":"assist","chapters":[{"missionId":"dead_signal","mainCompleted":8,"optionalCount":0,"activeSeconds":111,"kills":7,"cartridgesCrafted":2,"medkitsCrafted":1},{"missionId":"power_through","kills":9,"activeSeconds":222,"cartridgesCrafted":0,"medkitsCrafted":0,"mainCompleted":6,"optionalCount":0}]}
+INTEGRATION edge native-ASSIST-FOLLOW {"mission":"sample_zero","phase":"M3_OVERRIDE","command":"assist","chapters":[{"missionId":"dead_signal","mainCompleted":8,"optionalCount":0,"activeSeconds":111,"kills":7,"cartridgesCrafted":2,"medkitsCrafted":1},{"missionId":"power_through","kills":9,"activeSeconds":222,"cartridgesCrafted":0,"medkitsCrafted":0,"mainCompleted":6,"optionalCount":0}]}
+INTEGRATION edge native-SPREAD {"mission":"sample_zero","phase":"M3_OVERRIDE","command":"spread","chapters":[{"missionId":"dead_signal","mainCompleted":8,"optionalCount":0,"activeSeconds":111,"kills":7,"cartridgesCrafted":2,"medkitsCrafted":1},{"missionId":"power_through","kills":9,"activeSeconds":222,"cartridgesCrafted":0,"medkitsCrafted":0,"mainCompleted":6,"optionalCount":0}]}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(spread.squad.every(m=>Math.hypot(m.formation.x-spread.player[0],m.formation.y-spread.player[1])>10))
+
+    at file:///C:/Users/User/AppData/Local/Temp/claude/s/341787491385/scratchpad/head/tests/facility-e-integration.mjs:19:109 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

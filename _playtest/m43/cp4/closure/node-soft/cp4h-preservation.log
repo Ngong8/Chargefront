@@ -1,0 +1,7 @@
+PASS CP4-H protected regions enemy_stats, bay_layout_config, bay_launch_route, drone_burst, attack_policy, upgrade_prices, dna_ladder, crafting, reward_emission, results_layout
+SOFT-ASSERT-FAILS 5
+ - attack_policy remains unchanged  @ tests/cp4h-preservation.mjs:19:87
+ - upgrade_prices remains unchanged  @ tests/cp4h-preservation.mjs:19:87
+ - dna_ladder remains unchanged  @ tests/cp4h-preservation.mjs:19:87
+ - crafting remains unchanged  @ tests/cp4h-preservation.mjs:19:87
+ - results_layout remains unchanged  @ tests/cp4h-preservation.mjs:19:87

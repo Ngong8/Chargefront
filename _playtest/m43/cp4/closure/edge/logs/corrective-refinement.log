@@ -1,0 +1,24 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
++ []
+- [
+-   'RES 0',
+-   'RES 1',
+-   'RES 2'
+- ]
+
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/corrective-refinement.mjs:162:80 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [],
+  expected: [ 'RES 0', 'RES 1', 'RES 2' ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

@@ -41,7 +41,7 @@ try {
     await campaignClick(page); await page.locator('[data-sound-mode="full"]').click(); await page.locator('#btn-sound-start').click();
     await page.waitForFunction(() => !!__cf.intro, undefined, { timeout: 120000 });
     await page.waitForFunction(() => !__cf.intro.prewarmPending, undefined, { timeout: 120000 });
-    await page.keyboard.press('Space'); await quiet();
+    await page.keyboard.press('Enter'); await quiet();
     assert.deepEqual(await page.evaluate(() => __cf.combat.slots), ['rifle', 'scatter']);
     assert.deepEqual(await page.evaluate(() => __cf.weaponDefinitions.map(w => w.id)), ['rifle', 'scatter', 'arc', 'plasma']);
     // Unlock authored missions via existing completion hooks, retaining continuity.
@@ -179,7 +179,7 @@ try {
     await page.keyboard.press('v'); await page.waitForFunction(() => __cf.combat.cartridges === 2);
     assert.equal((await snap()).cartridges, 2); await select(1); assert.equal((await snap()).cartridges, 2);
     results.sharedSupply = await page.evaluate(() => {
-        const m=__cf.squad[0]; m.reserve=3; const before=__cf.combat.cartridges;
+        const m=__cf.squad[0]; m.pos.x=__cf.player.pos.x+2; m.pos.y=__cf.player.pos.y; m.z=__cf.terrainHeight(m.pos.x,m.pos.y); m.reserve=3; const before=__cf.combat.cartridges;   // CP4-M-R1: a transfer needs the squadmate within 5 m and in sight
         __cf.giveSquadAmmo(0); return {before,after:__cf.combat.cartridges,squadReserve:m.reserve};
     });
     assert.deepEqual(results.sharedSupply,{before:2,after:1,squadReserve:4});
@@ -196,7 +196,7 @@ try {
     await page.waitForFunction(() => __cf.endless.wave === 0 && __cf.player.weapon.id === 'rifle' && __cf.player.hp === 100);
     results.restart = await page.evaluate(() => ({ config: __cf.endlessConfiguration, combat: __cf.combat.snapshot(), ammoSize: __cf.combat.weapons.rifle.magSize, save: localStorage.cf_campaign_v1 }));
     assert.equal(results.restart.save, saveBefore); assert.deepEqual(results.restart.config, results.deployment.config);
-    assert.deepEqual(results.restart.combat.weapons, { rifle: { mag: 50 }, scatter: { mag: 20 } }); assert.equal(results.restart.combat.cartridges, 8);
+    assert.deepEqual(results.restart.combat.weapons, { rifle: { mag: 50 }, scatter: { mag: 20 } }); assert.equal(results.restart.combat.cartridges, 6);   // a fresh Endless run grants six cartridges (CP3-E economy, documented in CP4-M-R1)
     assert.equal(results.restart.ammoSize, 50);
     results.campaignIsolation = await page.evaluate(() => {
         __cf.grantUpgrade('r_mag'); __cf.grantUpgrade('r_ammo'); __cf.grantUpgrade('r_player'); __cf.grantUpgrade('r_mob');

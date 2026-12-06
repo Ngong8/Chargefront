@@ -1,0 +1,12 @@
+PASS open ground stays wide; evaluations 24 checks/eval max 12
+PASS corridor compression ahead of entry (x=16.0), level 3 slot-in-solid ticks 0 max slot jump 3.68
+PASS expansion after a passage is stepwise and delayed [[0,0],[3.2,3],[13.37,2],[14.37,1],[15.37,0]]
+PASS single-file ranks stable 0,1,2
+PASS degraded single file stays outside solids -1.0,0.0 0.0,0.0 0.0,0.0
+PASS formation heading slews at <= 2.4 rad/s
+PASS arbitration: priorities, ENGAGE hold, regroup latch, HOLD rules, dwell (changes 1 )
+PASS evasion tether and duty cycle 0.37
+PASS role-aware combat spot
+PASS bounded: evaluations 142 over 1801 ticks; max geometry checks per evaluation 35 (~73/s)
+PASS stationary commander does not trigger look-ahead compression
+PASS CP4-C formation state tests

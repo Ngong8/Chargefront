@@ -1,0 +1,18 @@
+BASELINE edge after {"craft":{"s":0,"p":0},"turrets":[],"shop":{"turrets":0,"max":3,"offers":[],"stacks":{},"slots":[]},"run":{"slots":[],"owned":false}}
+CHECK PASS baseline
+FIRST-PURCHASE edge after {"craft":{"s":0,"p":0},"turrets":[{"x":400,"y":391,"ground":0,"fireT":0,"shots":0,"target":null,"yaw":-1.5707963267948966,"visible":true,"scale":1,"muzzle":{"x":0,"y":0,"z":0}}],"shop":{"turrets":1,"max":3,"offers":[{"id":"r_scmag","name":"SHELL BANDOLIER","cost":{"s":12,"p":0},"costText":"12 SCRAP","count":0,"max":2,"text":"CRW-8 magazine 20 to 26"},{"id":"r_crit","name":"TARGETING COMP","cost":{"s":11,"p":0},"costText":"11 SCRAP","count":0,"max":2,"text":"Crit chance +8% (player + squad)"}],"stacks":{"r_turret":1},"slots":[{"x":400,"y":391}]},"run":{"slots":[{"x":400,"y":391}],"owned":true},"geometry":[{"x":400,"y":391,"fromRelay":9,"insideSolid":false,"visible":true,"scale":1,"onGround":t
+CHECK PASS first-purchase
+HUD-COUNTER edge after {"hud":["EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)","WAVE 11 READY — HOLD E AT THE RELAY","RELAY TURRETS — 1/3 DEPLOYED"]}
+CHECK PASS hud-counter
+SECOND-PURCHASE edge after {"noCells":{"n":1,"craft":{"s":200,"p":1}},"noScrap":{"n":1,"craft":{"s":33,"p":10}},"second":{"n":1,"craft":{"s":34,"p":2},"geometry":[{"x":400,"y":391,"fromRelay":9,"insideSolid":false,"visible":true,"scale":1,"onGround":true}]}}
+CHECK FAIL second-purchase Cannot read properties of undefined (reading 'costText')
+FAILED-PLACEMENT edge after {"n":1,"craft":{"s":100,"p":10},"stacks":1,"toast":"RELAY TERMINAL — [1/2/3] buy  [U] close"}
+CHECK FAIL failed-placement Expected values to be strictly equal:
+
+1 !== 2
+
+CONTINUE-TWO-TURRETS edge after {"contOk":true,"afterContinue":{"craft":{"s":100,"p":10},"turrets":[{"x":400,"y":391,"ground":0,"fireT":0.3,"shots":0,"target":null,"yaw":-1.5707963267948966,"visible":true,"scale":1,"muzzle":{"x":0,"y":0,"z":0}}],"shop":{"turrets":1,"max":3,"offers":[{"id":"r_scmag","name":"SHELL BANDOLIER","cost":{"s":12,"p":0},"costText":"12 SCRAP","count":0,"max":2,"text":"CRW-8 magazine 20 to 26"},{"id":"r_crit","name":"TARGETING COMP","cost":{"s":11,"p":0},"costText":"11 SCRAP","count":0,"max":2,"text":"Crit chance +8% (player + squad)"}],"stacks":{"r_turret":1},"slots":[{"x":400,"y":391}]},"run":{"slots":[{"x":400,"y":391}],"owned":true},"geometry":[{"x":400,"y":391,"fromRelay":9,"insideSolid":false,"
+CHECK FAIL continue-two-turrets Cannot read properties of undefined (reading 'costText')
+TypeError: Cannot read properties of undefined (reading 'x')
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/cp4er3-turret-browser.mjs:112:117
+FAIL CP4-D browser edge after r3-turret

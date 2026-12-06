@@ -1,0 +1,86 @@
+{
+  "extraction": {
+    "persistent-edge-before": {
+      "meanRender4s": 16.121126760549387,
+      "p95Render4s": 18.200000002980232,
+      "first": 41,
+      "worst": 41,
+      "board": 0.9000000059604645,
+      "save": 0.5,
+      "panel": 108.40000000596046,
+      "links": 0,
+      "uploads": 268,
+      "version": "157.0.4341.46"
+    },
+    "persistent-edge-after": {
+      "meanRender4s": 12.595495495173308,
+      "p95Render4s": 18.799999997019768,
+      "first": 4.4000000059604645,
+      "worst": 7,
+      "board": 3.2000000029802322,
+      "save": 0.5999999940395355,
+      "panel": 0.800000011920929,
+      "links": 0,
+      "uploads": 0,
+      "version": "157.0.4341.46"
+    },
+    "persistent-firefox-before": {
+      "meanRender4s": 20.104477611940297,
+      "p95Render4s": 25,
+      "first": 40,
+      "worst": 40,
+      "board": 0,
+      "save": 1,
+      "panel": 2,
+      "links": 0,
+      "uploads": 268,
+      "version": "159.0"
+    },
+    "persistent-firefox-after": {
+      "meanRender4s": 12.83969465648855,
+      "p95Render4s": 19,
+      "first": 9,
+      "worst": 9,
+      "board": 4,
+      "save": 0,
+      "panel": 1,
+      "links": 0,
+      "uploads": 0,
+      "version": "159.0"
+    }
+  },
+  "performance": [
+    {
+      "browser": "edge",
+      "mode": "campaign",
+      "paths": [
+        "verified/03-edge-cp4h-perf",
+        "verified/04-edge-cp4h-perf"
+      ]
+    },
+    {
+      "browser": "edge",
+      "mode": "endless",
+      "paths": [
+        "matched-endless-edge-before",
+        "matched-endless-edge-after"
+      ]
+    },
+    {
+      "browser": "firefox",
+      "mode": "campaign",
+      "paths": [
+        "verified/09-firefox-cp4h-perf",
+        "verified/10-firefox-cp4h-perf"
+      ]
+    },
+    {
+      "browser": "firefox",
+      "mode": "endless",
+      "paths": [
+        "matched-endless-firefox-before",
+        "matched-endless-firefox-after"
+      ]
+    }
+  ]
+}

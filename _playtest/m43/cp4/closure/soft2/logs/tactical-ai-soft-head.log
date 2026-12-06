@@ -1,0 +1,18 @@
+TACTICS edge assigned-Rook-retained [{"type":"skitter","mode":"ENGAGE","nav":"direct","visible":true,"focus":"ROOK","attacks":0}]
+TACTICS edge downed-target-reacquires-visible-Commander [{"type":"skitter","mode":"ENGAGE","nav":"direct","visible":true,"focus":"COMMANDER","attacks":0}]
+TACTICS edge ambient-west-wall-not-acquired [{"type":"skitter","mode":"PATROL","nav":"direct","visible":false,"focus":"COMMANDER","attacks":0}]
+TACTICS edge last-known-search-without-hidden-tracking [{"type":"skitter","mode":"SEARCH","nav":"direct","visible":false,"focus":"COMMANDER","attacks":0}]
+TACTICS edge drone-reached-Hall-through-front [{"type":"drone","mode":"ENGAGE","nav":"gateway","visible":true,"focus":"COMMANDER","attacks":0}]
+TACTICS edge telegraphed-single-melee-hit [{"type":"skitter","mode":"ENGAGE","nav":"direct","visible":true,"focus":"COMMANDER","attacks":1}]
+TACTICS edge Beta-uphill-engagement [{"type":"shielded","mode":"ENGAGE","nav":"direct","visible":true,"focus":"COMMANDER","attacks":0}]
+TACTICS edge Gamma-descent-engagement [{"type":"shielded","mode":"ENGAGE","nav":"direct","visible":true,"focus":"COMMANDER","attacks":0}]
+TACTICS edge service-generator-detour [{"type":"skitter","mode":"ENGAGE","nav":"direct","visible":true,"focus":"COMMANDER","attacks":0}]
+TACTICS edge support-repairs-only-clear-allies [{"type":"support","mode":"INVESTIGATE","nav":"direct","visible":false,"focus":"skitter","attacks":0},{"type":"skitter","mode":"ENGAGE","nav":"direct","visible":true,"focus":"COMMANDER","attacks":0}]
+TACTICS edge sealed-M4-north-route-respected [{"type":"skitter","mode":"INVESTIGATE","nav":"detour","visible":false,"focus":"COMMANDER","attacks":0}]
+TACTICS edge tunneler-cannot-burrow-through-seal [{"type":"tunneler","mode":"INVESTIGATE","nav":"detour","visible":false,"focus":"COMMANDER","attacks":0}]
+TACTICS edge Endless-distinct-role-decisions [{"type":"spitter","mode":"ENGAGE","nav":"direct","visible":true,"focus":"COMMANDER","attacks":0},{"type":"drone","mode":"ENGAGE","nav":"direct","visible":true,"focus":"COMMANDER","attacks":0},{"type":"screecher","mode":"ENGAGE","nav":"direct","visible":true,"focus":"COMMANDER","attacks":0},{"type":"artillery","mode":"ENGAGE","nav":"direct","visible":true,"focus":"COMMANDER","attacks":0},{"type":"brute","mode":"ENGAGE","nav":"direct","visible":true,"focus":"COMMANDER","attacks":0},{"type":"skitter","mode":"ENGAGE","nav":"direct","visible":true,"focus":"COMMANDER","attacks":0}]
+TACTICS edge drone-telegraph-produces-projectile [{"type":"drone","mode":"ENGAGE","nav":"direct","visible":true,"focus":"COMMANDER","attacks":1}]
+TACTICS edge tunneler-visible-reposition-fairness [{"type":"tunneler","mode":"ENGAGE","nav":"direct","visible":true,"focus":"COMMANDER","attacks":0}]
+PASS tactical-ai edge 15 runtime observations
+SOFT-ASSERT-FAILS 1
+ - Spitter withdraws toward stand-off  @ tests/tactical-ai.mjs:52:702

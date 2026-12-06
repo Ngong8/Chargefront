@@ -1,0 +1,229 @@
+{
+ "parent": "R2 candidate (uncommitted) on R1 candidate (uncommitted) on 314d45a1785bb1501e1199c24a94bb1e95a4cf43",
+ "baseSha256": "8783525e9d688b761395264fb5e28f7b984ed3eae54a876082671e2d0cfa4b0a",
+ "resultSha256": "d3d432c115a9fdfc89d7352025859088165cc35fb1505a4d832e6fb9d343e1bd",
+ "edits": [
+  {
+   "id": "00-m4-copy-description",
+   "category": "m4-pre-ambush-text",
+   "before": "        id: 'break_contact', number: 4, name: 'BREAK CONTACT', subtitle: 'Extract the secured sample.',\n        description: 'Escape the failed containment wing, reach the restoration LZ, and defeat the Harvester guarding the spore-blocked transport.',\n        implemented: true, unlockedByDefault: false, checkpoint: 'containment_escape',\n        mainObjectives: ['Escape the containment wing', 'Reach the extraction LZ', 'Approach the spore-blocked transport', 'Defeat The Harvester', 'Board the transport'],\n        optionalObjectives: [],",
+   "after": "        id: 'break_contact', number: 4, name: 'BREAK CONTACT', subtitle: 'Extract the secured sample.',\n        description: 'Escape the failed containment wing and return to the restoration LZ to extract the secured sample.',\n        implemented: true, unlockedByDefault: false, checkpoint: 'containment_escape',\n        mainObjectives: ['Escape the containment wing', 'Return to the transport', 'Investigate the blocked transport', 'Clear the spore lock', 'Board the transport'],\n        optionalObjectives: [],"
+  },
+  {
+   "id": "01-m4-copy-briefing",
+   "category": "m4-pre-ambush-text",
+   "before": "        enemyAvailability: ['skitter', 'runner', 'brute', 'spitter', 'screecher', 'drone', 'shielded', 'carrier', 'tunneler', 'support', 'artillery'],\n        briefingHooks: ['Break Contact. The DNA sample is secured.', 'Facility containment has failed and the parked transport is sealed in alien spores.', 'Use the east maintenance breach, reach the restoration LZ, and break the spore lock. Something large is guarding the ship.'],\n        nextMission: null,",
+   "after": "        enemyAvailability: ['skitter', 'runner', 'brute', 'spitter', 'screecher', 'drone', 'shielded', 'carrier', 'tunneler', 'support', 'artillery'],\n        briefingHooks: ['Break Contact. The DNA sample is secured.', 'Facility containment has failed. The transport is waiting at the restoration LZ.', 'Use the east maintenance breach and get the squad back to the ship.'],\n        nextMission: null,"
+  },
+  {
+   "id": "02-m4-warning-posts-removed",
+   "category": "m4-node-removal",
+   "before": "    activeVisuals.push(beaconLamp, beaconBeam);\n    for (const [x, y] of [[434, 64], [466, 64], [434, 96], [482, 96]]) {\n        placed(x, y, 0.34, 0.34, 3.2, 0x465064);\n        const warning = placed(x, y, 0.62, 0.62, 0.16, 0xff493d, EMISSIVE(0xff1f18, 1.9)); warning.position.z += 3.2;\n        activeVisuals.push(warning);\n    }\n    const cachePos = LJS.vec2(438, 96);",
+   "after": "    activeVisuals.push(beaconLamp, beaconBeam);\n    const cachePos = LJS.vec2(438, 96);"
+  },
+  {
+   "id": "03-m4-nodes-geometry-removed",
+   "category": "m4-node-removal",
+   "before": "    const infestationRoot = new THREE.Group(); infestationRoot.name = 'TransportInfestation'; root.add(infestationRoot);\n    const infestationNodes = [\n        { id: 'north_west', pos: LJS.vec2(428, 101), defenders: ['runner', 'spitter'] },\n        { id: 'north_east', pos: LJS.vec2(476, 108), defenders: ['shielded', 'skitter'] },\n        { id: 'south_west', pos: LJS.vec2(427, 60), defenders: ['tunneler', 'runner'] },\n        { id: 'south_east', pos: LJS.vec2(474, 58), defenders: ['support', 'spitter'] },\n    ].map((definition, index) => {\n        const group = new THREE.Group(); group.name = 'InfestationNode_' + definition.id;\n        group.position.set(definition.pos.x, definition.pos.y, terrainHeight(definition.pos.x, definition.pos.y)); infestationRoot.add(group);\n        const growth = makeInfestedTree(0.3); growth.rotation.z = index * 1.7; group.add(growth);\n        const core = new THREE.Mesh(new THREE.SphereGeometry(0.68, 10, 8), mat(0xff5577, { emissive: 0xaa113f, emissiveIntensity: 2.2, roughness: 0.5 }));\n        core.position.z = 0.72; group.add(core);\n        const ring = new THREE.Mesh(new THREE.TorusGeometry(2.25, 0.13, 7, 24), mat(0xff6644, { emissive: 0xff2211, emissiveIntensity: 1.8, transparent: true, opacity: 0.9 }));\n        ring.position.z = 0.2; group.add(ring);\n        /* 3.5F presentation-only infestation dressing.  It lives inside the node\n           group, so purging the node withers its growth with no extra mechanic. */\n        const mound = new THREE.Mesh(new THREE.CylinderGeometry(1.5, 2.4, 0.4, 10), mat(0x3a2a4e, { roughness: 0.88 }));\n        mound.rotation.x = Math.PI / 2; mound.position.z = 0.14; group.add(mound);\n        for (let s = 0; s < 3; s++) {\n            const spore = new THREE.Mesh(new THREE.SphereGeometry(rand(0.16, 0.3), 7, 6), mat(0xff55ff, { emissive: 0xaa22ff, emissiveIntensity: 2.0, roughness: 0.4 }));\n            spore.position.set(rand(-1.7, 1.7), rand(-1.7, 1.7), rand(0.4, 1.3)); group.add(spore);\n        }\n        const patch = new THREE.Mesh(new THREE.CircleGeometry(2.5, 18), mat(0x5a2a6a, { emissive: 0x3a1050, emissiveIntensity: 0.95, transparent: true, opacity: 0.6, side: THREE.DoubleSide }));\n        patch.position.z = 0.06; group.add(patch);\n        const burrow = new THREE.Mesh(new THREE.ConeGeometry(0.9, 1.1, 8), mat(0x2a1a36, { roughness: 0.9 }));\n        burrow.rotation.x = Math.PI / 2; burrow.position.set(rand(-2.4, 2.4), rand(-2.4, 2.4), 0.5); group.add(burrow);\n        return Object.assign(definition, { group, core, ring, mound, cleared: false, guardiansSpawned: false });\n    });\n    /* Growth along the landing-pad supports and around the parked transport.\n       Added to the shared infestation root, so the whole dressing disappears\n       once the perimeter is purged. */\n    for (const a of [0, Math.PI / 2, Math.PI, -Math.PI / 2]) {",
+   "after": "    const infestationRoot = new THREE.Group(); infestationRoot.name = 'TransportInfestation'; root.add(infestationRoot);\n    /* Growth along the landing-pad supports and around the parked transport.\n       Added to the shared infestation root, so the whole dressing disappears\n       once The Harvester is defeated. */\n    for (const a of [0, Math.PI / 2, Math.PI, -Math.PI / 2]) {"
+  },
+  {
+   "id": "04-m4-infestation-root-no-nodes",
+   "category": "m4-node-removal",
+   "before": "        root, solids, activeVisuals, crisisVisuals, pad, beacon, beaconLamp, beaconLight, beaconBeam,\n        beaconPos: EXTRACTION_BEACON, boardPos: EXTRACTION_BOARD, infestation: { root: infestationRoot, nodes: infestationNodes, lockVisuals },\n        cache: { group: cache, lamp: cacheLamp, solid: cacheSolid, pos: cachePos, used: false },",
+   "after": "        root, solids, activeVisuals, crisisVisuals, pad, beacon, beaconLamp, beaconLight, beaconBeam,\n        beaconPos: EXTRACTION_BEACON, boardPos: EXTRACTION_BOARD, infestation: { root: infestationRoot, lockVisuals },\n        cache: { group: cache, lamp: cacheLamp, solid: cacheSolid, pos: cachePos, used: false },"
+  },
+  {
+   "id": "05-m4-node-visibility-loop-removed",
+   "category": "m4-node-removal",
+   "before": "    extraction.infestation.root.visible = active && !cleared;\n    for (const node of extraction.infestation.nodes) node.group.visible = active && !node.cleared;\n    for (const visual of extraction.infestation.lockVisuals) visual.visible = active && !cleared;",
+   "after": "    extraction.infestation.root.visible = active && !cleared;\n    for (const visual of extraction.infestation.lockVisuals) visual.visible = active && !cleared;"
+  },
+  {
+   "id": "06-m4-node-placement-circles-removed",
+   "category": "m4-node-removal",
+   "before": "        circle('interactable:extraction-cache', campaignContent.extraction.cache.pos, 6);\n        for (const node of campaignContent.extraction.infestation.nodes) circle('objective:purge-' + node.id, node.pos, 8);\n    }",
+   "after": "        circle('interactable:extraction-cache', campaignContent.extraction.cache.pos, 6);\n    }"
+  },
+  {
+   "id": "07-endless-run-state-no-wave-flag",
+   "category": "endless-extraction",
+   "before": "    fullRegen: 0, killHeal: 0, upgradeStacks: {},   // NANO REGEN / VAMPIRIC CIRCUIT / stackable relay upgrades\n    mutator: null, previousMutatorId: null, arena: null, extractionReady: false,\n};\nlet endlessRelay = null;                 // { model, pos, ringAngle }",
+   "after": "    fullRegen: 0, killHeal: 0, upgradeStacks: {},   // NANO REGEN / VAMPIRIC CIRCUIT / stackable relay upgrades\n    mutator: null, previousMutatorId: null, arena: null,\n};\n/* CP4-E-R2-R: Endless extraction eligibility is DNA Milestone 50 of the CURRENT run, never a wave number.  The milestone is the\n   existing cumulative ladder value (endlessRun.milestone = floor(dnaBanked / 3)); banked DNA never decreases, so eligibility\n   cannot relock.  It is derived, not stored: there is no separate unlock flag to go stale, to leak into a fresh run, or to be\n   forged by a legacy save (the old fixed-wave `extractionReady` flag is neither written nor read any more). */\nconst ENDLESS_EXTRACTION_MILESTONE = 50;\nfunction endlessExtractionUnlocked() { return endlessRun.milestone >= ENDLESS_EXTRACTION_MILESTONE; }\nlet endlessRelay = null;                 // { model, pos, ringAngle }"
+  },
+  {
+   "id": "08-endless-wave-clear-no-wave6-unlock",
+   "category": "endless-extraction",
+   "before": "        endlessRun.mutator = null; // wave-scoped buffs/blackout/shield lock expire together\n        if (endlessRun.wave % 6 === 0) {\n            endlessRun.extractionReady = true;\n            notify('EXTRACTION MILESTONE READY — [K] at the relay to end the run', '#88ddff');\n        }\n        notify('WAVE ' + endlessRun.wave + ' CLEARED — rest, upgrade, go again', '#66ffcc');",
+   "after": "        endlessRun.mutator = null; // wave-scoped buffs/blackout/shield lock expire together\n        notify('WAVE ' + endlessRun.wave + ' CLEARED — rest, upgrade, go again', '#66ffcc');"
+  },
+  {
+   "id": "09-endless-relay-prompt-uses-milestone",
+   "category": "endless-extraction",
+   "before": "        } else {\n            interactPrompt = 'HOLD [E] — START NEXT WAVE    [U] UPGRADES' + (endlessRun.extractionReady ? '  [K] EXTRACT' : '');\n            if (heldInteract > 1.0 && !endlessHeldDone) { endlessHeldDone = true; startEndlessWave(); }",
+   "after": "        } else {\n            interactPrompt = 'HOLD [E] — START NEXT WAVE    [U] UPGRADES' + (endlessExtractionUnlocked() ? '  [K] EXTRACT' : '');\n            if (heldInteract > 1.0 && !endlessHeldDone) { endlessHeldDone = true; startEndlessWave(); }"
+  },
+  {
+   "id": "10-endless-unlock-announcement",
+   "category": "endless-extraction",
+   "before": "        playFileSfx('accessOk', 0.5);\n    }",
+   "after": "        playFileSfx('accessOk', 0.5);\n        // Announced once, on the bank that crosses the line; never on Continue, never again afterwards.\n        if (oldMilestone < ENDLESS_EXTRACTION_MILESTONE && endlessRun.milestone >= ENDLESS_EXTRACTION_MILESTONE) notify('DNA MILESTONE ' + ENDLESS_EXTRACTION_MILESTONE + ' — EXTRACTION AVAILABLE AT THE RELAY', '#88ddff');\n    }"
+  },
+  {
+   "id": "11-endless-reset-no-wave-flag",
+   "category": "endless-extraction",
+   "before": "    endlessRun.cellChance = 0; endlessRun.waveClearHeal = 0; endlessRun.vacuum = false; endlessRun.duplicateChance = 0; endlessRun.mutator = null;\n    endlessRun.previousMutatorId = null; endlessRun.arena = ENDLESS_ARENAS[randInt(ENDLESS_ARENAS.length)]; endlessRun.extractionReady = false;\n    endlessRun.worldSeed = randInt(4294967295);",
+   "after": "    endlessRun.cellChance = 0; endlessRun.waveClearHeal = 0; endlessRun.vacuum = false; endlessRun.duplicateChance = 0; endlessRun.mutator = null;\n    endlessRun.previousMutatorId = null; endlessRun.arena = ENDLESS_ARENAS[randInt(ENDLESS_ARENAS.length)];\n    endlessRun.worldSeed = randInt(4294967295);"
+  },
+  {
+   "id": "12-endless-restore-rederives-milestone",
+   "category": "endless-extraction",
+   "before": "    }\n    endlessRun.mutator = ENDLESS_MUTATORS.find(m=>m.id===saved.run.mutator?.id)||null;",
+   "after": "    }\n    // CP4-E-R2-R: whole DNA only, and the milestone is always re-derived from the banked total (a stale/forged `milestone`,\n    // or the legacy wave-6 `extractionReady` flag, cannot grant extraction).\n    endlessRun.dna = Math.floor(endlessRun.dna); endlessRun.dnaBanked = Math.floor(endlessRun.dnaBanked);\n    endlessRun.milestone = Math.floor(endlessRun.dnaBanked / 3);\n    endlessRun.mutator = ENDLESS_MUTATORS.find(m=>m.id===saved.run.mutator?.id)||null;"
+  },
+  {
+   "id": "13-endless-extract-action-milestone-gate",
+   "category": "endless-extraction",
+   "before": "function extractEndless() {\n    if (!endlessRun.extractionReady || endlessRun.waveActive || Math.hypot(player.pos.x - ENDLESS_RELAY_POS.x, player.pos.y - ENDLESS_RELAY_POS.y) >= 8) return;\n    phase = P.DONE;",
+   "after": "function extractEndless() {\n    // Player action only: reaching the milestone never extracts by itself.  Safety rule kept from the old flow: at the relay, between waves.\n    if (phase !== P.ENDLESS || endlessRun.waveActive || Math.hypot(player.pos.x - ENDLESS_RELAY_POS.x, player.pos.y - ENDLESS_RELAY_POS.y) >= 8) return;\n    if (!endlessExtractionUnlocked()) {\n        notify('EXTRACTION LOCKED — DNA MILESTONE ' + ENDLESS_EXTRACTION_MILESTONE + ' (' + endlessRun.milestone + '/' + ENDLESS_EXTRACTION_MILESTONE + ')', '#ffaa44'); playFileSfx('accessDeny', 0.4);\n        return;\n    }\n    phase = P.DONE;"
+  },
+  {
+   "id": "14-m4-objective-text",
+   "category": "m4-pre-ambush-text",
+   "before": "        case P.M4_BREAK_CONTACT: return 'Escape through the east maintenance breach';\n        case P.M4_REACH_LZ: return 'Reach the restoration LZ';\n        case P.M4_CALL_EXTRACTION: return 'Approach the transport — spores have sealed the ship';\n        case P.M4_HOLD_LZ: return 'Defeat The Harvester to break the spore lock';",
+   "after": "        case P.M4_BREAK_CONTACT: return 'Escape through the east maintenance breach';\n        case P.M4_REACH_LZ: return 'Return to the transport';\n        case P.M4_CALL_EXTRACTION: return 'Investigate the blocked transport';\n        case P.M4_HOLD_LZ: return 'Defeat The Harvester to break the spore lock';"
+  },
+  {
+   "id": "15-endless-hud-extraction-row",
+   "category": "endless-extraction",
+   "before": "        }\n    }",
+   "after": "        }\n    }\n    if (mode === 'endless' && phase === P.ENDLESS) {\n        // One persistent, in-place status row (progress updates the text; unlocking swaps it once). No toast spam.\n        const unlocked = endlessExtractionUnlocked();\n        shown.add('endless_extraction');\n        objectiveHUD.set('optional', 'endless_extraction', unlocked ? 'ready' : 'locked', unlocked\n            ? 'EXTRACTION AVAILABLE — [K] AT THE RELAY'\n            : 'EXTRACTION LOCKED — DNA MILESTONE ' + ENDLESS_EXTRACTION_MILESTONE + '  (' + endlessRun.milestone + '/' + ENDLESS_EXTRACTION_MILESTONE + ')');\n    }"
+  },
+  {
+   "id": "16-m4-node-world-state-loop-removed",
+   "category": "m4-node-removal",
+   "before": "    }\n    if (campaignContent.extraction && campaignContent.extraction.infestation) {\n        for (const node of campaignContent.extraction.infestation.nodes) {\n            node.cleared = !!campaignRun.worldState.extractionInfestationCleared;\n            node.guardiansSpawned = false;\n        }\n    }\n    setFinalMissionWorldState();",
+   "after": "    }\n    setFinalMissionWorldState();"
+  },
+  {
+   "id": "17-m4-authored-boss-sites",
+   "category": "m4-spawn-visibility",
+   "before": "    bossRadius: 3.4, eliteRadius: 2.2, partyClearance: 12,\n    bossSites: Object.freeze([[450, 46], [424, 58], [476, 58], [450, 38]]),\n    eliteTypes: Object.freeze(['brute', 'shielded', 'brute']),",
+   "after": "    bossRadius: 3.4, eliteRadius: 2.2, partyClearance: 12,\n    // Authored boss sites ring the ship; the visible one is chosen per approach (see chooseAmbushSite). The south four are the\n    // CP4-E-R2 sites, retained for approaches where they remain in view and as the safe fallback.\n    bossSites: Object.freeze([[450, 46], [424, 58], [476, 58], [450, 38], [428, 100], [472, 102], [426, 68], [474, 68], [424, 90], [476, 90], [440, 108], [462, 110], [436, 60], [464, 60], [434, 64], [466, 64], [432, 104], [468, 106]]),\n    viewMin: 14, viewMax: 62, bossRoom: 3,\n    eliteTypes: Object.freeze(['brute', 'shielded', 'brute']),"
+  },
+  {
+   "id": "18-m4-site-valid-room",
+   "category": "m4-spawn-visibility",
+   "before": "}\nfunction ambushSiteValid(x, y, radius, taken) {\n    if (x < 10 || x > WORLD - 10 || y < 10 || y > worldMaxY(x, 10)) return false;\n    if (isInsideSolid(x, y, radius)) return false;\n    const h = terrainHeight(x, y);",
+   "after": "}\nfunction ambushSiteValid(x, y, radius, taken, room = 0) {\n    if (x < 10 || x > WORLD - 10 || y < 10 || y > worldMaxY(x, 10)) return false;\n    if (isInsideSolid(x, y, radius + room)) return false;   // room > 0: space to fight and navigate, not just a legal footprint\n    const h = terrainHeight(x, y);"
+  },
+  {
+   "id": "19-m4-site-hull-room",
+   "category": "m4-spawn-visibility",
+   "before": "    // Fuselage footprint plus the actor's own radius, independent of the hull solid being enabled.\n    if (x > PARKED_SHIP.x - 6.5 - radius && x < PARKED_SHIP.x + 8.5 + radius && y > PARKED_SHIP.y - 2.25 - radius && y < PARKED_SHIP.y + 2.25 + radius) return false;\n    for (const actor of [player, ...squadMembers]) if (actor && !actor.dead && Math.hypot(actor.pos.x - x, actor.pos.y - y) < M4_AMBUSH.partyClearance + radius) return false;",
+   "after": "    // Fuselage footprint plus the actor's own radius, independent of the hull solid being enabled.\n    if (x > PARKED_SHIP.x - 6.5 - radius - room && x < PARKED_SHIP.x + 8.5 + radius + room && y > PARKED_SHIP.y - 2.25 - radius - room && y < PARKED_SHIP.y + 2.25 + radius + room) return false;\n    for (const actor of [player, ...squadMembers]) if (actor && !actor.dead && Math.hypot(actor.pos.x - x, actor.pos.y - y) < M4_AMBUSH.partyClearance + radius) return false;"
+  },
+  {
+   "id": "20-m4-visible-site-chooser",
+   "category": "m4-spawn-visibility",
+   "before": "}\nfunction chooseAmbushSite(authored, radius, taken) {\n    for (const [x, y] of authored) if (ambushSiteValid(x, y, radius, taken)) return { x, y, authored: true };\n    // Deterministic fallback: sweep outward on the far side of the ship from the player, then around it.",
+   "after": "}\n/* CP4-E-R2-R: the eruption must be seen.  Half the horizontal camera field of view (with margin) is the view cone; a site is\n   \"visible\" when it is inside the cone and the eye-to-site line, plus two lateral rays across the boss's width, is clear of\n   solids (the 12 m ship hull included) and terrain. */\nfunction ambushViewHalfAngle() {\n    const half = Math.atan(Math.tan(camera.fov * Math.PI / 360) * (camera.aspect || 16 / 9));\n    return clamp(half * 0.88, 0.6, 1.0);\n}\nfunction ambushViewScore(x, y, radius, strict) {\n    const px = player.pos.x, py = player.pos.y, dx = x - px, dy = y - py, dist = Math.hypot(dx, dy);\n    if (dist < M4_AMBUSH.viewMin || dist > M4_AMBUSH.viewMax) return null;\n    const bearing = Math.atan2(dy, dx), off = Math.abs(Math.atan2(Math.sin(bearing - player.yaw), Math.cos(bearing - player.yaw)));\n    if (strict && off > ambushViewHalfAngle()) return null;\n    const nx = -dy / dist, ny = dx / dist, lateral = strict ? [0, radius * 0.7, -radius * 0.7] : [0];\n    for (const l of lateral) if (!hasLOS(px, py, x + nx * l, y + ny * l, 1)) return null;\n    return 100 - off * 24 - Math.abs(dist - 30) * 0.5;\n}\nfunction ambushRingSites() {\n    const ring = [];\n    for (const r of [22, 26, 30, 34]) for (let k = 0; k < 24; k++) ring.push([EXTRACTION_BOARD.x + Math.cos(k * TAU / 24) * r, EXTRACTION_BOARD.y + Math.sin(k * TAU / 24) * r]);\n    return ring;\n}\nfunction chooseAmbushSite(authored, radius, taken, view = false) {\n    if (view) {\n        // 1 authored+visible, 2 generated ring+visible, 3/4 line of sight to the centre only (\"partial\"), then the CP4-E-R2 safe fallback.\n        const ring = ambushRingSites();\n        for (const [list, strict, isAuthored, label] of [[authored, true, true, 'visible'], [ring, true, false, 'visible'], [authored, false, true, 'partial'], [ring, false, false, 'partial']]) {\n            let best = null;\n            for (const [x, y] of list) {\n                if (!ambushSiteValid(x, y, radius, taken, M4_AMBUSH.bossRoom)) continue;\n                const score = ambushViewScore(x, y, radius, strict);\n                if (score !== null && (!best || score > best.score)) best = { x, y, authored: isAuthored, view: label, score };\n            }\n            if (best) return best;\n        }\n    }\n    for (const [x, y] of authored) if (ambushSiteValid(x, y, radius, taken)) return { x, y, authored: true, view: 'fallback' };\n    // Deterministic fallback: sweep outward on the far side of the ship from the player, then around it."
+  },
+  {
+   "id": "21-m4-fallback-view-label",
+   "category": "m4-spawn-visibility",
+   "before": "        const x = EXTRACTION_BOARD.x + Math.cos(a) * r, y = EXTRACTION_BOARD.y + Math.sin(a) * r;\n        if (ambushSiteValid(x, y, radius, taken)) return { x, y, authored: false };\n    }",
+   "after": "        const x = EXTRACTION_BOARD.x + Math.cos(a) * r, y = EXTRACTION_BOARD.y + Math.sin(a) * r;\n        if (ambushSiteValid(x, y, radius, taken)) return { x, y, authored: false, view: 'fallback' };\n    }"
+  },
+  {
+   "id": "22-m4-dialogue-definitions",
+   "category": "m4-dialogue",
+   "before": "}\nfunction triggerHarvesterAmbush(origin = 'proximity') {\n    if (activeMissionId !== 'break_contact' || phase !== P.M4_CALL_EXTRACTION || harvesterAmbush.state !== 'idle') return false;\n    const taken = [], bossSite = chooseAmbushSite(M4_AMBUSH.bossSites, M4_AMBUSH.bossRadius, taken);\n    if (!bossSite) { harvesterAmbush.failures++; return false; }",
+   "after": "}\n/* CP4-E-R2-R: squad reactions use the existing chapter-dialogue subtitle presentation (no new assets).  Each exchange is\n   latched in worldState (saved with the Mission 4 checkpoint), so Continue never repeats it and a fresh Retry resets it. */\nconst M4_DIALOGUE = Object.freeze({\n    blockade: Object.freeze([Object.freeze({ speaker: 'ROOK', text: 'What happened to our transport?' }), Object.freeze({ speaker: 'VEX', text: \"Those spores weren't here before...\" })]),\n    ambush: Object.freeze([Object.freeze({ speaker: 'KADE', text: \"Contacts! It's an ambush!\" }), Object.freeze({ speaker: 'ROOK', text: 'Weapons free! Protect the commander!' })]),\n});\nfunction playM4Dialogue(key, urgent) {\n    const flag = key === 'blockade' ? 'm4BlockadeDialogue' : 'm4AmbushDialogue';\n    if (mode !== 'campaign' || activeMissionId !== 'break_contact' || campaignRun.worldState[flag]) return false;\n    campaignRun.worldState[flag] = true;\n    const lines = M4_DIALOGUE[key].map((line) => ({ ...line }));\n    const running = chapterDialogue && chapterDialogue.t < chapterDialogue.lines.length * chapterDialogue.lineDuration;\n    // One subtitle box: the blockade exchange queues behind a running one; the ambush interrupts and starts after the eruption lands.\n    if (running && !urgent) chapterDialogue.lines = chapterDialogue.lines.concat(lines);\n    else chapterDialogue = { missionId: 'break_contact', lines, t: urgent ? -0.9 : 0, lineDuration: 2.7, source: key };\n    return true;\n}\nfunction triggerHarvesterAmbush(origin = 'proximity') {\n    if (activeMissionId !== 'break_contact' || phase !== P.M4_CALL_EXTRACTION || harvesterAmbush.state !== 'idle') return false;\n    const taken = [], bossSite = chooseAmbushSite(M4_AMBUSH.bossSites, M4_AMBUSH.bossRadius, taken, true);\n    if (!bossSite) { harvesterAmbush.failures++; return false; }"
+  },
+  {
+   "id": "23-m4-spawn-viewer-telemetry",
+   "category": "m4-spawn-visibility",
+   "before": "    harvesterAmbush.elites = eliteSites.map((entry) => spawnAmbushActor(entry.type, entry.site)); harvesterAmbush.spawns.elite += harvesterAmbush.elites.length;\n    harvesterAmbush.sites = { origin, boss: bossSite, elites: eliteSites.map((entry) => ({ type: entry.type, x: entry.site.x, y: entry.site.y })) };\n    setExtractionBeaconAlert(true); setExtractionInfestationVisuals();",
+   "after": "    harvesterAmbush.elites = eliteSites.map((entry) => spawnAmbushActor(entry.type, entry.site)); harvesterAmbush.spawns.elite += harvesterAmbush.elites.length;\n    harvesterAmbush.sites = { origin, viewer: { x: player.pos.x, y: player.pos.y, yaw: player.yaw }, boss: bossSite, elites: eliteSites.map((entry) => ({ type: entry.type, x: entry.site.x, y: entry.site.y })) };\n    setExtractionBeaconAlert(true); setExtractionInfestationVisuals();"
+  },
+  {
+   "id": "24-m4-ambush-dialogue-call",
+   "category": "m4-dialogue",
+   "before": "    notify('THE HARVESTER ERUPTS FROM THE SPORES — defeat it to free the transport', '#ff55aa');\n    checkpointMission4State();",
+   "after": "    notify('THE HARVESTER ERUPTS FROM THE SPORES — defeat it to free the transport', '#ff55aa');\n    playM4Dialogue('ambush', true);\n    checkpointMission4State();"
+  },
+  {
+   "id": "25-m4-resolve-no-node-loop",
+   "category": "m4-node-removal",
+   "before": "    campaignRun.worldState.extractionInfestationCleared = true;\n    const infestation = campaignContent.extraction && campaignContent.extraction.infestation;\n    if (infestation) { campaignRun.extractionClearedNodes = infestation.nodes.map((node) => node.id); for (const node of infestation.nodes) node.cleared = true; }\n    campaignRun.encounter.active = false; campaignRun.mainIndex = 4; phase = P.M4_BOARD;",
+   "after": "    campaignRun.worldState.extractionInfestationCleared = true;\n    campaignRun.encounter.active = false; campaignRun.mainIndex = 4; phase = P.M4_BOARD;"
+  },
+  {
+   "id": "26-m4-replacement-boss-visible-site",
+   "category": "m4-spawn-visibility",
+   "before": "    if (A.respawns >= 2) return false;\n    const site = chooseAmbushSite(M4_AMBUSH.bossSites, M4_AMBUSH.bossRadius, []);\n    if (!site) return false;",
+   "after": "    if (A.respawns >= 2) return false;\n    const site = chooseAmbushSite(M4_AMBUSH.bossSites, M4_AMBUSH.bossRadius, [], true);\n    if (!site) return false;"
+  },
+  {
+   "id": "27-m4-update-no-node-pulse-plus-blockade-dialogue",
+   "category": "m4-node-removal+m4-dialogue",
+   "before": "function updateHarvesterAmbush(dt) {\n    const nodes = campaignContent.extraction && campaignContent.extraction.infestation && campaignContent.extraction.infestation.nodes;\n    if (nodes && (phase === P.M4_CALL_EXTRACTION || phase === P.M4_HOLD_LZ)) {\n        for (let i = 0; i < nodes.length; i++) { nodes[i].ring.rotation.z += dt * 0.8; nodes[i].core.material.emissiveIntensity = 1.7 + Math.sin(LJS.time * 5 + i) * 0.6; }\n    }\n    const A = harvesterAmbush;\n    if (phase === P.M4_CALL_EXTRACTION) {\n        A.retryT = Math.max(0, A.retryT - dt);",
+   "after": "function updateHarvesterAmbush(dt) {\n    const A = harvesterAmbush;\n    if (phase === P.M4_CALL_EXTRACTION) {\n        if (A.state === 'idle' && !campaignRun.worldState.m4BlockadeDialogue && !player.dead && Math.hypot(player.pos.x - EXTRACTION_BOARD.x, player.pos.y - EXTRACTION_BOARD.y) <= M4_AMBUSH.armRadius + 0.5) playM4Dialogue('blockade', false);\n        A.retryT = Math.max(0, A.retryT - dt);"
+  },
+  {
+   "id": "28-m4-arming-notification-removed",
+   "category": "m4-pre-ambush-text",
+   "before": "                campaignRun.mainIndex = 2; phase = P.M4_CALL_EXTRACTION; music.play('combat', 0.8);\n                notify('TRANSPORT SEALED BY ALIEN SPORES — approach the ship; a large hostile signature is closing', '#ffcc66');\n                checkpointMission4State();",
+   "after": "                campaignRun.mainIndex = 2; phase = P.M4_CALL_EXTRACTION; music.play('combat', 0.8);\n                checkpointMission4State();"
+  },
+  {
+   "id": "29-m4-snapshot-dialogue-latch",
+   "category": "m4-persistence",
+   "before": "            clearedNodeIds: (campaignRun.extractionClearedNodes || []).slice(),\n            harvester: { state: harvesterAmbush.state },\n            cacheUsed: !!(extraction && extraction.cache.used),",
+   "after": "            clearedNodeIds: (campaignRun.extractionClearedNodes || []).slice(),\n            harvester: { state: harvesterAmbush.state, dialogue: { blockade: !!campaignRun.worldState.m4BlockadeDialogue, ambush: !!campaignRun.worldState.m4AmbushDialogue } },\n            cacheUsed: !!(extraction && extraction.cache.used),"
+  },
+  {
+   "id": "30-m4-restore-dialogue-latch-no-nodes",
+   "category": "m4-persistence",
+   "before": "    campaignRun.worldState.extractionInfestationCleared = ambushState === 'defeated';\n    const infestationNodes = campaignContent.extraction.infestation.nodes || [];\n    campaignRun.extractionClearedNodes = ambushState === 'defeated' ? infestationNodes.map((node) => node.id) : [];\n    for (const node of infestationNodes) { node.cleared = ambushState === 'defeated'; node.guardiansSpawned = false; }\n    if (ambushState === 'active') campaignRun.encounter = { active: true, t: 0, duration: 0, stage: 0, spawnT: 0, pausedWarned: false };",
+   "after": "    campaignRun.worldState.extractionInfestationCleared = ambushState === 'defeated';\n    campaignRun.extractionClearedNodes = [];   // CP4-E-R2-R: the four extraction nodes no longer exist\n    const savedDialogue = (savedExtraction.harvester && savedExtraction.harvester.dialogue) || {};\n    campaignRun.worldState.m4BlockadeDialogue = savedDialogue.blockade === true || ambushState !== 'idle';\n    campaignRun.worldState.m4AmbushDialogue = savedDialogue.ambush === true || ambushState !== 'idle';\n    if (ambushState === 'active') campaignRun.encounter = { active: true, t: 0, duration: 0, stage: 0, spawnT: 0, pausedWarned: false };"
+  },
+  {
+   "id": "31-m4-marker-label",
+   "category": "m4-pre-ambush-text",
+   "before": "        [P.M4_REACH_LZ]: ['EXTRACTION LZ', 'LZ', EXTRACTION_BEACON, 0x66ddff],\n        [P.M4_CALL_EXTRACTION]: ['SPORE-BLOCKED TRANSPORT', 'TRANSPORT', EXTRACTION_BOARD, 0xffcc55],\n        [P.M4_BOARD]: ['BOARD TRANSPORT', 'BOARD', EXTRACTION_BOARD, 0x66ffcc],",
+   "after": "        [P.M4_REACH_LZ]: ['EXTRACTION LZ', 'LZ', EXTRACTION_BEACON, 0x66ddff],\n        [P.M4_CALL_EXTRACTION]: ['BLOCKED TRANSPORT', 'TRANSPORT', EXTRACTION_BOARD, 0xffcc55],\n        [P.M4_BOARD]: ['BOARD TRANSPORT', 'BOARD', EXTRACTION_BOARD, 0x66ffcc],"
+  },
+  {
+   "id": "32-endless-help-text",
+   "category": "endless-extraction",
+   "before": "                    <div class=\"sub\">Campaign: Bulwark / Medic Pulse / Target Designator. Endless: deployment choices.</div>\n                    <div><span class=\"key\">K</span> Endless relay: extract after a six-wave milestone</div>\n                    <div><span class=\"key\">T</span> Give a spare cartridge to the neediest squadmate</div>",
+   "after": "                    <div class=\"sub\">Campaign: Bulwark / Medic Pulse / Target Designator. Endless: deployment choices.</div>\n                    <div><span class=\"key\">K</span> Endless relay: extract once DNA Milestone 50 is reached (between waves)</div>\n                    <div><span class=\"key\">T</span> Give a spare cartridge to the neediest squadmate</div>"
+  },
+  {
+   "id": "33-hook-infestation-info-no-nodes",
+   "category": "test-hook",
+   "before": "        const infestation = campaignContent.extraction && campaignContent.extraction.infestation;\n        return infestation ? { started: !!campaignRun.worldState.extractionInfestationStarted, cleared: !!campaignRun.worldState.extractionInfestationCleared, nodes: infestation.nodes.map((node) => ({ id: node.id, cleared: node.cleared, visible: node.group.visible })), guardians: enemies.filter((enemy) => !enemy.dead && !enemy.dying && isHarvesterAmbusher(enemy)).length, locked: infestation.lockVisuals.some((visual) => visual.visible) } : null;\n    },",
+   "after": "        const infestation = campaignContent.extraction && campaignContent.extraction.infestation;\n        return infestation ? { started: !!campaignRun.worldState.extractionInfestationStarted, cleared: !!campaignRun.worldState.extractionInfestationCleared, nodes: [], guardians: enemies.filter((enemy) => !enemy.dead && !enemy.dying && isHarvesterAmbusher(enemy)).length, locked: infestation.lockVisuals.some((visual) => visual.visible) } : null;\n    },"
+  },
+  {
+   "id": "34-hook-harvester-info-no-nodes",
+   "category": "test-hook",
+   "before": "            boss: live.find((enemy) => enemy.type === 'boss') ? (({ pos, hp, maxHp, hitRadius, unburrowing }) => ({ x: pos.x, y: pos.y, hp, maxHp, hitRadius, unburrowing }))(live.find((enemy) => enemy.type === 'boss')) : null,\n            nodesCleared: campaignContent.extraction.infestation.nodes.filter((node) => node.cleared).length, triggerRadius: M4_AMBUSH.triggerRadius, armRadius: M4_AMBUSH.armRadius,\n            board: { x: EXTRACTION_BOARD.x, y: EXTRACTION_BOARD.y }, extractionAllowed: phase === P.M4_BOARD && !!campaignRun.worldState.extractionInfestationCleared,",
+   "after": "            boss: live.find((enemy) => enemy.type === 'boss') ? (({ pos, hp, maxHp, hitRadius, unburrowing }) => ({ x: pos.x, y: pos.y, hp, maxHp, hitRadius, unburrowing }))(live.find((enemy) => enemy.type === 'boss')) : null,\n            nodesCleared: 0, triggerRadius: M4_AMBUSH.triggerRadius, armRadius: M4_AMBUSH.armRadius,\n            board: { x: EXTRACTION_BOARD.x, y: EXTRACTION_BOARD.y }, extractionAllowed: phase === P.M4_BOARD && !!campaignRun.worldState.extractionInfestationCleared,"
+  },
+  {
+   "id": "35-hook-preview-harvester-site",
+   "category": "test-hook",
+   "before": "    startExtraction() { triggerHarvesterAmbush('debug'); return CF_NAMES[phase] || String(phase); },\n    completeExtractionHoldout() {",
+   "after": "    startExtraction() { triggerHarvesterAmbush('debug'); return CF_NAMES[phase] || String(phase); },\n    /* Test-only: the boss site the ambush would choose from the player's current position and view, without spawning. */\n    previewHarvesterSite() {\n        const site = chooseAmbushSite(M4_AMBUSH.bossSites, M4_AMBUSH.bossRadius, [], true);\n        return site ? { ...site, dist: Math.hypot(site.x - player.pos.x, site.y - player.pos.y), losClear: hasLOS(player.pos.x, player.pos.y, site.x, site.y, 1) } : null;\n    },\n    completeExtractionHoldout() {"
+  },
+  {
+   "id": "36-hook-endless-extraction-info",
+   "category": "test-hook",
+   "before": "    giveDna(n) { endlessRun.dna += n || 1; },\n    setWave(n) { endlessRun.wave = Math.max(0, n | 0); refreshEndlessUpgradeOffers(); return endlessRun.wave; },",
+   "after": "    giveDna(n) { endlessRun.dna += n || 1; },\n    endlessExtractionInfo() {\n        const row = objectiveHUD.rows.find((r) => r.id === 'endless_extraction' && !r.completed);\n        return { required: ENDLESS_EXTRACTION_MILESTONE, milestone: endlessRun.milestone, dnaBanked: endlessRun.dnaBanked, dna: endlessRun.dna, unlocked: endlessExtractionUnlocked(), wave: endlessRun.wave, waveActive: endlessRun.waveActive, hud: row ? row.text : null, prompt: interactPrompt, phase: CF_NAMES[phase] || String(phase), hasLegacyFlag: 'extractionReady' in endlessRun };\n    },\n    setWave(n) { endlessRun.wave = Math.max(0, n | 0); refreshEndlessUpgradeOffers(); return endlessRun.wave; },"
+  }
+ ]
+}

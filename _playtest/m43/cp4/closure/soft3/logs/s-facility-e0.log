@@ -1,0 +1,16 @@
+E0 edge disabled {"mission":"sample_zero","phase":"M3_OVERRIDE","shots":0,"portal":{"id":"lab_security","locked":false,"forceOpen":false,"openT":0,"disabled":false,"visible":true}}
+E0 edge activated-firing-before-emergency {"mission":"sample_zero","phase":"M3_OVERRIDE","shots":3,"portal":{"id":"lab_security","locked":false,"forceOpen":false,"openT":0,"disabled":false,"visible":true}}
+E0 edge firing-cooldown-restored {"mission":"sample_zero","phase":"M3_OVERRIDE","shots":3,"portal":{"id":"lab_security","locked":false,"forceOpen":false,"openT":0,"disabled":false,"visible":true}}
+SOFT-ASSERT-FAILS 1
+ - The expression evaluated to a falsy value:  @ tests/facility-e0.mjs:20:218
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.waitForFunction: Timeout 5000ms exceeded.
+    at C:\Game projects\GenAI projects\Chargefront\tests\facility-e0.mjs:21:123 {
+  log: [],
+  name: 'TimeoutError'
+}
+
+Node.js v24.20.0

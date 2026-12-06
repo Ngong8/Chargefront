@@ -20,7 +20,7 @@ try{
  await page.addInitScript(()=>{window.__preparing=[];new MutationObserver(()=>{const el=document.querySelector('#cf-intro-loading span');if(el&&!__preparing.length){const s=getComputedStyle(el);__preparing.push({font:s.fontFamily,animation:s.animationName,color:s.color});}}).observe(document,{childList:true,subtree:true});});
  await page.goto(url.href);await ready();assert.equal(await page.locator('#btn-campaign').textContent(),'CAMPAIGN');
  await page.locator('#btn-campaign').click();assert(await page.locator('#btn-continue-campaign').isDisabled());await capture('01-campaign-submenu');
- await page.locator('#btn-start').click();await launch();await page.waitForFunction(()=>__cf.intro&&!__cf.intro.prewarmPending,undefined,{timeout:120000});await page.keyboard.press('Space');await page.waitForFunction(()=>__cf.phaseName==='M1_MOVE_FAC');await quiet();
+ await page.locator('#btn-start').click();await launch();await page.waitForFunction(()=>__cf.intro&&!__cf.intro.prewarmPending,undefined,{timeout:120000});await page.keyboard.press('Enter');await page.waitForFunction(()=>__cf.phaseName==='M1_MOVE_FAC');await quiet();
  results.loading=await page.evaluate(()=>__preparing);assert.equal(results.loading[0].font,'"Glitch Slap"');assert.equal(results.loading[0].animation,'cf-preparing-glow');
  // Actual optional choice, then a deliberately damaged/earned outgoing squad.
  await page.evaluate(()=>{const c=__cf;c.setPhase(17);c.campaignRun.worldState.localPower=true;c.campaignContent.cellCarried=true;
@@ -153,7 +153,7 @@ try{
  const paid=await page.evaluate(()=>__cf.scrap);await returnMenu();await continueEndless();assert.equal(await page.evaluate(()=>__cf.scrap),paid);
  await page.evaluate(()=>__cf.advanceEncounterSystems(0));assert.equal(await page.evaluate(()=>__cf.scrap),paid,'Wave reward is not paid again on restore');
  await page.evaluate(()=>{__cf.setInvulnerable(false);__cf.player.hp=1;__cf.player.shield=0;__cf.damagePlayer(1000);});assert.equal(await page.evaluate(()=>localStorage.getItem('cf_endless_v1')),null);assert.equal(await page.evaluate(()=>localStorage.getItem('cf_endless_v1.backup')),null);
- await page.evaluate(()=>__cf.restartEndless());assert.equal(await page.evaluate(()=>__cf.endless.wave),0);assert.equal(await page.evaluate(()=>__cf.combat.cartridges),8);assert.equal(await page.evaluate(()=>__cf.player.maxHp),100);
+ await page.evaluate(()=>__cf.restartEndless());assert.equal(await page.evaluate(()=>__cf.endless.wave),0);assert.equal(await page.evaluate(()=>__cf.combat.cartridges),6);assert.equal(await page.evaluate(()=>__cf.player.maxHp),100);
  await page.evaluate(()=>{__cf.setInvulnerable(false);__cf.player.hp=1;__cf.player.shield=0;__cf.damagePlayer(1000);});await page.reload();await ready();await page.locator('#btn-endless').click();assert(await page.locator('#endless-setup-panel').isVisible());
  // New campaign overwrite confirmation is accessible and cancel preserves bytes.
  await page.locator('#btn-endless-back').click();await page.locator('#btn-campaign').click();await page.locator('#btn-start').click();assert(await page.locator('#confirm-panel').isVisible());await page.locator('#btn-confirm-back').click();
@@ -162,7 +162,7 @@ try{
   await page.setViewportSize(viewport);await page.locator('#btn-campaign-back').click();await page.locator('#btn-guide').click();
   const guide=await page.locator('#guide-panel').boundingBox();assert(guide.y>=15&&guide.y+guide.height<=viewport.height-15);assert.equal(await page.evaluate(()=>document.documentElement.scrollHeight),viewport.height);
   const items=await page.locator('.cf-guide').textContent();assert(items.includes('Directly equip weapon slots')&&items.includes('Cycle between equipped weapons'));
-  const sections=await page.locator('.cf-guide > div').allTextContents();assert(sections[0].includes('Use MEDKIT')&&!sections[1].includes('Use MEDKIT'));
+  const sections=await page.locator('.cf-guide > div').allTextContents();assert(sections[0].includes('Use a Medkit to restore your health')&&!sections[1].includes('Use a Medkit to restore your health'));
   const weaponRows=await page.locator('.cf-guide b').evaluateAll(nodes=>nodes.filter(el=>['BUL-117','CRW-8','ARC-9','PX-4'].includes(el.textContent)).map(el=>el.parentElement.textContent));assert.equal(weaponRows.length,4);assert(weaponRows.every(row=>['BUL-117','CRW-8','ARC-9','PX-4'].filter(w=>row.includes(w)).length===1));
   assert(await page.locator('.cf-guide').evaluate(el=>getComputedStyle(el).fontFamily.startsWith('"Glitch Slap"')));results.layouts.push({viewport,guide});await page.locator('#btn-guide-back').click();await page.locator('#btn-campaign').click();}
  await page.setViewportSize({width:1780,height:832});await capture('07-menu-confirm-guide');
@@ -173,7 +173,7 @@ try{
  // A valid Endless checkpoint must survive an explicitly confirmed fresh Campaign.
  await page.evaluate(saved=>localStorage.cf_endless_v1=JSON.stringify(saved),waveStart);
  await page.locator('#btn-endless-back').click();await page.locator('#btn-campaign').click();await page.locator('#btn-start').click();assert(await page.locator('#confirm-panel').isVisible());await page.locator('#btn-confirm-new').click();
- await page.emulateMedia({reducedMotion:'reduce'});await launch();await page.waitForFunction(()=>__cf.intro&&!__cf.intro.prewarmPending,undefined,{timeout:120000});await page.keyboard.press('Space');await page.waitForFunction(()=>__cf.phaseName==='M1_MOVE_FAC');await quiet();
+ await page.emulateMedia({reducedMotion:'reduce'});await launch();await page.waitForFunction(()=>__cf.intro&&!__cf.intro.prewarmPending,undefined,{timeout:120000});await page.keyboard.press('Enter');await page.waitForFunction(()=>__cf.phaseName==='M1_MOVE_FAC');await quiet();
   assert.equal(await page.evaluate(()=>__cf.combat.cartridges),4);assert((await page.evaluate(()=>__cf.squad.map(m=>m.reserve))).every(n=>n===3));
  assert.equal(await page.evaluate(()=>__preparing[0].animation),'none');assert.equal(await page.evaluate(()=>JSON.parse(localStorage.cf_endless_v1).run.wave),1);
  const storageFailure=await page.evaluate(()=>{const original=Storage.prototype.setItem;Storage.prototype.setItem=function(){throw Error('fixture quota');};const before=localStorage.cf_campaign_v1;const saved=__cf.checkpoint();Storage.prototype.setItem=original;return {saved,unchanged:before===localStorage.cf_campaign_v1};});

@@ -1,0 +1,24 @@
+SOFT-ASSERT-FAILS 10
+ - Exact R2-R boundary: 32-endless-help-text  @ tests/cp4er2r-state.mjs:15:69
+ - Exact R2-R boundary: 15-endless-hud-extraction-row  @ tests/cp4er2r-state.mjs:15:69
+ - Exact R2-R boundary: 10-endless-unlock-announcement  @ tests/cp4er2r-state.mjs:15:69
+ - R2-R reversion reproduces the R2 candidate  @ tests/cp4er2r-state.mjs:16:8
+ - Reverted source equals the preserved R2 snapshot  @ tests/cp4er2r-state.mjs:20:32
+ - Current source is the reviewed R2-R result  @ tests/cp4er2r-state.mjs:21:8
+ - src/fps-reload.js unchanged from RC  @ tests/cp4er2r-state.mjs:26:85
+ - src/progression.js unchanged from RC  @ tests/cp4er2r-state.mjs:26:85
+ - src/results.js unchanged from RC  @ tests/cp4er2r-state.mjs:26:85
+ - src/squad-support.js unchanged from RC  @ tests/cp4er2r-state.mjs:26:85
+evalmachine.<anonymous>:58
+    const running = chapterDialogue && chapterDialogue.t < chapterDialogue.lines.length * chapterDialogue.lineDuration;
+                    ^
+
+ReferenceError: chapterDialogue is not defined
+    at startExtractionCelebration (evalmachine.<anonymous>:58:21)
+    at Object.bankDna (evalmachine.<anonymous>:29:13)
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/cp4er2r-state.mjs:103:14
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.20.0

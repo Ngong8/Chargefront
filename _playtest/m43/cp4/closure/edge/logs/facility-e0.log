@@ -1,0 +1,20 @@
+E0 edge disabled {"mission":"sample_zero","phase":"M3_OVERRIDE","shots":0,"portal":{"id":"lab_security","locked":false,"forceOpen":false,"openT":0,"disabled":false,"visible":true}}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+306 !== 301
+
+    at state (file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/facility-e0.mjs:9:1249)
+    at async file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/facility-e0.mjs:15:20 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 306,
+  expected: 301,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

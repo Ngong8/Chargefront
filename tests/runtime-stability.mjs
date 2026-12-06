@@ -61,7 +61,7 @@ try {
     await quiet();
     await page.evaluate(() => { __cf.completeMission(); window.__audioTrace.length = 0; __cf.startMission('dead_signal', 'mission_select'); });
     await page.waitForFunction(() => __cf.intro && !__cf.intro.prewarmPending, undefined, { timeout: 120000 });
-    await page.keyboard.press('Space');
+    await page.keyboard.press('Enter');
     await page.waitForTimeout(500);
     results.audioSkip = await page.evaluate(() => ({ trace: __audioTrace, live: __introMedia.filter(a => !a.paused && !a.ended).length,
         intro: !!__cf.intro, locked: !!document.pointerLockElement }));
@@ -71,7 +71,7 @@ try {
         await page.evaluate(() => { __audioTrace.length = 0; __cf.startMission('dead_signal', 'mission_select'); });
         await page.waitForFunction(() => __cf.intro?.landed, undefined, { timeout: 90000 });
         await page.waitForFunction(() => __introMedia.some(a => /Landed/.test(a.src) && !a.paused && a.currentTime > .05), undefined, { timeout: 10000 });
-        await page.keyboard.press('Space'); await page.waitForTimeout(500);
+        await page.keyboard.press('Enter'); await page.waitForTimeout(500);
         results.audioLateSkip = await page.evaluate(() => ({ live: __introMedia.filter(a => !a.paused && !a.ended).length,
             cachedElements: __introMedia.length, intro: !!__cf.intro, trace: __audioTrace }));
         assert.equal(results.audioLateSkip.live, 0); assert.equal(results.audioLateSkip.cachedElements, 2);

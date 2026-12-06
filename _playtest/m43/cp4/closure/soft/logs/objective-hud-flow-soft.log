@@ -1,0 +1,3 @@
+PASS objective HUD flow edge {"spacing":[{"name":"ROOK","y":530,"abilityY":568},{"name":"VEX","y":586,"abilityY":624},{"name":"KADE","y":642,"abilityY":680}],"discovery":{"portable_cell":true},"layouts":[{"viewport":{"width":1280,"height":720},"lines":5},{"viewport":{"width":1366,"height":768},"lines":5},{"viewport":{"width":1920,"height":1080},"lines":5}]}
+SOFT-ASSERT-FAILS 1
+ - The expression evaluated to a falsy value:  @ tests/objective-hud-flow.mjs:37:39

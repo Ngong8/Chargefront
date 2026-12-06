@@ -1,0 +1,20 @@
+E0 edge disabled {"mission":"sample_zero","phase":"M3_OVERRIDE","shots":0,"portal":{"id":"lab_security","locked":false,"forceOpen":false,"openT":0,"disabled":false,"visible":true}}
+E0 edge activated-firing-before-emergency {"mission":"sample_zero","phase":"M3_OVERRIDE","shots":3,"portal":{"id":"lab_security","locked":false,"forceOpen":false,"openT":0,"disabled":false,"visible":true}}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+14 !== 22
+
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/facility-e0.mjs:18:49 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 14,
+  expected: 22,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

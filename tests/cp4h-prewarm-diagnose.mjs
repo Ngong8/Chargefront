@@ -1,0 +1,4 @@
+import {openSession} from './helpers/cp4d-session.mjs';
+const S=await openSession({tag:'h-prewarm-diagnose',expose:'window.__endStatus=()=>({ready:endingResources.ready,error:endingResources.error,key:endingResources.warmKey,generation:endingResources.generation,ship:ship.group?.uuid});'});
+S.page.on('console',m=>{if(m.type()==='warning'||m.type()==='error')console.log(m.type(),m.text().slice(0,800))});
+try{await S.boot();await S.page.evaluate(()=>{__cf.campaignProfile.missions.break_contact.unlocked=true;if(!__cf.startMission('break_contact','mission_select'))throw Error('launch failed');__cf.skipIntro();__cf.pause(true)});await S.page.waitForFunction(()=>__endStatus().ready||__endStatus().error,undefined,{timeout:90000});S.rec('status',await S.page.evaluate(()=>__endStatus()));}catch(e){S.report.failure=e.stack;console.error(e)}finally{await S.close()}

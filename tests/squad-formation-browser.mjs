@@ -39,7 +39,7 @@ const helper=f=>readFileSync(resolve('tests/helpers/'+f),'utf8');
 async function boot(){await page.goto(url);await page.waitForFunction(()=>!!window.__cf?.renderer,undefined,{timeout:120000});}
 async function startCampaign(){
  await campaignClick(page);await page.locator('[data-sound-mode="full"]').click();await page.locator('#btn-sound-start').click();
- await page.waitForFunction(()=>__cf.intro&&!__cf.intro.prewarmPending,undefined,{timeout:120000});await page.keyboard.press('Space');
+ await page.waitForFunction(()=>__cf.intro&&!__cf.intro.prewarmPending,undefined,{timeout:120000});await page.keyboard.press('Enter');
  await page.evaluate(()=>{const c=__cf;c.setNoSpawn(true);c.setNoAggro(true);c.setInvulnerable(true);c.clearTestEnemies();c.suppressAbilityAutonomy(1e6);for(let i=0;i<3;i++)c.completeMission();});
 }
 const installHelpers=async()=>{await page.evaluate(helper('squad-formation-sim.js'));await page.evaluate(helper('squad-formation-scenarios.js'));};

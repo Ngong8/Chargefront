@@ -1,0 +1,17 @@
+edge after click {"before":{"track":"safe","music":[],"ctx":["suspended"]},"after":{"track":"safe","music":[{"paused":false,"t":1.93,"vol":0.486,"ready":4}],"ctx":["running","running"],"ms":3431},"laterPlaying":1}
+edge after key {"before":{"track":"safe","music":[],"ctx":["suspended"]},"after":{"track":"safe","music":[{"paused":false,"t":3.34,"vol":0.486,"ready":4}],"ctx":["running","running"],"ms":5822},"laterPlaying":1}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: click: autoplay refused but no hint shown
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/audio-unlock.mjs:60:39 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: undefined,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

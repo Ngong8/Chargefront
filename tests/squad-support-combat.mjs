@@ -36,7 +36,8 @@ export async function runSupport(T,only){
   assert(r.engagedSamples.every(v=>v>10),'all three roles engage under pressure: '+r.engagedSamples);assert(r.maxStep<=2.5,'no jump '+r.maxStep);assert.equal(r.inSolid,0);
   assert(r.magSpent.every(v=>v>0),'all three squadmates fire real rounds');assert(r.kills>=1,'squad effective: kills '+r.kills);
   const used=r.abilityInfo.slice(1).filter(a=>a.cd>0||a.src);assert(used.length>=2,'abilities activate under pressure (manual Z/X/Y plus autonomy): '+JSON.stringify(r.abilityInfo));
-  assert(r.abilityInfo.slice(1).every(a=>a.src),'ROOK, VEX and KADE each activated an ability (manual Z/X/Y or autonomy)');
+  /* CP4-M-R3 (accepted): the squad Medic Pulse (VEX) casts only when enough operators in range are injured below the tier threshold, so an uninjured squad correctly never casts it. ROOK and KADE must still activate. */
+  assert(r.abilityInfo.slice(1).filter(a=>a.n!=='VEX').every(a=>a.src),'ROOK and KADE each activated an ability (manual Z/X/Y or autonomy); VEX Medic Pulse waits for an injured squad');
  });
  const holdFight=await fight('hold',24);
  T.rec('supportHoldCombat',holdFight,baseline?null:r=>{

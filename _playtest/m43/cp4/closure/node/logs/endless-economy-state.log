@@ -1,0 +1,130 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+... Skipped lines
+
+  {
+    powerChance: 0.05,
+    scrap: {
+      artillery: {
++       chance: 0.598,
+-       chance: 0.52,
+        max: 5,
+        min: 3
+      },
+      boss: {
+        chance: 1,
+...
+      brute: {
++       chance: 0.598,
+-       chance: 0.52,
+        max: 5,
+        min: 3
+      },
+      carrier: {
++       chance: 0.644,
+-       chance: 0.56,
+        max: 5,
+        min: 4
+      },
+      drone: {
++       chance: 0.391,
+-       chance: 0.34,
+        max: 3,
+        min: 2
+      },
+      runner: {
++       chance: 0.299,
+-       chance: 0.26,
+        max: 2,
+        min: 1
+      },
+      screecher: {
++       chance: 0.391,
+-       chance: 0.34,
+        max: 3,
+        min: 2
+      },
+      shielded: {
++       chance: 0.46,
+-       chance: 0.4,
+        max: 4,
+        min: 2
+      },
+      skitter: {
++       chance: 0.299,
+-       chance: 0.26,
+        max: 2,
+        min: 1
+      },
+      spitter: {
++       chance: 0.391,
+-       chance: 0.34,
+        max: 3,
+        min: 2
+      },
+      support: {
++       chance: 0.506,
+-       chance: 0.44,
+        max: 4,
+        min: 3
+      },
+      tunneler: {
++       chance: 0.552,
+-       chance: 0.48,
+        max: 4,
+        min: 3
+      }
+    },
+    worldScrap: 2
+
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/endless-economy-state.mjs:11:66
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: {
+    scrap: {
+      skitter: { chance: 0.299, min: 1, max: 2 },
+      runner: { chance: 0.299, min: 1, max: 2 },
+      spitter: { chance: 0.391, min: 2, max: 3 },
+      screecher: { chance: 0.391, min: 2, max: 3 },
+      drone: { chance: 0.391, min: 2, max: 3 },
+      shielded: { chance: 0.46, min: 2, max: 4 },
+      tunneler: { chance: 0.552, min: 3, max: 4 },
+      support: { chance: 0.506, min: 3, max: 4 },
+      brute: { chance: 0.598, min: 3, max: 5 },
+      artillery: { chance: 0.598, min: 3, max: 5 },
+      carrier: { chance: 0.644, min: 4, max: 5 },
+      boss: { chance: 1, min: 10, max: 14 }
+    },
+    powerChance: 0.05,
+    worldScrap: 2
+  },
+  expected: {
+    scrap: {
+      skitter: { chance: 0.26, min: 1, max: 2 },
+      runner: { chance: 0.26, min: 1, max: 2 },
+      spitter: { chance: 0.34, min: 2, max: 3 },
+      screecher: { chance: 0.34, min: 2, max: 3 },
+      drone: { chance: 0.34, min: 2, max: 3 },
+      shielded: { chance: 0.4, min: 2, max: 4 },
+      tunneler: { chance: 0.48, min: 3, max: 4 },
+      support: { chance: 0.44, min: 3, max: 4 },
+      brute: { chance: 0.52, min: 3, max: 5 },
+      artillery: { chance: 0.52, min: 3, max: 5 },
+      carrier: { chance: 0.56, min: 4, max: 5 },
+      boss: { chance: 1, min: 10, max: 14 }
+    },
+    powerChance: 0.05,
+    worldScrap: 2
+  },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

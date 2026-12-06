@@ -1,0 +1,20 @@
+RUN firefox configuration 1
+moderate {"before":{"hp":100000,"distance":45,"position":[465,450],"mag":18},"after":{"hp":99649,"position":[465,450],"mag":14,"pause":"cf-overlay hidden"},"damage":351}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(row.ok && row.cooldown > 0)
+
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/endless-hud.mjs:190:13 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

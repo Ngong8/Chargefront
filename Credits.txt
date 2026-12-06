@@ -1,36 +1,52 @@
 CHARGE FRONT
 ============
-First-person tactical shooter — recover a lost clone-DNA vial-pendrive from an
-abandoned facility on a purple-spotted infested planet. Advance a 4-man squad,
-power 3 relays (each power-up draws the horde — hold the ground), then extract.
+First-person tactical shooter on a purple-spotted infested planet. Lead a
+4-person squad through the Campaign — Dead Signal, Power Through, Sample Zero
+and Break Contact: restore an abandoned bio-research facility, power its three
+relays (each power-up draws the horde), secure the clone-DNA sample and extract —
+or hold out in the Endless Horde survival mode.
 
 Built with:
   - LittleJS (MIT) — tiny HTML5 game engine by Frank Force
     https://github.com/KilledByAPixel/LittleJS
   - Three.js (MIT) — 3D library
     https://github.com/mrdoob/three.js
+  - Vendored playtest runtime notices:
+    _playtest/m43/cp3/e-a/runtime/LICENSES.txt
 
-Images/Textures:
-- Shield icon
-https://game-icons.net/1x1/sbed/shield.html
-- Health icon
-https://game-icons.net/1x1/sbed/health-normal.html
-- Walking boot icon
-https://game-icons.net/1x1/lorc/walking-boot.html
+HUD icons (Game-icons.net, CC BY 3.0):
+  - Shield and Health normal by sbed
+    https://game-icons.net/1x1/sbed/shield.html
+    https://game-icons.net/1x1/sbed/health-normal.html
+  - Walking boot by Lorc
+    https://game-icons.net/1x1/lorc/walking-boot.html
+  - The project uses white SVGs on transparent backgrounds.
+    https://creativecommons.org/licenses/by/3.0/
 
-Music (from OpenGameArt, composed by Tsorthan Grove):
-  - "Corrupt Data Stream"  — horde defenses / combat
+Music (OpenGameArt):
+  - "Corrupt Data Stream" — horde defenses / combat
+    Existing project attribution: Tsorthan Grove.
     https://opengameart.org/content/corrupt-data-stream
-  - "Streets After Midnight" â€” relay power-up defenses
+  - "Streets After Midnight" by Tsorthan Grove (CC0) — relay power-up defenses
     https://opengameart.org/content/streets-after-midnight
-  - "Safe Space"           — landing, travel, calm sections
+  - "Safe Space" by Tsorthan Grove (CC0, loop version) — landing and travel
     https://opengameart.org/content/safe-space-0
-  - "Dreams of a Silver Tower" — abandoned facility / final extraction
+  - "Dreams of a Silver Tower" by Tsorthan Grove (CC0) — facility and extraction
     https://opengameart.org/content/dreams-of-a-silver-tower
+  - CC0 text: https://creativecommons.org/publicdomain/zero/1.0/
 
 Font:
-  - Glitch Slap, from https://www.dafont.com/glitch-slap.font
-    used for the title and HUD headings
+  - Glitch Slap by Chequered Ink, used for the title, menus and HUD.
+    The author's listing offers personal, non-commercial use and refers
+    commercial users to a separate license.
+    https://www.dafont.com/glitch-slap.font
+
+Project models and concept sheets:
+  - BUL-117, CRW-8, ARC-9 and PX-4 player and squad meshes are generated
+    by src/weapon-models.js from the four supplied concept sheets in Images/.
+    See MILESTONE-4.3-CP4-L.md and MILESTONE-4.3-CP4-M.md for the mapping.
+  - Operator, creature and environmental models are built in code in
+    chargefront.html, src/faceted-geometry.js and src/world/.
 
 Sound effects:
   - Extracted from Soundly (https://soundly.com) — shipped in the SFX/ folder:
@@ -41,14 +57,57 @@ Sound effects:
       * AlienCreatureNormal0-1.wav, AlienCreatureRoar.wav (creature aggro / boss roar)
       * Unburrow0-1.wav                          (creature emerging from the ground)
       * FootstepPebble0-4.wav, FootstepMetal0-4.wav (footsteps — wastes vs. facility)
-      * GrenadeExplosion.wav                     (grenade blast)
+      * GrenadeExplosion.wav                     (ESG grenade blast; also the source material for the
+                                                  processed DroneBurst.wav / RunnerBurst.wav below)
+      * LightningArcGun.wav                      (ARC-9 fire)
+      * PlasmaGun0-2.wav, PlasmaGunReload0-1.wav (PX-4 fire / reload)
+      * LaserScatterGun0-2.wav                   (scatter gun fire)
       * AccessValid.wav, AccessInvalid.wav       (crafting / UI confirm & deny)
       * DroneHit0-2.wav                          (facility security drone hits)
       * SpaceshipLandingLoop.wav, SpaceshipLanded.wav (intro landing cutscene)
-    Originals (24-bit) are kept in SFX/original/; the playable copies are 16-bit.
-  - Remaining game sounds (screech, spit, relay hum/power, pickup blip, jump,
-    throw, revive, command, vial, ambient wind) are synthesized in-browser via
-    LittleJS's bundled ZzFX generator.
+    Originals (24-bit) are kept in SFX/original/; most playable copies are 16-bit (the
+    ARC-9 / PX-4 / scatter-gun files are still the shipped 24-bit Soundly files, which
+    current Edge and Firefox decode).
+  - Generated locally for this project (original, procedural; no third-party
+    material) by tools/generate-sfx.mjs and shipped in the SFX/ folder:
+      * PowerUpRelay.wav, PowerUpSample.wav     (relay / DNA-sample power-up)
+      * BayHatch.wav, DroneLaunch.wav           (security drone bay hatch / launch)
+      * PickupSoft.wav, ReviveSoft.wav          (pickup / squad rescue)
+      * AcidSpit0-1.wav                         (hostile acid launch; wet mouth transient + liquid spray, re-rendered in CP4-F-R2)
+      * AbilityBulwark.wav, AbilityMedic.wav, AbilityDesignate.wav, AbilitySurge.wav
+                                                (ROOK Bulwark / VEX Medic Pulse / KADE Target Designator / Commander Surge)
+      * AcidImpact0-1.wav, AmbushAlert.wav
+                                                (acid hitting ground or cover / Harvester ambush alarm; added in CP4-M-R6)
+    GrenadeThrow.wav, CartridgeGive_0-2.wav, RunnerArm_0-2.wav and TunnellerArm_0-1.wav (ESG throw / T give cartridge / Runner and
+    Tunneller arming) are hand-authored files added by the project owner; the earlier procedural versions are kept as '(deprecated)'
+    and unused. TODO(owner): add the source/licence line for these files here.
+    PowerUpRelay.wav was re-rendered in CP4-F-R1 at +5.2 dB peak.
+  - Adapted locally by tools/generate-sfx.mjs from Soundly's
+    GrenadeExplosion.wav using pitch/filter processing and synthesized layers:
+      * DroneBurst.wav, RunnerBurst.wav (drone destruction and Runner detonation)
+      * PlasmaBurst.wav (PX-4 projectile explosion, with electrical layers)
+  - A few short cues that have no file yet are still synthesized in-browser with
+    LittleJS's bundled ZzFX generator. CP4-M-R6 replaced four ZzFX placeholders with files
+    (T give cartridge, acid impact, Runner arming, ambush alarm) and removed the old menu wind
+    one-shot. The owner's hand-authored files then superseded the generated T give cartridge and
+    Runner arming files. The game plays no menu ambience.
+
+Open attribution records (the full pre-release checklist is PRE-RELEASE-LICENSING-CHECKLIST.md;
+nothing below has been resolved by the CP4 closure of 6 December 2026):
+  - The exact license for the shipped Corrupt Data Stream audio still needs
+    verification against its release page. A current same-title OpenGameArt
+    listing credits tcarisland, Tsorthan Grove, IndieDevs (American Made Media)
+    and migfus20. The relationship to the MP3 checked in on 18 August 2026
+    could not be confirmed.
+  - The checkout carries no applicable commercial font license or individual
+    Soundly asset/license records.
+  - Additional shipped file cues with unresolved source records include
+    AlienAcidPool0-1.wav, AlienCreatureScreech.wav, AlienCreatureWingFlap0-1.wav,
+    DroneAlert.wav, InterfaceButtonPressed.wav, ResultCount.wav and
+    SlidingDoor0-1.wav. See MILESTONE-4.3-CP4-F-AUDIT.md for the source inventory.
+  - The four concept sheets, menu background and terrain images lack recorded creator and
+    license details. The README records generated cover art. The checkout
+    provides no further AI asset or development attribution or model details.
 
 Open chargefront.html in a browser to play.
 Tip: open with ?preview=1 for a cinematic flyover of the terrain.

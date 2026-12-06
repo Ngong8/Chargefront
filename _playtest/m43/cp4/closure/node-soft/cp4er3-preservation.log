@@ -1,0 +1,132 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Exact R2-R boundary: 32-endless-help-text
+
+1 !== 2
+
+    at file:///C:/Users/User/AppData/Local/Temp/cf-m43-MYKqhF/tests/cp4er2r-state.mjs:15:69
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 1,
+  expected: 2,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: No added/missing product source
++ actual - expected
+... Skipped lines
+
+  [
+    'chargefront.html',
+    'src/combat.js',
+    'src/endless-director.js',
+    'src/enemy-tactics.js',
++   'src/faceted-geometry.js',
+    'src/fps-reload.js',
+    'src/hud-objectives.js',
+    'src/presentation-ribbons.js',
+    'src/progression.js',
+    'src/relay-routing.js',
+...
+    'src/squad-support.js',
++   'src/weapon-models.js',
+    'src/world/campaign-exterior.js',
+    'src/world/campaign-terrain.js',
+    'src/world/endless-terrain.js',
+    'src/world/environment-placement.js',
+    'src/world/facility.js'
+
+    at file:///C:/Users/User/AppData/Local/Temp/cf-m43-MYKqhF/tests/cp4er2r-preservation.mjs:10:8
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: [
+    'chargefront.html',
+    'src/combat.js',
+    'src/endless-director.js',
+    'src/enemy-tactics.js',
+    'src/faceted-geometry.js',
+    'src/fps-reload.js',
+    'src/hud-objectives.js',
+    'src/presentation-ribbons.js',
+    'src/progression.js',
+    'src/relay-routing.js',
+    'src/render-visibility.js',
+    'src/results.js',
+    'src/squad-formation.js',
+    'src/squad-navigation.js',
+    'src/squad-support.js',
+    'src/weapon-models.js',
+    'src/world/campaign-exterior.js',
+    'src/world/campaign-terrain.js',
+    'src/world/endless-terrain.js',
+    'src/world/environment-placement.js',
+    'src/world/facility.js'
+  ],
+  expected: [
+    'chargefront.html',
+    'src/combat.js',
+    'src/endless-director.js',
+    'src/enemy-tactics.js',
+    'src/fps-reload.js',
+    'src/hud-objectives.js',
+    'src/presentation-ribbons.js',
+    'src/progression.js',
+    'src/relay-routing.js',
+    'src/render-visibility.js',
+    'src/results.js',
+    'src/squad-formation.js',
+    'src/squad-navigation.js',
+    'src/squad-support.js',
+    'src/world/campaign-exterior.js',
+    'src/world/campaign-terrain.js',
+    'src/world/endless-terrain.js',
+    'src/world/environment-placement.js',
+    'src/world/facility.js'
+  ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0
+PASS R3 exact boundary, 18 src modules unchanged, complete R2-R gate on exact R2-R, R3 candidate manifest
+SOFT-ASSERT-FAILS 26
+ - No added/missing product source  @ tests/cp4er3-preservation.mjs:10:8
+ - src/faceted-geometry.js unchanged from RC (and R1, R2, R2-R)  @ tests/cp4er3-preservation.mjs:11:76
+ - src/fps-reload.js unchanged from RC (and R1, R2, R2-R)  @ tests/cp4er3-preservation.mjs:11:76
+ - src/progression.js unchanged from RC (and R1, R2, R2-R)  @ tests/cp4er3-preservation.mjs:11:76
+ - src/results.js unchanged from RC (and R1, R2, R2-R)  @ tests/cp4er3-preservation.mjs:11:76
+ - src/squad-support.js unchanged from RC (and R1, R2, R2-R)  @ tests/cp4er3-preservation.mjs:11:76
+ - src/weapon-models.js unchanged from RC (and R1, R2, R2-R)  @ tests/cp4er3-preservation.mjs:11:76
+ - Exact R3 boundary: 24-arc-chain-range  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 23-esg-status  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 22-milestone-celebration  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 18-drone-slow  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 17-drone-slow  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 15-relay-turret  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 14-relay-turret  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 13-weapon-upgrades  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 12-relay-turret  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 07-relay-turret  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 06-relay-turret  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 05-esg-status  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 04-relay-turret  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 03-esg-status  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 02-relay-turret  @ tests/helpers/cp4er3-source.mjs:19:69
+ - R3 exact reversion matches the reviewed hash  @ tests/helpers/cp4er3-source.mjs:20:9
+ - Complete R2-R gate tests/cp4er2r-state.mjs on the exact-reverted R2-R candidate  @ tests/cp4er3-preservation.mjs:17:50
+ - Complete R2-R gate tests/cp4er2r-preservation.mjs on the exact-reverted R2-R candidate  @ tests/cp4er3-preservation.mjs:17:50
+ - Reviewed R3 candidate source hashes  @ tests/cp4er3-preservation.mjs:22:13

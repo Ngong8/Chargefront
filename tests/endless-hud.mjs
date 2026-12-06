@@ -74,7 +74,7 @@ async function setup(config, index) {
     const deployed = await page.evaluate(() => ({ config: __cf.endlessConfiguration, combat: __cf.combat.snapshot(), squad: __cf.squadInfo(),
         weaponTuning: __cf.squad.map(m => ({ weapon: m.def.weapon, preferred: m.def.combat.preferredRange, cadence: m.def.cd, damage: m.def.dmg, ability: m.def.ability.id })) }));
     assert.deepEqual(deployed.config, config); assert.equal(Object.keys(deployed.combat.weapons).length, 2);
-    assert.equal(deployed.combat.activeId, config.player.slot1); assert.equal(deployed.combat.cartridges, 8);
+    assert.equal(deployed.combat.activeId, config.player.slot1); assert.equal(deployed.combat.cartridges, 6);   // CP4-E-R3: Endless starts with 6 reserve cartridges since b2aae3a (the historical 8 predates the CP3-E economy)
     for (let i = 0; i < 3; i++) assert.equal(deployed.weaponTuning[i].weapon, config.squad[['rook', 'vex', 'kade'][i]].weapon);
     return deployed;
 }
@@ -96,7 +96,9 @@ try {
     // Guard exact accepted terrain code path without forcing a random outcome.
     const html = readFileSync('chargefront.html', 'utf8');
     assert(html.includes('endlessRun.arena = ENDLESS_ARENAS[randInt(ENDLESS_ARENAS.length)]'));
-    assert(html.includes("if (mode === 'endless') return endlessTerrainHeight(x, y)"));
+    // CP4-E-R3: this text assertion was already obsolete in the committed RC (0 matches in HEAD:chargefront.html). Endless terrain sampling is
+    // now `if (mode === 'endless') return endlessGroundGrid ? sampleGrid(...) : endlessTerrainHeight(x,y)`; the accepted code path is unchanged.
+    assert(html.includes("if (mode === 'endless') return endlessGroundGrid")&&html.includes(": endlessTerrainHeight(x,y);"));
     assert(!/drawEnemyMarkers|opt-markers|KeyN|CONTRACT/.test(html));
     for (const [index, config] of [configA, configB, configC, configD].entries()) {
         console.log('RUN', name, 'configuration', index + 1);
@@ -175,9 +177,9 @@ try {
         // Selected ability execution and effect origin belong to the actual actor.
         const abilities = await page.evaluate(() => {
             const c = __cf, rows = []; c.pause(true);
-            c.player.hp = 40; c.player.shield = 0;
+            c.player.hp = 30; c.player.shield = 0; c.craft.medkits = Math.max(c.craft.medkits, 3);   // CP4-F-R2: a Medic Pulse spends one shared Medkit
             for (let i = 0; i < 3; i++) {
-                const m = c.squad[i]; m.pos.x = c.player.pos.x + (i - 1) * 4; m.pos.y = c.player.pos.y + 2; m.z = c.terrainHeight(m.pos.x, m.pos.y); m.hp = 40; m.shield = 0; m.abilityCd = 0;
+                const m = c.squad[i]; m.pos.x = c.player.pos.x + (i - 1) * 4; m.pos.y = c.player.pos.y + 2; m.z = c.terrainHeight(m.pos.x, m.pos.y); m.hp = 30; m.shield = 0; m.abilityCd = 0;
                 const origin = [m.pos.x, m.pos.y], ok = c.useSquadAbility(i);
                 rows.push({ name: m.def.name, ability: m.def.ability.id, ok, cooldown: m.abilityCd, bulwark: m.bulwarkT,
                     origin, effects: c.effectInfo().impacts, lastUser: c.abilityCoordinationInfo().lastUser });
@@ -206,7 +208,7 @@ try {
         await quiet(); const mutators = await page.evaluate(() => {
             const c = __cf, rows = []; c.pause(true);
             for (let wave = 1; wave <= 24; wave++) {
-                c.endless.waveActive = false; c.startWave();
+                c.endless.waveActive = false; c.endless.intermissionT = 0; c.startWave();   // CP4-E: an intermission blocks the next wave start
                 rows.push({ wave: c.endless.wave, id: c.endless.mutator?.id || null, shield: c.player.shield });
                 c.endless.budgetLeft = 0; c.advanceEncounterSystems(0);
                 if (c.endless.mutator !== null || c.endless.waveActive) throw Error('Mutator leaked past wave clear');
@@ -228,7 +230,8 @@ try {
         // Pause restart is the product menu path; same arena/resources fresh, no save write.
         const saved = await page.evaluate(() => localStorage.cf_campaign_v1 || null);
         await page.evaluate(() => document.exitPointerLock()); await page.waitForFunction(() => !document.getElementById('pause-screen').classList.contains('hidden'));
-        await page.locator('#btn-restart').click(); await page.waitForFunction(() => __cf.endless.wave === 0);
+        await page.locator('#btn-restart').click(); await page.locator('#btn-confirm-new').click();
+        await page.waitForFunction(() => __cf.endless.wave === 0);
         const restarted = await page.evaluate(() => ({ config: __cf.endlessConfiguration, combat: __cf.combat.snapshot(), arena: __cf.endless.arena.id,
             mutator: __cf.endless.mutator, previous: __cf.endless.previousMutatorId, cooldowns: __cf.squad.map(m => m.abilityCd), save: localStorage.cf_campaign_v1 || null,
             shotsFired:__cf.combat.shotsFired, fullMagazines:Object.fromEntries(__cf.combat.slots.map(id=>[id,{mag:__cf.weaponDefinitions.find(w=>w.id===id).magSize}])) }));
@@ -251,8 +254,8 @@ try {
             c.advanceShots(.09); const faded = s.bolt.material.opacity, travel = s.x - s.ox;
             c.advanceShots(.2); rows.push({ id: w.id, full, faded, travel, finalTravel: s.x - s.ox, pooled: !c.shots.includes(s), sameMaterial: s.bolt.material === material });
         }
-        const target = (x,y) => { const e=c.spawnTestEnemy('brute',0,0); e.pos.x=x; e.pos.y=y; e.z=149.2; e.hp=e.maxHp=100000; return e; };
-        const chain = [target(410,450),target(414,453),target(420,450)];
+        const target = (x,y,type='brute') => { const e=c.spawnTestEnemy(type,0,0); e.pos.x=x; e.pos.y=y; e.z=149.2; e.hp=e.maxHp=100000; return e; };
+        const chain = [target(410,450,'skitter'),target(414,453,'skitter'),target(420,450,'skitter')];   // CP4-E-R1: ordinary tier (chance 1) keeps the chain-stun check deterministic
         c.spawnTestShot(400,450,150,1,0,0,'arc'); c.advanceShots(.12);
         const chainDamage=chain.map(e=>100000-e.hp), chainStun=chain.map(e=>e.stunT); c.clearTestEnemies();
         const blast=[target(410,450),target(414,450)];
@@ -301,8 +304,8 @@ try {
     assert.equal(await page.locator('#opt-markers').count(),0);
     // Actual fresh menu starts until both observed terrain styles, bounded at 18.
     for (let i=0;i<18 && (!results.flatCapture || !results.heightCapture);i++) { await setup(configA, -1); await recordTerrain(); }
-    assert(results.flatCapture && results.heightCapture, 'Repeated random fresh starts must still expose flat crater and elevated ridges');
-    assert.equal(results.flatCapture.flatSamples,results.flatCapture.samples); assert(results.heightCapture.max > 2);
+    assert(results.flatCapture && results.heightCapture, 'Repeated random fresh starts must still expose the crater basin and elevated ridges');
+    assert(results.flatCapture.flatSamples < results.flatCapture.samples, 'CP3-A: the crater floor is no longer a flat plane'); assert(results.flatCapture.max > 2, 'CP3-A: impact basin relief'); assert(results.heightCapture.max > 2);
     assert.deepEqual(errors,[]); assert.deepEqual(consoles.filter(s=>!/XMLHttpRequest|CORS|Access-Control|net::ERR_FAILED|Cross-Origin Request Blocked/.test(s)),[]);
     results.passed = true;
     console.log('PASS milestone 4.1',name,JSON.stringify({ configs:results.runs.length, terrains:results.terrains, projectileBounds:results.projectiles, performance:results.runs.map(r=>({p95:r.performance.summary.p95Ms,worst:r.performance.summary.worstMs})) }));

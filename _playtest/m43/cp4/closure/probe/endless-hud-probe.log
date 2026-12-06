@@ -1,0 +1,34 @@
+RUN edge configuration 1
+moderate {"before":{"hp":100000,"distance":45,"position":[465,450],"mag":18},"after":{"hp":99688,"position":[465,450],"mag":14,"pause":"cf-overlay hidden"},"damage":312}
+ABIL [{"n":"ROOK","a":"medic_pulse","ok":false,"cd":0,"lu":null},{"n":"VEX","a":"target_designator","ok":true,"cd":18,"lu":"VEX"},{"n":"KADE","a":"bulwark","ok":true,"cd":28,"lu":"KADE"}]
+MUT [[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null]]
+RUN edge configuration 2
+ABIL [{"n":"ROOK","a":"target_designator","ok":true,"cd":18,"lu":"ROOK"},{"n":"VEX","a":"bulwark","ok":true,"cd":28,"lu":"VEX"},{"n":"KADE","a":"medic_pulse","ok":true,"cd":24,"lu":"KADE"}]
+MUT [[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null],[1,null]]
+RUN edge configuration 3
+selection timeout {
+  index: 0,
+  swap: 0,
+  phase: 'ENDLESS',
+  pause: 'cf-overlay hidden',
+  lock: false
+}
+SOFT-ASSERT-FAILS 6
+ - The expression evaluated to a falsy value:  @ tests/endless-hud.mjs:190:13
+ - Expected values to be strictly equal:  @ tests/endless-hud.mjs:190:56
+ - ROOK effect origin  @ tests/endless-hud.mjs:191:13
+ - The expression evaluated to a falsy value:  @ tests/endless-hud.mjs:218:130
+ - The expression evaluated to a falsy value:  @ tests/endless-hud.mjs:218:130
+ - scatter must actually hit  @ tests/endless-hud.mjs:120:45
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.waitForFunction: Timeout 30000ms exceeded.
+    at select (C:\Game projects\GenAI projects\Chargefront\tests\endless-hud.mjs:31:22)
+    at async file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/endless-hud.mjs:115:13 {
+  log: [],
+  name: 'TimeoutError'
+}
+
+Node.js v24.20.0

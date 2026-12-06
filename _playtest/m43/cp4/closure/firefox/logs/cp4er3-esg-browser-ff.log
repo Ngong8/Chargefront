@@ -1,0 +1,31 @@
+CAMPAIGN-ARCHETYPE-MATRIX firefox after {"success":{"calls":418,"rows":[{"type":"skitter","stun":0.65,"slow":0,"resist":0,"lost":288},{"type":"runner","stun":0.65,"slow":0,"resist":0,"lost":287},{"type":"spitter","stun":0.65,"slow":0,"resist":0.9,"lost":287},{"type":"screecher","stun":0.65,"slow":0,"resist":0.9,"lost":287},{"type":"shielded","stun":0.65,"slow":0,"resist":0.9,"lost":287},{"type":"tunneler","stun":0.65,"slow":0,"resist":0.9,"lost":287},{"type":"support","stun":0.65,"slow":0,"resist":0.9,"lost":286},{"type":"artillery","stun":0.65,"slow":0,"resist":0.9,"lost":286},{"type":"brute","stun":0.65,"slow":0,"resist":3,"lost":286},{"type":"carrier","stun":0.65,"slow":0,"resist":3,"lost":286},{"type":"boss","stun":0.65,"slow"
+CHECK PASS campaign-archetype-matrix
+CAMPAIGN-MULTI-VICTIM firefox after {"nearStunned":8,"near":8,"farStunned":0,"farHurt":0,"calls":377}
+CHECK PASS campaign-multi-victim
+CAMPAIGN-HEAVY-RESISTANCE firefox after {"brute:esg":20,"brute:alternate":20,"carrier:esg":20,"carrier:alternate":20,"boss:esg":20,"boss:alternate":20}
+CHECK PASS campaign-heavy-resistance
+CAMPAIGN-DRONE-MOTION firefox after {"d":{"none":0.13333333333332575,"arc":0.07999999999998408,"esg":0.07999999999998408,"both":0.07999999999998408},"att":{"none":0.016666666666667496,"arc":0.01249999999999929,"esg":0.01249999999999929,"both":0.01249999999999929},"attRatios":{"arc":0.7499999999999201,"esg":0.7499999999999201,"both":0.7499999999999201},"wind":{"none":0,"esg":0,"both":0},"windRatio":null,"windBoth":null,"ratios":{"arc":0.5999999999999147,"esg":0.5999999999999147,"both":0.5999999999999147},"stunned":0,"baseSpeed":8,"speed0":8}
+CHECK PASS campaign-drone-motion
+CAMPAIGN-FRIENDLY firefox after {"player":{"hp":0,"sh":9},"squad":[{"dHp":0,"dSh":0,"stun":0,"down":false},{"dHp":0,"dSh":0,"stun":0,"down":false},{"dHp":0,"dSh":0,"stun":0,"down":false}]}
+CHECK PASS campaign-friendly
+CAMPAIGN-REAL-THROW firefox after {"grenadesAfterThrow":2,"inFlight":0,"stunnedOrHurt":[{"hp":395,"stun":0.6166666666666666},{"hp":371,"stun":0.65}]}
+CHECK PASS campaign-real-throw
+CAMPAIGN-DEATH-CLEANUP firefox after {"pre":{"slow":2,"stun":0.65,"resist":0.9},"after":{"slow":0,"resist":0}}
+CHECK PASS campaign-death-cleanup
+ENDLESS-ARCHETYPE-MATRIX firefox after {"success":{"calls":418,"rows":[{"type":"skitter","stun":0.65,"slow":0,"resist":0,"lost":288},{"type":"runner","stun":0.65,"slow":0,"resist":0,"lost":287},{"type":"spitter","stun":0.65,"slow":0,"resist":0.9,"lost":287},{"type":"screecher","stun":0.65,"slow":0,"resist":0.9,"lost":287},{"type":"shielded","stun":0.65,"slow":0,"resist":0.9,"lost":287},{"type":"tunneler","stun":0.65,"slow":0,"resist":0.9,"lost":287},{"type":"support","stun":0.65,"slow":0,"resist":0.9,"lost":286},{"type":"artillery","stun":0.65,"slow":0,"resist":0.9,"lost":286},{"type":"brute","stun":0.65,"slow":0,"resist":3,"lost":286},{"type":"carrier","stun":0.65,"slow":0,"resist":3,"lost":286},{"type":"boss","stun":0.65,"slow"
+CHECK PASS endless-archetype-matrix
+ENDLESS-MULTI-VICTIM firefox after {"nearStunned":8,"near":8,"farStunned":0,"farHurt":0,"calls":377}
+CHECK PASS endless-multi-victim
+ENDLESS-HEAVY-RESISTANCE firefox after {"brute:esg":20,"brute:alternate":20,"carrier:esg":20,"carrier:alternate":20,"boss:esg":20,"boss:alternate":20}
+CHECK PASS endless-heavy-resistance
+ENDLESS-DRONE-MOTION firefox after {"d":{"none":0.19999999999998863,"arc":0.12000000000000455,"esg":0.12000000000000455,"both":0.12000000000000455},"att":{"none":0.016666666666667496,"arc":0.01249999999999929,"esg":0.01249999999999929,"both":0.01249999999999929},"attRatios":{"arc":0.7499999999999201,"esg":0.7499999999999201,"both":0.7499999999999201},"wind":{"none":0,"esg":0,"both":0},"windRatio":null,"windBoth":null,"ratios":{"arc":0.6000000000000568,"esg":0.6000000000000568,"both":0.6000000000000568},"stunned":0,"baseSpeed":12,"speed0":12}
+CHECK PASS endless-drone-motion
+ENDLESS-FRIENDLY firefox after {"player":{"hp":0,"sh":9},"squad":[{"dHp":0,"dSh":0,"stun":0,"down":false},{"dHp":0,"dSh":0,"stun":0,"down":false},{"dHp":0,"dSh":0,"stun":0,"down":false}]}
+CHECK PASS endless-friendly
+ENDLESS-REAL-THROW firefox after {"grenadesAfterThrow":2,"inFlight":0,"stunnedOrHurt":[{"hp":419.4000000001397,"stun":0.6333333333333333},{"hp":318.86688000010327,"stun":0.6333333333333333}]}
+CHECK PASS endless-real-throw
+ENDLESS-DEATH-CLEANUP firefox after {"pre":{"slow":2,"stun":0.65,"resist":0.9},"after":{"slow":0,"resist":0}}
+CHECK PASS endless-death-cleanup
+ENDLESS-CONTINUE-STATE firefox after {"stunned":true,"saved":true}
+CHECK PASS endless-continue-state
+PASS CP4-D browser firefox after r3-esg

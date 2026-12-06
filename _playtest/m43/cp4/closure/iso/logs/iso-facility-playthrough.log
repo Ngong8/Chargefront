@@ -1,0 +1,27 @@
+Containment north perimeter blocks walking {"x":400,"y":736.2,"solid":false}
+Main Hall entrance {"x":360,"y":627.686666666673,"solid":false,"phase":"M3_REACH_SAMPLE","paused":false,"locked":true,"focus":"BODY","squad":[[368,633],[370,634],[369,632]]}
+Vault entrance {"x":360,"y":669.0400000000056,"solid":false,"phase":"M3_REACH_SAMPLE","paused":false,"locked":true,"focus":"BODY","squad":[[363,645],[365,646],[365,643]]}
+Decontamination access {"x":360,"y":701.5133333333396,"solid":false,"phase":"M3_REACH_SAMPLE","paused":false,"locked":true,"focus":"BODY","squad":[[360,665],[360,663],[360,661]]}
+Research threshold {"x":360,"y":714.686666666673,"solid":false,"phase":"M3_REACH_SAMPLE","paused":false,"locked":true,"focus":"BODY","squad":[[360,684],[360,682],[360,680]]}
+Security partition {"x":374.6066666666632,"y":718,"solid":false,"phase":"M3_REACH_SAMPLE","paused":false,"locked":true,"focus":"BODY","squad":[[360,698],[360,696],[360,694]]}
+Containment access {"x":360,"y":743.6466666666726,"solid":false,"phase":"M3_REACH_SAMPLE","paused":false,"locked":true,"focus":"BODY","squad":[[361,704],[360,713],[360,711]]}
+Native traversal window M3 normal entry / room traversal {"shadowRefresh":174,"sceneObjectsAdded":392,"sceneObjectsRemoved":361,"meshesCreated":2,"geometriesCreated":2,"materialsCreated":2,"compileShader":2,"linkProgram":1}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: M3 normal entry / room traversal: linkProgram
+
+1 !== 0
+
+    at nativeWindow (file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/facility-playthrough.mjs:49:263)
+    at async file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/facility-playthrough.mjs:74:5 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 1,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

@@ -38,8 +38,12 @@
   P.shootOnce = (lane, who, wall) => {
     const { m, e } = arena(lane, who, wall);
     m.target = e; m.fireT = 0; m.reactionT = 0; m.reloading = false;
+    // CP4-G-R2: this isolated LOS probe starts with a deliberately aligned shooter.
+    m.angle=-Math.atan2(e.pos.y-m.pos.y,e.pos.x-m.pos.x);const rifle=m.mesh.getObjectByName('squadRifle');
+    if(rifle)rifle.rotation.y=-Math.atan2(e.z+aimZ(e.type)-m.z-1.25,Math.hypot(e.pos.x-m.pos.x,e.pos.y-m.pos.y));
     const mag0 = m.mag, shots0 = c().shots.length, hp0 = e.hp;
-    m.shoot();
+    // Isolate LOS authorization from renderer UUID RNG consumption and pellet spread.
+    const shotRandom=Math.random;Math.random=()=>.5;try{m.shoot();}finally{Math.random=shotRandom;}
     const spawned = c().shots.length - shots0;
     for (let i = 0; i < 90; i++) window.__cp4updShots(1 / 60);
     const row = { member: m.def.name, magSpent: mag0 - m.mag, shotsSpawned: spawned, damage: R(hp0 - e.hp, 1), blockedCount: m.fireMem?.blocked ?? null };

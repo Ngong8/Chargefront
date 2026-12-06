@@ -1,0 +1,9 @@
+SUPPORTROLESPACING edge after {"preferred":[13,22,34],"engagedMean":[16.06,23.2,34.31],"mags":[13,0,0]}
+CHECK PASS supportRoleSpacing
+SUPPORTASSISTCOMBAT edge after {"seconds":24.4,"maxStep":0.86,"engagedSamples":[30,27,30],"abilityUses":[1,0,1],"sources":{"target_designator":"autonomous","bulwark":"manual"},"magSpent":[4,10,10],"reserve":[3,3,3],"downed":0,"holdDrift":[7.16,5.63,7.73],"kills":7,"enemiesLeft":0,"blocked":[0,0,0],"abilityInfo":[{"n":"COMMANDER","cd":0,"src":null},{"n":"ROOK","cd":5.2,"src":"manual"},{"n":"VEX","cd":0,"src":null},{"n":"KADE","cd":0,"src":"autonomous"}],"inSolid":0}
+CHECK FAIL supportAssistCombat ROOK, VEX and KADE each activated an ability (manual Z/X/Y or autonomy)
+SUPPORTHOLDCOMBAT edge after {"seconds":24.4,"maxStep":0,"engagedSamples":[52,49,56],"abilityUses":[1,0,1],"sources":{"target_designator":"autonomous","bulwark":"manual"},"magSpent":[7,23,23],"reserve":[3,3,3],"downed":0,"holdDrift":[0,0,0],"kills":7,"enemiesLeft":0,"blocked":[0,0,0],"abilityInfo":[{"n":"COMMANDER","cd":0,"src":null},{"n":"ROOK","cd":5.2,"src":"manual"},{"n":"VEX","cd":0,"src":null},{"n":"KADE","cd":0,"src":"autonomous"}],"inSolid":0}
+CHECK PASS supportHoldCombat
+SUPPORTREGROUP edge after {"engaged":[true,true,true],"formedAt":7.184}
+CHECK PASS supportRegroup
+FAIL CP4-D browser edge after support

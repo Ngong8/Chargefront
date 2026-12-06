@@ -1,0 +1,23 @@
+PASS CP4-E-R3-R exact boundary (15 edits), protected regions, Runner cue, squad-ammo range, turret and upgrade wave schedule
+SOFT-ASSERT-FAILS 21
+ - Exact R3-R boundary: 12-squad-ammo  @ tests/helpers/cp4er3r-source.mjs:20:69
+ - Exact R3-R boundary: 10-transition-audio  @ tests/helpers/cp4er3r-source.mjs:20:69
+ - Exact R3-R boundary: 08-turret-waves  @ tests/helpers/cp4er3r-source.mjs:20:69
+ - Exact R3-R boundary: 02-turret-waves  @ tests/helpers/cp4er3r-source.mjs:20:69
+ - Exact R3-R boundary: 01-upgrade-waves  @ tests/helpers/cp4er3r-source.mjs:20:69
+ - R3-R exact reversion matches the reviewed hash  @ tests/helpers/cp4er3r-source.mjs:21:9
+ - Reverted source equals the preserved R3 snapshot  @ tests/cp4er3r-state.mjs:16:28
+ - Current source is the reviewed R3-R result  @ tests/cp4er3r-state.mjs:17:8
+ - src/fps-reload.js unchanged from RC (incl. src/squad-support.js and src/combat.js)  @ tests/cp4er3r-state.mjs:21:85
+ - src/progression.js unchanged from RC (incl. src/squad-support.js and src/combat.js)  @ tests/cp4er3r-state.mjs:21:85
+ - src/results.js unchanged from RC (incl. src/squad-support.js and src/combat.js)  @ tests/cp4er3r-state.mjs:21:85
+ - src/squad-support.js unchanged from RC (incl. src/squad-support.js and src/combat.js)  @ tests/cp4er3r-state.mjs:21:85
+ - Accepted upgrade unchanged: r_vit  @ tests/cp4er3r-state.mjs:74:28
+ - Accepted upgrade unchanged: r_shield  @ tests/cp4er3r-state.mjs:74:28
+ - Accepted upgrade unchanged: r_mob  @ tests/cp4er3r-state.mjs:74:28
+ - Accepted upgrade unchanged: r_regen  @ tests/cp4er3r-state.mjs:74:28
+ - Accepted upgrade unchanged: r_leech  @ tests/cp4er3r-state.mjs:74:28
+ - Accepted upgrade unchanged: r_uplink  @ tests/cp4er3r-state.mjs:74:28
+ - Accepted upgrade unchanged: r_dnasync  @ tests/cp4er3r-state.mjs:74:28
+ - Accepted upgrade unchanged: r_craft  @ tests/cp4er3r-state.mjs:74:28
+ - Accepted upgrade unchanged: r_haste  @ tests/cp4er3r-state.mjs:74:28

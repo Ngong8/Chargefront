@@ -21,7 +21,8 @@
         socket.position.copy(basePosition); socket.quaternion.copy(baseQuaternion); model.add(socket);
         const bounds = new THREE.Box3().setFromObject(part);
         const radius = bounds.getSize(new THREE.Vector3()).length() / 2 + .10;
-        const pulled = basePosition.clone().add(new THREE.Vector3(config.withdraw, -.025, .015));
+        // Slide along the pocket axis until the complete cartridge clears the mount.
+        const pulled = basePosition.clone().add(new THREE.Vector3(config.withdraw, 0, 0));
         const out = new THREE.Vector3(), position = new THREE.Vector3(), cameraPosition = new THREE.Vector3();
         const quaternion = new THREE.Quaternion(), rootQuaternion = new THREE.Quaternion();
         let visibleInFrustum = true, ownership = 'socket', stage = 'COMPLETE', recycled = false;

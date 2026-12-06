@@ -1,0 +1,26 @@
+PASS CP4-E-R3 exact boundary (25 edits), protected regions, ESG policy, turret/upgrade contract, celebration contract
+SOFT-ASSERT-FAILS 24
+ - Exact R3 boundary: 24-arc-chain-range  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 23-esg-status  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 22-milestone-celebration  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 18-drone-slow  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 17-drone-slow  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 15-relay-turret  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 14-relay-turret  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 13-weapon-upgrades  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 12-relay-turret  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 07-relay-turret  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 06-relay-turret  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 05-esg-status  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 04-relay-turret  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 03-esg-status  @ tests/helpers/cp4er3-source.mjs:19:69
+ - Exact R3 boundary: 02-relay-turret  @ tests/helpers/cp4er3-source.mjs:19:69
+ - R3 exact reversion matches the reviewed hash  @ tests/helpers/cp4er3-source.mjs:20:9
+ - Reverted source equals the preserved R2-R snapshot  @ tests/cp4er3-state.mjs:17:28
+ - Current source is the reviewed R3 result  @ tests/cp4er3-state.mjs:18:8
+ - src/fps-reload.js unchanged from RC  @ tests/cp4er3-state.mjs:23:85
+ - src/progression.js unchanged from RC  @ tests/cp4er3-state.mjs:23:85
+ - src/results.js unchanged from RC  @ tests/cp4er3-state.mjs:23:85
+ - src/squad-support.js unchanged from RC  @ tests/cp4er3-state.mjs:23:85
+ - Turret price curve (first = pre-R3 price)  @ tests/cp4er3-state.mjs:43:8
+ - GRENADE FAB differs only by its second tier  @ tests/cp4er3-state.mjs:62:8

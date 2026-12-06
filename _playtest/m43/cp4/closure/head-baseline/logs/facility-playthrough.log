@@ -1,0 +1,26 @@
+Containment north perimeter blocks walking {"x":400,"y":736.2,"solid":false}
+Main Hall entrance {"x":360,"y":627.0800000000061,"solid":false,"phase":"M3_REACH_SAMPLE","paused":false,"locked":true,"focus":"BODY","squad":[[367,634],[370,635],[369,633]]}
+Vault entrance {"x":360,"y":668.4333333333387,"solid":false,"phase":"M3_REACH_SAMPLE","paused":false,"locked":true,"focus":"BODY","squad":[[363,646],[365,647],[365,643]]}
+Decontamination access {"x":360,"y":701.7733333333397,"solid":false,"phase":"M3_REACH_SAMPLE","paused":false,"locked":true,"focus":"BODY","squad":[[360,663],[360,665],[360,661]]}
+Research threshold {"x":360,"y":714.7733333333397,"solid":false,"phase":"M3_REACH_SAMPLE","paused":false,"locked":true,"focus":"BODY","squad":[[360,683],[360,685],[360,680]]}
+Security partition {"x":374.69333333332986,"y":718,"solid":false,"phase":"M3_REACH_SAMPLE","paused":false,"locked":true,"focus":"BODY","squad":[[360,697],[360,700],[360,695]]}
+Containment access {"x":360,"y":743.6466666666726,"solid":false,"phase":"M3_REACH_SAMPLE","paused":false,"locked":true,"focus":"BODY","squad":[[361,715],[359,716],[360,712]]}
+Native traversal window M3 normal entry / room traversal {"shadowRefresh":171}
+Service wing {"x":419.03999999999644,"y":752,"solid":false,"phase":"M4_BREAK_CONTACT","paused":false,"locked":true,"focus":"BODY","squad":[[361,715],[359,716],[360,712]]}
+Emergency exit {"x":459.20666666666256,"y":752,"solid":false,"phase":"M4_REACH_LZ","paused":false,"locked":true,"focus":"BODY","squad":[[361,715],[359,716],[360,712]]}
+Sprint Hall → Vault {"x":360,"y":670.1199999999985,"sprinting":true,"solid":false}
+Sprint Decon → Research {"x":360,"y":714.6999999999986,"sprinting":true,"solid":false}
+Sprint Service → Exit {"x":458.1199999999985,"y":752,"sprinting":true,"solid":false}
+Native traversal window M4 service / exit / sprint {"shadowRefresh":151,"meshesCreated":40,"groupsObjectsCreated":13,"sceneObjectsAdded":10,"sceneObjectsRemoved":8}
+Squad FOLLOW through hall {"x":360,"y":632.760000000008,"solid":false,"phase":"M3_ENTER_LAB","paused":false,"locked":true,"focus":"BODY","squad":[[363,626],[357,626],[360,623]]}
+Squad FOLLOW [{"y":626.0664969586913,"blocked":false,"mode":"FOLLOW"},{"y":625.9155955282564,"blocked":false,"mode":"FOLLOW"},{"y":622.9360061285091,"blocked":false,"mode":"FOLLOW"}]
+Interior traversal gate {"links":0,"worldBuilds":0,"navRebuilds":0,"geometryCreated":0,"materialsCreated":0,"geometryDisposes":0,"materialDisposes":0}
+Indoor shooting over research bench {"shots":1,"blockedAtEye":false,"blockedLow":true}
+Squad combat {"before":34,"enemyHp":-1.017021136429893,"dead":true,"modes":["FOLLOW","FOLLOW","FOLLOW"]}
+Infested exterior → hall {"start":611,"y":625.1363912646111,"dead":false}
+Infested hall → exterior {"start":632,"y":608.782293424387,"dead":false}
+Infested interior pursuit {"start":404,"x":411.0828840394818,"dead":false}
+Infested pursuit {"start":445,"enemy":455.1815849252955,"dead":false,"player":457,"phase":"M4_REACH_LZ"}
+Traversal diagnostics {"links":0,"builds":0,"lightSlots":8,"calls":250,"triangles":298296}
+Continue after emergency exit {"phase":"M4_REACH_LZ","position":[456.99999999999864,752],"blocked":false,"lightSlots":8}
+PASS facility real-input traversal

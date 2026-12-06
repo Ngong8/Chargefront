@@ -1,0 +1,64 @@
+[
+  {
+    "test": "cp4h-perf",
+    "args": [
+      "--endless",
+      "--before"
+    ],
+    "out": "_playtest/m43/cp4/h-20261115/matched-endless-edge-before",
+    "status": 0
+  },
+  {
+    "test": "cp4h-perf",
+    "args": [
+      "--endless"
+    ],
+    "out": "_playtest/m43/cp4/h-20261115/matched-endless-edge-after",
+    "status": 0
+  },
+  {
+    "test": "cp4h-perf",
+    "args": [
+      "firefox",
+      "--endless",
+      "--before"
+    ],
+    "out": "_playtest/m43/cp4/h-20261115/matched-endless-firefox-before",
+    "status": 0
+  },
+  {
+    "test": "cp4h-perf",
+    "args": [
+      "firefox",
+      "--endless"
+    ],
+    "out": "_playtest/m43/cp4/h-20261115/matched-endless-firefox-after",
+    "status": 0
+  },
+  {
+    "test": "cp4h-endings",
+    "args": [
+      "--matrix",
+      "--video",
+      "--retry"
+    ],
+    "out": "_playtest/m43/cp4/h-20261115/presentation-clean-edge",
+    "status": 0
+  },
+  {
+    "test": "cp4h-endings",
+    "args": [
+      "firefox",
+      "--matrix",
+      "--retry"
+    ],
+    "out": "_playtest/m43/cp4/h-20261115/presentation-clean-firefox",
+    "status": 0
+  },
+  {
+    "test": "cp4h-review",
+    "args": [],
+    "out": "_playtest/m43/cp4/h-20261115/motion-clean-edge",
+    "status": 1
+  }
+]

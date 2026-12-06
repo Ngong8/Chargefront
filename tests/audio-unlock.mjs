@@ -57,13 +57,14 @@ if(!noassert){
  const playing0=m=>m.some(x=>!x.paused);
  for(const [g,s] of Object.entries(report.scenarios)){
   // before any gesture: if the browser refused autoplay the hint must tell the player what to do
-  if(!playing0(s.before.music))assert.ok(s.before.hint?.visible,g+': autoplay refused but no hint shown');
+  // CP4-F-R1 (accepted) removed the on-screen "CLICK OR PRESS ANY KEY TO ENABLE SOUND" prompt: autoplay is attempted at load and the first gesture unlocks audio silently.
+  assert.equal(s.before.hint,null,g+': no sound-hint element exists (CP4-F-R1)');
   const playing=m=>m.filter(x=>!x.paused);
   assert.equal(s.after.track,'safe',g+': menu track selected');
   assert.equal(playing(s.after.music).length,1,g+': exactly one music element playing after first gesture');
   assert.ok(playing(s.after.music)[0].t>0.3,g+': music time advancing ('+playing(s.after.music)[0].t+')');
   assert.ok(s.after.ctx.length>=1&&s.after.ctx.every(c=>c==='running'),g+': every AudioContext running: '+s.after.ctx);
-  assert.equal(s.after.hint?.visible,false,g+': hint hidden after unlock');
+  assert.equal(s.after.hint,null,g+': no sound-hint element after unlock (CP4-F-R1)');
   assert.equal(playing(s.later.music).length,1,g+': later gestures do not start a second music element');
  }
  console.log(name,label,'PASS');

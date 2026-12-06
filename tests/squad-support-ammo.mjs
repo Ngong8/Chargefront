@@ -25,8 +25,8 @@ export async function runAmmo(T,only){
  if(baseline){ // pre-change contradiction: the old prompt said FULLY LOADED from magazine state alone
   T.rec('ammoOldPromptContradiction',{rule:'needsAmmo = mag < 50% || reserve === 0 else FULLY LOADED',example:{reserve:2,cap:4,mag:'full',oldLabel:'FULLY LOADED',actionAccepts:true}});
  }
- // ---- 2 native rapid presses: remote fallback, finite, conserving -----------------------------------------------------
- await page.evaluate(()=>{const c=__cf,S=__sim;S.setup({boxes:[],player:[400,420],yaw:0,squad:[[300,300],[300,310],[300,320]],command:'hold'});S.live();c.squad.forEach((m,i)=>{m.reserve=[1,2,0][i];m.holdPos.set(m.pos.x,m.pos.y);});c.combat.cartridges=6;window.__notes.length=0;c.pause(false);});
+ // ---- 2 native rapid presses: nearest-in-range fallback (within 5 m and in sight since CP4-M-R1), finite, conserving -----------------------------------------------------
+ await page.evaluate(()=>{const c=__cf,S=__sim;S.setup({boxes:[],player:[400,420],yaw:0,squad:[[402,421],[401,424],[398,421]],command:'hold'});S.live();c.squad.forEach((m,i)=>{m.reserve=[1,2,0][i];m.holdPos.set(m.pos.x,m.pos.y);});c.combat.cartridges=6;window.__notes.length=0;c.pause(false);});
  await page.waitForTimeout(200);
  for(let i=0;i<20;i++){await page.keyboard.down('t');await page.waitForTimeout(10);await page.keyboard.up('t');await page.waitForTimeout(10);}
  await page.waitForTimeout(250);

@@ -29,9 +29,9 @@ async function launch(ability){
  await page.reload();await ready();await page.evaluate(s=>localStorage.cf_endless_v1=JSON.stringify(s),fixedArena);await page.locator('#btn-endless').click();await page.locator('#btn-endless-continue').click();await page.locator('#btn-sound-start').click();await page.waitForFunction(()=>__cf.mode==='endless');await quiet();
 }
 async function fixture(owner){return page.evaluate(owner=>{
- const c=__cf;c.pause(true);c.clearTestEnemies();c.advanceShots(10);c.advanceElectricalFx(10);c.commandSquad('hold');c.suppressAbilityAutonomy(30);
+ const c=__cf;c.pause(true);c.clearTestEnemies();c.advanceShots(10);c.advanceElectricalFx(10);c.commandSquad('hold');c.suppressAbilityAutonomy(30);c.craft.medkits=3;
  const actors=[c.player,...c.squad],positions=[[420,450],[460,450],[420,490],[460,490]];
- actors.forEach((a,i)=>{const [x,y]=positions[i];a.pos.set(x,y);if(i)a.z=c.terrainHeight(x,y);else a.zPos=c.terrainHeight(x,y);a.hp=40;a.shield=0;a.downed=false;a.dead=false;a.abilityCd=i===owner?0:1000;a.bulwarkT=0;a.hpDelayT=a.shieldDelayT=1000;if(i){a.holdPos.set(x,y);a.fireT=1000;}});
+ actors.forEach((a,i)=>{const [x,y]=positions[i];a.pos.set(x,y);if(i)a.z=c.terrainHeight(x,y);else a.zPos=c.terrainHeight(x,y);a.hp=30;a.shield=0;a.downed=false;a.dead=false;a.abilityCd=i===owner?0:1000;a.bulwarkT=0;a.hpDelayT=a.shieldDelayT=1000;if(i){a.holdPos.set(x,y);a.fireT=1000;}});
  const source=actors[owner],ally=actors[(owner+1)%4];ally.pos.set(source.pos.x+2,source.pos.y);if(ally===c.player)ally.zPos=c.terrainHeight(ally.pos.x,ally.pos.y);else{ally.z=c.terrainHeight(ally.pos.x,ally.pos.y);ally.holdPos.copy(ally.pos);}
  const enemy=c.spawnTestEnemy('brute',source.pos.x+8-c.player.pos.x,source.pos.y-c.player.pos.y);enemy.hp=enemy.maxHp=10000;enemy.speed=0;enemy.markedT=0;enemy.attackT=1000;
  c.player.yaw=Math.atan2(enemy.pos.y-c.player.pos.y,enemy.pos.x-c.player.pos.x);c.player.pitch=Math.atan2(enemy.z+.8-c.player.zPos-c.player.eye,Math.hypot(enemy.pos.x-c.player.pos.x,enemy.pos.y-c.player.pos.y));c.sampleReloadPose(1,75);
@@ -47,7 +47,7 @@ try{
    assert.equal(row.ability.ability,ability);assert.equal(row.ability.lastSource,'manual');assert(row.ability.cooldown>15);assert(row.impacts.some(p=>Math.hypot(p[0]-before.source[0],p[1]-before.source[1])<.5));
    const own=row.actors[owner],near=row.actors[before.nearIndex],far=row.actors[before.farIndex];
    if(ability==='surge'){assert.equal(own.shield,35);assert.equal(near.shield,35);assert.equal(far.shield,0);assert.equal(before.enemyHp-row.enemyHp,32);assert(row.stun>1);}
-   if(ability==='medic_pulse'){assert.equal(own.hp,72);assert.equal(near.hp,72);assert.equal(own.shield,18);assert.equal(near.shield,18);assert.equal(far.hp,40);}
+   if(ability==='medic_pulse'){assert.equal(own.hp,62);assert.equal(near.hp,62);assert.equal(own.shield,18);assert.equal(near.shield,18);assert.equal(far.hp,30);}
    if(ability==='bulwark'){
     assert(row.ability.bulwark>8.5&&row.ability.bulwark<=9);
     const protection=await page.evaluate(owner=>{const c=__cf,a=[c.player,...c.squad][owner];c.setInvulnerable(false);a.hp=100;a.shield=0;a.bulwarkT=0;const before=a.hp;if(owner)c.squad[owner-1].takeDamage(20);else c.damagePlayer(20);const unprotected=before-a.hp;a.hp=100;a.shield=0;a.bulwarkT=9;if(owner)c.squad[owner-1].takeDamage(20);else c.damagePlayer(20);const protectedDamage=100-a.hp;c.setInvulnerable(true);return {unprotected,protectedDamage};},owner);assert(Math.abs(protection.protectedDamage/protection.unprotected-.45)<1e-6);row.protection=protection;

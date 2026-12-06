@@ -1,0 +1,50 @@
+ok   DIRECT        campaign-terrain-state              DIRECT PASS
+ok   DIRECT        combat-state                        DIRECT PASS
+FAIL DIRECT        cp2r-state                          FAIL (exit 1)
+ok   DIRECT        cp3ea4-state                        DIRECT PASS
+ok   DIRECT        endless-director-state              DIRECT PASS
+FAIL DIRECT        endless-economy-state               FAIL (exit 1)
+ok   DIRECT        endless-replayability-state         DIRECT PASS
+FAIL DIRECT        endless-terrain-state               FAIL (exit 1)
+ok   DIRECT        enemy-tactics-state                 DIRECT PASS
+ok   DIRECT        environment-placement-state         DIRECT PASS
+ok   DIRECT        objective-hud-state                 DIRECT PASS
+ok   DIRECT        progression-state                   DIRECT PASS
+ok   DIRECT        relay-routing-state                 DIRECT PASS
+ok   DIRECT        results-state                       DIRECT PASS
+ok   DIRECT        squad-formation-state               DIRECT PASS
+ok   DIRECT        squad-navigation-correction-state   DIRECT PASS
+ok   DIRECT        squad-navigation-state              DIRECT PASS
+ok   DIRECT        squad-support-state                 DIRECT PASS
+FAIL DIRECT        squad-support-preservation          FAIL (exit 1)
+FAIL DIRECT        m43-integrated-preservation         FAIL (exit 1)
+ok   DIRECT        cp3e-economy                        DIRECT PASS
+FAIL SUPERSEDED    cp3ea-state                         FAIL (superseding test did not pass)
+FAIL SUPERSEDED    cp3ea2-state                        FAIL (superseding test did not pass)
+FAIL SUPERSEDED    squad-navigation-preservation       FAIL (superseding test did not pass)
+FAIL SUPERSEDED    render-performance-preservation     FAIL (superseding test did not pass)
+FAIL SUPERSEDED    squad-formation-preservation        FAIL (unexpected failure location; expected line 27)
+FAIL SUPERSEDED    squad-navigation-audio              FAIL (superseding test did not pass)
+ok   NOT STANDALONEcp3e-evidence                       not run directly (helper/sub-module of a browser runner)
+ok   NOT STANDALONEcp3e-run                            not run directly (helper/sub-module of a browser runner)
+ok   NOT STANDALONEm40-regressions                     not run directly (helper/sub-module of a browser runner)
+ok   NOT STANDALONEm41-summary                         not run directly (helper/sub-module of a browser runner)
+ok   NOT STANDALONErender-performance-run              not run directly (helper/sub-module of a browser runner)
+ok   NOT STANDALONEsquad-navigation-corrections-run    not run directly (helper/sub-module of a browser runner)
+ok   NOT STANDALONEsquad-navigation-run                not run directly (helper/sub-module of a browser runner)
+ok   NOT STANDALONEm43-suite                           not run directly (helper/sub-module of a browser runner)
+ok   NOT STANDALONEmenu-helpers                        not run directly (helper/sub-module of a browser runner)
+ok   NOT STANDALONEcp3ea2-analyze                      not run directly (helper/sub-module of a browser runner)
+ok   NOT STANDALONEsquad-formation-checks              not run directly (helper/sub-module of a browser runner)
+ok   NOT STANDALONEsquad-support-checks                not run directly (helper/sub-module of a browser runner)
+ok   NOT STANDALONEsquad-support-ammo                  not run directly (helper/sub-module of a browser runner)
+ok   NOT STANDALONEsquad-support-browser               not run directly (helper/sub-module of a browser runner)
+ok   NOT STANDALONEsquad-support-combat                not run directly (helper/sub-module of a browser runner)
+ok   NOT STANDALONEsquad-support-endless               not run directly (helper/sub-module of a browser runner)
+ok   NOT STANDALONEsquad-support-perf                  not run directly (helper/sub-module of a browser runner)
+ok   NOT STANDALONEsquad-support-select                not run directly (helper/sub-module of a browser runner)
+ok   NOT STANDALONEcp4er3-esg-state                    not run directly (helper/sub-module of a browser runner)
+ok   NOT STANDALONEcp4er3r-economy                     not run directly (helper/sub-module of a browser runner)
+FAIL UNCLASSIFIED  cp4-authored-sfx, cp4h-clean, cp4h-economy, cp4h-economy-ledger, cp4h-economy-preservation, cp4h-ending-state, cp4h-final, cp4h-followup, cp4h-handoff, cp4h-preservation, cp4h-report, cp4h-run, cp4i-fr5-baseline, cp4i-gallery, cp4i-regressions, cp4i-report, cp4j-gallery, cp4j-regressions, cp4j-report, cp4mr4-threat, endless-debug-hotkeysFAIL (Node test not classified in tests/m43-suite.mjs)
+{"candidate":false,"direct":16,"directTotal":21,"rcProjection":0,"r2Projection":0,"r2rProjection":0,"r3Projection":0,"superseded":0,"supersededTotal":6,"allOk":false}
+exit=1

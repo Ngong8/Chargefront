@@ -1,0 +1,12 @@
+M2-TO-M3 edge after {"events":[{"t":1515.3999999999069,"k":"file:accessOk","vol":0.8,"spatial":false,"d":null,"mission":"sample_zero","phase":"M3_ENTER_LAB"},{"t":1592.7999999998137,"k":"--- transition done ---"}],"mission":"sample_zero","phase":"M3_ENTER_LAB","player":[382,650],"runners":[],"enemies":[{"type":"drone","x":379,"y":696,"d":46,"armed":false},{"type":"drone","x":348,"y":728,"d":85,"armed":false},{"type":"drone","x":356,"y":713,"d":68,"armed":false},{"type":"drone","x":343,"y":709,"d":71,"armed":false}]}
+NATURAL-TRANSITION edge after {"runnerBeepsInWindow":0,"runnerBeeps":[],"mission":"sample_zero"}
+CHECK PASS natural-transition
+ARMED-RUNNER-AT-COMPLETION edge after {"armedBefore":[{"armed":true,"beeps":2}],"tMark":1567.7000000001863,"afterTransition":[]}
+CHECK PASS armed-runner-at-completion
+LEGIT-CAMPAIGN-RUNNER edge after {"beeps":[0.7],"explode":1,"dead":true}
+CHECK PASS legit-campaign-runner
+LEGIT-ENDLESS-RUNNER edge after {"beeps":[0.7],"explode":1,"dead":true}
+CHECK PASS legit-endless-runner
+REENTRY-PATHS edge after {"reentry":[{"how":"mission_select","mission":"sample_zero","beeps":0,"runnerD":-1},{"how":"retry-immediate","mission":"sample_zero","beeps":0,"runnerD":-1},{"how":"continue","mission":"sample_zero","beeps":0,"runnerD":-1}]}
+CHECK PASS reentry-paths
+PASS CP4-D browser edge after r3r-transition-audio

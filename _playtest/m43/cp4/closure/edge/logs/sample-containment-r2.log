@@ -1,0 +1,23 @@
+STATE edge before {"phase":"M3_REACH_SAMPLE","time":0,"payload":true,"glass":true,"doors":[{"id":"front","locked":false,"disabled":false},{"id":"lab_emergency_exit","locked":true,"disabled":false}],"enemies":["drone","drone","drone","drone"]}
+STATE edge immediate {"phase":"M3_STABILIZE","time":0,"state":"defence","transfer":0,"payload":true,"glass":true,"doors":[{"id":"front","locked":true,"disabled":false},{"id":"lab_emergency_exit","locked":true,"disabled":false}],"enemies":["drone","drone","drone","drone"]}
+STATE edge paused {"phase":"M3_STABILIZE","time":0,"state":"defence","transfer":0,"payload":true,"glass":true,"doors":[{"id":"front","locked":true,"disabled":false},{"id":"lab_emergency_exit","locked":true,"disabled":false}],"enemies":["drone","drone","drone","drone"]}
+STATE edge duplicate {"phase":"M3_STABILIZE","time":0,"state":"defence","transfer":0,"payload":true,"glass":true,"doors":[{"id":"front","locked":true,"disabled":false},{"id":"lab_emergency_exit","locked":true,"disabled":false}],"enemies":["drone","drone","drone","drone"]}
+STATE edge defence-30 {"phase":"M3_STABILIZE","time":30,"state":"defence","transfer":0,"payload":true,"glass":true,"doors":[{"id":"front","locked":true,"disabled":false},{"id":"lab_emergency_exit","locked":true,"disabled":false}],"enemies":["drone","drone","drone","drone","drone","drone"]}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(s.enemies.every(e=>e.type==='drone'&&e.x>330&&e.x<410&&e.y>735&&e.y<795))
+
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/sample-containment-r2.mjs:27:285 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

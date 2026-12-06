@@ -1,0 +1,7 @@
+PASS source inventory — 14 baseline modules unchanged; new modules = render-visibility.js, squad-formation.js, squad-navigation.js, squad-support.js
+PASS HTML change set — final chargefront.html = baseline + reviewed CP4-B/B-P/C/D regions only (chain of 4 exact-revert gates; gate mode: normalized = raw-hash pins replaced by LF-normalized pins in temporary copies, because this checkout cannot reproduce the recorded raw bytes)
+PASS layer anchoring — CP4-D/C/B-P pre-change snapshots equal the sources of the preceding checkpoint receipts
+PASS CP4-D squad-formation.js — two-line fire-lane `clear` flag change only (1 line replaced, 2 added)
+PASS CP3-E audio — audio admission/playback regions byte-identical to the baseline; behavioural assertions of cp3ea-state and cp3ea2-state pass on the final source
+PASS release manifest — 19 files match the CP4-E manifest
+PASS M4.3 integrated preservation (6 sections)

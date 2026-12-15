@@ -1,0 +1,992 @@
+[
+  {
+    "lights": {
+      "point": 17,
+      "spot": 4
+    },
+    "programs": 38,
+    "info": {
+      "kind": "game_over",
+      "t": 0.34829999999701977,
+      "duration": 0.9,
+      "paused": false,
+      "survivors": [
+        "ROOK",
+        "VEX"
+      ],
+      "commander": false,
+      "modelVisible": false,
+      "frames": 5,
+      "prepared": true
+    },
+    "phase": "DEAD",
+    "camera": [
+      450,
+      80,
+      1.62
+    ],
+    "quaternion": [
+      -0.42780052779453187,
+      0.5449697618450067,
+      0.5672164524351232,
+      -0.44526414989333046
+    ],
+    "counters": {
+      "activeSeconds": 234.1666666666668,
+      "kills": 13,
+      "cartridgesCrafted": 4,
+      "medkitsCrafted": 2
+    },
+    "payload": {
+      "mode": "campaign",
+      "success": false,
+      "missionId": "break_contact",
+      "origin": "new_campaign",
+      "fullCampaign": false,
+      "title": "MISSION FAILED",
+      "identity": "MISSION 4 / BREAK CONTACT",
+      "summary": "COMMANDER DOWN — OPERATION INTERRUPTED",
+      "scope": "Recorded operation totals · 1 mission",
+      "stats": [
+        {
+          "id": "time",
+          "label": "Operation time",
+          "value": "3:54"
+        },
+        {
+          "id": "kills",
+          "label": "Hostile eliminations",
+          "value": "13"
+        },
+        {
+          "id": "cartridges",
+          "label": "Cartridges crafted",
+          "value": "4"
+        },
+        {
+          "id": "medkits",
+          "label": "Medkits crafted",
+          "value": "2"
+        }
+      ],
+      "totals": {
+        "activeSeconds": 234.1666666666668,
+        "kills": 13,
+        "cartridgesCrafted": 4,
+        "medkitsCrafted": 2
+      },
+      "chapters": [
+        {
+          "missionId": "break_contact",
+          "kills": 13,
+          "activeSeconds": 234.1666666666668,
+          "cartridgesCrafted": 4,
+          "medkitsCrafted": 2,
+          "mainCompleted": 4,
+          "optionalCount": 0,
+          "success": false,
+          "number": 4,
+          "name": "BREAK CONTACT",
+          "mainTotal": 5,
+          "optionalTotal": 0
+        }
+      ],
+      "notes": [
+        "Retry starts this mission fresh. Continue from the menu restores the last saved checkpoint.",
+        "Earlier statistics are unavailable in this checkpoint; totals cover recorded missions only.",
+        "Eliminations include all neutralized hostiles, including squad support and hostile detonations."
+      ],
+      "replay": true,
+      "selectMission": true
+    },
+    "revealed": false,
+    "paused": true,
+    "viewmodel": false,
+    "profile": {
+      "version": 4,
+      "campaignStarted": true,
+      "campaignComplete": false,
+      "completionRecord": {
+        "version": 1,
+        "finalMission": "break_contact",
+        "completed": true
+      },
+      "lastMission": "break_contact",
+      "operation": {
+        "worldSnapshot": "break_contact",
+        "spacecraftState": "LANDED_INFESTED",
+        "continuedState": {
+          "version": 4,
+          "rewards": {},
+          "chapterStats": [],
+          "pickups": [
+            {
+              "kind": "scrap",
+              "quantity": 2,
+              "x": 430,
+              "y": 165
+            },
+            {
+              "kind": "scrap",
+              "quantity": 2,
+              "x": 372,
+              "y": 320
+            },
+            {
+              "kind": "scrap",
+              "quantity": 2,
+              "x": 352,
+              "y": 470
+            },
+            {
+              "kind": "scrap",
+              "quantity": 2,
+              "x": 405,
+              "y": 600
+            },
+            {
+              "kind": "power",
+              "quantity": 0,
+              "x": 336,
+              "y": 662
+            },
+            {
+              "kind": "power",
+              "quantity": 0,
+              "x": 384,
+              "y": 662
+            },
+            {
+              "kind": "scrap",
+              "quantity": 2,
+              "x": 290,
+              "y": 395
+            },
+            {
+              "kind": "scrap",
+              "quantity": 2,
+              "x": 470,
+              "y": 270
+            },
+            {
+              "kind": "scrap",
+              "quantity": 2,
+              "x": 418,
+              "y": 396
+            },
+            {
+              "kind": "grenade",
+              "quantity": 0,
+              "x": 330,
+              "y": 480
+            },
+            {
+              "kind": "grenade",
+              "quantity": 0,
+              "x": 462,
+              "y": 208
+            }
+          ],
+          "hostiles": [
+            {
+              "type": "drone",
+              "x": 360,
+              "y": 645,
+              "hp": 105,
+              "maxHp": 105,
+              "shield": 0,
+              "speed": 8,
+              "dmg": 12,
+              "ambient": true,
+              "scale": 1,
+              "focus": -1,
+              "extractionNode": null,
+              "enemyFocus": -1,
+              "relayFocus": -1,
+              "escortFocus": false,
+              "attackT": 0,
+              "armed": false,
+              "armT": 0,
+              "armBeep": 0,
+              "source": "facility_garrison"
+            },
+            {
+              "type": "drone",
+              "x": 370,
+              "y": 638,
+              "hp": 105,
+              "maxHp": 105,
+              "shield": 0,
+              "speed": 8,
+              "dmg": 12,
+              "ambient": true,
+              "scale": 1,
+              "focus": -1,
+              "extractionNode": null,
+              "enemyFocus": -1,
+              "relayFocus": -1,
+              "escortFocus": false,
+              "attackT": 0,
+              "armed": false,
+              "armT": 0,
+              "armBeep": 0,
+              "source": "facility_garrison"
+            },
+            {
+              "type": "drone",
+              "x": 350,
+              "y": 632,
+              "hp": 105,
+              "maxHp": 105,
+              "shield": 0,
+              "speed": 8,
+              "dmg": 12,
+              "ambient": true,
+              "scale": 1,
+              "focus": -1,
+              "extractionNode": null,
+              "enemyFocus": -1,
+              "relayFocus": -1,
+              "escortFocus": false,
+              "attackT": 0,
+              "armed": false,
+              "armT": 0,
+              "armBeep": 0,
+              "source": "facility_garrison"
+            },
+            {
+              "type": "drone",
+              "x": 398,
+              "y": 674,
+              "hp": 105,
+              "maxHp": 105,
+              "shield": 0,
+              "speed": 8,
+              "dmg": 12,
+              "ambient": true,
+              "scale": 1,
+              "focus": -1,
+              "extractionNode": null,
+              "enemyFocus": -1,
+              "relayFocus": -1,
+              "escortFocus": false,
+              "attackT": 0,
+              "armed": false,
+              "armT": 0,
+              "armBeep": 0,
+              "source": "facility_garrison"
+            }
+          ],
+          "missionId": "break_contact",
+          "missionTime": 0,
+          "kills": 0,
+          "totalAmmoCrafted": 0,
+          "totalMedkitsCrafted": 0,
+          "player": {
+            "maxHp": 100,
+            "hp": 100,
+            "maxShield": 56,
+            "shield": 56,
+            "abilityCd": 0,
+            "bulwarkT": 0,
+            "stamina": 100,
+            "shieldDelayT": 0,
+            "hpDelayT": 0,
+            "speed": 5.2,
+            "dmgTakenMult": 1,
+            "staminaDrainMult": 1,
+            "staminaRegenMult": 1,
+            "critChance": 0,
+            "reloadMult": 1,
+            "jumpMult": 1,
+            "grenadeDmgMult": 1,
+            "critMult": 2,
+            "grenades": 2,
+            "grenadeCd": 0,
+            "downed": false,
+            "dead": false,
+            "ability": "surge",
+            "weaponStats": {
+              "rifle": {
+                "mag": 50,
+                "magSize": 50,
+                "dmgMult": 1,
+                "rateMult": 1,
+                "spread": 0.012,
+                "reloadTime": 1.7,
+                "range": 153
+              },
+              "scatter": {
+                "mag": 20,
+                "magSize": 20,
+                "dmgMult": 1,
+                "rateMult": 1,
+                "spread": 0.105,
+                "reloadTime": 2.05,
+                "range": 60
+              }
+            },
+            "position": {
+              "x": 360,
+              "y": 774
+            },
+            "yaw": -0.23974310887045658,
+            "combat": {
+              "version": 3,
+              "activeId": "rifle",
+              "cartridges": 3,
+              "weapons": {
+                "rifle": {
+                  "mag": 50
+                },
+                "scatter": {
+                  "mag": 20
+                }
+              }
+            }
+          },
+          "craft": {
+            "scraps": 0,
+            "powerCells": 0,
+            "medkits": 2
+          },
+          "squadCommand": "assist",
+          "squad": [
+            {
+              "maxHp": 130,
+              "hp": 130,
+              "maxShield": 60,
+              "shield": 60,
+              "mag": 30,
+              "magSize": 30,
+              "reserve": 2,
+              "abilityCd": 0,
+              "bulwarkT": 0,
+              "shieldDelayT": 0,
+              "hpDelayT": 0,
+              "dmgMult": 1,
+              "rateMult": 1,
+              "dmgTakenMult": 1,
+              "critChance": 0,
+              "reloadMult": 1,
+              "critMult": 2,
+              "speedMult": 1,
+              "downed": false,
+              "dead": false,
+              "weapon": "heavy",
+              "ability": "bulwark",
+              "position": {
+                "x": 354,
+                "y": 775
+              }
+            },
+            {
+              "maxHp": 100,
+              "hp": 100,
+              "maxShield": 50,
+              "shield": 50,
+              "mag": 70,
+              "magSize": 70,
+              "reserve": 2,
+              "abilityCd": 0,
+              "bulwarkT": 0,
+              "shieldDelayT": 0,
+              "hpDelayT": 0,
+              "dmgMult": 1,
+              "rateMult": 1,
+              "dmgTakenMult": 1,
+              "critChance": 0,
+              "reloadMult": 1,
+              "critMult": 2,
+              "speedMult": 1,
+              "downed": false,
+              "dead": false,
+              "weapon": "medic",
+              "ability": "medic_pulse",
+              "position": {
+                "x": 359,
+                "y": 767
+              }
+            },
+            {
+              "maxHp": 110,
+              "hp": 110,
+              "maxShield": 54,
+              "shield": 54,
+              "mag": 50,
+              "magSize": 50,
+              "reserve": 2,
+              "abilityCd": 0,
+              "bulwarkT": 0,
+              "shieldDelayT": 0,
+              "hpDelayT": 0,
+              "dmgMult": 1,
+              "rateMult": 1,
+              "dmgTakenMult": 1,
+              "critChance": 0,
+              "reloadMult": 1,
+              "critMult": 2,
+              "speedMult": 1,
+              "downed": false,
+              "dead": false,
+              "weapon": "rifle",
+              "ability": "target_designator",
+              "position": {
+                "x": 366,
+                "y": 773
+              }
+            }
+          ],
+          "securityTurret": false,
+          "labTurretHp": null,
+          "m4AlarmPlayed": false,
+          "turretFireT": 0,
+          "enemyIntel": false,
+          "extraction": {
+            "phase": 24,
+            "mainIndex": 0,
+            "started": false,
+            "cleared": false,
+            "clearedNodeIds": [],
+            "harvester": {
+              "state": "idle",
+              "dialogue": {
+                "blockade": false,
+                "ambush": false
+              }
+            },
+            "cacheUsed": false
+          }
+        }
+      },
+      "missions": {
+        "dead_signal": {
+          "unlocked": true,
+          "completed": false,
+          "checkpoint": "lz_deployment",
+          "bestOptional": 0
+        },
+        "power_through": {
+          "unlocked": false,
+          "completed": false,
+          "checkpoint": "facility_staging",
+          "bestOptional": 0
+        },
+        "sample_zero": {
+          "unlocked": false,
+          "completed": false,
+          "checkpoint": "lab_command",
+          "bestOptional": 0
+        },
+        "break_contact": {
+          "unlocked": true,
+          "completed": false,
+          "checkpoint": "containment_escape",
+          "bestOptional": 0
+        }
+      }
+    },
+    "save": "{\"version\":4,\"campaignStarted\":true,\"campaignComplete\":false,\"completionRecord\":{\"version\":1,\"finalMission\":\"break_contact\",\"completed\":true},\"lastMission\":\"break_contact\",\"operation\":{\"worldSnapshot\":\"break_contact\",\"spacecraftState\":\"LANDED_INFESTED\",\"continuedState\":{\"version\":4,\"rewards\":{},\"chapterStats\":[],\"pickups\":[{\"kind\":\"scrap\",\"quantity\":2,\"x\":430,\"y\":165},{\"kind\":\"scrap\",\"quantity\":2,\"x\":372,\"y\":320},{\"kind\":\"scrap\",\"quantity\":2,\"x\":352,\"y\":470},{\"kind\":\"scrap\",\"quantity\":2,\"x\":405,\"y\":600},{\"kind\":\"power\",\"quantity\":0,\"x\":336,\"y\":662},{\"kind\":\"power\",\"quantity\":0,\"x\":384,\"y\":662},{\"kind\":\"scrap\",\"quantity\":2,\"x\":290,\"y\":395},{\"kind\":\"scrap\",\"quantity\":2,\"x\":470,\"y\":270},{\"kind\":\"scrap\",\"quantity\":2,\"x\":418,\"y\":396},{\"kind\":\"grenade\",\"quantity\":0,\"x\":330,\"y\":480},{\"kind\":\"grenade\",\"quantity\":0,\"x\":462,\"y\":208}],\"hostiles\":[{\"type\":\"drone\",\"x\":360,\"y\":645,\"hp\":105,\"maxHp\":105,\"shield\":0,\"speed\":8,\"dmg\":12,\"ambient\":true,\"scale\":1,\"focus\":-1,\"extractionNode\":null,\"enemyFocus\":-1,\"relayFocus\":-1,\"escortFocus\":false,\"attackT\":0,\"armed\":false,\"armT\":0,\"armBeep\":0,\"source\":\"facility_garrison\"},{\"type\":\"drone\",\"x\":370,\"y\":638,\"hp\":105,\"maxHp\":105,\"shield\":0,\"speed\":8,\"dmg\":12,\"ambient\":true,\"scale\":1,\"focus\":-1,\"extractionNode\":null,\"enemyFocus\":-1,\"relayFocus\":-1,\"escortFocus\":false,\"attackT\":0,\"armed\":false,\"armT\":0,\"armBeep\":0,\"source\":\"facility_garrison\"},{\"type\":\"drone\",\"x\":350,\"y\":632,\"hp\":105,\"maxHp\":105,\"shield\":0,\"speed\":8,\"dmg\":12,\"ambient\":true,\"scale\":1,\"focus\":-1,\"extractionNode\":null,\"enemyFocus\":-1,\"relayFocus\":-1,\"escortFocus\":false,\"attackT\":0,\"armed\":false,\"armT\":0,\"armBeep\":0,\"source\":\"facility_garrison\"},{\"type\":\"drone\",\"x\":398,\"y\":674,\"hp\":105,\"maxHp\":105,\"shield\":0,\"speed\":8,\"dmg\":12,\"ambient\":true,\"scale\":1,\"focus\":-1,\"extractionNode\":null,\"enemyFocus\":-1,\"relayFocus\":-1,\"escortFocus\":false,\"attackT\":0,\"armed\":false,\"armT\":0,\"armBeep\":0,\"source\":\"facility_garrison\"}],\"missionId\":\"break_contact\",\"missionTime\":0,\"kills\":0,\"totalAmmoCrafted\":0,\"totalMedkitsCrafted\":0,\"player\":{\"maxHp\":100,\"hp\":100,\"maxShield\":56,\"shield\":56,\"abilityCd\":0,\"bulwarkT\":0,\"stamina\":100,\"shieldDelayT\":0,\"hpDelayT\":0,\"speed\":5.2,\"dmgTakenMult\":1,\"staminaDrainMult\":1,\"staminaRegenMult\":1,\"critChance\":0,\"reloadMult\":1,\"jumpMult\":1,\"grenadeDmgMult\":1,\"critMult\":2,\"grenades\":2,\"grenadeCd\":0,\"downed\":false,\"dead\":false,\"ability\":\"surge\",\"weaponStats\":{\"rifle\":{\"mag\":50,\"magSize\":50,\"dmgMult\":1,\"rateMult\":1,\"spread\":0.012,\"reloadTime\":1.7,\"range\":153},\"scatter\":{\"mag\":20,\"magSize\":20,\"dmgMult\":1,\"rateMult\":1,\"spread\":0.105,\"reloadTime\":2.05,\"range\":60}},\"position\":{\"x\":360,\"y\":774},\"yaw\":-0.23974310887045658,\"combat\":{\"version\":3,\"activeId\":\"rifle\",\"cartridges\":3,\"weapons\":{\"rifle\":{\"mag\":50},\"scatter\":{\"mag\":20}}}},\"craft\":{\"scraps\":0,\"powerCells\":0,\"medkits\":2},\"squadCommand\":\"assist\",\"squad\":[{\"maxHp\":130,\"hp\":130,\"maxShield\":60,\"shield\":60,\"mag\":30,\"magSize\":30,\"reserve\":2,\"abilityCd\":0,\"bulwarkT\":0,\"shieldDelayT\":0,\"hpDelayT\":0,\"dmgMult\":1,\"rateMult\":1,\"dmgTakenMult\":1,\"critChance\":0,\"reloadMult\":1,\"critMult\":2,\"speedMult\":1,\"downed\":false,\"dead\":false,\"weapon\":\"heavy\",\"ability\":\"bulwark\",\"position\":{\"x\":354,\"y\":775}},{\"maxHp\":100,\"hp\":100,\"maxShield\":50,\"shield\":50,\"mag\":70,\"magSize\":70,\"reserve\":2,\"abilityCd\":0,\"bulwarkT\":0,\"shieldDelayT\":0,\"hpDelayT\":0,\"dmgMult\":1,\"rateMult\":1,\"dmgTakenMult\":1,\"critChance\":0,\"reloadMult\":1,\"critMult\":2,\"speedMult\":1,\"downed\":false,\"dead\":false,\"weapon\":\"medic\",\"ability\":\"medic_pulse\",\"position\":{\"x\":359,\"y\":767}},{\"maxHp\":110,\"hp\":110,\"maxShield\":54,\"shield\":54,\"mag\":50,\"magSize\":50,\"reserve\":2,\"abilityCd\":0,\"bulwarkT\":0,\"shieldDelayT\":0,\"hpDelayT\":0,\"dmgMult\":1,\"rateMult\":1,\"dmgTakenMult\":1,\"critChance\":0,\"reloadMult\":1,\"critMult\":2,\"speedMult\":1,\"downed\":false,\"dead\":false,\"weapon\":\"rifle\",\"ability\":\"target_designator\",\"position\":{\"x\":366,\"y\":773}}],\"securityTurret\":false,\"labTurretHp\":null,\"m4AlarmPlayed\":false,\"turretFireT\":0,\"enemyIntel\":false,\"extraction\":{\"phase\":24,\"mainIndex\":0,\"started\":false,\"cleared\":false,\"clearedNodeIds\":[],\"harvester\":{\"state\":\"idle\",\"dialogue\":{\"blockade\":false,\"ambush\":false}},\"cacheUsed\":false}}},\"missions\":{\"dead_signal\":{\"unlocked\":true,\"completed\":false,\"checkpoint\":\"lz_deployment\",\"bestOptional\":0},\"power_through\":{\"unlocked\":false,\"completed\":false,\"checkpoint\":\"facility_staging\",\"bestOptional\":0},\"sample_zero\":{\"unlocked\":false,\"completed\":false,\"checkpoint\":\"lab_command\",\"bestOptional\":0},\"break_contact\":{\"unlocked\":true,\"completed\":false,\"checkpoint\":\"containment_escape\",\"bestOptional\":0}}}",
+    "endlessSave": null,
+    "ship": [
+      450,
+      74,
+      2.3000379143273673
+    ]
+  },
+  {
+    "lights": {
+      "point": 17,
+      "spot": 4
+    },
+    "programs": 38,
+    "info": {
+      "kind": "game_over",
+      "t": 0.505,
+      "duration": 0.9,
+      "paused": false,
+      "survivors": [
+        "ROOK",
+        "VEX"
+      ],
+      "commander": false,
+      "modelVisible": false,
+      "frames": 13,
+      "prepared": true
+    },
+    "phase": "DEAD",
+    "camera": [
+      450,
+      80,
+      1.62
+    ],
+    "quaternion": [
+      -0.42780052779453187,
+      0.5449697618450067,
+      0.5672164524351232,
+      -0.44526414989333046
+    ],
+    "counters": {
+      "activeSeconds": 234.1666666666668,
+      "kills": 13,
+      "cartridgesCrafted": 4,
+      "medkitsCrafted": 2
+    },
+    "payload": {
+      "mode": "campaign",
+      "success": false,
+      "missionId": "break_contact",
+      "origin": "new_campaign",
+      "fullCampaign": false,
+      "title": "MISSION FAILED",
+      "identity": "MISSION 4 / BREAK CONTACT",
+      "summary": "COMMANDER DOWN — OPERATION INTERRUPTED",
+      "scope": "Recorded operation totals · 1 mission",
+      "stats": [
+        {
+          "id": "time",
+          "label": "Operation time",
+          "value": "3:54"
+        },
+        {
+          "id": "kills",
+          "label": "Hostile eliminations",
+          "value": "13"
+        },
+        {
+          "id": "cartridges",
+          "label": "Cartridges crafted",
+          "value": "4"
+        },
+        {
+          "id": "medkits",
+          "label": "Medkits crafted",
+          "value": "2"
+        }
+      ],
+      "totals": {
+        "activeSeconds": 234.1666666666668,
+        "kills": 13,
+        "cartridgesCrafted": 4,
+        "medkitsCrafted": 2
+      },
+      "chapters": [
+        {
+          "missionId": "break_contact",
+          "kills": 13,
+          "activeSeconds": 234.1666666666668,
+          "cartridgesCrafted": 4,
+          "medkitsCrafted": 2,
+          "mainCompleted": 4,
+          "optionalCount": 0,
+          "success": false,
+          "number": 4,
+          "name": "BREAK CONTACT",
+          "mainTotal": 5,
+          "optionalTotal": 0
+        }
+      ],
+      "notes": [
+        "Retry starts this mission fresh. Continue from the menu restores the last saved checkpoint.",
+        "Earlier statistics are unavailable in this checkpoint; totals cover recorded missions only.",
+        "Eliminations include all neutralized hostiles, including squad support and hostile detonations."
+      ],
+      "replay": true,
+      "selectMission": true
+    },
+    "revealed": false,
+    "paused": true,
+    "viewmodel": false,
+    "profile": {
+      "version": 4,
+      "campaignStarted": true,
+      "campaignComplete": false,
+      "completionRecord": {
+        "version": 1,
+        "finalMission": "break_contact",
+        "completed": true
+      },
+      "lastMission": "break_contact",
+      "operation": {
+        "worldSnapshot": "break_contact",
+        "spacecraftState": "LANDED_INFESTED",
+        "continuedState": {
+          "version": 4,
+          "rewards": {},
+          "chapterStats": [],
+          "pickups": [
+            {
+              "kind": "scrap",
+              "quantity": 2,
+              "x": 430,
+              "y": 165
+            },
+            {
+              "kind": "scrap",
+              "quantity": 2,
+              "x": 372,
+              "y": 320
+            },
+            {
+              "kind": "scrap",
+              "quantity": 2,
+              "x": 352,
+              "y": 470
+            },
+            {
+              "kind": "scrap",
+              "quantity": 2,
+              "x": 405,
+              "y": 600
+            },
+            {
+              "kind": "power",
+              "quantity": 0,
+              "x": 336,
+              "y": 662
+            },
+            {
+              "kind": "power",
+              "quantity": 0,
+              "x": 384,
+              "y": 662
+            },
+            {
+              "kind": "scrap",
+              "quantity": 2,
+              "x": 290,
+              "y": 395
+            },
+            {
+              "kind": "scrap",
+              "quantity": 2,
+              "x": 470,
+              "y": 270
+            },
+            {
+              "kind": "scrap",
+              "quantity": 2,
+              "x": 418,
+              "y": 396
+            },
+            {
+              "kind": "grenade",
+              "quantity": 0,
+              "x": 330,
+              "y": 480
+            },
+            {
+              "kind": "grenade",
+              "quantity": 0,
+              "x": 462,
+              "y": 208
+            }
+          ],
+          "hostiles": [
+            {
+              "type": "drone",
+              "x": 360,
+              "y": 645,
+              "hp": 105,
+              "maxHp": 105,
+              "shield": 0,
+              "speed": 8,
+              "dmg": 12,
+              "ambient": true,
+              "scale": 1,
+              "focus": -1,
+              "extractionNode": null,
+              "enemyFocus": -1,
+              "relayFocus": -1,
+              "escortFocus": false,
+              "attackT": 0,
+              "armed": false,
+              "armT": 0,
+              "armBeep": 0,
+              "source": "facility_garrison"
+            },
+            {
+              "type": "drone",
+              "x": 370,
+              "y": 638,
+              "hp": 105,
+              "maxHp": 105,
+              "shield": 0,
+              "speed": 8,
+              "dmg": 12,
+              "ambient": true,
+              "scale": 1,
+              "focus": -1,
+              "extractionNode": null,
+              "enemyFocus": -1,
+              "relayFocus": -1,
+              "escortFocus": false,
+              "attackT": 0,
+              "armed": false,
+              "armT": 0,
+              "armBeep": 0,
+              "source": "facility_garrison"
+            },
+            {
+              "type": "drone",
+              "x": 350,
+              "y": 632,
+              "hp": 105,
+              "maxHp": 105,
+              "shield": 0,
+              "speed": 8,
+              "dmg": 12,
+              "ambient": true,
+              "scale": 1,
+              "focus": -1,
+              "extractionNode": null,
+              "enemyFocus": -1,
+              "relayFocus": -1,
+              "escortFocus": false,
+              "attackT": 0,
+              "armed": false,
+              "armT": 0,
+              "armBeep": 0,
+              "source": "facility_garrison"
+            },
+            {
+              "type": "drone",
+              "x": 398,
+              "y": 674,
+              "hp": 105,
+              "maxHp": 105,
+              "shield": 0,
+              "speed": 8,
+              "dmg": 12,
+              "ambient": true,
+              "scale": 1,
+              "focus": -1,
+              "extractionNode": null,
+              "enemyFocus": -1,
+              "relayFocus": -1,
+              "escortFocus": false,
+              "attackT": 0,
+              "armed": false,
+              "armT": 0,
+              "armBeep": 0,
+              "source": "facility_garrison"
+            }
+          ],
+          "missionId": "break_contact",
+          "missionTime": 0,
+          "kills": 0,
+          "totalAmmoCrafted": 0,
+          "totalMedkitsCrafted": 0,
+          "player": {
+            "maxHp": 100,
+            "hp": 100,
+            "maxShield": 56,
+            "shield": 56,
+            "abilityCd": 0,
+            "bulwarkT": 0,
+            "stamina": 100,
+            "shieldDelayT": 0,
+            "hpDelayT": 0,
+            "speed": 5.2,
+            "dmgTakenMult": 1,
+            "staminaDrainMult": 1,
+            "staminaRegenMult": 1,
+            "critChance": 0,
+            "reloadMult": 1,
+            "jumpMult": 1,
+            "grenadeDmgMult": 1,
+            "critMult": 2,
+            "grenades": 2,
+            "grenadeCd": 0,
+            "downed": false,
+            "dead": false,
+            "ability": "surge",
+            "weaponStats": {
+              "rifle": {
+                "mag": 50,
+                "magSize": 50,
+                "dmgMult": 1,
+                "rateMult": 1,
+                "spread": 0.012,
+                "reloadTime": 1.7,
+                "range": 153
+              },
+              "scatter": {
+                "mag": 20,
+                "magSize": 20,
+                "dmgMult": 1,
+                "rateMult": 1,
+                "spread": 0.105,
+                "reloadTime": 2.05,
+                "range": 60
+              }
+            },
+            "position": {
+              "x": 360,
+              "y": 774
+            },
+            "yaw": -0.23974310887045658,
+            "combat": {
+              "version": 3,
+              "activeId": "rifle",
+              "cartridges": 3,
+              "weapons": {
+                "rifle": {
+                  "mag": 50
+                },
+                "scatter": {
+                  "mag": 20
+                }
+              }
+            }
+          },
+          "craft": {
+            "scraps": 0,
+            "powerCells": 0,
+            "medkits": 2
+          },
+          "squadCommand": "assist",
+          "squad": [
+            {
+              "maxHp": 130,
+              "hp": 130,
+              "maxShield": 60,
+              "shield": 60,
+              "mag": 30,
+              "magSize": 30,
+              "reserve": 2,
+              "abilityCd": 0,
+              "bulwarkT": 0,
+              "shieldDelayT": 0,
+              "hpDelayT": 0,
+              "dmgMult": 1,
+              "rateMult": 1,
+              "dmgTakenMult": 1,
+              "critChance": 0,
+              "reloadMult": 1,
+              "critMult": 2,
+              "speedMult": 1,
+              "downed": false,
+              "dead": false,
+              "weapon": "heavy",
+              "ability": "bulwark",
+              "position": {
+                "x": 354,
+                "y": 775
+              }
+            },
+            {
+              "maxHp": 100,
+              "hp": 100,
+              "maxShield": 50,
+              "shield": 50,
+              "mag": 70,
+              "magSize": 70,
+              "reserve": 2,
+              "abilityCd": 0,
+              "bulwarkT": 0,
+              "shieldDelayT": 0,
+              "hpDelayT": 0,
+              "dmgMult": 1,
+              "rateMult": 1,
+              "dmgTakenMult": 1,
+              "critChance": 0,
+              "reloadMult": 1,
+              "critMult": 2,
+              "speedMult": 1,
+              "downed": false,
+              "dead": false,
+              "weapon": "medic",
+              "ability": "medic_pulse",
+              "position": {
+                "x": 359,
+                "y": 767
+              }
+            },
+            {
+              "maxHp": 110,
+              "hp": 110,
+              "maxShield": 54,
+              "shield": 54,
+              "mag": 50,
+              "magSize": 50,
+              "reserve": 2,
+              "abilityCd": 0,
+              "bulwarkT": 0,
+              "shieldDelayT": 0,
+              "hpDelayT": 0,
+              "dmgMult": 1,
+              "rateMult": 1,
+              "dmgTakenMult": 1,
+              "critChance": 0,
+              "reloadMult": 1,
+              "critMult": 2,
+              "speedMult": 1,
+              "downed": false,
+              "dead": false,
+              "weapon": "rifle",
+              "ability": "target_designator",
+              "position": {
+                "x": 366,
+                "y": 773
+              }
+            }
+          ],
+          "securityTurret": false,
+          "labTurretHp": null,
+          "m4AlarmPlayed": false,
+          "turretFireT": 0,
+          "enemyIntel": false,
+          "extraction": {
+            "phase": 24,
+            "mainIndex": 0,
+            "started": false,
+            "cleared": false,
+            "clearedNodeIds": [],
+            "harvester": {
+              "state": "idle",
+              "dialogue": {
+                "blockade": false,
+                "ambush": false
+              }
+            },
+            "cacheUsed": false
+          }
+        }
+      },
+      "missions": {
+        "dead_signal": {
+          "unlocked": true,
+          "completed": false,
+          "checkpoint": "lz_deployment",
+          "bestOptional": 0
+        },
+        "power_through": {
+          "unlocked": false,
+          "completed": false,
+          "checkpoint": "facility_staging",
+          "bestOptional": 0
+        },
+        "sample_zero": {
+          "unlocked": false,
+          "completed": false,
+          "checkpoint": "lab_command",
+          "bestOptional": 0
+        },
+        "break_contact": {
+          "unlocked": true,
+          "completed": false,
+          "checkpoint": "containment_escape",
+          "bestOptional": 0
+        }
+      }
+    },
+    "save": "{\"version\":4,\"campaignStarted\":true,\"campaignComplete\":false,\"completionRecord\":{\"version\":1,\"finalMission\":\"break_contact\",\"completed\":true},\"lastMission\":\"break_contact\",\"operation\":{\"worldSnapshot\":\"break_contact\",\"spacecraftState\":\"LANDED_INFESTED\",\"continuedState\":{\"version\":4,\"rewards\":{},\"chapterStats\":[],\"pickups\":[{\"kind\":\"scrap\",\"quantity\":2,\"x\":430,\"y\":165},{\"kind\":\"scrap\",\"quantity\":2,\"x\":372,\"y\":320},{\"kind\":\"scrap\",\"quantity\":2,\"x\":352,\"y\":470},{\"kind\":\"scrap\",\"quantity\":2,\"x\":405,\"y\":600},{\"kind\":\"power\",\"quantity\":0,\"x\":336,\"y\":662},{\"kind\":\"power\",\"quantity\":0,\"x\":384,\"y\":662},{\"kind\":\"scrap\",\"quantity\":2,\"x\":290,\"y\":395},{\"kind\":\"scrap\",\"quantity\":2,\"x\":470,\"y\":270},{\"kind\":\"scrap\",\"quantity\":2,\"x\":418,\"y\":396},{\"kind\":\"grenade\",\"quantity\":0,\"x\":330,\"y\":480},{\"kind\":\"grenade\",\"quantity\":0,\"x\":462,\"y\":208}],\"hostiles\":[{\"type\":\"drone\",\"x\":360,\"y\":645,\"hp\":105,\"maxHp\":105,\"shield\":0,\"speed\":8,\"dmg\":12,\"ambient\":true,\"scale\":1,\"focus\":-1,\"extractionNode\":null,\"enemyFocus\":-1,\"relayFocus\":-1,\"escortFocus\":false,\"attackT\":0,\"armed\":false,\"armT\":0,\"armBeep\":0,\"source\":\"facility_garrison\"},{\"type\":\"drone\",\"x\":370,\"y\":638,\"hp\":105,\"maxHp\":105,\"shield\":0,\"speed\":8,\"dmg\":12,\"ambient\":true,\"scale\":1,\"focus\":-1,\"extractionNode\":null,\"enemyFocus\":-1,\"relayFocus\":-1,\"escortFocus\":false,\"attackT\":0,\"armed\":false,\"armT\":0,\"armBeep\":0,\"source\":\"facility_garrison\"},{\"type\":\"drone\",\"x\":350,\"y\":632,\"hp\":105,\"maxHp\":105,\"shield\":0,\"speed\":8,\"dmg\":12,\"ambient\":true,\"scale\":1,\"focus\":-1,\"extractionNode\":null,\"enemyFocus\":-1,\"relayFocus\":-1,\"escortFocus\":false,\"attackT\":0,\"armed\":false,\"armT\":0,\"armBeep\":0,\"source\":\"facility_garrison\"},{\"type\":\"drone\",\"x\":398,\"y\":674,\"hp\":105,\"maxHp\":105,\"shield\":0,\"speed\":8,\"dmg\":12,\"ambient\":true,\"scale\":1,\"focus\":-1,\"extractionNode\":null,\"enemyFocus\":-1,\"relayFocus\":-1,\"escortFocus\":false,\"attackT\":0,\"armed\":false,\"armT\":0,\"armBeep\":0,\"source\":\"facility_garrison\"}],\"missionId\":\"break_contact\",\"missionTime\":0,\"kills\":0,\"totalAmmoCrafted\":0,\"totalMedkitsCrafted\":0,\"player\":{\"maxHp\":100,\"hp\":100,\"maxShield\":56,\"shield\":56,\"abilityCd\":0,\"bulwarkT\":0,\"stamina\":100,\"shieldDelayT\":0,\"hpDelayT\":0,\"speed\":5.2,\"dmgTakenMult\":1,\"staminaDrainMult\":1,\"staminaRegenMult\":1,\"critChance\":0,\"reloadMult\":1,\"jumpMult\":1,\"grenadeDmgMult\":1,\"critMult\":2,\"grenades\":2,\"grenadeCd\":0,\"downed\":false,\"dead\":false,\"ability\":\"surge\",\"weaponStats\":{\"rifle\":{\"mag\":50,\"magSize\":50,\"dmgMult\":1,\"rateMult\":1,\"spread\":0.012,\"reloadTime\":1.7,\"range\":153},\"scatter\":{\"mag\":20,\"magSize\":20,\"dmgMult\":1,\"rateMult\":1,\"spread\":0.105,\"reloadTime\":2.05,\"range\":60}},\"position\":{\"x\":360,\"y\":774},\"yaw\":-0.23974310887045658,\"combat\":{\"version\":3,\"activeId\":\"rifle\",\"cartridges\":3,\"weapons\":{\"rifle\":{\"mag\":50},\"scatter\":{\"mag\":20}}}},\"craft\":{\"scraps\":0,\"powerCells\":0,\"medkits\":2},\"squadCommand\":\"assist\",\"squad\":[{\"maxHp\":130,\"hp\":130,\"maxShield\":60,\"shield\":60,\"mag\":30,\"magSize\":30,\"reserve\":2,\"abilityCd\":0,\"bulwarkT\":0,\"shieldDelayT\":0,\"hpDelayT\":0,\"dmgMult\":1,\"rateMult\":1,\"dmgTakenMult\":1,\"critChance\":0,\"reloadMult\":1,\"critMult\":2,\"speedMult\":1,\"downed\":false,\"dead\":false,\"weapon\":\"heavy\",\"ability\":\"bulwark\",\"position\":{\"x\":354,\"y\":775}},{\"maxHp\":100,\"hp\":100,\"maxShield\":50,\"shield\":50,\"mag\":70,\"magSize\":70,\"reserve\":2,\"abilityCd\":0,\"bulwarkT\":0,\"shieldDelayT\":0,\"hpDelayT\":0,\"dmgMult\":1,\"rateMult\":1,\"dmgTakenMult\":1,\"critChance\":0,\"reloadMult\":1,\"critMult\":2,\"speedMult\":1,\"downed\":false,\"dead\":false,\"weapon\":\"medic\",\"ability\":\"medic_pulse\",\"position\":{\"x\":359,\"y\":767}},{\"maxHp\":110,\"hp\":110,\"maxShield\":54,\"shield\":54,\"mag\":50,\"magSize\":50,\"reserve\":2,\"abilityCd\":0,\"bulwarkT\":0,\"shieldDelayT\":0,\"hpDelayT\":0,\"dmgMult\":1,\"rateMult\":1,\"dmgTakenMult\":1,\"critChance\":0,\"reloadMult\":1,\"critMult\":2,\"speedMult\":1,\"downed\":false,\"dead\":false,\"weapon\":\"rifle\",\"ability\":\"target_designator\",\"position\":{\"x\":366,\"y\":773}}],\"securityTurret\":false,\"labTurretHp\":null,\"m4AlarmPlayed\":false,\"turretFireT\":0,\"enemyIntel\":false,\"extraction\":{\"phase\":24,\"mainIndex\":0,\"started\":false,\"cleared\":false,\"clearedNodeIds\":[],\"harvester\":{\"state\":\"idle\",\"dialogue\":{\"blockade\":false,\"ambush\":false}},\"cacheUsed\":false}}},\"missions\":{\"dead_signal\":{\"unlocked\":true,\"completed\":false,\"checkpoint\":\"lz_deployment\",\"bestOptional\":0},\"power_through\":{\"unlocked\":false,\"completed\":false,\"checkpoint\":\"facility_staging\",\"bestOptional\":0},\"sample_zero\":{\"unlocked\":false,\"completed\":false,\"checkpoint\":\"lab_command\",\"bestOptional\":0},\"break_contact\":{\"unlocked\":true,\"completed\":false,\"checkpoint\":\"containment_escape\",\"bestOptional\":0}}}",
+    "endlessSave": null,
+    "ship": [
+      450,
+      74,
+      2.3000379143273673
+    ]
+  }
+]

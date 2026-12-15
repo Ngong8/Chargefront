@@ -1,0 +1,85 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "cp4f",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "551dff80232e8571c1cd42bc3f2b8367f49d879ab651298287bcf87fb002b1ee",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "shield_campaign",
+      "pass": false,
+      "message": "Expected values to be strictly equal:\n\n56 !== 80\n"
+    },
+    {
+      "key": "m1_to_m2",
+      "pass": true
+    },
+    {
+      "key": "m3_start",
+      "pass": true
+    },
+    {
+      "key": "m3_bay_idle",
+      "pass": false,
+      "message": "Expected values to be strictly equal:\n+ actual - expected\n\n+ undefined\n- false\n"
+    },
+    {
+      "key": "m3_stab_state",
+      "pass": true
+    }
+  ],
+  "data": {
+    "shield_campaign": {
+      "commander": {
+        "max": 56,
+        "shield": 56
+      },
+      "squad": [
+        {
+          "max": 60,
+          "shield": 60
+        },
+        {
+          "max": 50,
+          "shield": 50
+        },
+        {
+          "max": 54,
+          "shield": 54
+        }
+      ],
+      "table": {
+        "COMMANDER": 56,
+        "ROOK": 60,
+        "VEX": 50,
+        "KADE": 54
+      },
+      "regen": 20,
+      "mode": "campaign"
+    },
+    "m1_to_m2": {
+      "mission": "power_through",
+      "drones": [],
+      "total": 0
+    },
+    "m3_start": {
+      "mission": "sample_zero",
+      "phase": "M3_ENTER_LAB"
+    },
+    "m3_bay_idle": {
+      "slots": 12,
+      "m4slots": 4
+    },
+    "m3_stab_state": {
+      "phase": "M3_STABILIZE",
+      "enc": "defence"
+    }
+  },
+  "failure": "TypeError: Cannot read properties of undefined (reading 'toFixed')\n    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/cp4f-state.mjs:52:101",
+  "passed": false
+}

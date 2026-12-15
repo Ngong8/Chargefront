@@ -1,0 +1,184 @@
+{
+  "name": "firefox",
+  "baseline": false,
+  "tag": "cp4mr6",
+  "version": "159.0",
+  "sourceHashes": {
+    "html": "afc4fc49ab79cceb478ed97350591d402c65c2204878a6977cc5d5955bdfb13b",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "noMenuWind",
+      "pass": true
+    },
+    {
+      "key": "decoded",
+      "pass": true
+    },
+    {
+      "key": "tGiveCartridge",
+      "pass": true
+    },
+    {
+      "key": "acidImpact",
+      "pass": true
+    },
+    {
+      "key": "runnerArm",
+      "pass": true
+    },
+    {
+      "key": "tunnelerArm",
+      "pass": true
+    },
+    {
+      "key": "ambush",
+      "pass": true
+    },
+    {
+      "key": "modes",
+      "pass": true
+    },
+    {
+      "key": "pageErrors",
+      "pass": true
+    }
+  ],
+  "data": {
+    "noMenuWind": {
+      "requests": [
+        {
+          "k": "uiClick",
+          "v": 0.5,
+          "p": 0,
+          "pos": false,
+          "t": 8799
+        },
+        {
+          "k": "uiClick",
+          "v": 0.5,
+          "p": 0,
+          "pos": false,
+          "t": 9896
+        }
+      ],
+      "windFile": false
+    },
+    "decoded": {
+      "cartridgeGive": 3,
+      "acidImpact": 2,
+      "runnerArm": 3,
+      "tunnelerArm": 2,
+      "ambushAlert": 1
+    },
+    "tGiveCartridge": {
+      "give": [
+        {
+          "k": "cartridgeGive",
+          "v": 0.7,
+          "p": 0.9923,
+          "pos": false,
+          "t": 37794
+        }
+      ],
+      "started": 1
+    },
+    "acidImpact": {
+      "acid": [
+        {
+          "k": "acidImpact",
+          "v": 0.66,
+          "p": 1.02,
+          "pos": false,
+          "t": 38746
+        },
+        {
+          "k": "acidImpact",
+          "v": 0.66,
+          "p": 1.0012,
+          "pos": false,
+          "t": 41409
+        },
+        {
+          "k": "acidImpact",
+          "v": 0.66,
+          "p": 1.0273,
+          "pos": false,
+          "t": 43728
+        }
+      ]
+    },
+    "runnerArm": {
+      "arm": [
+        {
+          "k": "runnerArm",
+          "v": 0.7,
+          "p": 1,
+          "pos": false,
+          "t": 45699
+        }
+      ]
+    },
+    "tunnelerArm": {
+      "tarm": [
+        {
+          "k": "tunnelerArm",
+          "v": 0.7,
+          "p": 1,
+          "pos": false,
+          "t": 52366
+        }
+      ]
+    },
+    "ambush": {
+      "alert": [
+        {
+          "k": "ambushAlert",
+          "v": 0.9,
+          "p": 0,
+          "pos": false,
+          "t": 58710
+        }
+      ],
+      "give": [],
+      "roar": 1
+    },
+    "modes": {
+      "modes": {
+        "music": {
+          "cartridgeGive": false,
+          "acidImpact": false,
+          "runnerArm": false,
+          "tunnelerArm": false,
+          "ambushAlert": false
+        },
+        "highlights": {
+          "cartridgeGive": true,
+          "acidImpact": false,
+          "runnerArm": true,
+          "tunnelerArm": true,
+          "ambushAlert": true
+        },
+        "full": {
+          "cartridgeGive": true,
+          "acidImpact": true,
+          "runnerArm": true,
+          "tunnelerArm": true,
+          "ambushAlert": true
+        }
+      },
+      "priority": {
+        "cartridgeGive": 3,
+        "acidImpact": 1,
+        "runnerArm": 3,
+        "tunnelerArm": 3,
+        "ambushAlert": 3
+      }
+    },
+    "pageErrors": []
+  },
+  "passed": true
+}

@@ -1,0 +1,723 @@
+{
+  "name": "firefox",
+  "baseline": false,
+  "tag": "r3-upgrades",
+  "version": "159.0",
+  "sourceHashes": {
+    "html": "551dff80232e8571c1cd42bc3f2b8367f49d879ab651298287bcf87fb002b1ee",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "inventory",
+      "pass": true
+    },
+    {
+      "key": "crw8-upgrades",
+      "pass": false,
+      "message": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    8,\n+   8,\n+   8\n-   10,\n-   12\n  ]\n"
+    },
+    {
+      "key": "arc9-upgrades",
+      "pass": false,
+      "message": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    3,\n+   3,\n+   3\n-   4,\n-   5\n  ]\n"
+    },
+    {
+      "key": "crw-arc-continue",
+      "pass": false,
+      "message": "Expected values to be strictly equal:\n\nundefined !== 2\n"
+    },
+    {
+      "key": "px4-upgrades",
+      "pass": false,
+      "message": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    6.5,\n+   6.5,\n+   6.5\n-   8,\n-   9.5\n  ]\n"
+    },
+    {
+      "key": "px4-continue",
+      "pass": false,
+      "message": "Expected values to be strictly equal:\n\n20 !== 25\n"
+    },
+    {
+      "key": "gating",
+      "pass": false,
+      "message": "r_pellet is offered for this loadout"
+    },
+    {
+      "key": "esg-upgrades",
+      "pass": false,
+      "message": "Radius 18 reaches 17.5 m, not 19.5 m"
+    },
+    {
+      "key": "turret-upgrades",
+      "pass": false,
+      "message": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    14,\n+   14,\n+   14\n-   19.6,\n-   25.2\n  ]\n"
+    },
+    {
+      "key": "affordability",
+      "pass": false,
+      "message": "Power-cell upgrade without a cell: nothing charged, nothing installed\n+ actual - expected\n\n+ null\n- {\n-   p: 0,\n-   s: 500,\n-   stack: 0\n- }\n"
+    },
+    {
+      "key": "fresh-run-reset",
+      "pass": true
+    }
+  ],
+  "data": {
+    "inventory": {
+      "weapons": 4,
+      "upgrades": 44
+    },
+    "crw8-upgrades": {
+      "base": {
+        "dmgMult": 1,
+        "rateMult": 1,
+        "magSize": 20,
+        "mag": 20,
+        "pellets": 8,
+        "spread": 0.105,
+        "dmg": 13
+      },
+      "scatter": [
+        {
+          "tier": 0,
+          "dmgMult": 1,
+          "rateMult": 1,
+          "magSize": 20,
+          "mag": 20,
+          "pellets": 8,
+          "spread": 0.105,
+          "dmg": 13,
+          "fire": {
+            "added": 8,
+            "mag": 19,
+            "dmg": 13
+          }
+        },
+        {
+          "tier": 1,
+          "dmgMult": 1,
+          "rateMult": 1,
+          "magSize": 26,
+          "mag": 26,
+          "pellets": 8,
+          "spread": 0.105,
+          "dmg": 13,
+          "buyMag": {
+            "found": true,
+            "price": {
+              "s": 12,
+              "p": 0
+            },
+            "text": "CRW-8 magazine 20 to 26",
+            "spent": {
+              "s": 12,
+              "p": 0
+            },
+            "count": 1
+          },
+          "buyPellet": {
+            "found": false
+          },
+          "fire": {
+            "added": 8,
+            "mag": 25,
+            "dmg": 13
+          }
+        },
+        {
+          "tier": 2,
+          "dmgMult": 1,
+          "rateMult": 1,
+          "magSize": 26,
+          "mag": 26,
+          "pellets": 8,
+          "spread": 0.105,
+          "dmg": 13,
+          "buyMag": {
+            "found": false
+          },
+          "buyPellet": {
+            "found": false
+          },
+          "fire": {
+            "added": 8,
+            "mag": 25,
+            "dmg": 13
+          }
+        }
+      ],
+      "refuse": {
+        "found": false
+      }
+    },
+    "arc9-upgrades": {
+      "arc": [
+        {
+          "tier": 0,
+          "dmgMult": 1,
+          "rateMult": 1,
+          "magSize": 32,
+          "mag": 32,
+          "chains": 3,
+          "chainRange": 12,
+          "spread": 0.01,
+          "dmg": 42,
+          "c10": {
+            "targets": 4,
+            "expected": 4,
+            "hp": [
+              true,
+              true,
+              true,
+              true,
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          "c14": {
+            "targets": 1,
+            "expected": 1,
+            "hp": [
+              true,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          "c18": {
+            "targets": 1,
+            "expected": 1,
+            "hp": [
+              true,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ]
+          }
+        },
+        {
+          "tier": 1,
+          "dmgMult": 1,
+          "rateMult": 1,
+          "magSize": 40,
+          "mag": 37,
+          "chains": 3,
+          "chainRange": 12,
+          "spread": 0.01,
+          "dmg": 42,
+          "c10": {
+            "targets": 4,
+            "expected": 4,
+            "hp": [
+              true,
+              true,
+              true,
+              true,
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          "c14": {
+            "targets": 1,
+            "expected": 1,
+            "hp": [
+              true,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          "c18": {
+            "targets": 1,
+            "expected": 1,
+            "hp": [
+              true,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          "buy": {
+            "chain": {
+              "found": false
+            },
+            "range": {
+              "found": false
+            },
+            "mag": {
+              "found": true,
+              "price": {
+                "s": 12,
+                "p": 0
+              },
+              "text": "ARC-9 magazine 32 to 40",
+              "spent": {
+                "s": 12,
+                "p": 0
+              },
+              "count": 1
+            }
+          }
+        },
+        {
+          "tier": 2,
+          "dmgMult": 1,
+          "rateMult": 1,
+          "magSize": 40,
+          "mag": 34,
+          "chains": 3,
+          "chainRange": 12,
+          "spread": 0.01,
+          "dmg": 42,
+          "c10": {
+            "targets": 4,
+            "expected": 4,
+            "hp": [
+              true,
+              true,
+              true,
+              true,
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          "c14": {
+            "targets": 1,
+            "expected": 1,
+            "hp": [
+              true,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          "c18": {
+            "targets": 1,
+            "expected": 1,
+            "hp": [
+              true,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ]
+          },
+          "buy": {
+            "chain": {
+              "found": false
+            },
+            "range": {
+              "found": false
+            },
+            "mag": {
+              "found": false
+            }
+          }
+        }
+      ]
+    },
+    "crw-arc-continue": {
+      "preSave": {
+        "scatter": {
+          "dmgMult": 1,
+          "rateMult": 1,
+          "magSize": 26,
+          "mag": 25,
+          "pellets": 8,
+          "spread": 0.105,
+          "dmg": 13
+        },
+        "arc": {
+          "dmgMult": 1,
+          "rateMult": 1,
+          "magSize": 40,
+          "mag": 31,
+          "chains": 3,
+          "chainRange": 12,
+          "spread": 0.01,
+          "dmg": 42
+        }
+      },
+      "postLoad": {
+        "scatter": {
+          "dmgMult": 1,
+          "rateMult": 1,
+          "magSize": 26,
+          "mag": 25,
+          "pellets": 8,
+          "spread": 0.105,
+          "dmg": 13
+        },
+        "arc": {
+          "dmgMult": 1,
+          "rateMult": 1,
+          "magSize": 40,
+          "mag": 31,
+          "chains": 3,
+          "chainRange": 12,
+          "spread": 0.01,
+          "dmg": 42
+        }
+      },
+      "stacks1": {
+        "r_scmag": 1,
+        "r_arcmag": 1
+      }
+    },
+    "px4-upgrades": {
+      "px": [
+        {
+          "tier": 0,
+          "dmgMult": 1,
+          "rateMult": 1,
+          "magSize": 15,
+          "mag": 15,
+          "splash": 6.5,
+          "spread": 0.018,
+          "dmg": 74,
+          "hits": {
+            "primary": 63.4331110244384,
+            "r72": 0,
+            "r88": 0,
+            "r104": 0
+          }
+        },
+        {
+          "tier": 1,
+          "dmgMult": 1,
+          "rateMult": 1,
+          "magSize": 20,
+          "mag": 19,
+          "splash": 6.5,
+          "spread": 0.018,
+          "dmg": 74,
+          "buy": {
+            "blast": {
+              "found": false
+            },
+            "mag": {
+              "found": true,
+              "price": {
+                "s": 13,
+                "p": 0
+              },
+              "text": "PX-4 magazine 15 to 20",
+              "spent": {
+                "s": 13,
+                "p": 0
+              },
+              "count": 1
+            }
+          },
+          "hits": {
+            "primary": 63.28268972283695,
+            "r72": 0,
+            "r88": 0,
+            "r104": 0
+          }
+        },
+        {
+          "tier": 2,
+          "dmgMult": 1,
+          "rateMult": 1,
+          "magSize": 20,
+          "mag": 19,
+          "splash": 6.5,
+          "spread": 0.018,
+          "dmg": 74,
+          "buy": {
+            "blast": {
+              "found": false
+            },
+            "mag": {
+              "found": false
+            }
+          },
+          "hits": {
+            "primary": 63.13015246775467,
+            "r72": 0,
+            "r88": 0,
+            "r104": 0
+          }
+        }
+      ]
+    },
+    "px4-continue": {
+      "pxPre": {
+        "dmgMult": 1,
+        "rateMult": 1,
+        "magSize": 20,
+        "mag": 19,
+        "splash": 6.5,
+        "spread": 0.018,
+        "dmg": 74
+      },
+      "pxPost": {
+        "dmgMult": 1,
+        "rateMult": 1,
+        "magSize": 20,
+        "mag": 19,
+        "splash": 6.5,
+        "spread": 0.018,
+        "dmg": 74
+      }
+    },
+    "gating": {
+      "seen": [
+        "r_ammo",
+        "r_ap",
+        "r_bal",
+        "r_bastion",
+        "r_cell",
+        "r_craft",
+        "r_crit",
+        "r_dmg",
+        "r_dnasync",
+        "r_field",
+        "r_gren",
+        "r_haste",
+        "r_heal",
+        "r_jump",
+        "r_leech",
+        "r_lucky",
+        "r_mag",
+        "r_mob",
+        "r_player",
+        "r_rate",
+        "r_regen",
+        "r_reload",
+        "r_sarray",
+        "r_scmag",
+        "r_shield",
+        "r_stam",
+        "r_super",
+        "r_supply",
+        "r_turret",
+        "r_twin",
+        "r_uplink",
+        "r_vacuum",
+        "r_vit"
+      ]
+    },
+    "esg-upgrades": {
+      "esg": [
+        {
+          "tier": 0,
+          "buy": null,
+          "near": 109,
+          "mid": 0,
+          "far": 0,
+          "out": 0,
+          "stunSkitter": 0.65,
+          "stunBoss": 0.65,
+          "squadHurt": 0,
+          "cap": 5
+        },
+        {
+          "tier": 1,
+          "buy": {
+            "blast": {
+              "found": false
+            },
+            "dur": {
+              "found": false
+            },
+            "fab": {
+              "found": true,
+              "price": {
+                "s": 0,
+                "p": 1
+              },
+              "text": "+1 grenade cap, start each wave with 1",
+              "spent": {
+                "s": 0,
+                "p": 1
+              },
+              "count": 1
+            }
+          },
+          "near": 109,
+          "mid": 0,
+          "far": 0,
+          "out": 0,
+          "stunSkitter": 0.65,
+          "stunBoss": 0.65,
+          "squadHurt": 0,
+          "cap": 6
+        },
+        {
+          "tier": 2,
+          "buy": {
+            "blast": {
+              "found": false
+            },
+            "dur": {
+              "found": false
+            },
+            "fab": {
+              "found": false
+            }
+          },
+          "near": 109,
+          "mid": 0,
+          "far": 0,
+          "out": 0,
+          "stunSkitter": 0.65,
+          "stunBoss": 0.65,
+          "squadHurt": 0,
+          "cap": 6
+        }
+      ]
+    },
+    "turret-upgrades": {
+      "turret": [
+        {
+          "near": {
+            "dist": 30,
+            "stats": {
+              "dmg": 14,
+              "cd": 0.8,
+              "range": 45
+            },
+            "shots": 4,
+            "hit": 56
+          },
+          "far": {
+            "dist": 50,
+            "stats": {
+              "dmg": 14,
+              "cd": 0.8,
+              "range": 45
+            },
+            "shots": 0,
+            "hit": 202
+          }
+        },
+        {
+          "buy": {
+            "d": {
+              "found": false
+            },
+            "r": {
+              "found": false
+            },
+            "o": {
+              "found": false
+            }
+          },
+          "near": {
+            "dist": 30,
+            "stats": {
+              "dmg": 14,
+              "cd": 0.8,
+              "range": 45
+            },
+            "shots": 5,
+            "hit": 56
+          },
+          "far": {
+            "dist": 50,
+            "stats": {
+              "dmg": 14,
+              "cd": 0.8,
+              "range": 45
+            },
+            "shots": 0,
+            "hit": 340
+          }
+        },
+        {
+          "buy": {
+            "d": {
+              "found": false
+            },
+            "r": {
+              "found": false
+            },
+            "o": {
+              "found": false
+            }
+          },
+          "near": {
+            "dist": 30,
+            "stats": {
+              "dmg": 14,
+              "cd": 0.8,
+              "range": 45
+            },
+            "shots": 4,
+            "hit": 56
+          },
+          "far": {
+            "dist": 50,
+            "stats": {
+              "dmg": 14,
+              "cd": 0.8,
+              "range": 45
+            },
+            "shots": 0,
+            "hit": 274
+          }
+        }
+      ]
+    },
+    "affordability": {
+      "poor": null
+    },
+    "fresh-run-reset": {
+      "reset": {
+        "scatter": {
+          "dmgMult": 1,
+          "rateMult": 1,
+          "magSize": 20,
+          "mag": 20,
+          "pellets": 8,
+          "spread": 0.105,
+          "dmg": 13
+        },
+        "arc": {
+          "dmgMult": 1,
+          "rateMult": 1,
+          "magSize": 32,
+          "mag": 32,
+          "chains": 3,
+          "spread": 0.01,
+          "dmg": 42
+        }
+      },
+      "resetStacks": {}
+    }
+  },
+  "passed": false
+}

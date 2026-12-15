@@ -1,0 +1,186 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "support",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "551dff80232e8571c1cd42bc3f2b8367f49d879ab651298287bcf87fb002b1ee",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "supportRoleSpacing",
+      "pass": true
+    },
+    {
+      "key": "supportAssistCombat",
+      "pass": true
+    },
+    {
+      "key": "supportHoldCombat",
+      "pass": true
+    },
+    {
+      "key": "supportRegroup",
+      "pass": true
+    }
+  ],
+  "data": {
+    "supportRoleSpacing": {
+      "preferred": [
+        13,
+        22,
+        34
+      ],
+      "engagedMean": [
+        16.06,
+        23.2,
+        34.31
+      ],
+      "mags": [
+        13,
+        0,
+        0
+      ]
+    },
+    "supportAssistCombat": {
+      "seconds": 24.3,
+      "maxStep": 0.86,
+      "engagedSamples": [
+        29,
+        26,
+        28
+      ],
+      "abilityUses": [
+        1,
+        0,
+        1
+      ],
+      "sources": {
+        "target_designator": "autonomous",
+        "bulwark": "manual"
+      },
+      "magSpent": [
+        4,
+        9,
+        10
+      ],
+      "reserve": [
+        3,
+        3,
+        3
+      ],
+      "downed": 0,
+      "holdDrift": [
+        6.9,
+        6.25,
+        7.2
+      ],
+      "kills": 7,
+      "enemiesLeft": 0,
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "abilityInfo": [
+        {
+          "n": "COMMANDER",
+          "cd": 0,
+          "src": null
+        },
+        {
+          "n": "ROOK",
+          "cd": 5.2,
+          "src": "manual"
+        },
+        {
+          "n": "VEX",
+          "cd": 0,
+          "src": null
+        },
+        {
+          "n": "KADE",
+          "cd": 0,
+          "src": "autonomous"
+        }
+      ],
+      "inSolid": 0
+    },
+    "supportHoldCombat": {
+      "seconds": 24.4,
+      "maxStep": 0,
+      "engagedSamples": [
+        55,
+        54,
+        58
+      ],
+      "abilityUses": [
+        1,
+        0,
+        1
+      ],
+      "sources": {
+        "target_designator": "autonomous",
+        "bulwark": "manual"
+      },
+      "magSpent": [
+        8,
+        27,
+        23
+      ],
+      "reserve": [
+        3,
+        3,
+        3
+      ],
+      "downed": 0,
+      "holdDrift": [
+        0,
+        0,
+        0
+      ],
+      "kills": 7,
+      "enemiesLeft": 0,
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "abilityInfo": [
+        {
+          "n": "COMMANDER",
+          "cd": 0,
+          "src": null
+        },
+        {
+          "n": "ROOK",
+          "cd": 5.2,
+          "src": "manual"
+        },
+        {
+          "n": "VEX",
+          "cd": 0,
+          "src": null
+        },
+        {
+          "n": "KADE",
+          "cd": 0,
+          "src": "autonomous"
+        }
+      ],
+      "inSolid": 0
+    },
+    "supportRegroup": {
+      "engaged": [
+        true,
+        true,
+        true
+      ],
+      "formedAt": 7.125
+    }
+  },
+  "passed": true
+}

@@ -1,0 +1,6 @@
+NATIVE-MULTI-APPROACH-ATTACKS edge after {"first":"[{\"x\":191.1418070123307,\"y\":569.2597485145236},{\"x\":213.48528137423858,\"y\":566.5147186257615},{\"x\":209.94974746830584,\"y\":570.0502525316941}]","changes":0,"minPair":3.2779170668369644,"maxStep":0.9776000000001757,"inSolid":0,"last":[{"x":187.00142460767947,"y":570.433424415641},{"x":205.91037246497743,"y":559.968968816812},{"x":184.6844791345642,"y":564.127818768399}],"samples":140,"attacks":[7,8,8,0],"alive":[true,true,true],"endErrors":[4.2220530065321675,9.946124561793258,25.869080202138015],"phase":"DEFEND_R1"}
+CHECK FAIL native-multi-approach-attacks The expression evaluated to a falsy value:
+
+  assert(r.endErrors.every(d=>d<12))
+
+FAIL CP4-D browser edge after r1-relay-pressure

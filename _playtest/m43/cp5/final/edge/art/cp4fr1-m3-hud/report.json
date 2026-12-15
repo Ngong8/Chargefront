@@ -1,0 +1,97 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "fr1-m3-hud",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "afc4fc49ab79cceb478ed97350591d402c65c2204878a6977cc5d5955bdfb13b",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "m3_hud_notifications",
+      "pass": true
+    }
+  ],
+  "data": {
+    "m3_hud_notifications": {
+      "notes": [
+        "FACILITY LOCKDOWN — exits sealed; defend sample for 90 seconds",
+        "MISSION 4 — BREAK CONTACT: use the east maintenance breach",
+        "DNA TRANSFER COMPLETE — emergency route released; evacuate"
+      ],
+      "enc": {
+        "t": 0,
+        "stage": -1,
+        "transferT": 0
+      },
+      "timeline": [
+        {
+          "objective": "Defend the chamber — stabilize DNA sample",
+          "enc": {
+            "state": "defence",
+            "t": 1.7,
+            "stage": 0,
+            "transferT": 0
+          }
+        },
+        {
+          "objective": "Defend the chamber — stabilize DNA sample",
+          "enc": {
+            "state": "defence",
+            "t": 30.6,
+            "stage": 1,
+            "transferT": 0
+          }
+        },
+        {
+          "objective": "Defend the chamber — stabilize DNA sample",
+          "enc": {
+            "state": "defence",
+            "t": 31.6,
+            "stage": 1,
+            "transferT": 0
+          }
+        },
+        {
+          "objective": "Defend the chamber — stabilize DNA sample",
+          "enc": {
+            "state": "defence",
+            "t": 60.6,
+            "stage": 2,
+            "transferT": 0
+          }
+        },
+        {
+          "objective": "Defend the chamber — stabilize DNA sample",
+          "enc": {
+            "state": "defence",
+            "t": 61.6,
+            "stage": 2,
+            "transferT": 0
+          }
+        },
+        {
+          "objective": "Sample transfer in progress",
+          "enc": {
+            "state": "transfer",
+            "t": 90,
+            "stage": 2,
+            "transferT": 0
+          }
+        },
+        {
+          "objective": "Escape through the east maintenance breach",
+          "enc": {
+            "t": 0,
+            "stage": -1,
+            "transferT": 0
+          }
+        }
+      ]
+    }
+  },
+  "passed": true
+}

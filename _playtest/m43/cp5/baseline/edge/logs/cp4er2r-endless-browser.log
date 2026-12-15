@@ -1,0 +1,22 @@
+LOCKED-WITHOUT-MILESTONE edge after {"rows":[{"wave":1,"milestone":0,"hud":"EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)","phase":"ENDLESS"},{"wave":2,"milestone":0,"hud":"EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)","phase":"ENDLESS"},{"wave":3,"milestone":0,"hud":"EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)","phase":"ENDLESS"},{"wave":4,"milestone":0,"hud":"EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)","phase":"ENDLESS"},{"wave":5,"milestone":0,"hud":"EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)","phase":"ENDLESS"},{"wave":6,"milestone":0,"hud":"EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)","phase":"ENDLESS"},{"wave":7,"milestone":0,"hud":"EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)","phase":"ENDLESS"}],"k6":{"phase":"END
+CHECK PASS locked-without-milestone
+MILESTONE-BOUNDARY edge after {"b0":{"m":49,"banked":147,"hud":"EXTRACTION LOCKED — DNA MILESTONE 50  (49/50)"},"k49":"ENDLESS","b1":{"m":49,"banked":149,"hud":"EXTRACTION LOCKED — DNA MILESTONE 50  (49/50)"},"b2":{"m":50,"banked":150,"hud":"EXTRACTION READY — [K] NEAR THE RELAY","toast":"DNA MILESTONE 50 — EXTRACTION AVAILABLE AT THE RELAY"},"idle":{"phase":"ENDLESS","hud":"EXTRACTION READY — [K] NEAR THE RELAY"},"prompt":"HOLD [E] — START NEXT WAVE    [U] UPGRADES  [K] EXTRACT","b3":{"m":60,"hud":"EXTRACTION READY — [K] NEAR THE RELAY","toast":"MILESTONE REWARD: +120 scrap  +1 cell"}}
+CHECK FAIL milestone-boundary The input did not match the regular expression /EXTRACTION AVAILABLE/. Input:
+
+'EXTRACTION READY — [K] NEAR THE RELAY'
+
+EARLY-UNLOCK-EXTRACT edge after {"w1":{"wave":1,"active":false},"ms":{"m":50,"hud":"EXTRACTION READY — [K] NEAR THE RELAY"},"spent":{"m":50,"hud":"EXTRACTION READY — [K] NEAR THE RELAY"},"zero":{"m":50,"hud":"EXTRACTION READY — [K] NEAR THE RELAY"},"started":{"wave":2,"active":true},"midWave":"ENDLESS","cleared2":{"wave":2,"m":50,"phase":"ENDLESS"},"still":{"wave":3,"m":50,"hud":"EXTRACTION READY — [K] NEAR THE RELAY"},"afterK":"DONE","result":{"phase":"DONE","res":{"payload":{"mode":"endless","success":true,"recovered":false,"title":"SURVIVAL DEBRIEF","identity":"ENDLESS HORDE / IMPACT CRATER","summary":"EXTRACTION SECURED","scope":"Final run statistics","totals":{"activeSeconds":12.5000000000002,"kills":0,"cartridgesCraf
+CHECK FAIL early-unlock-extract The input did not match the regular expression /AVAILABLE/. Input:
+
+'EXTRACTION READY — [K] NEAR THE RELAY'
+
+CONTINUE edge after {"saved49":{"wave":1,"milestone":49,"banked":147,"hasLegacy":false},"c49":{"m":49,"hud":"EXTRACTION LOCKED — DNA MILESTONE 50  (49/50)","wave":1},"k49":"ENDLESS","b":{"m":50,"hud":"EXTRACTION READY — [K] NEAR THE RELAY"},"saved50":{"milestone":50,"banked":150,"hasLegacy":false},"c50":{"m":50,"hud":"EXTRACTION READY — [K] NEAR THE RELAY","toast":"WAVE 1 CLEARED — rest, upgrade, go again"},"afterK":"DONE"}
+CHECK FAIL continue The input did not match the regular expression /AVAILABLE/. Input:
+
+'EXTRACTION READY — [K] NEAR THE RELAY'
+
+FRESH-RUN-AND-RETRY edge after {"before":{"m":50,"hud":"EXTRACTION READY — [K] NEAR THE RELAY"},"fresh":{"m":0,"banked":0,"hud":"EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)"},"stale":{"save":0},"retried":{"m":0,"banked":0,"hud":"EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)"}}
+CHECK PASS fresh-run-and-retry
+LEGACY-SAVES edge after {"cases":[{"label":"legacy-wave6-flag","ok":true,"phase":"ENDLESS","wave":6,"m":0,"banked":0,"hud":"EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)"},{"label":"legacy-wave12-flag","ok":true,"phase":"ENDLESS","wave":12,"m":0,"banked":0,"hud":"EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)"},{"label":"forged-milestone-no-dna","ok":true,"phase":"ENDLESS","wave":1,"m":0,"banked":0,"hud":"EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)"},{"label":"forged-milestone-49-dna","ok":true,"phase":"ENDLESS","wave":1,"m":49,"banked":149,"hud":"EXTRACTION LOCKED — DNA MILESTONE 50  (49/50)"},{"label":"stale-low-milestone-150-dna","ok":true,"phase":"ENDLESS","wave":1,"m":50,"banked":150,"hud":null},{"label":"fracti
+CHECK FAIL legacy-saves Unlock only from verified banked DNA
+FAIL CP4-D browser edge after r2r-endless

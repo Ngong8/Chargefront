@@ -1,0 +1,3271 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "cp4mr1-ui",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "afc4fc49ab79cceb478ed97350591d402c65c2204878a6977cc5d5955bdfb13b",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "guide",
+      "pass": true
+    },
+    {
+      "key": "dead_signal",
+      "pass": true
+    },
+    {
+      "key": "power_through",
+      "pass": true
+    },
+    {
+      "key": "sample_zero",
+      "pass": true
+    },
+    {
+      "key": "break_contact",
+      "pass": true
+    },
+    {
+      "key": "deployment",
+      "pass": true
+    },
+    {
+      "key": "HUD 1280x720",
+      "pass": true
+    },
+    {
+      "key": "waypoints 1280",
+      "pass": true
+    },
+    {
+      "key": "HUD 1366x768",
+      "pass": true
+    },
+    {
+      "key": "waypoints 1366",
+      "pass": true
+    },
+    {
+      "key": "HUD 1920x1080",
+      "pass": true
+    },
+    {
+      "key": "waypoints 1920",
+      "pass": true
+    },
+    {
+      "key": "HUD 960x540",
+      "pass": true
+    },
+    {
+      "key": "waypoints 960",
+      "pass": true
+    },
+    {
+      "key": "relay",
+      "pass": true
+    }
+  ],
+  "data": {
+    "guide": "CONTROLS & GUIDE\nMOVEMENT & COMBAT\nW A S D Move\nMOUSE Look around\nLMB Fire equipped weapon\nRMB Aim down sights (zoom)\nSHIFT Sprint (uses stamina)\nSPACE Jump\nR Reload. A completed reload spends 1 cartridge from the shared reserve.\nE Interact — hold to power relays, revive squadmates, take the vial\nG Throw an ESG-180 grenade\n1 / 2 Directly equip weapon slots 1 or 2\nQ Cycle between equipped weapons\nH Use a Medkit to restore your health. The recovery notice shows the amount as a share of your current maximum.\nF Use the Commander ability (Surge Pulse in Campaign)\nM Cycle sound mode — music / highlights / all sounds\nP Pause or unpause during play. Unlike Esc it keeps fullscreen.\nESC Leave mouse lock to pause (browsers also leave fullscreen). Restart Mission or Restart Run asks for confirmation.\nSQUAD\n4 / 5 / 6 Squad command — ASSIST / SPREAD / HOLD\nIn every command squadmates return fire on close hostiles, on whatever hits them and on ranged hostiles that have spotted the team, as far as their weapon reaches. They do not chase those targets, and HOLD keeps its position.\nZ / X / Y Use the ability assigned to ROOK / VEX / KADE.\nCampaign: Bulwark / Medic Pulse / Target Designator. Endless: deployment choices.\nMedic Pulse — A squadmate can cast only when at least two sufficiently injured operators, counting the caster and Commander, are within the pulse’s 24 m range: two below 40% health, or three below 50% health, or four below 60% health. The more operators need treatment, the less health each one recovers; only those operators are treated and gain some shield. Downed and eliminated operators are excluded. A successful pulse spends one shared Medkit. The Commander’s 20 m pulse can activate whenever someone in range would benefit and a Medkit is available.\nT Give a cartridge to the eligible squadmate with the lowest reserve (within 5 m and in sight)\nT (aim) Give a cartridge to the squadmate under your crosshair (within 5 m and in sight)\nH (aim) Use a medkit on the injured squadmate under your crosshair (within 5 m and in sight)\nCRAFTING\nC Craft MEDKIT — 6 scrap\nV Craft UNIVERSAL CARTRIDGE — 4 scrap (adds 1 to the shared reserve)\nB Craft GRENADE — 1 power cell (+1, up to 5)\n\nCollect Scrap and Power Cells from defeated hostiles. Endless upgrades can change crafting costs and carrying limits.\n\nWEAPONRY\nBUL-117 — Fast, accurate laser rifle.\nCRW-8 — Close-range 8-pellet scattergun.\nARC-9 — Hits instantly and can arc to nearby hostiles.\nPX-4 — Explosive plasma. Choose two of four in Endless.\nBoth weapons share a reserve of Universal Cartridges. Each has its own magazine. Switching cancels an unfinished reload and keeps the cartridge.\nESG-180 — Homing electric grenades. The blast stuns most hostiles and slows Drones. Heavy hostiles resist the stun. Keep clear of the blast.\nENDLESS MUTATORS\nWaves 1–5 have no mutators. From Wave 6, each wave can roll POWER STORM, CORROSIVE RAIN, ARMOURED INFESTATION, BLACKOUT, or NONE. Active mutators end when the wave clears and grant a survival reward.\nSURVIVAL SYSTEMS\nVitals — Bars show remaining health and shield. Aimed squad readouts show percentages of each operator’s current capacities, including Endless upgrades.\nShield — Absorbs damage before health. Damage that reaches health is reduced by 40%. Recharge starts after 10 s without damage.\nHealth recovery — Critical health starts recovering after 15 s without damage. Use a Medkit or a healing ability to recover further.\nRevive — Hold E near a downed squadmate. They return with 30% of maximum health and a full shield.\nRESTART & EXTRACTION\nCampaign restart restores the current checkpoint or mission start. Endless restart starts a fresh run in the same arena with your loadout. Cancel stays paused.\nK Extract within 8 m of the Endless relay, between waves, at DNA Milestone 50 (150 banked DNA). After eligibility, Commander death triggers emergency recovery and a defeat debrief.\nBACK",
+    "dead_signal": {
+      "W": 1280,
+      "H": 720,
+      "rows": [
+        {
+          "text": "MAIN OBJECTIVE",
+          "x": 1176.490234375,
+          "y": 178,
+          "w": 87.509765625,
+          "size": 10
+        },
+        {
+          "text": "Land at the designated LZ",
+          "x": 1116.619140625,
+          "y": 202,
+          "w": 147.380859375,
+          "size": 12
+        },
+        {
+          "text": "N",
+          "x": 661.6036843043291,
+          "y": 8,
+          "w": 7.8125,
+          "size": 10
+        },
+        {
+          "text": "Reach the abandoned facility perimeter",
+          "x": 519.880126953125,
+          "y": 24,
+          "w": 240.23974609375,
+          "size": 13
+        },
+        {
+          "text": "VITALS",
+          "x": 30,
+          "y": 422,
+          "w": 43.125,
+          "size": 12
+        },
+        {
+          "text": "COMMANDER",
+          "x": 32,
+          "y": 443,
+          "w": 85.7822265625,
+          "size": 13
+        },
+        {
+          "text": "[F] SURGE PULSE READY",
+          "x": 32,
+          "y": 504,
+          "w": 123.1640625,
+          "size": 10
+        },
+        {
+          "text": "ROOK",
+          "x": 32,
+          "y": 530,
+          "w": 37.4892578125,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 530,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "FOLLOW",
+          "x": 220.9501953125,
+          "y": 530,
+          "w": 41.0498046875,
+          "size": 10
+        },
+        {
+          "text": "[Z] Bulwark READY",
+          "x": 32,
+          "y": 568,
+          "w": 90.087890625,
+          "size": 10
+        },
+        {
+          "text": "VEX",
+          "x": 32,
+          "y": 586,
+          "w": 25.5810546875,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 586,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "FOLLOW",
+          "x": 220.9501953125,
+          "y": 586,
+          "w": 41.0498046875,
+          "size": 10
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "x": 32,
+          "y": 624,
+          "w": 224.293701171875,
+          "size": 9.5
+        },
+        {
+          "text": "KADE",
+          "x": 32,
+          "y": 642,
+          "w": 34.6328125,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 642,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "FOLLOW",
+          "x": 220.9501953125,
+          "y": 642,
+          "w": 41.0498046875,
+          "size": 10
+        },
+        {
+          "text": "[Y] Target Designator READY",
+          "x": 32,
+          "y": 680,
+          "w": 133.6376953125,
+          "size": 10
+        },
+        {
+          "text": "COMBAT",
+          "x": 32,
+          "y": 27,
+          "w": 50.091796875,
+          "size": 12
+        },
+        {
+          "text": "[1] BUL-117",
+          "x": 32,
+          "y": 51,
+          "w": 79.4267578125,
+          "size": 14
+        },
+        {
+          "text": "50 / 50",
+          "x": 182.03125,
+          "y": 51,
+          "w": 73.96875,
+          "size": 18
+        },
+        {
+          "text": "[2] CRW-8",
+          "x": 32,
+          "y": 73,
+          "w": 54.27490234375,
+          "size": 11
+        },
+        {
+          "text": "20 / 20",
+          "x": 207.859375,
+          "y": 73,
+          "w": 48.140625,
+          "size": 12
+        },
+        {
+          "text": "CARTRIDGES",
+          "x": 32,
+          "y": 115,
+          "w": 77.671875,
+          "size": 12
+        },
+        {
+          "text": "4",
+          "x": 245.74609375,
+          "y": 115,
+          "w": 10.25390625,
+          "size": 14
+        },
+        {
+          "text": "GRENADES",
+          "x": 32,
+          "y": 137,
+          "w": 66.55078125,
+          "size": 12
+        },
+        {
+          "text": "3 / 5",
+          "x": 224.8515625,
+          "y": 137,
+          "w": 31.1484375,
+          "size": 12
+        },
+        {
+          "text": "MEDKITS",
+          "x": 32,
+          "y": 159,
+          "w": 56.115234375,
+          "size": 12
+        },
+        {
+          "text": "3 / 3",
+          "x": 225.4375,
+          "y": 159,
+          "w": 30.5625,
+          "size": 12
+        },
+        {
+          "text": "SUPPLIES",
+          "x": 32,
+          "y": 179,
+          "w": 57.7822265625,
+          "size": 11
+        },
+        {
+          "text": "SCRAP 0  /  POWER CELLS 0",
+          "x": 32,
+          "y": 196,
+          "w": 168.275390625,
+          "size": 12
+        },
+        {
+          "text": "[4] ASSIST",
+          "x": 515.230712890625,
+          "y": 702,
+          "w": 69.53857421875,
+          "size": 13
+        },
+        {
+          "text": "[5] SPREAD",
+          "x": 602.977294921875,
+          "y": 702,
+          "w": 74.04541015625,
+          "size": 13
+        },
+        {
+          "text": "[6] HOLD",
+          "x": 700.734130859375,
+          "y": 702,
+          "w": 58.53173828125,
+          "size": 13
+        },
+        {
+          "text": "N",
+          "x": 1184.703125,
+          "y": 22,
+          "w": 8.59375,
+          "size": 11
+        }
+      ]
+    },
+    "power_through": {
+      "W": 1280,
+      "H": 720,
+      "rows": [
+        {
+          "text": "MAIN OBJECTIVE",
+          "x": 1176.490234375,
+          "y": 178,
+          "w": 87.509765625,
+          "size": 10
+        },
+        {
+          "text": "Land at the designated LZ",
+          "x": 1116.619140625,
+          "y": 202,
+          "w": 147.380859375,
+          "size": 12
+        },
+        {
+          "text": "N",
+          "x": 661.6036843043291,
+          "y": 8,
+          "w": 7.8125,
+          "size": 10
+        },
+        {
+          "text": "Reach the abandoned facility perimeter",
+          "x": 519.880126953125,
+          "y": 24,
+          "w": 240.23974609375,
+          "size": 13
+        },
+        {
+          "text": "VITALS",
+          "x": 30,
+          "y": 422,
+          "w": 43.125,
+          "size": 12
+        },
+        {
+          "text": "COMMANDER",
+          "x": 32,
+          "y": 443,
+          "w": 85.7822265625,
+          "size": 13
+        },
+        {
+          "text": "[F] SURGE PULSE READY",
+          "x": 32,
+          "y": 504,
+          "w": 123.1640625,
+          "size": 10
+        },
+        {
+          "text": "ROOK",
+          "x": 32,
+          "y": 530,
+          "w": 37.4892578125,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 530,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "FOLLOW",
+          "x": 220.9501953125,
+          "y": 530,
+          "w": 41.0498046875,
+          "size": 10
+        },
+        {
+          "text": "[Z] Bulwark READY",
+          "x": 32,
+          "y": 568,
+          "w": 90.087890625,
+          "size": 10
+        },
+        {
+          "text": "VEX",
+          "x": 32,
+          "y": 586,
+          "w": 25.5810546875,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 586,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "FOLLOW",
+          "x": 220.9501953125,
+          "y": 586,
+          "w": 41.0498046875,
+          "size": 10
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "x": 32,
+          "y": 624,
+          "w": 224.293701171875,
+          "size": 9.5
+        },
+        {
+          "text": "KADE",
+          "x": 32,
+          "y": 642,
+          "w": 34.6328125,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 642,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "FOLLOW",
+          "x": 220.9501953125,
+          "y": 642,
+          "w": 41.0498046875,
+          "size": 10
+        },
+        {
+          "text": "[Y] Target Designator READY",
+          "x": 32,
+          "y": 680,
+          "w": 133.6376953125,
+          "size": 10
+        },
+        {
+          "text": "COMBAT",
+          "x": 32,
+          "y": 27,
+          "w": 50.091796875,
+          "size": 12
+        },
+        {
+          "text": "[1] BUL-117",
+          "x": 32,
+          "y": 51,
+          "w": 79.4267578125,
+          "size": 14
+        },
+        {
+          "text": "50 / 50",
+          "x": 182.03125,
+          "y": 51,
+          "w": 73.96875,
+          "size": 18
+        },
+        {
+          "text": "[2] CRW-8",
+          "x": 32,
+          "y": 73,
+          "w": 54.27490234375,
+          "size": 11
+        },
+        {
+          "text": "20 / 20",
+          "x": 207.859375,
+          "y": 73,
+          "w": 48.140625,
+          "size": 12
+        },
+        {
+          "text": "CARTRIDGES",
+          "x": 32,
+          "y": 115,
+          "w": 77.671875,
+          "size": 12
+        },
+        {
+          "text": "4",
+          "x": 245.74609375,
+          "y": 115,
+          "w": 10.25390625,
+          "size": 14
+        },
+        {
+          "text": "GRENADES",
+          "x": 32,
+          "y": 137,
+          "w": 66.55078125,
+          "size": 12
+        },
+        {
+          "text": "3 / 5",
+          "x": 224.8515625,
+          "y": 137,
+          "w": 31.1484375,
+          "size": 12
+        },
+        {
+          "text": "MEDKITS",
+          "x": 32,
+          "y": 159,
+          "w": 56.115234375,
+          "size": 12
+        },
+        {
+          "text": "3 / 3",
+          "x": 225.4375,
+          "y": 159,
+          "w": 30.5625,
+          "size": 12
+        },
+        {
+          "text": "SUPPLIES",
+          "x": 32,
+          "y": 179,
+          "w": 57.7822265625,
+          "size": 11
+        },
+        {
+          "text": "SCRAP 0  /  POWER CELLS 0",
+          "x": 32,
+          "y": 196,
+          "w": 168.275390625,
+          "size": 12
+        },
+        {
+          "text": "[4] ASSIST",
+          "x": 515.230712890625,
+          "y": 702,
+          "w": 69.53857421875,
+          "size": 13
+        },
+        {
+          "text": "[5] SPREAD",
+          "x": 602.977294921875,
+          "y": 702,
+          "w": 74.04541015625,
+          "size": 13
+        },
+        {
+          "text": "[6] HOLD",
+          "x": 700.734130859375,
+          "y": 702,
+          "w": 58.53173828125,
+          "size": 13
+        },
+        {
+          "text": "N",
+          "x": 1184.703125,
+          "y": 22,
+          "w": 8.59375,
+          "size": 11
+        }
+      ]
+    },
+    "sample_zero": {
+      "W": 1280,
+      "H": 720,
+      "rows": [
+        {
+          "text": "MAIN OBJECTIVE",
+          "x": 1176.490234375,
+          "y": 178,
+          "w": 87.509765625,
+          "size": 10
+        },
+        {
+          "text": "Land at the designated LZ",
+          "x": 1116.619140625,
+          "y": 202,
+          "w": 147.380859375,
+          "size": 12
+        },
+        {
+          "text": "N",
+          "x": 661.6036843043291,
+          "y": 8,
+          "w": 7.8125,
+          "size": 10
+        },
+        {
+          "text": "Reach the abandoned facility perimeter",
+          "x": 519.880126953125,
+          "y": 24,
+          "w": 240.23974609375,
+          "size": 13
+        },
+        {
+          "text": "VITALS",
+          "x": 30,
+          "y": 422,
+          "w": 43.125,
+          "size": 12
+        },
+        {
+          "text": "COMMANDER",
+          "x": 32,
+          "y": 443,
+          "w": 85.7822265625,
+          "size": 13
+        },
+        {
+          "text": "[F] SURGE PULSE READY",
+          "x": 32,
+          "y": 504,
+          "w": 123.1640625,
+          "size": 10
+        },
+        {
+          "text": "ROOK",
+          "x": 32,
+          "y": 530,
+          "w": 37.4892578125,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 530,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "FOLLOW",
+          "x": 220.9501953125,
+          "y": 530,
+          "w": 41.0498046875,
+          "size": 10
+        },
+        {
+          "text": "[Z] Bulwark READY",
+          "x": 32,
+          "y": 568,
+          "w": 90.087890625,
+          "size": 10
+        },
+        {
+          "text": "VEX",
+          "x": 32,
+          "y": 586,
+          "w": 25.5810546875,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 586,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "FOLLOW",
+          "x": 220.9501953125,
+          "y": 586,
+          "w": 41.0498046875,
+          "size": 10
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "x": 32,
+          "y": 624,
+          "w": 224.293701171875,
+          "size": 9.5
+        },
+        {
+          "text": "KADE",
+          "x": 32,
+          "y": 642,
+          "w": 34.6328125,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 642,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "FOLLOW",
+          "x": 220.9501953125,
+          "y": 642,
+          "w": 41.0498046875,
+          "size": 10
+        },
+        {
+          "text": "[Y] Target Designator READY",
+          "x": 32,
+          "y": 680,
+          "w": 133.6376953125,
+          "size": 10
+        },
+        {
+          "text": "COMBAT",
+          "x": 32,
+          "y": 27,
+          "w": 50.091796875,
+          "size": 12
+        },
+        {
+          "text": "[1] BUL-117",
+          "x": 32,
+          "y": 51,
+          "w": 79.4267578125,
+          "size": 14
+        },
+        {
+          "text": "50 / 50",
+          "x": 182.03125,
+          "y": 51,
+          "w": 73.96875,
+          "size": 18
+        },
+        {
+          "text": "[2] CRW-8",
+          "x": 32,
+          "y": 73,
+          "w": 54.27490234375,
+          "size": 11
+        },
+        {
+          "text": "20 / 20",
+          "x": 207.859375,
+          "y": 73,
+          "w": 48.140625,
+          "size": 12
+        },
+        {
+          "text": "CARTRIDGES",
+          "x": 32,
+          "y": 115,
+          "w": 77.671875,
+          "size": 12
+        },
+        {
+          "text": "4",
+          "x": 245.74609375,
+          "y": 115,
+          "w": 10.25390625,
+          "size": 14
+        },
+        {
+          "text": "GRENADES",
+          "x": 32,
+          "y": 137,
+          "w": 66.55078125,
+          "size": 12
+        },
+        {
+          "text": "3 / 5",
+          "x": 224.8515625,
+          "y": 137,
+          "w": 31.1484375,
+          "size": 12
+        },
+        {
+          "text": "MEDKITS",
+          "x": 32,
+          "y": 159,
+          "w": 56.115234375,
+          "size": 12
+        },
+        {
+          "text": "3 / 3",
+          "x": 225.4375,
+          "y": 159,
+          "w": 30.5625,
+          "size": 12
+        },
+        {
+          "text": "SUPPLIES",
+          "x": 32,
+          "y": 179,
+          "w": 57.7822265625,
+          "size": 11
+        },
+        {
+          "text": "SCRAP 0  /  POWER CELLS 0",
+          "x": 32,
+          "y": 196,
+          "w": 168.275390625,
+          "size": 12
+        },
+        {
+          "text": "[4] ASSIST",
+          "x": 515.230712890625,
+          "y": 702,
+          "w": 69.53857421875,
+          "size": 13
+        },
+        {
+          "text": "[5] SPREAD",
+          "x": 602.977294921875,
+          "y": 702,
+          "w": 74.04541015625,
+          "size": 13
+        },
+        {
+          "text": "[6] HOLD",
+          "x": 700.734130859375,
+          "y": 702,
+          "w": 58.53173828125,
+          "size": 13
+        },
+        {
+          "text": "N",
+          "x": 1184.703125,
+          "y": 22,
+          "w": 8.59375,
+          "size": 11
+        }
+      ]
+    },
+    "break_contact": {
+      "W": 1280,
+      "H": 720,
+      "rows": [
+        {
+          "text": "MAIN OBJECTIVE",
+          "x": 1176.490234375,
+          "y": 178,
+          "w": 87.509765625,
+          "size": 10
+        },
+        {
+          "text": "Land at the designated LZ",
+          "x": 1116.619140625,
+          "y": 202,
+          "w": 147.380859375,
+          "size": 12
+        },
+        {
+          "text": "N",
+          "x": 661.6036843043291,
+          "y": 8,
+          "w": 7.8125,
+          "size": 10
+        },
+        {
+          "text": "Reach the abandoned facility perimeter",
+          "x": 519.880126953125,
+          "y": 24,
+          "w": 240.23974609375,
+          "size": 13
+        },
+        {
+          "text": "VITALS",
+          "x": 30,
+          "y": 422,
+          "w": 43.125,
+          "size": 12
+        },
+        {
+          "text": "COMMANDER",
+          "x": 32,
+          "y": 443,
+          "w": 85.7822265625,
+          "size": 13
+        },
+        {
+          "text": "[F] SURGE PULSE READY",
+          "x": 32,
+          "y": 504,
+          "w": 123.1640625,
+          "size": 10
+        },
+        {
+          "text": "ROOK",
+          "x": 32,
+          "y": 530,
+          "w": 37.4892578125,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 530,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "FOLLOW",
+          "x": 220.9501953125,
+          "y": 530,
+          "w": 41.0498046875,
+          "size": 10
+        },
+        {
+          "text": "[Z] Bulwark READY",
+          "x": 32,
+          "y": 568,
+          "w": 90.087890625,
+          "size": 10
+        },
+        {
+          "text": "VEX",
+          "x": 32,
+          "y": 586,
+          "w": 25.5810546875,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 586,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "FOLLOW",
+          "x": 220.9501953125,
+          "y": 586,
+          "w": 41.0498046875,
+          "size": 10
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "x": 32,
+          "y": 624,
+          "w": 224.293701171875,
+          "size": 9.5
+        },
+        {
+          "text": "KADE",
+          "x": 32,
+          "y": 642,
+          "w": 34.6328125,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 642,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "FOLLOW",
+          "x": 220.9501953125,
+          "y": 642,
+          "w": 41.0498046875,
+          "size": 10
+        },
+        {
+          "text": "[Y] Target Designator READY",
+          "x": 32,
+          "y": 680,
+          "w": 133.6376953125,
+          "size": 10
+        },
+        {
+          "text": "COMBAT",
+          "x": 32,
+          "y": 27,
+          "w": 50.091796875,
+          "size": 12
+        },
+        {
+          "text": "[1] BUL-117",
+          "x": 32,
+          "y": 51,
+          "w": 79.4267578125,
+          "size": 14
+        },
+        {
+          "text": "50 / 50",
+          "x": 182.03125,
+          "y": 51,
+          "w": 73.96875,
+          "size": 18
+        },
+        {
+          "text": "[2] CRW-8",
+          "x": 32,
+          "y": 73,
+          "w": 54.27490234375,
+          "size": 11
+        },
+        {
+          "text": "20 / 20",
+          "x": 207.859375,
+          "y": 73,
+          "w": 48.140625,
+          "size": 12
+        },
+        {
+          "text": "CARTRIDGES",
+          "x": 32,
+          "y": 115,
+          "w": 77.671875,
+          "size": 12
+        },
+        {
+          "text": "4",
+          "x": 245.74609375,
+          "y": 115,
+          "w": 10.25390625,
+          "size": 14
+        },
+        {
+          "text": "GRENADES",
+          "x": 32,
+          "y": 137,
+          "w": 66.55078125,
+          "size": 12
+        },
+        {
+          "text": "3 / 5",
+          "x": 224.8515625,
+          "y": 137,
+          "w": 31.1484375,
+          "size": 12
+        },
+        {
+          "text": "MEDKITS",
+          "x": 32,
+          "y": 159,
+          "w": 56.115234375,
+          "size": 12
+        },
+        {
+          "text": "3 / 3",
+          "x": 225.4375,
+          "y": 159,
+          "w": 30.5625,
+          "size": 12
+        },
+        {
+          "text": "SUPPLIES",
+          "x": 32,
+          "y": 179,
+          "w": 57.7822265625,
+          "size": 11
+        },
+        {
+          "text": "SCRAP 0  /  POWER CELLS 0",
+          "x": 32,
+          "y": 196,
+          "w": 168.275390625,
+          "size": 12
+        },
+        {
+          "text": "[4] ASSIST",
+          "x": 515.230712890625,
+          "y": 702,
+          "w": 69.53857421875,
+          "size": 13
+        },
+        {
+          "text": "[5] SPREAD",
+          "x": 602.977294921875,
+          "y": 702,
+          "w": 74.04541015625,
+          "size": 13
+        },
+        {
+          "text": "[6] HOLD",
+          "x": 700.734130859375,
+          "y": 702,
+          "w": 58.53173828125,
+          "size": 13
+        },
+        {
+          "text": "N",
+          "x": 1184.703125,
+          "y": 22,
+          "w": 8.59375,
+          "size": 11
+        }
+      ]
+    },
+    "deployment": "ENDLESS DEPLOYMENT\n\nChoose two different weapons. Full magazines and 6 shared cartridges.\nChoose each operator’s weapon and ability. Restart keeps your deployment and arena, with fresh supplies.\n\nPLAYER LOADOUT\nWeapon Slot 1\nBUL-117 — sustained precision\nCRW-8 — close-range spread\nARC-9 — chain lightning\nPX-4 — explosive plasma\nWeapon Slot 2\nBUL-117 — sustained precision\nCRW-8 — close-range spread\nARC-9 — chain lightning\nPX-4 — explosive plasma\nAbility\nSURGE PULSE\nBULWARK\nMEDIC PULSE\nTARGET DESIGNATOR\nROOK\nWeapon\nBUL-117 — sustained precision\nCRW-8 — close-range spread\nARC-9 — chain lightning\nPX-4 — explosive plasma\nAbility\nSURGE PULSE\nBULWARK\nMEDIC PULSE\nTARGET DESIGNATOR\nVEX\nWeapon\nBUL-117 — sustained precision\nCRW-8 — close-range spread\nARC-9 — chain lightning\nPX-4 — explosive plasma\nAbility\nSURGE PULSE\nBULWARK\nMEDIC PULSE\nTARGET DESIGNATOR\nKADE\nWeapon\nBUL-117 — sustained precision\nCRW-8 — close-range spread\nARC-9 — chain lightning\nPX-4 — explosive plasma\nAbility\nSURGE PULSE\nBULWARK\nMEDIC PULSE\nTARGET DESIGNATOR\nSQUAD\nSquad posture\nBALANCED\nCLOSE ESCORT\nWIDE SCREEN\n\nBalanced: standard formation · Close escort: tight leash · Wide screen: spaced support.\nSquad Medic Pulse needs at least two sufficiently injured operators in range. Full controls are in the Guide.\n\nCONFIRM SETUP\nBACK TO MAIN MENU",
+    "HUD 1280x720": {
+      "W": 1280,
+      "H": 720,
+      "rows": [
+        {
+          "text": "MAIN OBJECTIVE",
+          "x": 1176.490234375,
+          "y": 178,
+          "w": 87.509765625,
+          "size": 10
+        },
+        {
+          "text": "WAVE 1 READY — HOLD E AT THE RELAY",
+          "x": 1030.2578125,
+          "y": 202,
+          "w": 233.7421875,
+          "size": 12
+        },
+        {
+          "text": "OPTIONAL",
+          "x": 1211.1826171875,
+          "y": 233,
+          "w": 52.8173828125,
+          "size": 10
+        },
+        {
+          "text": "EXTRACTION LOCKED — DNA MILESTONE 50",
+          "x": 995.5234375,
+          "y": 257,
+          "w": 268.4765625,
+          "size": 12
+        },
+        {
+          "text": "(0/50)",
+          "x": 1221.2265625,
+          "y": 272,
+          "w": 42.7734375,
+          "size": 12
+        },
+        {
+          "text": "E",
+          "x": 558.3732922146426,
+          "y": 8,
+          "w": 6.8359375,
+          "size": 10
+        },
+        {
+          "text": "Hold E at the relay to start wave 1",
+          "x": 538.789794921875,
+          "y": 24,
+          "w": 202.42041015625,
+          "size": 13
+        },
+        {
+          "text": "VITALS",
+          "x": 30,
+          "y": 422,
+          "w": 43.125,
+          "size": 12
+        },
+        {
+          "text": "COMMANDER",
+          "x": 32,
+          "y": 443,
+          "w": 85.7822265625,
+          "size": 13
+        },
+        {
+          "text": "[F] SURGE PULSE READY",
+          "x": 32,
+          "y": 504,
+          "w": 123.1640625,
+          "size": 10
+        },
+        {
+          "text": "ROOK",
+          "x": 32,
+          "y": 530,
+          "w": 37.4892578125,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 530,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "RECOVER",
+          "x": 214.67578125,
+          "y": 530,
+          "w": 47.32421875,
+          "size": 10
+        },
+        {
+          "text": "[Z] Bulwark READY",
+          "x": 32,
+          "y": 568,
+          "w": 90.087890625,
+          "size": 10
+        },
+        {
+          "text": "VEX",
+          "x": 32,
+          "y": 586,
+          "w": 25.5810546875,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 586,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "RECOVER",
+          "x": 214.67578125,
+          "y": 586,
+          "w": 47.32421875,
+          "size": 10
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "x": 32,
+          "y": 624,
+          "w": 224.293701171875,
+          "size": 9.5
+        },
+        {
+          "text": "KADE",
+          "x": 32,
+          "y": 642,
+          "w": 34.6328125,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 642,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "RECOVER",
+          "x": 214.67578125,
+          "y": 642,
+          "w": 47.32421875,
+          "size": 10
+        },
+        {
+          "text": "[Y] Target Designator READY",
+          "x": 32,
+          "y": 680,
+          "w": 133.6376953125,
+          "size": 10
+        },
+        {
+          "text": "COMBAT",
+          "x": 32,
+          "y": 27,
+          "w": 50.091796875,
+          "size": 12
+        },
+        {
+          "text": "[1] BUL-117",
+          "x": 32,
+          "y": 51,
+          "w": 79.4267578125,
+          "size": 14
+        },
+        {
+          "text": "50 / 50",
+          "x": 182.03125,
+          "y": 51,
+          "w": 73.96875,
+          "size": 18
+        },
+        {
+          "text": "[2] CRW-8",
+          "x": 32,
+          "y": 73,
+          "w": 54.27490234375,
+          "size": 11
+        },
+        {
+          "text": "20 / 20",
+          "x": 207.859375,
+          "y": 73,
+          "w": 48.140625,
+          "size": 12
+        },
+        {
+          "text": "CARTRIDGES",
+          "x": 32,
+          "y": 115,
+          "w": 77.671875,
+          "size": 12
+        },
+        {
+          "text": "6",
+          "x": 245.74609375,
+          "y": 115,
+          "w": 10.25390625,
+          "size": 14
+        },
+        {
+          "text": "GRENADES",
+          "x": 32,
+          "y": 137,
+          "w": 66.55078125,
+          "size": 12
+        },
+        {
+          "text": "3 / 5",
+          "x": 224.8515625,
+          "y": 137,
+          "w": 31.1484375,
+          "size": 12
+        },
+        {
+          "text": "MEDKITS",
+          "x": 32,
+          "y": 159,
+          "w": 56.115234375,
+          "size": 12
+        },
+        {
+          "text": "3 / 3",
+          "x": 225.4375,
+          "y": 159,
+          "w": 30.5625,
+          "size": 12
+        },
+        {
+          "text": "SUPPLIES",
+          "x": 32,
+          "y": 179,
+          "w": 57.7822265625,
+          "size": 11
+        },
+        {
+          "text": "SCRAP 0  /  POWER CELLS 0",
+          "x": 32,
+          "y": 196,
+          "w": 168.275390625,
+          "size": 12
+        },
+        {
+          "text": "[4] ASSIST",
+          "x": 515.230712890625,
+          "y": 702,
+          "w": 69.53857421875,
+          "size": 13
+        },
+        {
+          "text": "[5] SPREAD",
+          "x": 602.977294921875,
+          "y": 702,
+          "w": 74.04541015625,
+          "size": 13
+        },
+        {
+          "text": "[6] HOLD",
+          "x": 700.734130859375,
+          "y": 702,
+          "w": 58.53173828125,
+          "size": 13
+        },
+        {
+          "text": "N",
+          "x": 1184.703125,
+          "y": 22,
+          "w": 8.59375,
+          "size": 11
+        },
+        {
+          "text": "▼ START WAVE",
+          "x": 1174.93408203125,
+          "y": 320,
+          "w": 94.06591796875,
+          "size": 13
+        },
+        {
+          "text": "BANK DNA",
+          "x": 882.224609375,
+          "y": 80.23031113813343,
+          "w": 72.775390625,
+          "size": 14
+        }
+      ]
+    },
+    "waypoints 1280": [
+      {
+        "spot": {
+          "x": 102.70458984375,
+          "y": 231
+        },
+        "box": {
+          "x0": 8,
+          "y0": 220,
+          "x1": 197.4091796875,
+          "y1": 257
+        }
+      },
+      {
+        "spot": {
+          "x": 102.70458984375,
+          "y": 372
+        },
+        "box": {
+          "x0": 8,
+          "y0": 361,
+          "x1": 197.4091796875,
+          "y1": 398
+        }
+      },
+      {
+        "spot": {
+          "x": 1177.29541015625,
+          "y": 287
+        },
+        "box": {
+          "x0": 1082.5908203125,
+          "y0": 276,
+          "x1": 1272,
+          "y1": 313
+        }
+      },
+      {
+        "spot": {
+          "x": 1177.29541015625,
+          "y": 652
+        },
+        "box": {
+          "x0": 1082.5908203125,
+          "y0": 641,
+          "x1": 1272,
+          "y1": 678
+        }
+      },
+      {
+        "spot": {
+          "x": 640,
+          "y": 391
+        },
+        "box": {
+          "x0": 545.29541015625,
+          "y0": 380,
+          "x1": 734.70458984375,
+          "y1": 417
+        }
+      }
+    ],
+    "HUD 1366x768": {
+      "W": 1366,
+      "H": 768,
+      "rows": [
+        {
+          "text": "MAIN OBJECTIVE",
+          "x": 1262.490234375,
+          "y": 178,
+          "w": 87.509765625,
+          "size": 10
+        },
+        {
+          "text": "WAVE 1 READY — HOLD E AT THE RELAY",
+          "x": 1116.2578125,
+          "y": 202,
+          "w": 233.7421875,
+          "size": 12
+        },
+        {
+          "text": "OPTIONAL",
+          "x": 1297.1826171875,
+          "y": 233,
+          "w": 52.8173828125,
+          "size": 10
+        },
+        {
+          "text": "EXTRACTION LOCKED — DNA MILESTONE 50",
+          "x": 1081.5234375,
+          "y": 257,
+          "w": 268.4765625,
+          "size": 12
+        },
+        {
+          "text": "(0/50)",
+          "x": 1307.2265625,
+          "y": 272,
+          "w": 42.7734375,
+          "size": 12
+        },
+        {
+          "text": "E",
+          "x": 601.3732922146426,
+          "y": 8,
+          "w": 6.8359375,
+          "size": 10
+        },
+        {
+          "text": "Hold E at the relay to start wave 1",
+          "x": 581.789794921875,
+          "y": 24,
+          "w": 202.42041015625,
+          "size": 13
+        },
+        {
+          "text": "VITALS",
+          "x": 30,
+          "y": 470,
+          "w": 43.125,
+          "size": 12
+        },
+        {
+          "text": "COMMANDER",
+          "x": 32,
+          "y": 491,
+          "w": 85.7822265625,
+          "size": 13
+        },
+        {
+          "text": "[F] SURGE PULSE READY",
+          "x": 32,
+          "y": 552,
+          "w": 123.1640625,
+          "size": 10
+        },
+        {
+          "text": "ROOK",
+          "x": 32,
+          "y": 578,
+          "w": 37.4892578125,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 578,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "RECOVER",
+          "x": 214.67578125,
+          "y": 578,
+          "w": 47.32421875,
+          "size": 10
+        },
+        {
+          "text": "[Z] Bulwark READY",
+          "x": 32,
+          "y": 616,
+          "w": 90.087890625,
+          "size": 10
+        },
+        {
+          "text": "VEX",
+          "x": 32,
+          "y": 634,
+          "w": 25.5810546875,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 634,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "RECOVER",
+          "x": 214.67578125,
+          "y": 634,
+          "w": 47.32421875,
+          "size": 10
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "x": 32,
+          "y": 672,
+          "w": 224.293701171875,
+          "size": 9.5
+        },
+        {
+          "text": "KADE",
+          "x": 32,
+          "y": 690,
+          "w": 34.6328125,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 690,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "RECOVER",
+          "x": 214.67578125,
+          "y": 690,
+          "w": 47.32421875,
+          "size": 10
+        },
+        {
+          "text": "[Y] Target Designator READY",
+          "x": 32,
+          "y": 728,
+          "w": 133.6376953125,
+          "size": 10
+        },
+        {
+          "text": "COMBAT",
+          "x": 32,
+          "y": 27,
+          "w": 50.091796875,
+          "size": 12
+        },
+        {
+          "text": "[1] BUL-117",
+          "x": 32,
+          "y": 51,
+          "w": 79.4267578125,
+          "size": 14
+        },
+        {
+          "text": "50 / 50",
+          "x": 182.03125,
+          "y": 51,
+          "w": 73.96875,
+          "size": 18
+        },
+        {
+          "text": "[2] CRW-8",
+          "x": 32,
+          "y": 73,
+          "w": 54.27490234375,
+          "size": 11
+        },
+        {
+          "text": "20 / 20",
+          "x": 207.859375,
+          "y": 73,
+          "w": 48.140625,
+          "size": 12
+        },
+        {
+          "text": "CARTRIDGES",
+          "x": 32,
+          "y": 115,
+          "w": 77.671875,
+          "size": 12
+        },
+        {
+          "text": "6",
+          "x": 245.74609375,
+          "y": 115,
+          "w": 10.25390625,
+          "size": 14
+        },
+        {
+          "text": "GRENADES",
+          "x": 32,
+          "y": 137,
+          "w": 66.55078125,
+          "size": 12
+        },
+        {
+          "text": "3 / 5",
+          "x": 224.8515625,
+          "y": 137,
+          "w": 31.1484375,
+          "size": 12
+        },
+        {
+          "text": "MEDKITS",
+          "x": 32,
+          "y": 159,
+          "w": 56.115234375,
+          "size": 12
+        },
+        {
+          "text": "3 / 3",
+          "x": 225.4375,
+          "y": 159,
+          "w": 30.5625,
+          "size": 12
+        },
+        {
+          "text": "SUPPLIES",
+          "x": 32,
+          "y": 179,
+          "w": 57.7822265625,
+          "size": 11
+        },
+        {
+          "text": "SCRAP 0  /  POWER CELLS 0",
+          "x": 32,
+          "y": 196,
+          "w": 168.275390625,
+          "size": 12
+        },
+        {
+          "text": "[4] ASSIST",
+          "x": 558.230712890625,
+          "y": 750,
+          "w": 69.53857421875,
+          "size": 13
+        },
+        {
+          "text": "[5] SPREAD",
+          "x": 645.977294921875,
+          "y": 750,
+          "w": 74.04541015625,
+          "size": 13
+        },
+        {
+          "text": "[6] HOLD",
+          "x": 743.734130859375,
+          "y": 750,
+          "w": 58.53173828125,
+          "size": 13
+        },
+        {
+          "text": "N",
+          "x": 1270.703125,
+          "y": 22,
+          "w": 8.59375,
+          "size": 11
+        },
+        {
+          "text": "▼ START WAVE",
+          "x": 1260.93408203125,
+          "y": 320,
+          "w": 94.06591796875,
+          "size": 13
+        },
+        {
+          "text": "BANK DNA",
+          "x": 968.224609375,
+          "y": 84.37899854734232,
+          "w": 72.775390625,
+          "size": 14
+        }
+      ]
+    },
+    "waypoints 1366": [
+      {
+        "spot": {
+          "x": 102.70458984375,
+          "y": 231
+        },
+        "box": {
+          "x0": 8,
+          "y0": 220,
+          "x1": 197.4091796875,
+          "y1": 257
+        }
+      },
+      {
+        "spot": {
+          "x": 102.70458984375,
+          "y": 420
+        },
+        "box": {
+          "x0": 8,
+          "y0": 409,
+          "x1": 197.4091796875,
+          "y1": 446
+        }
+      },
+      {
+        "spot": {
+          "x": 1263.29541015625,
+          "y": 287
+        },
+        "box": {
+          "x0": 1168.5908203125,
+          "y0": 276,
+          "x1": 1358,
+          "y1": 313
+        }
+      },
+      {
+        "spot": {
+          "x": 1263.29541015625,
+          "y": 700
+        },
+        "box": {
+          "x0": 1168.5908203125,
+          "y0": 689,
+          "x1": 1358,
+          "y1": 726
+        }
+      },
+      {
+        "spot": {
+          "x": 683,
+          "y": 415
+        },
+        "box": {
+          "x0": 588.29541015625,
+          "y0": 404,
+          "x1": 777.70458984375,
+          "y1": 441
+        }
+      }
+    ],
+    "HUD 1920x1080": {
+      "W": 1920,
+      "H": 1080,
+      "rows": [
+        {
+          "text": "MAIN OBJECTIVE",
+          "x": 1816.490234375,
+          "y": 178,
+          "w": 87.509765625,
+          "size": 10
+        },
+        {
+          "text": "WAVE 1 READY — HOLD E AT THE RELAY",
+          "x": 1670.2578125,
+          "y": 202,
+          "w": 233.7421875,
+          "size": 12
+        },
+        {
+          "text": "OPTIONAL",
+          "x": 1851.1826171875,
+          "y": 233,
+          "w": 52.8173828125,
+          "size": 10
+        },
+        {
+          "text": "EXTRACTION LOCKED — DNA MILESTONE 50",
+          "x": 1635.5234375,
+          "y": 257,
+          "w": 268.4765625,
+          "size": 12
+        },
+        {
+          "text": "(0/50)",
+          "x": 1861.2265625,
+          "y": 272,
+          "w": 42.7734375,
+          "size": 12
+        },
+        {
+          "text": "E",
+          "x": 878.3732922146426,
+          "y": 8,
+          "w": 6.8359375,
+          "size": 10
+        },
+        {
+          "text": "Hold E at the relay to start wave 1",
+          "x": 858.789794921875,
+          "y": 24,
+          "w": 202.42041015625,
+          "size": 13
+        },
+        {
+          "text": "VITALS",
+          "x": 30,
+          "y": 782,
+          "w": 43.125,
+          "size": 12
+        },
+        {
+          "text": "COMMANDER",
+          "x": 32,
+          "y": 803,
+          "w": 85.7822265625,
+          "size": 13
+        },
+        {
+          "text": "[F] SURGE PULSE READY",
+          "x": 32,
+          "y": 864,
+          "w": 123.1640625,
+          "size": 10
+        },
+        {
+          "text": "ROOK",
+          "x": 32,
+          "y": 890,
+          "w": 37.4892578125,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 890,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "RECOVER",
+          "x": 214.67578125,
+          "y": 890,
+          "w": 47.32421875,
+          "size": 10
+        },
+        {
+          "text": "[Z] Bulwark READY",
+          "x": 32,
+          "y": 928,
+          "w": 90.087890625,
+          "size": 10
+        },
+        {
+          "text": "VEX",
+          "x": 32,
+          "y": 946,
+          "w": 25.5810546875,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 946,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "RECOVER",
+          "x": 214.67578125,
+          "y": 946,
+          "w": 47.32421875,
+          "size": 10
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "x": 32,
+          "y": 984,
+          "w": 224.293701171875,
+          "size": 9.5
+        },
+        {
+          "text": "KADE",
+          "x": 32,
+          "y": 1002,
+          "w": 34.6328125,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 1002,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "RECOVER",
+          "x": 214.67578125,
+          "y": 1002,
+          "w": 47.32421875,
+          "size": 10
+        },
+        {
+          "text": "[Y] Target Designator READY",
+          "x": 32,
+          "y": 1040,
+          "w": 133.6376953125,
+          "size": 10
+        },
+        {
+          "text": "COMBAT",
+          "x": 32,
+          "y": 27,
+          "w": 50.091796875,
+          "size": 12
+        },
+        {
+          "text": "[1] BUL-117",
+          "x": 32,
+          "y": 51,
+          "w": 79.4267578125,
+          "size": 14
+        },
+        {
+          "text": "50 / 50",
+          "x": 182.03125,
+          "y": 51,
+          "w": 73.96875,
+          "size": 18
+        },
+        {
+          "text": "[2] CRW-8",
+          "x": 32,
+          "y": 73,
+          "w": 54.27490234375,
+          "size": 11
+        },
+        {
+          "text": "20 / 20",
+          "x": 207.859375,
+          "y": 73,
+          "w": 48.140625,
+          "size": 12
+        },
+        {
+          "text": "CARTRIDGES",
+          "x": 32,
+          "y": 115,
+          "w": 77.671875,
+          "size": 12
+        },
+        {
+          "text": "6",
+          "x": 245.74609375,
+          "y": 115,
+          "w": 10.25390625,
+          "size": 14
+        },
+        {
+          "text": "GRENADES",
+          "x": 32,
+          "y": 137,
+          "w": 66.55078125,
+          "size": 12
+        },
+        {
+          "text": "3 / 5",
+          "x": 224.8515625,
+          "y": 137,
+          "w": 31.1484375,
+          "size": 12
+        },
+        {
+          "text": "MEDKITS",
+          "x": 32,
+          "y": 159,
+          "w": 56.115234375,
+          "size": 12
+        },
+        {
+          "text": "3 / 3",
+          "x": 225.4375,
+          "y": 159,
+          "w": 30.5625,
+          "size": 12
+        },
+        {
+          "text": "SUPPLIES",
+          "x": 32,
+          "y": 179,
+          "w": 57.7822265625,
+          "size": 11
+        },
+        {
+          "text": "SCRAP 0  /  POWER CELLS 0",
+          "x": 32,
+          "y": 196,
+          "w": 168.275390625,
+          "size": 12
+        },
+        {
+          "text": "[4] ASSIST",
+          "x": 835.230712890625,
+          "y": 1062,
+          "w": 69.53857421875,
+          "size": 13
+        },
+        {
+          "text": "[5] SPREAD",
+          "x": 922.977294921875,
+          "y": 1062,
+          "w": 74.04541015625,
+          "size": 13
+        },
+        {
+          "text": "[6] HOLD",
+          "x": 1020.734130859375,
+          "y": 1062,
+          "w": 58.53173828125,
+          "size": 13
+        },
+        {
+          "text": "N",
+          "x": 1824.703125,
+          "y": 22,
+          "w": 8.59375,
+          "size": 11
+        },
+        {
+          "text": "▼ START WAVE",
+          "x": 1814.93408203125,
+          "y": 320,
+          "w": 94.06591796875,
+          "size": 13
+        },
+        {
+          "text": "BANK DNA",
+          "x": 1522.224609375,
+          "y": 111.34546670720013,
+          "w": 72.775390625,
+          "size": 14
+        }
+      ]
+    },
+    "waypoints 1920": [
+      {
+        "spot": {
+          "x": 102.70458984375,
+          "y": 231
+        },
+        "box": {
+          "x0": 8,
+          "y0": 220,
+          "x1": 197.4091796875,
+          "y1": 257
+        }
+      },
+      {
+        "spot": {
+          "x": 102.70458984375,
+          "y": 732
+        },
+        "box": {
+          "x0": 8,
+          "y0": 721,
+          "x1": 197.4091796875,
+          "y1": 758
+        }
+      },
+      {
+        "spot": {
+          "x": 1817.29541015625,
+          "y": 287
+        },
+        "box": {
+          "x0": 1722.5908203125,
+          "y0": 276,
+          "x1": 1912,
+          "y1": 313
+        }
+      },
+      {
+        "spot": {
+          "x": 1817.29541015625,
+          "y": 1012
+        },
+        "box": {
+          "x0": 1722.5908203125,
+          "y0": 1001,
+          "x1": 1912,
+          "y1": 1038
+        }
+      },
+      {
+        "spot": {
+          "x": 960,
+          "y": 571
+        },
+        "box": {
+          "x0": 865.29541015625,
+          "y0": 560,
+          "x1": 1054.70458984375,
+          "y1": 597
+        }
+      }
+    ],
+    "HUD 960x540": {
+      "W": 960,
+      "H": 540,
+      "rows": [
+        {
+          "text": "MAIN OBJECTIVE",
+          "x": 856.490234375,
+          "y": 178,
+          "w": 87.509765625,
+          "size": 10
+        },
+        {
+          "text": "WAVE 1 READY — HOLD E AT THE RELAY",
+          "x": 710.2578125,
+          "y": 202,
+          "w": 233.7421875,
+          "size": 12
+        },
+        {
+          "text": "OPTIONAL",
+          "x": 891.1826171875,
+          "y": 233,
+          "w": 52.8173828125,
+          "size": 10
+        },
+        {
+          "text": "EXTRACTION LOCKED — DNA MILESTONE",
+          "x": 696.078125,
+          "y": 257,
+          "w": 247.921875,
+          "size": 12
+        },
+        {
+          "text": "50 (0/50)",
+          "x": 880.671875,
+          "y": 272,
+          "w": 63.328125,
+          "size": 12
+        },
+        {
+          "text": "E",
+          "x": 398.37329221464256,
+          "y": 8,
+          "w": 6.8359375,
+          "size": 10
+        },
+        {
+          "text": "Hold E at the relay to start wave 1",
+          "x": 378.789794921875,
+          "y": 24,
+          "w": 202.42041015625,
+          "size": 13
+        },
+        {
+          "text": "VITALS",
+          "x": 30,
+          "y": 242,
+          "w": 43.125,
+          "size": 12
+        },
+        {
+          "text": "COMMANDER",
+          "x": 32,
+          "y": 263,
+          "w": 85.7822265625,
+          "size": 13
+        },
+        {
+          "text": "[F] SURGE PULSE READY",
+          "x": 32,
+          "y": 324,
+          "w": 123.1640625,
+          "size": 10
+        },
+        {
+          "text": "ROOK",
+          "x": 32,
+          "y": 350,
+          "w": 37.4892578125,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 350,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "RECOVER",
+          "x": 214.67578125,
+          "y": 350,
+          "w": 47.32421875,
+          "size": 10
+        },
+        {
+          "text": "[Z] Bulwark READY",
+          "x": 32,
+          "y": 388,
+          "w": 90.087890625,
+          "size": 10
+        },
+        {
+          "text": "VEX",
+          "x": 32,
+          "y": 406,
+          "w": 25.5810546875,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 406,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "RECOVER",
+          "x": 214.67578125,
+          "y": 406,
+          "w": 47.32421875,
+          "size": 10
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "x": 32,
+          "y": 444,
+          "w": 224.293701171875,
+          "size": 9.5
+        },
+        {
+          "text": "KADE",
+          "x": 32,
+          "y": 462,
+          "w": 34.6328125,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 462,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "RECOVER",
+          "x": 214.67578125,
+          "y": 462,
+          "w": 47.32421875,
+          "size": 10
+        },
+        {
+          "text": "[Y] Target Designator READY",
+          "x": 32,
+          "y": 500,
+          "w": 133.6376953125,
+          "size": 10
+        },
+        {
+          "text": "COMBAT",
+          "x": 32,
+          "y": 27,
+          "w": 50.091796875,
+          "size": 12
+        },
+        {
+          "text": "[1] BUL-117",
+          "x": 32,
+          "y": 51,
+          "w": 79.4267578125,
+          "size": 14
+        },
+        {
+          "text": "50 / 50",
+          "x": 182.03125,
+          "y": 51,
+          "w": 73.96875,
+          "size": 18
+        },
+        {
+          "text": "[2] CRW-8",
+          "x": 32,
+          "y": 73,
+          "w": 54.27490234375,
+          "size": 11
+        },
+        {
+          "text": "20 / 20",
+          "x": 207.859375,
+          "y": 73,
+          "w": 48.140625,
+          "size": 12
+        },
+        {
+          "text": "CARTRIDGES",
+          "x": 32,
+          "y": 115,
+          "w": 77.671875,
+          "size": 12
+        },
+        {
+          "text": "6",
+          "x": 245.74609375,
+          "y": 115,
+          "w": 10.25390625,
+          "size": 14
+        },
+        {
+          "text": "GRENADES",
+          "x": 32,
+          "y": 137,
+          "w": 66.55078125,
+          "size": 12
+        },
+        {
+          "text": "3 / 5",
+          "x": 224.8515625,
+          "y": 137,
+          "w": 31.1484375,
+          "size": 12
+        },
+        {
+          "text": "MEDKITS",
+          "x": 32,
+          "y": 159,
+          "w": 56.115234375,
+          "size": 12
+        },
+        {
+          "text": "3 / 3",
+          "x": 225.4375,
+          "y": 159,
+          "w": 30.5625,
+          "size": 12
+        },
+        {
+          "text": "SUPPLIES",
+          "x": 32,
+          "y": 179,
+          "w": 57.7822265625,
+          "size": 11
+        },
+        {
+          "text": "SCRAP 0  /  POWER CELLS 0",
+          "x": 32,
+          "y": 196,
+          "w": 168.275390625,
+          "size": 12
+        },
+        {
+          "text": "[4] ASSIST",
+          "x": 355.230712890625,
+          "y": 522,
+          "w": 69.53857421875,
+          "size": 13
+        },
+        {
+          "text": "[5] SPREAD",
+          "x": 442.977294921875,
+          "y": 522,
+          "w": 74.04541015625,
+          "size": 13
+        },
+        {
+          "text": "[6] HOLD",
+          "x": 540.734130859375,
+          "y": 522,
+          "w": 58.53173828125,
+          "size": 13
+        },
+        {
+          "text": "N",
+          "x": 864.703125,
+          "y": 22,
+          "w": 8.59375,
+          "size": 11
+        },
+        {
+          "text": "▼ START WAVE",
+          "x": 854.93408203125,
+          "y": 320,
+          "w": 94.06591796875,
+          "size": 13
+        },
+        {
+          "text": "BANK DNA",
+          "x": 612.624609375,
+          "y": 64.67273335360007,
+          "w": 72.775390625,
+          "size": 14
+        }
+      ]
+    },
+    "waypoints 960": [
+      {
+        "spot": {
+          "x": 384.70458984375,
+          "y": 30
+        },
+        "box": {
+          "x0": 290,
+          "y0": 19,
+          "x1": 479.4091796875,
+          "y1": 56
+        }
+      },
+      {
+        "spot": {
+          "x": 719.70458984375,
+          "y": 472
+        },
+        "box": {
+          "x0": 625,
+          "y0": 461,
+          "x1": 814.4091796875,
+          "y1": 498
+        }
+      },
+      {
+        "spot": {
+          "x": 857.29541015625,
+          "y": 287
+        },
+        "box": {
+          "x0": 762.5908203125,
+          "y0": 276,
+          "x1": 952,
+          "y1": 313
+        }
+      },
+      {
+        "spot": {
+          "x": 857.29541015625,
+          "y": 430
+        },
+        "box": {
+          "x0": 762.5908203125,
+          "y0": 419,
+          "x1": 952,
+          "y1": 456
+        }
+      },
+      {
+        "spot": {
+          "x": 480,
+          "y": 301
+        },
+        "box": {
+          "x0": 385.29541015625,
+          "y0": 290,
+          "x1": 574.70458984375,
+          "y1": 327
+        }
+      }
+    ],
+    "relay": {
+      "W": 960,
+      "H": 540,
+      "rows": [
+        {
+          "text": "MAIN OBJECTIVE",
+          "x": 856.490234375,
+          "y": 178,
+          "w": 87.509765625,
+          "size": 10
+        },
+        {
+          "text": "WAVE 1 READY — HOLD E AT THE RELAY",
+          "x": 710.2578125,
+          "y": 202,
+          "w": 233.7421875,
+          "size": 12
+        },
+        {
+          "text": "WAVE 21 READY — HOLD E AT THE RELAY",
+          "x": 702.0546875,
+          "y": 229,
+          "w": 241.9453125,
+          "size": 12
+        },
+        {
+          "text": "OPTIONAL",
+          "x": 891.1826171875,
+          "y": 260,
+          "w": 52.8173828125,
+          "size": 10
+        },
+        {
+          "text": "EXTRACTION LOCKED — DNA MILESTONE",
+          "x": 696.078125,
+          "y": 284,
+          "w": 247.921875,
+          "size": 12
+        },
+        {
+          "text": "50 (0/50)",
+          "x": 880.671875,
+          "y": 299,
+          "w": 63.328125,
+          "size": 12
+        },
+        {
+          "text": "EXTRACTION READY — [K] NEAR THE",
+          "x": 724.4609375,
+          "y": 326,
+          "w": 219.5390625,
+          "size": 12
+        },
+        {
+          "text": "RELAY",
+          "x": 905.3984375,
+          "y": 341,
+          "w": 38.6015625,
+          "size": 12
+        },
+        {
+          "text": "E",
+          "x": 398.37329221464256,
+          "y": 8,
+          "w": 6.8359375,
+          "size": 10
+        },
+        {
+          "text": "VITALS",
+          "x": 30,
+          "y": 242,
+          "w": 43.125,
+          "size": 12
+        },
+        {
+          "text": "COMMANDER",
+          "x": 32,
+          "y": 263,
+          "w": 85.7822265625,
+          "size": 13
+        },
+        {
+          "text": "[F] SURGE PULSE READY",
+          "x": 32,
+          "y": 324,
+          "w": 123.1640625,
+          "size": 10
+        },
+        {
+          "text": "ROOK",
+          "x": 32,
+          "y": 350,
+          "w": 37.4892578125,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 350,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "RECOVER",
+          "x": 214.67578125,
+          "y": 350,
+          "w": 47.32421875,
+          "size": 10
+        },
+        {
+          "text": "[Z] Bulwark READY",
+          "x": 32,
+          "y": 388,
+          "w": 90.087890625,
+          "size": 10
+        },
+        {
+          "text": "VEX",
+          "x": 32,
+          "y": 406,
+          "w": 25.5810546875,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 406,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "RECOVER",
+          "x": 214.67578125,
+          "y": 406,
+          "w": 47.32421875,
+          "size": 10
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "x": 32,
+          "y": 444,
+          "w": 224.293701171875,
+          "size": 9.5
+        },
+        {
+          "text": "KADE",
+          "x": 32,
+          "y": 462,
+          "w": 34.6328125,
+          "size": 13
+        },
+        {
+          "text": "RESERVE 3",
+          "x": 113,
+          "y": 462,
+          "w": 55.9375,
+          "size": 10
+        },
+        {
+          "text": "RECOVER",
+          "x": 214.67578125,
+          "y": 462,
+          "w": 47.32421875,
+          "size": 10
+        },
+        {
+          "text": "[Y] Target Designator READY",
+          "x": 32,
+          "y": 500,
+          "w": 133.6376953125,
+          "size": 10
+        },
+        {
+          "text": "COMBAT",
+          "x": 32,
+          "y": 27,
+          "w": 50.091796875,
+          "size": 12
+        },
+        {
+          "text": "[1] BUL-117",
+          "x": 32,
+          "y": 51,
+          "w": 79.4267578125,
+          "size": 14
+        },
+        {
+          "text": "50 / 50",
+          "x": 182.03125,
+          "y": 51,
+          "w": 73.96875,
+          "size": 18
+        },
+        {
+          "text": "[2] CRW-8",
+          "x": 32,
+          "y": 73,
+          "w": 54.27490234375,
+          "size": 11
+        },
+        {
+          "text": "20 / 20",
+          "x": 207.859375,
+          "y": 73,
+          "w": 48.140625,
+          "size": 12
+        },
+        {
+          "text": "CARTRIDGES",
+          "x": 32,
+          "y": 115,
+          "w": 77.671875,
+          "size": 12
+        },
+        {
+          "text": "6",
+          "x": 245.74609375,
+          "y": 115,
+          "w": 10.25390625,
+          "size": 14
+        },
+        {
+          "text": "GRENADES",
+          "x": 32,
+          "y": 137,
+          "w": 66.55078125,
+          "size": 12
+        },
+        {
+          "text": "3 / 5",
+          "x": 224.8515625,
+          "y": 137,
+          "w": 31.1484375,
+          "size": 12
+        },
+        {
+          "text": "MEDKITS",
+          "x": 32,
+          "y": 159,
+          "w": 56.115234375,
+          "size": 12
+        },
+        {
+          "text": "3 / 3",
+          "x": 225.4375,
+          "y": 159,
+          "w": 30.5625,
+          "size": 12
+        },
+        {
+          "text": "SUPPLIES",
+          "x": 32,
+          "y": 179,
+          "w": 57.7822265625,
+          "size": 11
+        },
+        {
+          "text": "SCRAP 0  /  POWER CELLS 0",
+          "x": 32,
+          "y": 196,
+          "w": 168.275390625,
+          "size": 12
+        },
+        {
+          "text": "[4] ASSIST",
+          "x": 355.230712890625,
+          "y": 522,
+          "w": 69.53857421875,
+          "size": 13
+        },
+        {
+          "text": "[5] SPREAD",
+          "x": 442.977294921875,
+          "y": 522,
+          "w": 74.04541015625,
+          "size": 13
+        },
+        {
+          "text": "[6] HOLD",
+          "x": 540.734130859375,
+          "y": 522,
+          "w": 58.53173828125,
+          "size": 13
+        },
+        {
+          "text": "N",
+          "x": 864.703125,
+          "y": 22,
+          "w": 8.59375,
+          "size": 11
+        },
+        {
+          "text": "▼ START WAVE",
+          "x": 854.93408203125,
+          "y": 389,
+          "w": 94.06591796875,
+          "size": 13
+        },
+        {
+          "text": "BANK DNA",
+          "x": 612.624609375,
+          "y": 64.67273335360007,
+          "w": 72.775390625,
+          "size": 14
+        },
+        {
+          "text": "RELAY UPGRADE TERMINAL",
+          "x": 382.89208984375,
+          "y": 160.8,
+          "w": 194.2158203125,
+          "size": 14
+        },
+        {
+          "text": "SCRAP 0  •  POWER CELLS 0",
+          "x": 397.86328125,
+          "y": 182.8,
+          "w": 164.2734375,
+          "size": 12
+        },
+        {
+          "text": "[1]  LV 0/3",
+          "x": 235,
+          "y": 238.8,
+          "w": 51.3818359375,
+          "size": 10
+        },
+        {
+          "text": "T3",
+          "x": 367.328125,
+          "y": 238.8,
+          "w": 13.671875,
+          "size": 10
+        },
+        {
+          "text": "RELAY TURRET",
+          "x": 262.1826171875,
+          "y": 260.8,
+          "w": 91.634765625,
+          "size": 12
+        },
+        {
+          "text": "DEPLOY TURRET 1/3 (45 m, 14",
+          "x": 239.399169921875,
+          "y": 287.8,
+          "w": 137.20166015625,
+          "size": 9
+        },
+        {
+          "text": "dmg)",
+          "x": 297.60693359375,
+          "y": 299.8,
+          "w": 20.7861328125,
+          "size": 9
+        },
+        {
+          "text": "24 SCRAP",
+          "x": 280.64501953125,
+          "y": 335.8,
+          "w": 54.7099609375,
+          "size": 11
+        },
+        {
+          "text": "[2]  RARE",
+          "x": 407,
+          "y": 238.8,
+          "w": 45.078125,
+          "size": 10
+        },
+        {
+          "text": "T3",
+          "x": 539.328125,
+          "y": 238.8,
+          "w": 13.671875,
+          "size": 10
+        },
+        {
+          "text": "AUTO-CRAFT MATRIX",
+          "x": 417.4072265625,
+          "y": 260.8,
+          "w": 125.185546875,
+          "size": 12
+        },
+        {
+          "text": "Medkit: 4 Scrap. Cartridge: 2",
+          "x": 420.487060546875,
+          "y": 287.8,
+          "w": 119.02587890625,
+          "size": 9
+        },
+        {
+          "text": "Scrap.",
+          "x": 466.664794921875,
+          "y": 299.8,
+          "w": 26.67041015625,
+          "size": 9
+        },
+        {
+          "text": "20 SCRAP",
+          "x": 452.64501953125,
+          "y": 335.8,
+          "w": 54.7099609375,
+          "size": 11
+        },
+        {
+          "text": "[3]  RARE",
+          "x": 579,
+          "y": 238.8,
+          "w": 45.078125,
+          "size": 10
+        },
+        {
+          "text": "T3",
+          "x": 711.328125,
+          "y": 238.8,
+          "w": 13.671875,
+          "size": 10
+        },
+        {
+          "text": "DNA SYNC",
+          "x": 621.5458984375,
+          "y": 260.8,
+          "w": 60.908203125,
+          "size": 12
+        },
+        {
+          "text": "DNA milestone rewards: +50%",
+          "x": 589.156005859375,
+          "y": 287.8,
+          "w": 125.68798828125,
+          "size": 9
+        },
+        {
+          "text": "Scrap and Power Cells",
+          "x": 604.391845703125,
+          "y": 299.8,
+          "w": 95.21630859375,
+          "size": 9
+        },
+        {
+          "text": "16 SCRAP",
+          "x": 625.71923828125,
+          "y": 335.8,
+          "w": 52.5615234375,
+          "size": 11
+        },
+        {
+          "text": "RELAY TURRETS — 0/3  •  NEXT 24 SCRAP",
+          "x": 363.267333984375,
+          "y": 366.8,
+          "w": 233.46533203125,
+          "size": 11
+        },
+        {
+          "text": "[U] CLOSE",
+          "x": 450.1552734375,
+          "y": 401.8,
+          "w": 59.689453125,
+          "size": 12
+        }
+      ]
+    }
+  },
+  "inventory": {
+    "options": [
+      {
+        "id": "dead_signal",
+        "name": "DEAD SIGNAL",
+        "briefing": [
+          "Dead Signal. The bio-research facility stopped transmitting six hours ago.",
+          "The sample’s containment cradle is still transmitting a signal.",
+          "Land at the old restoration LZ, reach the facility, and restore local systems.",
+          "Pull the command records and find out why the bio-lab is still locked down."
+        ],
+        "objectives": [
+          "Land at the designated LZ",
+          "Reach the facility perimeter",
+          "Investigate the abandoned facility",
+          "Recover the Emergency Maintenance Battery",
+          "Restore local power",
+          "Reach the command area",
+          "Locate the sealed DNA bio-lab",
+          "Identify the Alpha, Beta, and Gamma relay lockout"
+        ],
+        "optional": [
+          "Scan Infested Growth",
+          "Recover the Auxiliary Field Cell"
+        ]
+      },
+      {
+        "id": "power_through",
+        "name": "POWER THROUGH",
+        "briefing": [
+          "Power Through. Dead Signal confirmed the DNA target and restored local systems.",
+          "The external Alpha, Beta, and Gamma containment relays remain offline.",
+          "Restore them in sequence. Every activation will draw enemy attention.",
+          "Once Gamma is online, return through the front entrance and reactivate the facility terminal."
+        ],
+        "objectives": [
+          "Restore Alpha Relay",
+          "Restore Beta Relay",
+          "Restore Gamma Relay",
+          "Survive the relay responses",
+          "Reactivate the facility terminal",
+          "Complete the operation"
+        ],
+        "optional": [
+          "Escort Survey Drone"
+        ]
+      },
+      {
+        "id": "sample_zero",
+        "name": "SAMPLE ZERO",
+        "briefing": [
+          "Sample Zero. The relay network released the laboratory lock.",
+          "Internal security remains active under corrupted containment protocols.",
+          "Enter from the command area, override containment security, and secure the sample.",
+          "Keep the sample intact. We still do not know what happened below."
+        ],
+        "objectives": [
+          "Enter the bio-lab",
+          "Reach the containment wing",
+          "Bypass local containment security",
+          "Reach the DNA sample chamber",
+          "Secure the DNA sample",
+          "Stabilize and authenticate the sample",
+          "Survive the containment response"
+        ],
+        "optional": [
+          "Restore Laboratory Security Turrets"
+        ]
+      },
+      {
+        "id": "break_contact",
+        "name": "BREAK CONTACT",
+        "briefing": [
+          "Break Contact. The DNA sample is secured.",
+          "Facility containment has failed. The transport is waiting at the restoration LZ.",
+          "Use the east maintenance breach and get the squad back to the ship."
+        ],
+        "objectives": [
+          "Escape the containment wing",
+          "Return to the transport",
+          "Investigate the blocked transport",
+          "Clear the spore lock",
+          "Board the transport"
+        ],
+        "optional": []
+      }
+    ],
+    "cards": [
+      {
+        "name": "OVERCHARGE RIFLES",
+        "description": "Squad lasers +12% dmg"
+      },
+      {
+        "name": "RAPID CYCLERS",
+        "description": "Fire rate +10%"
+      },
+      {
+        "name": "HARDENED PLATING",
+        "description": "Increase fireteam max health by 20%"
+      },
+      {
+        "name": "CAPACITOR BANK",
+        "description": "Increase fireteam max shield by 20%"
+      },
+      {
+        "name": "DEEP MAGAZINES",
+        "description": "BUL-117 magazine +10"
+      },
+      {
+        "name": "FIELD KITS",
+        "description": "+1 medkit cap, start each wave with +1"
+      },
+      {
+        "name": "PERSONAL RAIL",
+        "description": "Player rifle +15% dmg (player only)"
+      },
+      {
+        "name": "TARGETING COMP",
+        "description": "Crit chance +8% (player + squad)"
+      },
+      {
+        "name": "STAMINA CYCLE",
+        "description": "Sprint drain −25%, regen +25%"
+      },
+      {
+        "name": "MOBILITY SERVOS",
+        "description": "Increase move speed by 6%"
+      },
+      {
+        "name": "AUTO-LOADER",
+        "description": "Reload time −15% (player + squad)"
+      },
+      {
+        "name": "BALLISTIC COMPUTER",
+        "description": "Weapon spread −40%"
+      },
+      {
+        "name": "AMMO FORGE",
+        "description": "Ammo crafts at 3 scrap, +2 reserve cap"
+      },
+      {
+        "name": "SUPPLY DROP",
+        "description": "Wave-clear drops +3 scrap pickups"
+      },
+      {
+        "name": "ARMOR PIERCING",
+        "description": "+20% dmg to brutes/boss"
+      },
+      {
+        "name": "GRENADE FAB",
+        "description": "+1 grenade cap, start each wave with 1"
+      },
+      {
+        "name": "SHELL BANDOLIER",
+        "description": "CRW-8 magazine +6 shells",
+        "first": "CRW-8 magazine 20 to 26"
+      },
+      {
+        "name": "CELL ECONOMIZER",
+        "description": "ARC-9 magazine +8 charges",
+        "first": "ARC-9 magazine 32 to 40"
+      },
+      {
+        "name": "PLASMA CAPS",
+        "description": "PX-4 magazine +5 rounds",
+        "first": "PX-4 magazine 15 to 20"
+      },
+      {
+        "name": "CLUSTER SHELLS",
+        "description": "CRW-8 fires +2 pellets",
+        "first": "CRW-8 pellets 8 to 10"
+      },
+      {
+        "name": "CHAIN COILS",
+        "description": "ARC-9 chains to +1 target",
+        "first": "ARC-9 chains 3 to 4"
+      },
+      {
+        "name": "ARC GROUNDING",
+        "description": "ARC-9 chain jump +4 m",
+        "first": "ARC-9 jump 12 to 16 m"
+      },
+      {
+        "name": "PLASMA BLOOM",
+        "description": "PX-4 blast radius +1.5 m",
+        "first": "PX-4 blast 6.5 to 8 m"
+      },
+      {
+        "name": "BLAST DIFFUSER",
+        "description": "ESG-180 blast radius +2 m",
+        "first": "ESG blast 16 to 18 m"
+      },
+      {
+        "name": "STATIC LATTICE",
+        "description": "ESG-180 stun +0.2 s (not heavies)",
+        "first": "ESG stun 0.65 to 0.85 s"
+      },
+      {
+        "name": "SHIELD ARRAY",
+        "description": "50% less damage for first 10s of each wave"
+      },
+      {
+        "name": "NANO REGEN",
+        "description": "Slow continuous health recovery at any threshold, 6 s after the last hit"
+      },
+      {
+        "name": "VAMPIRIC CIRCUIT",
+        "description": "Commander recovers health on kills"
+      },
+      {
+        "name": "JUMP JETS",
+        "description": "Jump height +40%"
+      },
+      {
+        "name": "CELL REFINERY",
+        "description": "Power cell drop chance +8%"
+      },
+      {
+        "name": "SUPERCHARGE CORE",
+        "description": "+20% all damage"
+      },
+      {
+        "name": "TARGETING UPLINK",
+        "description": "Squad +25% damage, +15% fire rate"
+      },
+      {
+        "name": "DNA SYNC",
+        "description": "DNA milestone rewards: +50% Scrap and Power Cells"
+      },
+      {
+        "name": "AUTO-CRAFT MATRIX",
+        "description": "Medkit: 4 Scrap. Cartridge: 2 Scrap."
+      },
+      {
+        "name": "RELAY TURRET",
+        "description": "Deploy a relay auto-turret (45 m, 14 dmg), up to 3",
+        "first": "DEPLOY TURRET 1/3 (45 m, 14 dmg)"
+      },
+      {
+        "name": "TURRET COILS",
+        "description": "Relay turrets +40% damage",
+        "first": "Turret damage 14 to 20"
+      },
+      {
+        "name": "TURRET FEED",
+        "description": "Relay turrets +25% fire rate",
+        "first": "Turret rate 1.3 to 1.6/s"
+      },
+      {
+        "name": "TURRET OPTICS",
+        "description": "Relay turrets +10 m range",
+        "first": "Turret range 45 to 55 m"
+      },
+      {
+        "name": "BASTION FIELD",
+        "description": "Once per wave, auto-revive all squad"
+      },
+      {
+        "name": "HASTE SERUM",
+        "description": "Increase move speed by 10%"
+      },
+      {
+        "name": "LUCKY SHOT",
+        "description": "Crit chance +12% (player + squad)"
+      },
+      {
+        "name": "COMBAT MEDICS",
+        "description": "Wave-clear heals squad 30% HP"
+      },
+      {
+        "name": "SCRAP VACUUM",
+        "description": "Pickups magnet to you within 12 m"
+      },
+      {
+        "name": "TWIN BARRELS",
+        "description": "20% chance to fire a 2nd bolt"
+      }
+    ]
+  },
+  "passed": true
+}

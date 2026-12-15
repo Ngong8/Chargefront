@@ -1,0 +1,1221 @@
+{
+  "browser": "edge",
+  "viewport": [
+    1280,
+    720
+  ],
+  "method": "Normal player-eye camera, first20-frame/warm64-frame regions plus unaccelerated combat and transfer; quiet setup relocations separated from native W/E legs",
+  "hashes": {
+    "chargefront.html": "551dff80232e8571c1cd42bc3f2b8367f49d879ab651298287bcf87fb002b1ee",
+    "src/world/facility.js": "a3d31339c7972a9a366b5ae823dd0c792568b41ff3c396e8ec73f77fe0c308e1"
+  },
+  "regions": [
+    {
+      "label": "01-exterior-far",
+      "kind": "quiet-warm",
+      "first": {
+        "frames": 21,
+        "p95": 71.3,
+        "worst": 106.6,
+        "counters": {
+          "shadowRefresh": 8
+        }
+      },
+      "frames": 65,
+      "p95": 36.4,
+      "p99": 53.8,
+      "worst": 53.8,
+      "renderMedian": 19.4,
+      "renderP95": 25.9,
+      "counters": {
+        "shadowRefresh": 20
+      },
+      "labTotalMs": 4.800000004470348,
+      "labMaxMs": 0.19999999552965164,
+      "programs": 44,
+      "render": {
+        "calls": 420,
+        "triangles": 298298,
+        "points": 1060,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1435,
+        "textures": 21
+      },
+      "hitches": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "state": {
+        "mission": "power_through",
+        "phase": "MOVE_R1",
+        "player": [
+          300,
+          702
+        ],
+        "camera": [
+          300,
+          702,
+          6.238698501586915
+        ],
+        "eye": 1.62,
+        "exposure": 0.78,
+        "fog": [
+          40,
+          280
+        ],
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32,
+        "encounter": {
+          "active": false,
+          "t": 0,
+          "duration": 0,
+          "stage": -1,
+          "spawnT": 0,
+          "pausedWarned": false
+        },
+        "enemyTypes": [],
+        "turret": {
+          "active": false,
+          "shots": 0,
+          "events": []
+        },
+        "doors": [
+          {
+            "id": "front",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "bio_lab",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_access",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_security",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency_exit",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          }
+        ]
+      }
+    },
+    {
+      "label": "02-exterior-near",
+      "kind": "quiet-warm",
+      "first": {
+        "frames": 20,
+        "p95": 36.7,
+        "worst": 54.2,
+        "counters": {
+          "shadowRefresh": 6
+        }
+      },
+      "frames": 64,
+      "p95": 36.4,
+      "p99": 36.9,
+      "worst": 36.9,
+      "renderMedian": 11.1,
+      "renderP95": 15.9,
+      "counters": {
+        "shadowRefresh": 17
+      },
+      "labTotalMs": 2.900000013411045,
+      "labMaxMs": 0.10000000149011612,
+      "programs": 44,
+      "render": {
+        "calls": 192,
+        "triangles": 282368,
+        "points": 900,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1435,
+        "textures": 21
+      },
+      "hitches": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "state": {
+        "mission": "power_through",
+        "phase": "MOVE_R1",
+        "player": [
+          323.5146966810064,
+          709.8382322269913
+        ],
+        "camera": [
+          323.5146966810064,
+          709.8382322269913,
+          2.028727538898865
+        ],
+        "eye": 1.62,
+        "exposure": 0.78,
+        "fog": [
+          40,
+          280
+        ],
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32,
+        "encounter": {
+          "active": false,
+          "t": 0,
+          "duration": 0,
+          "stage": -1,
+          "spawnT": 0,
+          "pausedWarned": false
+        },
+        "enemyTypes": [],
+        "turret": {
+          "active": false,
+          "shots": 0,
+          "events": []
+        },
+        "doors": [
+          {
+            "id": "front",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "bio_lab",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_access",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_security",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency_exit",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          }
+        ]
+      }
+    },
+    {
+      "label": "03-exterior-approach",
+      "kind": "quiet-warm",
+      "first": {
+        "frames": 21,
+        "p95": 54.1,
+        "worst": 54.6,
+        "counters": {
+          "shadowRefresh": 7
+        }
+      },
+      "frames": 64,
+      "p95": 36.4,
+      "p99": 37,
+      "worst": 37,
+      "renderMedian": 16.6,
+      "renderP95": 25,
+      "counters": {
+        "shadowRefresh": 15
+      },
+      "labTotalMs": 2.3000000044703484,
+      "labMaxMs": 0.19999999552965164,
+      "programs": 44,
+      "render": {
+        "calls": 459,
+        "triangles": 293238,
+        "points": 1060,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1435,
+        "textures": 21
+      },
+      "hitches": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "state": {
+        "mission": "power_through",
+        "phase": "MOVE_R1",
+        "player": [
+          360,
+          574
+        ],
+        "camera": [
+          360,
+          574,
+          1.6460645661503415
+        ],
+        "eye": 1.62,
+        "exposure": 0.78,
+        "fog": [
+          40,
+          280
+        ],
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32,
+        "encounter": {
+          "active": false,
+          "t": 0,
+          "duration": 0,
+          "stage": -1,
+          "spawnT": 0,
+          "pausedWarned": false
+        },
+        "enemyTypes": [],
+        "turret": {
+          "active": false,
+          "shots": 0,
+          "events": []
+        },
+        "doors": [
+          {
+            "id": "front",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "bio_lab",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_access",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_security",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency_exit",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          }
+        ]
+      }
+    },
+    {
+      "label": "04-front-entrance",
+      "kind": "quiet-warm",
+      "first": {
+        "frames": 21,
+        "p95": 36.5,
+        "worst": 37.5,
+        "counters": {
+          "shadowRefresh": 6
+        }
+      },
+      "frames": 65,
+      "p95": 36.5,
+      "p99": 53.2,
+      "worst": 53.2,
+      "renderMedian": 17.5,
+      "renderP95": 23.3,
+      "counters": {
+        "shadowRefresh": 19
+      },
+      "labTotalMs": 3.3000000044703484,
+      "labMaxMs": 0.20000000298023224,
+      "programs": 44,
+      "render": {
+        "calls": 397,
+        "triangles": 291598,
+        "points": 1060,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1435,
+        "textures": 21
+      },
+      "hitches": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "state": {
+        "mission": "power_through",
+        "phase": "MOVE_R1",
+        "player": [
+          360,
+          611.2666666666817
+        ],
+        "camera": [
+          360,
+          611.2666666666817,
+          1.705689024129774
+        ],
+        "eye": 1.62,
+        "exposure": 0.78,
+        "fog": [
+          40,
+          280
+        ],
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32,
+        "encounter": {
+          "active": false,
+          "t": 0,
+          "duration": 0,
+          "stage": -1,
+          "spawnT": 0,
+          "pausedWarned": false
+        },
+        "enemyTypes": [],
+        "turret": {
+          "active": false,
+          "shots": 0,
+          "events": []
+        },
+        "doors": [
+          {
+            "id": "front",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "bio_lab",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_access",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_security",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency_exit",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          }
+        ]
+      }
+    },
+    {
+      "label": "05-main-hall",
+      "kind": "quiet-warm",
+      "first": {
+        "frames": 20,
+        "p95": 18.4,
+        "worst": 18.8,
+        "counters": {
+          "shadowRefresh": 4
+        }
+      },
+      "frames": 65,
+      "p95": 18.4,
+      "p99": 18.8,
+      "worst": 18.8,
+      "renderMedian": 11.2,
+      "renderP95": 14.5,
+      "counters": {
+        "shadowRefresh": 12
+      },
+      "labTotalMs": 1.2999999970197678,
+      "labMaxMs": 0.10000000149011612,
+      "programs": 44,
+      "render": {
+        "calls": 271,
+        "triangles": 225108,
+        "points": 1060,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1435,
+        "textures": 21
+      },
+      "hitches": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "state": {
+        "mission": "power_through",
+        "phase": "MOVE_R1",
+        "player": [
+          360,
+          632.2400000000234
+        ],
+        "camera": [
+          360,
+          632.2400000000234,
+          1.6199968279987476
+        ],
+        "eye": 1.62,
+        "exposure": 0.78,
+        "fog": [
+          40,
+          280
+        ],
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32,
+        "encounter": {
+          "active": false,
+          "t": 0,
+          "duration": 0,
+          "stage": -1,
+          "spawnT": 0,
+          "pausedWarned": false
+        },
+        "enemyTypes": [],
+        "turret": {
+          "active": false,
+          "shots": 0,
+          "events": []
+        },
+        "doors": [
+          {
+            "id": "front",
+            "locked": false,
+            "openT": 0.008494621632521224,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "bio_lab",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_access",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_security",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency_exit",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          }
+        ]
+      }
+    },
+    {
+      "label": "06-vault",
+      "kind": "quiet-warm",
+      "first": {
+        "frames": 20,
+        "p95": 18.5,
+        "worst": 18.8,
+        "counters": {
+          "shadowRefresh": 4
+        }
+      },
+      "frames": 64,
+      "p95": 18.5,
+      "p99": 18.8,
+      "worst": 18.8,
+      "renderMedian": 7.7,
+      "renderP95": 11.8,
+      "counters": {
+        "shadowRefresh": 11
+      },
+      "labTotalMs": 1.7999999970197678,
+      "labMaxMs": 0.10000000149011612,
+      "programs": 46,
+      "render": {
+        "calls": 236,
+        "triangles": 228186,
+        "points": 1060,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1470,
+        "textures": 23
+      },
+      "hitches": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "state": {
+        "mission": "sample_zero",
+        "phase": "M3_REACH_SECURITY",
+        "player": [
+          360,
+          673.2333333333733
+        ],
+        "camera": [
+          360,
+          673.2333333333733,
+          1.6199963559780695
+        ],
+        "eye": 1.62,
+        "exposure": 0.78,
+        "fog": [
+          40,
+          280
+        ],
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32,
+        "encounter": {
+          "active": false,
+          "t": 0,
+          "duration": 0,
+          "stage": -1,
+          "spawnT": 0,
+          "pausedWarned": false
+        },
+        "enemyTypes": [
+          "drone",
+          "drone",
+          "drone",
+          "drone"
+        ],
+        "turret": {
+          "active": false,
+          "shots": 0,
+          "events": []
+        },
+        "doors": [
+          {
+            "id": "front",
+            "locked": false,
+            "openT": 2.5650067081342633e-16,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "bio_lab",
+            "locked": false,
+            "openT": 0.04162751028193301,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_access",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_security",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency_exit",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          }
+        ]
+      }
+    }
+  ],
+  "captures": [
+    {
+      "id": "01-exterior-far",
+      "mission": "power_through",
+      "phase": "MOVE_R1",
+      "player": [
+        300,
+        702
+      ],
+      "camera": [
+        300,
+        702,
+        6.238698501586915
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "enemyTypes": [],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        }
+      ]
+    },
+    {
+      "id": "02-exterior-near",
+      "mission": "power_through",
+      "phase": "MOVE_R1",
+      "player": [
+        323.5146966810064,
+        709.8382322269913
+      ],
+      "camera": [
+        323.5146966810064,
+        709.8382322269913,
+        2.028727525965162
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "enemyTypes": [],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        }
+      ]
+    },
+    {
+      "id": "03-exterior-approach",
+      "mission": "power_through",
+      "phase": "MOVE_R1",
+      "player": [
+        360,
+        574
+      ],
+      "camera": [
+        360,
+        574,
+        1.6460645661503381
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "enemyTypes": [],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        }
+      ]
+    },
+    {
+      "id": "04-front-entrance",
+      "mission": "power_through",
+      "phase": "MOVE_R1",
+      "player": [
+        360,
+        611.2666666666817
+      ],
+      "camera": [
+        360,
+        611.2666666666817,
+        1.705689021580895
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "enemyTypes": [],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        }
+      ]
+    },
+    {
+      "id": "05-main-hall",
+      "mission": "power_through",
+      "phase": "MOVE_R1",
+      "player": [
+        360,
+        632.2400000000234
+      ],
+      "camera": [
+        360,
+        632.2400000000234,
+        1.6199971298545768
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "enemyTypes": [],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": false,
+          "openT": 0.008041575145453426,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        }
+      ]
+    },
+    {
+      "id": "06-vault",
+      "mission": "sample_zero",
+      "phase": "M3_REACH_SECURITY",
+      "player": [
+        360,
+        673.2333333333733
+      ],
+      "camera": [
+        360,
+        673.2333333333733,
+        1.6199967027526052
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "enemyTypes": [
+        "drone",
+        "drone",
+        "drone",
+        "drone"
+      ],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": false,
+          "openT": 2.428206350367103e-16,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 0.03940737640022992,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

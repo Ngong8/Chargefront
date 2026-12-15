@@ -1,0 +1,27 @@
+M3_MISSION_SELECT firefox after {"drones":[{"x":372,"y":708,"sky":0,"src":"authored","ambient":true},{"x":349,"y":728,"sky":0,"src":"authored","ambient":true},{"x":336,"y":716,"sky":0,"src":"authored","ambient":true},{"x":348,"y":706,"sky":0,"src":"authored","ambient":true}],"runners":0,"total":4,"flag":true,"mission":"sample_zero","phase":"M3_ENTER_LAB","sky":{"max":0,"ever":0}}
+CHECK PASS m3_mission_select
+M3_GARRISON_POSITIONS firefox after {"spots":[[372,708],[349,728],[336,716],[348,706]]}
+CHECK PASS m3_garrison_positions
+M3_RETRY firefox after {"drones":[{"x":372,"y":708,"sky":0,"src":"authored","ambient":true},{"x":349,"y":728,"sky":0,"src":"authored","ambient":true},{"x":336,"y":716,"sky":0,"src":"authored","ambient":true},{"x":348,"y":706,"sky":0,"src":"authored","ambient":true}],"runners":0,"total":4,"flag":true,"mission":"sample_zero","phase":"M3_ENTER_LAB","sky":{"max":0,"ever":0}}
+CHECK PASS m3_retry
+M3_CONTINUE firefox after {"drones":[{"x":349,"y":728,"sky":0,"src":"authored","ambient":true},{"x":336,"y":716,"sky":0,"src":"authored","ambient":true},{"x":348,"y":706,"sky":0,"src":"authored","ambient":true}],"runners":0,"total":3,"flag":true,"mission":"sample_zero","phase":"M3_ENTER_LAB"}
+CHECK PASS m3_continue
+M3_FROM_M2 firefox after {"drones":[{"x":372,"y":708,"sky":0,"src":"authored","ambient":true},{"x":349,"y":728,"sky":0,"src":"authored","ambient":true},{"x":336,"y":716,"sky":0,"src":"authored","ambient":true},{"x":348,"y":706,"sky":0,"src":"authored","ambient":true}],"runners":0,"total":4,"flag":true,"mission":"sample_zero","phase":"M3_ENTER_LAB","sky":{"max":0,"ever":0}}
+CHECK PASS m3_from_m2
+RUNNER_STILL_AVAILABLE firefox after {"ok":true}
+CHECK PASS runner_still_available
+TURRET_LAYOUT firefox after [{"pos":[355,762],"hp":120,"destroyed":false,"active":false,"shots":0},{"pos":[372,764],"hp":120,"destroyed":false,"active":false,"shots":0}]
+CHECK PASS turret_layout
+TURRETS_RESTORED firefox after [{"pos":[355,762],"hp":120,"destroyed":false,"active":true,"shots":0},{"pos":[372,764],"hp":120,"destroyed":false,"active":true,"shots":0}]
+CHECK PASS turrets_restored
+TURRET_BALANCE_AND_PRIORITY firefox after {"hp":268.4000000000001,"focus":"t2","shots":8,"dmg":[14,14,14,14,14,14,14,14],"turretHp":[120,72],"attacks":3}
+CHECK PASS turret_balance_and_priority
+DRONE_PRIORITISES_TURRET firefox after {"focusTurret":true,"hpBefore":[120,72],"hpAfter":[96,0]}
+CHECK PASS drone_prioritises_turret
+TURRET_DESTRUCTION firefox after {"destroyed":{"r0":{"hp":0,"destroyed":true,"active":false},"states":[{"pos":[355,762],"hp":0,"destroyed":true,"active":false,"shots":11},{"pos":[372,764],"hp":120,"destroyed":false,"active":true,"shots":7}],"shotsBefore":11},"afterKill":{"states":[{"pos":[355,762],"hp":0,"destroyed":true,"active":false,"shots":11},{"pos":[372,764],"hp":120,"destroyed":false,"active":true,"shots":10}],"focus0":false}}
+CHECK PASS turret_destruction
+TURRET_DESTROYED_PERSISTS firefox after [{"pos":[355,762],"hp":0,"destroyed":true,"active":false,"shots":11},{"pos":[372,764],"hp":120,"destroyed":false,"active":true,"shots":10}]
+CHECK PASS turret_destroyed_persists
+TURRET_HP_RESET_ON_NEW_RUN firefox after [{"pos":[355,762],"hp":120,"destroyed":false,"active":false,"shots":11},{"pos":[372,764],"hp":120,"destroyed":false,"active":false,"shots":10}]
+CHECK PASS turret_hp_reset_on_new_run
+PASS CP4-D browser firefox after fr3-state

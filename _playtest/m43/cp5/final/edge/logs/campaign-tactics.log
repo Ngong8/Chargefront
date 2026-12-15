@@ -1,0 +1,22 @@
+CAMPAIGN TACTICS edge M3-inactive-until-optional {"active":false,"reason":"inactive","scan":null,"shots":0,"cooldown":0,"target":null,"muzzle":[0,0,0],"lastShot":null}
+CAMPAIGN TACTICS edge native-E-activation-before-emergency {"active":true,"reason":"fired","scan":{"inRange":1,"outOfRange":0,"occluded":0},"shots":2,"cooldown":1.1,"target":"drone","muzzle":[354.11783765107805,759.8828103625874,1.7616616356315429],"lastShot":{"shot":2,"time":4.85,"target":"drone","rawDamage":14,"hpBefore":948.2,"hpAfter":929.3000000000001,"shieldBefore":0,"shieldAfter":0,"markedBefore":0.28333333333333255,"from":[354.11783765107805,759.8828103625874,1.7616616356315429],"to":[350,750,4.1256342096470355],"beam":true}}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ 929.3000000000001
+- 948.3
+
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/campaign-tactics.mjs:22:435 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 929.3000000000001,
+  expected: 948.3,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

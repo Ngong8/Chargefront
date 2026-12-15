@@ -1,0 +1,126 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "case": "moving formation does not trigger false stuck recovery",
+      "plans": 1
+    },
+    {
+      "case": "small moving destination without graph replanning",
+      "plans": 1
+    },
+    {
+      "case": "closed automatic door approach and replan",
+      "end": {
+        "x": 120,
+        "y": 100
+      },
+      "plans": 2
+    },
+    {
+      "case": "wall detour",
+      "end": {
+        "x": 125,
+        "y": 100
+      },
+      "stats": {
+        "plans": 1,
+        "failedPlans": 0,
+        "partialPlans": 0,
+        "queued": 0,
+        "blocked": 0,
+        "projections": 0,
+        "invalidations": 1,
+        "edges": 56,
+        "maxEdges": 56,
+        "maxNodes": 22,
+        "maxExpanded": 15,
+        "planMs": 0.3831999999999951,
+        "maxPlanMs": 0.3831999999999951
+      }
+    },
+    {
+      "case": "solid destination projection",
+      "goal": {
+        "x": 109.4,
+        "y": 100
+      }
+    },
+    {
+      "case": "narrow doorway, live close/open, reversal",
+      "stats": {
+        "plans": 6,
+        "failedPlans": 2,
+        "partialPlans": 4,
+        "queued": 30,
+        "blocked": 0,
+        "projections": 0,
+        "invalidations": 4,
+        "edges": 546,
+        "maxEdges": 152,
+        "maxNodes": 26,
+        "maxExpanded": 21,
+        "planMs": 3.118000000000002,
+        "maxPlanMs": 0.9808999999999983
+      }
+    },
+    {
+      "case": "three actors and repeated interruptions",
+      "stats": {
+        "plans": 30,
+        "failedPlans": 0,
+        "partialPlans": 0,
+        "queued": 30,
+        "blocked": 0,
+        "projections": 0,
+        "invalidations": 30,
+        "edges": 858,
+        "maxEdges": 56,
+        "maxNodes": 22,
+        "maxExpanded": 15,
+        "planMs": 4.910899999999977,
+        "maxPlanMs": 0.8389999999999986
+      }
+    },
+    {
+      "case": "progress watchdog and shared frame budget",
+      "recoveries": 1
+    },
+    {
+      "case": "hard search limits",
+      "nodes": 66,
+      "edges": 202,
+      "expanded": 64
+    },
+    {
+      "case": "actual runtime contact clearance and terrain-step detour",
+      "end": {
+        "x": 120,
+        "y": 100
+      }
+    },
+    {
+      "case": "actual runtime concave prop collector",
+      "end": {
+        "x": 125,
+        "y": 100
+      },
+      "stats": {
+        "plans": 1,
+        "failedPlans": 0,
+        "partialPlans": 0,
+        "queued": 0,
+        "blocked": 0,
+        "projections": 0,
+        "invalidations": 1,
+        "edges": 137,
+        "maxEdges": 137,
+        "maxNodes": 25,
+        "maxExpanded": 19,
+        "planMs": 1.5160999999999945,
+        "maxPlanMs": 1.5160999999999945
+      }
+    }
+  ]
+}
+PASS squad navigation: physical detours, projected goals, door transitions, three actors, reversals, interruptions, watchdog, frame/search budgets and HTML syntax

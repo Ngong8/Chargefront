@@ -1,0 +1,323 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "ammo",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "551dff80232e8571c1cd42bc3f2b8367f49d879ab651298287bcf87fb002b1ee",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "ammoEligibilityMatrix",
+      "pass": true
+    },
+    {
+      "key": "ammoRapidRemote",
+      "pass": true
+    },
+    {
+      "key": "ammoRemoteOrder",
+      "pass": true
+    },
+    {
+      "key": "ammoAimedFullRepeat",
+      "pass": true
+    },
+    {
+      "key": "ammoReloadLifecycle",
+      "pass": true
+    },
+    {
+      "key": "ammoCraftAndNoRefill",
+      "pass": true
+    },
+    {
+      "key": "ammoContinueIntegrity",
+      "pass": true
+    },
+    {
+      "key": "ammoTamperedSaveBounds",
+      "pass": true
+    },
+    {
+      "key": "ammoEndlessContinue",
+      "pass": true
+    }
+  ],
+  "data": {
+    "ammoEligibilityMatrix": {
+      "rows": 24,
+      "failures": 0,
+      "sample": [
+        {
+          "downed": false,
+          "reserve": 0,
+          "cap": 4,
+          "cartridges": 0,
+          "dCart": 0,
+          "dReserve": 0,
+          "notes": "No reserve cartridges to give",
+          "promptOk": false,
+          "promptCode": "no_cartridges",
+          "promptLabel": "NO CARTRIDGES"
+        },
+        {
+          "downed": false,
+          "reserve": 0,
+          "cap": 4,
+          "cartridges": 1,
+          "dCart": 1,
+          "dReserve": 1,
+          "notes": "Gave 1 cartridge to ROOK",
+          "promptOk": true,
+          "promptCode": "eligible",
+          "promptLabel": "[T] GIVE CARTRIDGE (RES 0/4)"
+        },
+        {
+          "downed": false,
+          "reserve": 0,
+          "cap": 4,
+          "cartridges": 5,
+          "dCart": 1,
+          "dReserve": 1,
+          "notes": "Gave 1 cartridge to ROOK",
+          "promptOk": true,
+          "promptCode": "eligible",
+          "promptLabel": "[T] GIVE CARTRIDGE (RES 0/4)"
+        }
+      ]
+    },
+    "ammoRapidRemote": {
+      "res": [
+        3,
+        3,
+        3
+      ],
+      "cart": 0,
+      "caps": [
+        4,
+        4,
+        4
+      ],
+      "notes": [
+        "Gave 1 cartridge to KADE (lowest reserve within 5 m)",
+        "Gave 1 cartridge to ROOK (lowest reserve within 5 m)",
+        "Gave 1 cartridge to KADE (lowest reserve within 5 m)",
+        "Gave 1 cartridge to ROOK (lowest reserve within 5 m)",
+        "Gave 1 cartridge to VEX (lowest reserve within 5 m)",
+        "Gave 1 cartridge to KADE (lowest reserve within 5 m)"
+      ]
+    },
+    "ammoRemoteOrder": {
+      "res": [
+        3,
+        3,
+        3
+      ],
+      "cart": 0,
+      "notes": [
+        "KADE",
+        "ROOK",
+        "VEX",
+        "KADE"
+      ]
+    },
+    "ammoAimedFullRepeat": {
+      "res": [
+        4,
+        0,
+        1
+      ],
+      "cart": 5,
+      "aim": 0
+    },
+    "ammoReloadLifecycle": {
+      "transferDuringReload": {
+        "mid": {
+          "reserve": 2,
+          "cart": 2
+        },
+        "after": {
+          "mag": 50,
+          "reserve": 1,
+          "reloading": false,
+          "cart": 2
+        },
+        "magSize": 50
+      },
+      "downedMidReload": {
+        "downBefore": 2,
+        "downAfter": {
+          "reserve": 2,
+          "mag": 0,
+          "reloading": true
+        },
+        "afterRevive": {
+          "mag": 70,
+          "reserve": 1,
+          "reloading": false
+        },
+        "magSize": 70
+      },
+      "reviveKeepsAmmo": {
+        "mag": 17,
+        "reserve": 3
+      },
+      "combatReloads": {
+        "reloadsDone": 2,
+        "fired": 126,
+        "finalMag": 24,
+        "finalReserve": 0,
+        "magSize": 50,
+        "badDelta": 0,
+        "emptyTicks": 0,
+        "expectedFired": 126
+      }
+    },
+    "ammoCraftAndNoRefill": {
+      "craft": {
+        "cart": 12,
+        "scraps": 84,
+        "crafted": 84
+      },
+      "idle0": {
+        "cart": 12,
+        "res": [
+          0,
+          0,
+          0
+        ]
+      },
+      "idle1": {
+        "cart": 12,
+        "res": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "ammoContinueIntegrity": {
+      "saved": {
+        "cart": 3,
+        "squad": [
+          {
+            "mag": 17,
+            "reserve": 1,
+            "downed": false
+          },
+          {
+            "mag": 0,
+            "reserve": 3,
+            "downed": false
+          },
+          {
+            "mag": 31,
+            "reserve": 0,
+            "downed": true
+          }
+        ]
+      },
+      "restored": {
+        "cart": 3,
+        "squad": [
+          {
+            "mag": 17,
+            "reserve": 1,
+            "downed": false
+          },
+          {
+            "mag": 0,
+            "reserve": 3,
+            "downed": false
+          },
+          {
+            "mag": 31,
+            "reserve": 0,
+            "downed": true
+          }
+        ],
+        "reloading": [
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "ammoTamperedSaveBounds": {
+      "tamper": 1,
+      "bounded": [
+        {
+          "mag": 30,
+          "reserve": 4,
+          "magSize": 30,
+          "cap": 4
+        },
+        {
+          "mag": 0,
+          "reserve": 0,
+          "magSize": 70,
+          "cap": 4
+        },
+        {
+          "mag": 31,
+          "reserve": 2,
+          "magSize": 50,
+          "cap": 4
+        }
+      ]
+    },
+    "ammoEndlessContinue": {
+      "endlessLegit": {
+        "cart": 5,
+        "squad": [
+          {
+            "mag": 17,
+            "reserve": 1,
+            "magSize": 20,
+            "cap": 4
+          },
+          {
+            "mag": 3,
+            "reserve": 3,
+            "magSize": 32,
+            "cap": 4
+          },
+          {
+            "mag": 31,
+            "reserve": 0,
+            "magSize": 50,
+            "cap": 4
+          }
+        ]
+      },
+      "endlessTamper": {
+        "cart": 12,
+        "squad": [
+          {
+            "mag": 20,
+            "reserve": 4,
+            "magSize": 20,
+            "cap": 4
+          },
+          {
+            "mag": 0,
+            "reserve": 0,
+            "magSize": 32,
+            "cap": 4
+          },
+          {
+            "mag": 31,
+            "reserve": 2,
+            "magSize": 50,
+            "cap": 4
+          }
+        ]
+      }
+    }
+  },
+  "passed": true
+}

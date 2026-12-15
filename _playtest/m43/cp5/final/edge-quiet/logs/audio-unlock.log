@@ -1,0 +1,17 @@
+edge after click {"before":{"track":"safe","music":[],"ctx":["suspended"]},"after":{"track":"safe","music":[{"paused":false,"t":0,"vol":0.486,"ready":4}],"ctx":["suspended","running"],"ms":10243},"laterPlaying":1}
+edge after key {"before":{"track":"safe","music":[],"ctx":["suspended"]},"after":{"track":"safe","music":[{"paused":false,"t":0,"vol":0.486,"ready":4}],"ctx":["suspended","suspended"],"ms":10252},"laterPlaying":1}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: click: music time advancing (0)
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/audio-unlock.mjs:65:10 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

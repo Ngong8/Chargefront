@@ -1,0 +1,23 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Only the reviewed CP4-B-P rendering regions may differ from the pre-change candidate
++ actual - expected
+
++ '0600ce7339311686cc371f68b4cfbf41f7a9d7933ace3410f7ff8c81fd5172fb'
+- '82c795a52adc53c8181fd793530d93aec60f23ed6be1d592faec16a1f78339a3'
+
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/render-performance-preservation.mjs:26:8
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '0600ce7339311686cc371f68b4cfbf41f7a9d7933ace3410f7ff8c81fd5172fb',
+  expected: '82c795a52adc53c8181fd793530d93aec60f23ed6be1d592faec16a1f78339a3',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

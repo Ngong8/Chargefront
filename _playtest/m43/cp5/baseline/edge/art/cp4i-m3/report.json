@@ -1,0 +1,271 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "i-m3",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "551dff80232e8571c1cd42bc3f2b8367f49d879ab651298287bcf87fb002b1ee",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "doors",
+      "pass": true
+    },
+    {
+      "key": "without_turrets",
+      "pass": true
+    },
+    {
+      "key": "with_turrets",
+      "pass": true
+    },
+    {
+      "key": "drone_engagement",
+      "pass": false,
+      "message": "The expression evaluated to a falsy value:\n\n  assert(new Set(r.filter(s=>s.target==='drone').map(s=>s.name)).size>=2)\n"
+    },
+    {
+      "key": "hold",
+      "pass": true
+    }
+  ],
+  "data": {
+    "doors": {
+      "beforeOverride": {
+        "locked": false,
+        "open": true,
+        "authorized": false
+      },
+      "doors": [
+        {
+          "id": "lab_security",
+          "base": [
+            360,
+            735
+          ],
+          "locked": false,
+          "open": true
+        },
+        {
+          "id": "lab_access",
+          "base": [
+            360,
+            690
+          ],
+          "locked": true,
+          "open": false
+        }
+      ]
+    },
+    "without_turrets": {
+      "slots": [
+        {
+          "x": 354,
+          "y": 775
+        },
+        {
+          "x": 359,
+          "y": 767
+        },
+        {
+          "x": 366,
+          "y": 773
+        }
+      ],
+      "squad": [
+        {
+          "pos": [
+            353.38148687652,
+            774.2268585956497
+          ],
+          "angle": 1.38507881446841,
+          "hold": {
+            "x": 380,
+            "y": 644
+          },
+          "downed": false
+        },
+        {
+          "pos": [
+            359.31486679315077,
+            767.9446003794523
+          ],
+          "angle": 1.54713024460673,
+          "hold": {
+            "x": 384,
+            "y": 644
+          },
+          "downed": false
+        },
+        {
+          "pos": [
+            366.78751647565804,
+            772.4093626432566
+          ],
+          "angle": 1.7712305160699149,
+          "hold": {
+            "x": 382,
+            "y": 642
+          },
+          "downed": false
+        }
+      ],
+      "turrets": [
+        {
+          "x": 355,
+          "y": 762,
+          "active": false
+        },
+        {
+          "x": 372,
+          "y": 764,
+          "active": false
+        }
+      ]
+    },
+    "with_turrets": {
+      "slots": [
+        {
+          "x": 354,
+          "y": 775
+        },
+        {
+          "x": 359,
+          "y": 767
+        },
+        {
+          "x": 366,
+          "y": 773
+        }
+      ],
+      "squad": [
+        {
+          "pos": [
+            353.38148687652,
+            774.2268585956497
+          ],
+          "angle": 1.38507881446841,
+          "hold": {
+            "x": 380,
+            "y": 644
+          },
+          "downed": false
+        },
+        {
+          "pos": [
+            359.31486679315077,
+            767.9446003794523
+          ],
+          "angle": 1.54713024460673,
+          "hold": {
+            "x": 384,
+            "y": 644
+          },
+          "downed": false
+        },
+        {
+          "pos": [
+            366.78751647565804,
+            772.4093626432566
+          ],
+          "angle": 1.7712305160699149,
+          "hold": {
+            "x": 382,
+            "y": 642
+          },
+          "downed": false
+        }
+      ],
+      "turrets": [
+        {
+          "x": 355,
+          "y": 762,
+          "active": true
+        },
+        {
+          "x": 372,
+          "y": 764,
+          "active": true
+        }
+      ]
+    },
+    "drone_engagement": [],
+    "hold": {
+      "slots": [
+        {
+          "x": 354,
+          "y": 775
+        },
+        {
+          "x": 359,
+          "y": 767
+        },
+        {
+          "x": 366,
+          "y": 773
+        }
+      ],
+      "squad": [
+        {
+          "pos": [
+            353.38148687652,
+            774.2268585956497
+          ],
+          "angle": 1.3682402014865478,
+          "hold": {
+            "x": 353.38148687652,
+            "y": 774.2268585956497
+          },
+          "downed": false
+        },
+        {
+          "pos": [
+            359.31486679315077,
+            767.9446003794523
+          ],
+          "angle": 1.544394917550076,
+          "hold": {
+            "x": 359.31486679315077,
+            "y": 767.9446003794523
+          },
+          "downed": false
+        },
+        {
+          "pos": [
+            366.78751647565804,
+            772.4093626432566
+          ],
+          "angle": 1.7904014405105697,
+          "hold": {
+            "x": 366.78751647565804,
+            "y": 772.4093626432566
+          },
+          "downed": false
+        }
+      ],
+      "turrets": [
+        {
+          "x": 355,
+          "y": 762,
+          "active": true
+        },
+        {
+          "x": 372,
+          "y": 764,
+          "active": true
+        }
+      ]
+    },
+    "marks": [
+      {
+        "key": "engagement",
+        "start": 24.729,
+        "end": 30.14
+      }
+    ]
+  },
+  "passed": false
+}

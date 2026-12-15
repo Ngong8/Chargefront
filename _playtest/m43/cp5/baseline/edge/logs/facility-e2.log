@@ -1,0 +1,26 @@
+REGION edge 01-exterior-far quiet-warm {"frames":65,"p95":36.4,"worst":53.8,"links":0,"geometry":0,"materials":0}
+REGION edge 02-exterior-near quiet-warm {"frames":64,"p95":36.4,"worst":36.9,"links":0,"geometry":0,"materials":0}
+REGION edge 03-exterior-approach quiet-warm {"frames":64,"p95":36.4,"worst":37,"links":0,"geometry":0,"materials":0}
+REGION edge 04-front-entrance quiet-warm {"frames":65,"p95":36.5,"worst":53.2,"links":0,"geometry":0,"materials":0}
+REGION edge 05-main-hall quiet-warm {"frames":65,"p95":18.4,"worst":18.8,"links":0,"geometry":0,"materials":0}
+REGION edge 06-vault quiet-warm {"frames":64,"p95":18.5,"worst":18.8,"links":0,"geometry":0,"materials":0}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: 07-decontamination: geometriesCreated
+
+5 !== 0
+
+    at metrics (file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/facility-e2.mjs:14:204)
+    at async steady (file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/facility-e2.mjs:19:393)
+    at async file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/facility-e2.mjs:26:157 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 5,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

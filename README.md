@@ -6,6 +6,16 @@
 
 Built with [LittleJS](https://github.com/KilledByAPixel/LittleJS) + [Three.js](https://github.com/mrdoob/three.js). No build step or game dependencies to install — keep `chargefront.html` and the `src/` folder together and open the HTML file to play.
 
+## Milestone 4.3 CP5 candidate (7 December 2026, owner verification pending)
+
+CP5 is a finishing pass on top of the accepted CP4 build. Report: [MILESTONE-4.3-CP5.md](MILESTONE-4.3-CP5.md); manual guide: [MILESTONE-4.3-CP5-OWNER-VERIFICATION-GUIDE.md](MILESTONE-4.3-CP5-OWNER-VERIFICATION-GUIDE.md). Changes in the candidate:
+
+- **Extraction cinematic (owner amendment).** The camera settles on the transport before anyone boards; eligible survivors then walk in one after another on the near side of the hull; lift-off waits for the last boarder. The emergency-recovery suppression pulse now fires once at the boarding approach, before anyone is aboard; voluntary extraction still has no pulse. Trial length 7.0 s (nobody to recover) to about 10.9 s (three squadmates and the Commander).
+- **Squad spacing.** A squadmate no longer sidesteps onto, or through, a teammate, and squadmates walking into each other pass side by side (relay defence crowding).
+- **Enemy projectiles** (drone shots, acid) release their GPU geometry when they disappear, so long Endless sessions no longer accumulate it.
+
+The CP4 description below still describes everything else.
+
 ## Current build: Milestone 4.3 CP4 (closed 6 December 2026)
 
 **Status.** The owner completed manual playtesting on 6 December 2026 and accepted the CP4-M-R6 build, including every CP4 refinement from CP4-B through CP4-M-R6. The CP4 refinement phase is closed. No further gameplay, visual, audio or balance refinement is authorised, and CP5 has not started. The closure record, regression results, test reconciliation and proposed commit scope are in [MILESTONE-4.3-CP4-CLOSURE.md](MILESTONE-4.3-CP4-CLOSURE.md). Asset provenance gaps are listed in [PRE-RELEASE-LICENSING-CHECKLIST.md](PRE-RELEASE-LICENSING-CHECKLIST.md). Nothing from CP4 is committed or pushed yet.

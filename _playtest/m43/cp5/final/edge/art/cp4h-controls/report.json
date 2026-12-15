@@ -1,0 +1,178 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "h-controls",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "afc4fc49ab79cceb478ed97350591d402c65c2204878a6977cc5d5955bdfb13b",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "pause",
+      "pass": true
+    },
+    {
+      "key": "hidden_tab_clock",
+      "pass": true
+    },
+    {
+      "key": "skip",
+      "pass": true
+    },
+    {
+      "key": "eligibility",
+      "pass": true
+    }
+  ],
+  "data": {
+    "pause": {
+      "a": {
+        "kind": "campaign_epilogue",
+        "t": 1.3142999999970193,
+        "duration": 10.35,
+        "paused": true,
+        "survivors": [
+          "ROOK",
+          "VEX"
+        ],
+        "commander": true,
+        "modelVisible": true,
+        "frames": 60,
+        "prepared": true,
+        "lift": 6.35,
+        "boardEnd": 5.949999999999999,
+        "pulseTime": null,
+        "suppressedCount": null
+      },
+      "b": {
+        "kind": "campaign_epilogue",
+        "t": 1.3142999999970193,
+        "duration": 10.35,
+        "paused": true,
+        "survivors": [
+          "ROOK",
+          "VEX"
+        ],
+        "commander": true,
+        "modelVisible": true,
+        "frames": 86,
+        "prepared": true,
+        "lift": 6.35,
+        "boardEnd": 5.949999999999999,
+        "pulseTime": null,
+        "suppressedCount": null
+      }
+    },
+    "hidden_tab_clock": {
+      "c": {
+        "kind": "campaign_epilogue",
+        "t": 1.3142999999970193,
+        "duration": 10.35,
+        "paused": false,
+        "survivors": [
+          "ROOK",
+          "VEX"
+        ],
+        "commander": true,
+        "modelVisible": true,
+        "frames": 88,
+        "prepared": true,
+        "lift": 6.35,
+        "boardEnd": 5.949999999999999,
+        "pulseTime": null,
+        "suppressedCount": null
+      },
+      "d": {
+        "kind": "campaign_epilogue",
+        "t": 1.3142999999970193,
+        "duration": 10.35,
+        "paused": false,
+        "survivors": [
+          "ROOK",
+          "VEX"
+        ],
+        "commander": true,
+        "modelVisible": true,
+        "frames": 115,
+        "prepared": true,
+        "lift": 6.35,
+        "boardEnd": 5.949999999999999,
+        "pulseTime": null,
+        "suppressedCount": null
+      }
+    },
+    "skip": {
+      "mode": "campaign",
+      "success": true,
+      "missionId": "break_contact",
+      "origin": "new_campaign",
+      "fullCampaign": true,
+      "title": "CAMPAIGN COMPLETE",
+      "identity": "MISSION 4 / BREAK CONTACT",
+      "summary": "DNA SAMPLE EXTRACTED — SQUAD ABOARD",
+      "scope": "Recorded operation totals · 1 mission",
+      "stats": [
+        {
+          "id": "time",
+          "label": "Operation time",
+          "value": "3:54"
+        },
+        {
+          "id": "kills",
+          "label": "Hostile eliminations",
+          "value": "13"
+        },
+        {
+          "id": "cartridges",
+          "label": "Cartridges crafted",
+          "value": "4"
+        },
+        {
+          "id": "medkits",
+          "label": "Medkits crafted",
+          "value": "2"
+        }
+      ],
+      "totals": {
+        "activeSeconds": 234.20000000000016,
+        "kills": 13,
+        "cartridgesCrafted": 4,
+        "medkitsCrafted": 2
+      },
+      "chapters": [
+        {
+          "missionId": "break_contact",
+          "kills": 13,
+          "activeSeconds": 234.20000000000016,
+          "cartridgesCrafted": 4,
+          "medkitsCrafted": 2,
+          "mainCompleted": 5,
+          "optionalCount": 0,
+          "success": true,
+          "number": 4,
+          "name": "BREAK CONTACT",
+          "mainTotal": 5,
+          "optionalTotal": 0
+        }
+      ],
+      "notes": [
+        "Campaign run — use Mission Select to replay unlocked operations.",
+        "Earlier statistics are unavailable in this checkpoint; totals cover recorded missions only.",
+        "Eliminations include all neutralized hostiles, including squad support and hostile detonations."
+      ],
+      "replay": false,
+      "selectMission": true
+    },
+    "eligibility": {
+      "duringWave": true,
+      "remote": true,
+      "underThreshold": true,
+      "downedSquad": true,
+      "milestone": 50
+    }
+  },
+  "passed": true
+}

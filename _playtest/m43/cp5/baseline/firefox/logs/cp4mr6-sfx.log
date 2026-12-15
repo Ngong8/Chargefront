@@ -1,0 +1,20 @@
+PASS generated files {"AcidImpact0.wav":[0.45,-6.4,-21.5],"AcidImpact1.wav":[0.45,-6.3,-21.5],"AmbushAlert.wav":[1.25,-5.2,-13.2]}
+NOMENUWIND firefox after {"requests":[{"k":"uiClick","v":0.5,"p":0,"pos":false,"t":7417},{"k":"uiClick","v":0.5,"p":0,"pos":false,"t":8302}],"windFile":false}
+CHECK PASS noMenuWind
+DECODED firefox after {"cartridgeGive":3,"acidImpact":2,"runnerArm":3,"tunnelerArm":2,"ambushAlert":1}
+CHECK PASS decoded
+TGIVECARTRIDGE firefox after {"give":[{"k":"cartridgeGive","v":0.7,"p":1.0265,"pos":false,"t":32093}],"started":1}
+CHECK PASS tGiveCartridge
+ACIDIMPACT firefox after {"acid":[{"k":"acidImpact","v":0.66,"p":1.0255,"pos":false,"t":33336},{"k":"acidImpact","v":0.66,"p":0.9837,"pos":false,"t":35857},{"k":"acidImpact","v":0.66,"p":0.9821,"pos":false,"t":38416}]}
+CHECK PASS acidImpact
+RUNNERARM firefox after {"arm":[{"k":"runnerArm","v":0.7,"p":1,"pos":false,"t":40391}]}
+CHECK PASS runnerArm
+TUNNELERARM firefox after {"tarm":[{"k":"tunnelerArm","v":0.7,"p":1,"pos":false,"t":47036}]}
+CHECK PASS tunnelerArm
+AMBUSH firefox after {"alert":[{"k":"ambushAlert","v":0.9,"p":0,"pos":false,"t":53440}],"give":[],"roar":1}
+CHECK PASS ambush
+MODES firefox after {"modes":{"music":{"cartridgeGive":false,"acidImpact":false,"runnerArm":false,"tunnelerArm":false,"ambushAlert":false},"highlights":{"cartridgeGive":true,"acidImpact":false,"runnerArm":true,"tunnelerArm":true,"ambushAlert":true},"full":{"cartridgeGive":true,"acidImpact":true,"runnerArm":true,"tunnelerArm":true,"ambushAlert":true}},"priority":{"cartridgeGive":3,"acidImpact":1,"runnerArm":3,"tunnelerArm":3,"ambushAlert":3}}
+CHECK PASS modes
+PAGEERRORS firefox after []
+CHECK PASS pageErrors
+PASS CP4-D browser firefox after cp4mr6

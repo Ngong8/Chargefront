@@ -1,0 +1,60 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "r1-relay-pressure",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "897f08a09892d1c70de038cbc392a5fe01b59573e2b5d83e2f82acc4ee268a8f",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "native-multi-approach-attacks",
+      "pass": true
+    }
+  ],
+  "data": {
+    "native-multi-approach-attacks": {
+      "first": "[{\"x\":191.1418070123307,\"y\":569.2597485145236},{\"x\":213.48528137423858,\"y\":566.5147186257615},{\"x\":209.94974746830584,\"y\":570.0502525316941}]",
+      "changes": 0,
+      "minPair": 3.704767123125445,
+      "maxStep": 0.977600000000088,
+      "inSolid": 0,
+      "last": [
+        {
+          "x": 190.73594771456487,
+          "y": 569.9907006785428
+        },
+        {
+          "x": 207.25473750738007,
+          "y": 558.0971473546067
+        },
+        {
+          "x": 206.74054054168073,
+          "y": 568.0162224869977
+        }
+      ],
+      "samples": 139,
+      "attacks": [
+        7,
+        7,
+        7,
+        0
+      ],
+      "alive": [
+        true,
+        true,
+        true
+      ],
+      "endErrors": [
+        0.8360698748712951,
+        10.938812963161382,
+        3.3921781248184084
+      ],
+      "phase": "DEFEND_R1"
+    }
+  },
+  "passed": true
+}

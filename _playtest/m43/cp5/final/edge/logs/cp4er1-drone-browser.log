@@ -1,0 +1,6 @@
+ACTUAL-DRONE-MOTION-AND-ARC edge after {"distances":[0.13333333333332575,0.07999999999998408],"ratio":0.5999999999999147,"baseSpeed":8,"transient":{"slow":1.9833333333333334,"stun":0},"hit":{"id":1,"kind":"enemy","mechanism":"hitscan","origin":[400,420,4.981914806365967],"muzzle":[400,420,4.981914806365967],"position":[407.20703125,420,4.981914806365967],"range":72,"primaryDamage":42,"chainTargets":2},"damage":[42,30.23999999999978],"secondaryStun":0.65}
+CHECK FAIL actual-drone-motion-and-arc The expression evaluated to a falsy value:
+
+  assert(Math.abs(r.ratio-.75)<1e-6)
+
+FAIL CP4-D browser edge after r1-drone

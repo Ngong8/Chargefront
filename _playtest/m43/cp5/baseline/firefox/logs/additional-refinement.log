@@ -1,0 +1,20 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ 'Glitch Slap'
+- '"Glitch Slap"'
+
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/additional-refinement.mjs:24:62 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 'Glitch Slap',
+  expected: '"Glitch Slap"',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

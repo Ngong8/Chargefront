@@ -1,0 +1,368 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "r3-celebration",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "551dff80232e8571c1cd42bc3f2b8367f49d879ab651298287bcf87fb002b1ee",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "genuine-49-to-50",
+      "pass": false,
+      "message": "No new SFX voices beyond the existing milestone cue: [\"sampleOnline\",\"accessOk\"]\n+ actual - expected\n\n  [\n    'accessOk',\n+   'sampleOnline'\n  ]\n"
+    },
+    {
+      "key": "no-replay-after-50",
+      "pass": true
+    },
+    {
+      "key": "skip-across-50",
+      "pass": true
+    },
+    {
+      "key": "fresh-run",
+      "pass": true
+    },
+    {
+      "key": "dialogue-text",
+      "pass": true
+    },
+    {
+      "key": "retry",
+      "pass": true
+    },
+    {
+      "key": "dialogue-queue",
+      "pass": true
+    },
+    {
+      "key": "input-live",
+      "pass": true
+    },
+    {
+      "key": "continue",
+      "pass": true
+    },
+    {
+      "key": "reduced-motion",
+      "pass": true
+    },
+    {
+      "key": "frame-cost",
+      "pass": true
+    }
+  ],
+  "data": {
+    "genuine-49-to-50": {
+      "b49": {
+        "m": 49,
+        "plays": 0,
+        "active": false
+      },
+      "timeline": [
+        {
+          "ms": 4,
+          "t": 0.1,
+          "active": true,
+          "beam": false,
+          "ring": true,
+          "rr": false,
+          "light": 6.78,
+          "core": 0.6,
+          "dlg": "extraction_unlocked",
+          "dt": -0.32
+        },
+        {
+          "ms": 143,
+          "t": 0.23,
+          "active": true,
+          "beam": false,
+          "ring": true,
+          "rr": false,
+          "light": 10.25,
+          "core": 0.6,
+          "dlg": "extraction_unlocked",
+          "dt": -0.18
+        },
+        {
+          "ms": 269,
+          "t": 0.37,
+          "active": true,
+          "beam": false,
+          "ring": true,
+          "rr": false,
+          "light": 12.32,
+          "core": 0.6,
+          "dlg": "extraction_unlocked",
+          "dt": -0.05
+        },
+        {
+          "ms": 835,
+          "t": 0.92,
+          "active": true,
+          "beam": true,
+          "ring": true,
+          "rr": true,
+          "light": 3.7,
+          "core": 1.74,
+          "dlg": "extraction_unlocked",
+          "dt": 0.5
+        },
+        {
+          "ms": 953,
+          "t": 0.98,
+          "active": true,
+          "beam": true,
+          "ring": true,
+          "rr": true,
+          "light": 3.7,
+          "core": 1.86,
+          "dlg": "extraction_unlocked",
+          "dt": 0.57
+        },
+        {
+          "ms": 1076,
+          "t": 1.03,
+          "active": true,
+          "beam": true,
+          "ring": true,
+          "rr": true,
+          "light": 3.7,
+          "core": 1.94,
+          "dlg": "extraction_unlocked",
+          "dt": 0.62
+        },
+        {
+          "ms": 1627,
+          "t": 1.62,
+          "active": true,
+          "beam": true,
+          "ring": false,
+          "rr": true,
+          "light": 3.7,
+          "core": 2.07,
+          "dlg": "extraction_unlocked",
+          "dt": 1.2
+        },
+        {
+          "ms": 1755,
+          "t": 1.75,
+          "active": true,
+          "beam": true,
+          "ring": false,
+          "rr": true,
+          "light": 3.7,
+          "core": 1.89,
+          "dlg": "extraction_unlocked",
+          "dt": 1.33
+        },
+        {
+          "ms": 1879,
+          "t": 1.87,
+          "active": true,
+          "beam": true,
+          "ring": false,
+          "rr": false,
+          "light": 3.7,
+          "core": 1.67,
+          "dlg": "extraction_unlocked",
+          "dt": 1.45
+        },
+        {
+          "ms": 1994,
+          "t": 1.98,
+          "active": true,
+          "beam": true,
+          "ring": false,
+          "rr": false,
+          "light": 3.7,
+          "core": 1.42,
+          "dlg": "extraction_unlocked",
+          "dt": 1.57
+        },
+        {
+          "ms": 2416,
+          "t": -1,
+          "active": false,
+          "beam": false,
+          "ring": false,
+          "rr": false,
+          "light": 3.7,
+          "core": 0.6,
+          "dlg": "extraction_unlocked",
+          "dt": 2
+        }
+      ],
+      "after": {
+        "c": {
+          "t": -1,
+          "active": false,
+          "plays": 1,
+          "reduced": false,
+          "dialogue": {
+            "source": "extraction_unlocked",
+            "lines": [
+              "VEX: DNA threshold reached. Extraction is now available.",
+              "ROOK: Your call, Commander. We can pull out or keep fighting."
+            ],
+            "t": 2.499999999999996
+          },
+          "fx": {
+            "beam": false,
+            "beamOpacity": 0,
+            "relayRing": false,
+            "vialRing": false,
+            "inScene": true
+          },
+          "vialLight": 3.0713940483727753,
+          "coreEmissive": 0.6
+        },
+        "m": 50,
+        "s": 678,
+        "p": 9,
+        "stacks": "{}",
+        "toast": "DNA MILESTONE 50 — EXTRACTION AVAILABLE AT THE RELAY",
+        "phase": "ENDLESS",
+        "waveActive": false,
+        "vialLight": 3.0713940483727753
+      },
+      "rewardModel": {
+        "exp": {
+          "scrap": 12,
+          "cells": 1
+        },
+        "gene": "CORE OVERRIDE"
+      },
+      "before": {
+        "s": 666,
+        "p": 8,
+        "stacks": "{}"
+      },
+      "sfxDuring": [
+        "sampleOnline",
+        "accessOk"
+      ]
+    },
+    "no-replay-after-50": {
+      "p1": 1,
+      "d1": 2.5166666666666626,
+      "p2": 1,
+      "p3": 1,
+      "active": false,
+      "m": 61,
+      "dialogue": {
+        "source": "extraction_unlocked",
+        "lines": [
+          "VEX: DNA threshold reached. Extraction is now available.",
+          "ROOK: Your call, Commander. We can pull out or keep fighting."
+        ],
+        "t": 4.7499999999999885
+      }
+    },
+    "skip-across-50": {
+      "pre": 1,
+      "post": 2,
+      "m": 52,
+      "active": true
+    },
+    "fresh-run": {
+      "reset": {
+        "active": false,
+        "t": -1,
+        "fx": null,
+        "dialogue": null
+      },
+      "mid": 0,
+      "after": 1
+    },
+    "dialogue-text": {
+      "lines": [
+        "VEX: DNA threshold reached. Extraction is now available.",
+        "ROOK: Your call, Commander. We can pull out or keep fighting."
+      ]
+    },
+    "retry": {
+      "reset": {
+        "active": false,
+        "t": -1,
+        "fx": null,
+        "dialogue": null
+      },
+      "mid": 0,
+      "after": 1,
+      "m": 50
+    },
+    "dialogue-queue": {
+      "lines": [
+        "KADE: Another important line.",
+        "VEX: DNA threshold reached. Extraction is now available.",
+        "ROOK: Your call, Commander. We can pull out or keep fighting."
+      ],
+      "t": 1.2000000000000006
+    },
+    "input-live": {
+      "inputBefore": {
+        "x": 415,
+        "y": 400,
+        "mag": 50,
+        "active": true
+      },
+      "inputAfter": {
+        "x": 415.5,
+        "y": 400,
+        "mag": 48,
+        "active": true
+      }
+    },
+    "continue": {
+      "m49": 49,
+      "c49": {
+        "plays": 0,
+        "active": false,
+        "dialogue": null
+      },
+      "cb": {
+        "plays": 1,
+        "active": true
+      },
+      "m50": 50,
+      "c50": {
+        "plays": 0,
+        "active": false,
+        "dialogue": null,
+        "fx": null
+      },
+      "c50b": {
+        "active": false,
+        "dialogue": null
+      }
+    },
+    "reduced-motion": {
+      "rmc": {
+        "reduced": true,
+        "active": true,
+        "fx": null,
+        "dialogue": "extraction_unlocked",
+        "plays": 1
+      }
+    },
+    "frame-cost": {
+      "idle": {
+        "avg": 35.62,
+        "p95": 37.2,
+        "max": 54.6
+      },
+      "during": {
+        "avg": 33.69,
+        "p95": 36.8,
+        "max": 73
+      },
+      "stillActiveAtStart": 2
+    }
+  },
+  "passed": false
+}

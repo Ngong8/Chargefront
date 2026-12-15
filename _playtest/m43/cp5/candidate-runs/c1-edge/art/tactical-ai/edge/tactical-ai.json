@@ -1,0 +1,4356 @@
+{
+  "browser": "edge",
+  "states": [
+    {
+      "label": "assigned-Rook-retained",
+      "mission": "dead_signal",
+      "phase": "DEPLOY",
+      "actors": [
+        {
+          "id": 3,
+          "type": "skitter",
+          "role": "flank",
+          "awareness": "ENGAGE",
+          "visible": true,
+          "focus": "ROOK",
+          "lastSeen": {
+            "x": 445,
+            "y": 192
+          },
+          "goal": {
+            "x": 442,
+            "y": 192
+          },
+          "waypoint": {
+            "x": 442,
+            "y": 192
+          },
+          "navMode": "direct",
+          "pos": [
+            445,
+            180,
+            1.3124715089797974
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 1,
+          "navPlans": 2,
+          "advanceReplans": 0,
+          "relayGoal": null,
+          "dead": false
+        }
+      ],
+      "hp": 100,
+      "shield": 56,
+      "solids": 306,
+      "slots": 8
+    },
+    {
+      "label": "downed-target-reacquires-visible-Commander",
+      "mission": "dead_signal",
+      "phase": "DEPLOY",
+      "actors": [
+        {
+          "id": 3,
+          "type": "skitter",
+          "role": "flank",
+          "awareness": "ENGAGE",
+          "visible": true,
+          "focus": "COMMANDER",
+          "lastSeen": {
+            "x": 460,
+            "y": 180
+          },
+          "goal": {
+            "x": 460,
+            "y": 183
+          },
+          "waypoint": {
+            "x": 460,
+            "y": 183
+          },
+          "navMode": "direct",
+          "pos": [
+            445,
+            180,
+            1.3124715089797974
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 3,
+          "navPlans": 3,
+          "advanceReplans": 0,
+          "relayGoal": null,
+          "dead": false
+        }
+      ],
+      "hp": 100,
+      "shield": 56,
+      "solids": 306,
+      "slots": 8
+    },
+    {
+      "label": "ambient-west-wall-not-acquired",
+      "mission": "dead_signal",
+      "phase": "DEPLOY",
+      "actors": [
+        {
+          "id": 4,
+          "type": "skitter",
+          "role": "flank",
+          "awareness": "PATROL",
+          "visible": false,
+          "focus": "COMMANDER",
+          "lastSeen": null,
+          "goal": {
+            "x": 326,
+            "y": 720
+          },
+          "waypoint": {
+            "x": 326,
+            "y": 720
+          },
+          "navMode": "direct",
+          "pos": [
+            326,
+            720,
+            0.14945911020040892
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 2,
+          "navPlans": 2,
+          "advanceReplans": 0,
+          "relayGoal": null,
+          "dead": false
+        }
+      ],
+      "hp": 100,
+      "shield": 56,
+      "solids": 306,
+      "slots": 8
+    },
+    {
+      "label": "last-known-search-without-hidden-tracking",
+      "mission": "dead_signal",
+      "phase": "DEPLOY",
+      "actors": [
+        {
+          "id": 5,
+          "type": "skitter",
+          "role": "flank",
+          "awareness": "SEARCH",
+          "visible": false,
+          "focus": "COMMANDER",
+          "lastSeen": {
+            "x": 360,
+            "y": 768
+          },
+          "goal": {
+            "x": 358.0822978455832,
+            "y": 771.5103302475615
+          },
+          "waypoint": {
+            "x": 358.0822978455832,
+            "y": 771.5103302475615
+          },
+          "navMode": "direct",
+          "pos": [
+            360,
+            768,
+            0
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 4,
+          "navPlans": 3,
+          "advanceReplans": 0,
+          "relayGoal": null,
+          "dead": false
+        }
+      ],
+      "hp": 100,
+      "shield": 56,
+      "solids": 306,
+      "slots": 8
+    },
+    {
+      "label": "drone-reached-Hall-through-front",
+      "mission": "dead_signal",
+      "phase": "M1_INVESTIGATE",
+      "actors": [
+        {
+          "id": 6,
+          "type": "drone",
+          "role": "strafe",
+          "awareness": "ENGAGE",
+          "visible": true,
+          "focus": "COMMANDER",
+          "lastSeen": {
+            "x": 376,
+            "y": 638
+          },
+          "goal": {
+            "x": 376,
+            "y": 638
+          },
+          "waypoint": {
+            "x": 376,
+            "y": 638
+          },
+          "navMode": "direct",
+          "pos": [
+            361.05089780582796,
+            620.2721199972066,
+            3.320420889768183
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 31,
+          "navPlans": 18,
+          "advanceReplans": 0,
+          "relayGoal": null,
+          "dead": false
+        }
+      ],
+      "hp": 100,
+      "shield": 56,
+      "solids": 306,
+      "slots": 8
+    },
+    {
+      "label": "telegraphed-single-melee-hit",
+      "mission": "dead_signal",
+      "phase": "M1_INVESTIGATE",
+      "actors": [
+        {
+          "id": 7,
+          "type": "skitter",
+          "role": "flank",
+          "awareness": "ENGAGE",
+          "visible": true,
+          "focus": "COMMANDER",
+          "lastSeen": {
+            "x": 450,
+            "y": 180
+          },
+          "goal": {
+            "x": 450,
+            "y": 180
+          },
+          "waypoint": {
+            "x": 450,
+            "y": 180
+          },
+          "navMode": "direct",
+          "pos": [
+            451.5,
+            180,
+            1.2565655946731569
+          ],
+          "windup": 0,
+          "attacks": 1,
+          "perceptionChecks": 4,
+          "navPlans": 5,
+          "advanceReplans": 0,
+          "relayGoal": null,
+          "dead": false
+        }
+      ],
+      "hp": 94.6,
+      "shield": 0,
+      "solids": 306,
+      "slots": 8
+    },
+    {
+      "label": "Beta-uphill-engagement",
+      "mission": "power_through",
+      "phase": "MOVE_R1",
+      "actors": [
+        {
+          "id": 8,
+          "type": "shielded",
+          "role": "assault",
+          "awareness": "ENGAGE",
+          "visible": true,
+          "focus": "COMMANDER",
+          "lastSeen": {
+            "x": 238,
+            "y": 736
+          },
+          "goal": {
+            "x": 238,
+            "y": 736
+          },
+          "waypoint": {
+            "x": 238,
+            "y": 736
+          },
+          "navMode": "direct",
+          "pos": [
+            236.3898087086503,
+            733.0096447446376,
+            18.50299441672186
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 10,
+          "navPlans": 8,
+          "advanceReplans": 0,
+          "relayGoal": null,
+          "dead": false
+        }
+      ],
+      "hp": 100,
+      "shield": 56,
+      "solids": 306,
+      "slots": 8
+    },
+    {
+      "label": "Gamma-descent-engagement",
+      "mission": "power_through",
+      "phase": "MOVE_R1",
+      "actors": [
+        {
+          "id": 9,
+          "type": "shielded",
+          "role": "assault",
+          "awareness": "ENGAGE",
+          "visible": true,
+          "focus": "COMMANDER",
+          "lastSeen": {
+            "x": 565,
+            "y": 584
+          },
+          "goal": {
+            "x": 565,
+            "y": 584
+          },
+          "waypoint": {
+            "x": 565,
+            "y": 584
+          },
+          "navMode": "direct",
+          "pos": [
+            560.501362596633,
+            583.3794982891922,
+            1.1443165448061154
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 9,
+          "navPlans": 7,
+          "advanceReplans": 0,
+          "relayGoal": null,
+          "dead": false
+        }
+      ],
+      "hp": 100,
+      "shield": 56,
+      "solids": 306,
+      "slots": 8
+    },
+    {
+      "label": "service-generator-detour",
+      "mission": "sample_zero",
+      "phase": "M3_ENTER_LAB",
+      "actors": [
+        {
+          "id": 10,
+          "type": "skitter",
+          "role": "flank",
+          "awareness": "ENGAGE",
+          "visible": true,
+          "focus": "COMMANDER",
+          "lastSeen": {
+            "x": 442,
+            "y": 766
+          },
+          "goal": {
+            "x": 442,
+            "y": 766
+          },
+          "waypoint": {
+            "x": 437.25,
+            "y": 766.75
+          },
+          "navMode": "detour",
+          "pos": [
+            437.13945778127186,
+            766.7456199766335,
+            0
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 5,
+          "navPlans": 3,
+          "advanceReplans": 0,
+          "relayGoal": null,
+          "dead": false
+        },
+        {
+          "id": 11,
+          "type": "drone",
+          "role": "strafe",
+          "awareness": "PATROL",
+          "visible": false,
+          "focus": "COMMANDER",
+          "lastSeen": null,
+          "goal": {
+            "x": 372,
+            "y": 708
+          },
+          "waypoint": {
+            "x": 372,
+            "y": 708
+          },
+          "navMode": "direct",
+          "pos": [
+            372,
+            708,
+            3.125219786377263
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 4,
+          "navPlans": 2,
+          "advanceReplans": 0,
+          "relayGoal": null,
+          "dead": false
+        },
+        {
+          "id": 12,
+          "type": "drone",
+          "role": "strafe",
+          "awareness": "PATROL",
+          "visible": false,
+          "focus": "COMMANDER",
+          "lastSeen": null,
+          "goal": {
+            "x": 349,
+            "y": 728
+          },
+          "waypoint": {
+            "x": 349,
+            "y": 728
+          },
+          "navMode": "direct",
+          "pos": [
+            349,
+            728,
+            3.0537672196194765
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 4,
+          "navPlans": 3,
+          "advanceReplans": 0,
+          "relayGoal": null,
+          "dead": false
+        },
+        {
+          "id": 13,
+          "type": "drone",
+          "role": "strafe",
+          "awareness": "PATROL",
+          "visible": false,
+          "focus": "COMMANDER",
+          "lastSeen": null,
+          "goal": {
+            "x": 336,
+            "y": 716
+          },
+          "waypoint": {
+            "x": 336,
+            "y": 716
+          },
+          "navMode": "direct",
+          "pos": [
+            336,
+            716,
+            3.364899344976281
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 4,
+          "navPlans": 3,
+          "advanceReplans": 0,
+          "relayGoal": null,
+          "dead": false
+        },
+        {
+          "id": 14,
+          "type": "drone",
+          "role": "strafe",
+          "awareness": "PATROL",
+          "visible": false,
+          "focus": "COMMANDER",
+          "lastSeen": null,
+          "goal": {
+            "x": 348,
+            "y": 706
+          },
+          "waypoint": {
+            "x": 348,
+            "y": 706
+          },
+          "navMode": "direct",
+          "pos": [
+            348,
+            706,
+            3.0337315024839233
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 3,
+          "navPlans": 3,
+          "advanceReplans": 0,
+          "relayGoal": null,
+          "dead": false
+        }
+      ],
+      "hp": 100,
+      "shield": 56,
+      "solids": 306,
+      "slots": 8
+    },
+    {
+      "label": "support-repairs-only-clear-allies",
+      "mission": "sample_zero",
+      "phase": "M3_OVERRIDE",
+      "actors": [
+        {
+          "id": 15,
+          "type": "support",
+          "role": "support",
+          "awareness": "ENGAGE",
+          "visible": true,
+          "focus": "skitter",
+          "lastSeen": {
+            "x": 350,
+            "y": 741
+          },
+          "goal": {
+            "x": 350,
+            "y": 733
+          },
+          "waypoint": {
+            "x": 352.75,
+            "y": 736.45
+          },
+          "navMode": "detour",
+          "pos": [
+            350,
+            738,
+            0
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 3,
+          "navPlans": 2,
+          "advanceReplans": 0,
+          "relayGoal": null,
+          "dead": false
+        },
+        {
+          "id": 16,
+          "type": "skitter",
+          "role": "flank",
+          "awareness": "ENGAGE",
+          "visible": true,
+          "focus": "COMMANDER",
+          "lastSeen": {
+            "x": 360,
+            "y": 760
+          },
+          "goal": {
+            "x": 362.65475466714594,
+            "y": 758.6027607015021
+          },
+          "waypoint": {
+            "x": 362.65475466714594,
+            "y": 758.6027607015021
+          },
+          "navMode": "direct",
+          "pos": [
+            350,
+            741,
+            0
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 3,
+          "navPlans": 3,
+          "advanceReplans": 0,
+          "relayGoal": null,
+          "dead": false
+        }
+      ],
+      "hp": 100,
+      "shield": 56,
+      "solids": 306,
+      "slots": 8
+    },
+    {
+      "label": "M4-north-wall-blocks-sight",
+      "mission": "break_contact",
+      "phase": "M4_BREAK_CONTACT",
+      "actors": [
+        {
+          "id": 17,
+          "type": "skitter",
+          "role": "flank",
+          "awareness": "INVESTIGATE",
+          "visible": false,
+          "focus": "COMMANDER",
+          "lastSeen": null,
+          "goal": {
+            "x": 348,
+            "y": 728
+          },
+          "waypoint": {
+            "x": 352.75,
+            "y": 736.45
+          },
+          "navMode": "detour",
+          "pos": [
+            348,
+            742,
+            0
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 12,
+          "navPlans": 8,
+          "advanceReplans": 0,
+          "relayGoal": null,
+          "dead": false
+        }
+      ],
+      "hp": 100,
+      "shield": 56,
+      "solids": 306,
+      "slots": 8
+    },
+    {
+      "label": "tunneler-cannot-burrow-through-wall",
+      "mission": "break_contact",
+      "phase": "M4_BREAK_CONTACT",
+      "actors": [
+        {
+          "id": 18,
+          "type": "tunneler",
+          "role": "burrow",
+          "awareness": "INVESTIGATE",
+          "visible": false,
+          "focus": "COMMANDER",
+          "lastSeen": null,
+          "goal": {
+            "x": 348,
+            "y": 728
+          },
+          "waypoint": {
+            "x": 352.75,
+            "y": 736.45
+          },
+          "navMode": "detour",
+          "pos": [
+            348,
+            742,
+            0
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 2,
+          "navPlans": 2,
+          "advanceReplans": 0,
+          "relayGoal": null,
+          "dead": false
+        }
+      ],
+      "hp": 100,
+      "shield": 56,
+      "solids": 306,
+      "slots": 8
+    },
+    {
+      "label": "Endless-distinct-role-decisions",
+      "mission": "dead_signal",
+      "phase": "ENDLESS",
+      "actors": [
+        {
+          "id": 0,
+          "type": "spitter",
+          "role": "skirmish",
+          "awareness": "ENGAGE",
+          "visible": true,
+          "focus": "COMMANDER",
+          "lastSeen": {
+            "x": 400,
+            "y": 430
+          },
+          "goal": {
+            "x": 420.4949999999992,
+            "y": 430
+          },
+          "waypoint": {
+            "x": 420.4949999999992,
+            "y": 430
+          },
+          "navMode": "direct",
+          "pos": [
+            416.2699999999991,
+            430,
+            0.5593631629943365
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 3,
+          "navPlans": 2,
+          "advanceReplans": 0,
+          "relayGoal": null,
+          "dead": false
+        },
+        {
+          "id": 1,
+          "type": "drone",
+          "role": "strafe",
+          "awareness": "ENGAGE",
+          "visible": true,
+          "focus": "COMMANDER",
+          "lastSeen": {
+            "x": 400,
+            "y": 430
+          },
+          "goal": {
+            "x": 419.77811992150987,
+            "y": 429.6671798822649
+          },
+          "waypoint": {
+            "x": 419.77811992150987,
+            "y": 429.6671798822649
+          },
+          "navMode": "direct",
+          "pos": [
+            419.77811992150987,
+            429.6671798822649,
+            3.995330598430989
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 2,
+          "navPlans": 3,
+          "advanceReplans": 0,
+          "relayGoal": {
+            "x": 404.4376015698018,
+            "y": 406.6564023547028
+          },
+          "dead": false
+        },
+        {
+          "id": 2,
+          "type": "screecher",
+          "role": "orbit",
+          "awareness": "ENGAGE",
+          "visible": true,
+          "focus": "COMMANDER",
+          "lastSeen": {
+            "x": 400,
+            "y": 430
+          },
+          "goal": {
+            "x": 400,
+            "y": 449.0999999999999
+          },
+          "waypoint": {
+            "x": 400,
+            "y": 449.0999999999999
+          },
+          "navMode": "direct",
+          "pos": [
+            400,
+            449.0999999999999,
+            8.053009842217062
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 2,
+          "navPlans": 2,
+          "advanceReplans": 0,
+          "relayGoal": {
+            "x": 400,
+            "y": 408
+          },
+          "dead": false
+        },
+        {
+          "id": 3,
+          "type": "artillery",
+          "role": "stand-off",
+          "awareness": "ENGAGE",
+          "visible": true,
+          "focus": "COMMANDER",
+          "lastSeen": {
+            "x": 400,
+            "y": 430
+          },
+          "goal": {
+            "x": 400,
+            "y": 467.2124999999999
+          },
+          "waypoint": {
+            "x": 400,
+            "y": 467.2124999999999
+          },
+          "navMode": "direct",
+          "pos": [
+            400,
+            467.2124999999999,
+            3.2254539418220514
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 2,
+          "navPlans": 2,
+          "advanceReplans": 0,
+          "relayGoal": {
+            "x": 400,
+            "y": 408
+          },
+          "dead": false
+        },
+        {
+          "id": 4,
+          "type": "brute",
+          "role": "assault",
+          "awareness": "ENGAGE",
+          "visible": true,
+          "focus": "COMMANDER",
+          "lastSeen": {
+            "x": 400,
+            "y": 430
+          },
+          "goal": {
+            "x": 400,
+            "y": 430
+          },
+          "waypoint": {
+            "x": 400,
+            "y": 430
+          },
+          "navMode": "direct",
+          "pos": [
+            384.46365442271076,
+            437.08012422765785,
+            1.137547955993145
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 2,
+          "navPlans": 2,
+          "advanceReplans": 0,
+          "relayGoal": {
+            "x": 396.4222912360003,
+            "y": 407.1554175279993
+          },
+          "dead": false
+        },
+        {
+          "id": 5,
+          "type": "skitter",
+          "role": "flank",
+          "awareness": "ENGAGE",
+          "visible": true,
+          "focus": "COMMANDER",
+          "lastSeen": {
+            "x": 400,
+            "y": 430
+          },
+          "goal": {
+            "x": 398.10590904650337,
+            "y": 432.3264607153103
+          },
+          "waypoint": {
+            "x": 398.10590904650337,
+            "y": 432.3264607153103
+          },
+          "navMode": "direct",
+          "pos": [
+            390.86371174110246,
+            422.7896882508018,
+            0.004340657349798185
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 3,
+          "navPlans": 2,
+          "advanceReplans": 0,
+          "relayGoal": null,
+          "dead": false
+        }
+      ],
+      "hp": 100,
+      "shield": 100,
+      "solids": 47,
+      "slots": 8
+    },
+    {
+      "label": "drone-telegraph-produces-projectile",
+      "mission": "dead_signal",
+      "phase": "ENDLESS",
+      "actors": [
+        {
+          "id": 6,
+          "type": "drone",
+          "role": "strafe",
+          "awareness": "ENGAGE",
+          "visible": true,
+          "focus": "COMMANDER",
+          "lastSeen": {
+            "x": 400,
+            "y": 430
+          },
+          "goal": {
+            "x": 419.77811992150987,
+            "y": 429.6671798822649
+          },
+          "waypoint": {
+            "x": 419.77811992150987,
+            "y": 429.6671798822649
+          },
+          "navMode": "direct",
+          "pos": [
+            419.77811992150987,
+            429.6671798822649,
+            4.035912948214139
+          ],
+          "windup": 0,
+          "attacks": 1,
+          "perceptionChecks": 3,
+          "navPlans": 3,
+          "advanceReplans": 0,
+          "relayGoal": {
+            "x": 404.4376015698018,
+            "y": 406.6564023547028
+          },
+          "dead": false
+        }
+      ],
+      "hp": 100,
+      "shield": 100,
+      "solids": 47,
+      "slots": 8
+    },
+    {
+      "label": "tunneler-visible-reposition-fairness",
+      "mission": "dead_signal",
+      "phase": "ENDLESS",
+      "actors": [
+        {
+          "id": 7,
+          "type": "tunneler",
+          "role": "burrow",
+          "awareness": "ENGAGE",
+          "visible": true,
+          "focus": "COMMANDER",
+          "lastSeen": {
+            "x": 400,
+            "y": 430
+          },
+          "goal": {
+            "x": 400,
+            "y": 430
+          },
+          "waypoint": {
+            "x": 400,
+            "y": 430
+          },
+          "navMode": "direct",
+          "pos": [
+            403.5999999999997,
+            430,
+            0.21436793506145216
+          ],
+          "windup": 0,
+          "attacks": 0,
+          "perceptionChecks": 2,
+          "navPlans": 1,
+          "advanceReplans": 0,
+          "relayGoal": null,
+          "dead": false
+        }
+      ],
+      "hp": 100,
+      "shield": 100,
+      "solids": 47,
+      "slots": 8
+    }
+  ],
+  "paths": [
+    {
+      "label": "Hall-obstruction-to-front-door",
+      "samples": [
+        {
+          "pos": [
+            398.1121255106618,
+            635.8696152974244
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 400,
+              "y": 600
+            },
+            "navMode": "gateway",
+            "pos": [
+              398.1121255106618,
+              635.8696152974244,
+              3.3935736863663535
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 1,
+            "navPlans": 1,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            398.22425102132365,
+            633.7392305948488
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 400,
+              "y": 600
+            },
+            "navMode": "gateway",
+            "pos": [
+              398.22425102132365,
+              633.7392305948488,
+              3.5205080750058877
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 2,
+            "navPlans": 1,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            398.3293686875691,
+            631.7419949361841
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 400,
+              "y": 600
+            },
+            "navMode": "gateway",
+            "pos": [
+              398.3293686875691,
+              631.7419949361841,
+              3.618549467709983
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 3,
+            "navPlans": 2,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            398.45550988706367,
+            629.3453121457866
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 400,
+              "y": 600
+            },
+            "navMode": "gateway",
+            "pos": [
+              398.45550988706367,
+              629.3453121457866,
+              3.7022798597444884
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 4,
+            "navPlans": 2,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            398.57464324214186,
+            627.0817783993
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 400,
+              "y": 600
+            },
+            "navMode": "gateway",
+            "pos": [
+              398.57464324214186,
+              627.0817783993,
+              3.73211792765875
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 4,
+            "navPlans": 3,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            398.67275306397096,
+            625.2176917845463
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 400,
+              "y": 600
+            },
+            "navMode": "gateway",
+            "pos": [
+              398.67275306397096,
+              625.2176917845463,
+              3.716724281517309
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 5,
+            "navPlans": 3,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            398.7848785746328,
+            623.0873070819707
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 400,
+              "y": 600
+            },
+            "navMode": "gateway",
+            "pos": [
+              398.7848785746328,
+              623.0873070819707,
+              3.6617387676559146
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 6,
+            "navPlans": 3,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            398.88999624087825,
+            621.0900714233061
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 400,
+              "y": 600
+            },
+            "navMode": "gateway",
+            "pos": [
+              398.88999624087825,
+              621.0900714233061,
+              3.58932034604976
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 7,
+            "navPlans": 4,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            399.00912959595644,
+            618.8265376768195
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 400,
+              "y": 600
+            },
+            "navMode": "gateway",
+            "pos": [
+              399.00912959595644,
+              618.8265376768195,
+              3.5084943437374356
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 8,
+            "navPlans": 4,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            399.12125510661826,
+            616.6961529742439
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 400,
+              "y": 600
+            },
+            "navMode": "gateway",
+            "pos": [
+              399.12125510661826,
+              616.6961529742439,
+              3.4610526348535653
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 8,
+            "navPlans": 5,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            399.24038846169645,
+            614.4326192277573
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 400,
+              "y": 600
+            },
+            "navMode": "gateway",
+            "pos": [
+              399.24038846169645,
+              614.4326192277573,
+              3.4746200022473905
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 9,
+            "navPlans": 5,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            399.3525139723583,
+            612.3022345251817
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 400,
+              "y": 600
+            },
+            "navMode": "gateway",
+            "pos": [
+              399.3525139723583,
+              612.3022345251817,
+              3.559361748398958
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 10,
+            "navPlans": 5,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            399.4646394830201,
+            610.1718498226061
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 400,
+              "y": 600
+            },
+            "navMode": "gateway",
+            "pos": [
+              399.4646394830201,
+              610.1718498226061,
+              3.701092581678977
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 11,
+            "navPlans": 6,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            399.5837728380983,
+            607.9083160761195
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 400,
+              "y": 600
+            },
+            "navMode": "gateway",
+            "pos": [
+              399.5837728380983,
+              607.9083160761195,
+              3.8802112578497163
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 12,
+            "navPlans": 6,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            398.57653551731926,
+            606.9278038637224
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 360,
+              "y": 610
+            },
+            "navMode": "gateway",
+            "pos": [
+              398.57653551731926,
+              606.9278038637224,
+              4.010481159776541
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 12,
+            "navPlans": 7,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            396.44993536509935,
+            607.0971641415038
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 360,
+              "y": 610
+            },
+            "navMode": "gateway",
+            "pos": [
+              396.44993536509935,
+              607.0971641415038,
+              3.9962537473894355
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 13,
+            "navPlans": 7,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            394.1904227033657,
+            607.2771094366465
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 360,
+              "y": 610
+            },
+            "navMode": "gateway",
+            "pos": [
+              394.1904227033657,
+              607.2771094366465,
+              3.900458101564606
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 14,
+            "navPlans": 8,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            391.93091004163205,
+            607.4570547317892
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 360,
+              "y": 610
+            },
+            "navMode": "gateway",
+            "pos": [
+              391.93091004163205,
+              607.4570547317892,
+              3.763139726236915
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 15,
+            "navPlans": 8,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            389.80430988941214,
+            607.6264150095706
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 360,
+              "y": 610
+            },
+            "navMode": "gateway",
+            "pos": [
+              389.80430988941214,
+              607.6264150095706,
+              3.621118510794109
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 16,
+            "navPlans": 8,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            387.67770973719223,
+            607.795775287352
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 360,
+              "y": 610
+            },
+            "navMode": "gateway",
+            "pos": [
+              387.67770973719223,
+              607.795775287352,
+              3.4847782110234573
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 17,
+            "navPlans": 9,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            385.5511095849723,
+            607.9651355651333
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 360,
+              "y": 610
+            },
+            "navMode": "gateway",
+            "pos": [
+              385.5511095849723,
+              607.9651355651333,
+              3.371806158803421
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 17,
+            "navPlans": 9,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            383.4245094327524,
+            608.1344958429147
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 360,
+              "y": 610
+            },
+            "navMode": "gateway",
+            "pos": [
+              383.4245094327524,
+              608.1344958429147,
+              3.298476318271006
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 18,
+            "navPlans": 10,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            381.2979092805325,
+            608.3038561206961
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 360,
+              "y": 610
+            },
+            "navMode": "gateway",
+            "pos": [
+              381.2979092805325,
+              608.3038561206961,
+              3.2748446061118495
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 19,
+            "navPlans": 10,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            379.1713091283126,
+            608.4732163984775
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 360,
+              "y": 610
+            },
+            "navMode": "gateway",
+            "pos": [
+              379.1713091283126,
+              608.4732163984775,
+              3.2992274508590755
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 20,
+            "navPlans": 10,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            376.7788839570652,
+            608.6637467109815
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 360,
+              "y": 610
+            },
+            "navMode": "gateway",
+            "pos": [
+              376.7788839570652,
+              608.6637467109815,
+              3.366404868893227
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 21,
+            "navPlans": 11,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            374.6522838048453,
+            608.8331069887629
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 360,
+              "y": 610
+            },
+            "navMode": "gateway",
+            "pos": [
+              374.6522838048453,
+              608.8331069887629,
+              3.4364430765519356
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 21,
+            "navPlans": 11,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            372.5256836526254,
+            609.0024672665443
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 360,
+              "y": 610
+            },
+            "navMode": "gateway",
+            "pos": [
+              372.5256836526254,
+              609.0024672665443,
+              3.49065831535826
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 22,
+            "navPlans": 12,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            370.3990835004055,
+            609.1718275443257
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 360,
+              "y": 610
+            },
+            "navMode": "gateway",
+            "pos": [
+              370.3990835004055,
+              609.1718275443257,
+              3.5097647286842033
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 23,
+            "navPlans": 12,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            368.13957083867183,
+            609.3517728394684
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 360,
+              "y": 610
+            },
+            "navMode": "gateway",
+            "pos": [
+              368.13957083867183,
+              609.3517728394684,
+              3.4819061278260857
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 24,
+            "navPlans": 13,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            366.0129706864519,
+            609.5211331172497
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 360,
+              "y": 610
+            },
+            "navMode": "gateway",
+            "pos": [
+              366.0129706864519,
+              609.5211331172497,
+              3.414890557021784
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 25,
+            "navPlans": 13,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            363.886370534232,
+            609.6904933950311
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 360,
+              "y": 610
+            },
+            "navMode": "gateway",
+            "pos": [
+              363.886370534232,
+              609.6904933950311,
+              3.3247389514539347
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 26,
+            "navPlans": 13,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            364.08210703809146,
+            611.3061590071044
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 365.0333048236718,
+              "y": 613.3635847166953
+            },
+            "navMode": "detour",
+            "pos": [
+              364.08210703809146,
+              611.3061590071044,
+              3.218477042285409
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 26,
+            "navPlans": 14,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            364.85228475656413,
+            613.2887761136599
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 361.22533432702573,
+              "y": 614.6290528361253
+            },
+            "navMode": "detour",
+            "pos": [
+              364.85228475656413,
+              613.2887761136599,
+              3.121742538640095
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 27,
+            "navPlans": 15,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            362.8512086575088,
+            614.0282391329512
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 361.22533432702573,
+              "y": 614.6290528361253
+            },
+            "navMode": "detour",
+            "pos": [
+              362.8512086575088,
+              614.0282391329512,
+              3.0818705849393138
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 28,
+            "navPlans": 15,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            361.9504418646566,
+            614.8733464748599
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 364.9506432718542,
+              "y": 616.3258968620622
+            },
+            "navMode": "detour",
+            "pos": [
+              361.9504418646566,
+              614.8733464748599,
+              3.097830404880239
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 29,
+            "navPlans": 16,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            363.1417596705754,
+            616.0423264434236
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 376,
+              "y": 638
+            },
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 360,
+              "y": 622
+            },
+            "navMode": "gateway",
+            "pos": [
+              363.1417596705754,
+              616.0423264434236,
+              3.154330949853786
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 30,
+            "navPlans": 17,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            362.0844494750486,
+            618.0472885199267
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 376,
+              "y": 638
+            },
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 360,
+              "y": 622
+            },
+            "navMode": "gateway",
+            "pos": [
+              362.0844494750486,
+              618.0472885199267,
+              3.2336023280167727
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 31,
+            "navPlans": 17,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            361.02713927952175,
+            620.0522505964299
+          ],
+          "inside": false,
+          "state": {
+            "id": 6,
+            "type": "drone",
+            "role": "strafe",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 376,
+              "y": 638
+            },
+            "goal": {
+              "x": 376,
+              "y": 638
+            },
+            "waypoint": {
+              "x": 360,
+              "y": 622
+            },
+            "navMode": "gateway",
+            "pos": [
+              361.02713927952175,
+              620.0522505964299,
+              3.312621254623855
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 31,
+            "navPlans": 17,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        }
+      ]
+    },
+    {
+      "label": "Beta-uphill",
+      "samples": [
+        {
+          "pos": [
+            224.9956096283736,
+            711.848989309837
+          ],
+          "inside": false,
+          "state": {
+            "id": 8,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 238,
+              "y": 736
+            },
+            "goal": {
+              "x": 238,
+              "y": 736
+            },
+            "waypoint": {
+              "x": 238,
+              "y": 736
+            },
+            "navMode": "direct",
+            "pos": [
+              224.9956096283736,
+              711.848989309837,
+              20.435855260933327
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 1,
+            "navPlans": 2,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            225.88059596470566,
+            713.4925353630254
+          ],
+          "inside": false,
+          "state": {
+            "id": 8,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 238,
+              "y": 736
+            },
+            "goal": {
+              "x": 238,
+              "y": 736
+            },
+            "waypoint": {
+              "x": 238,
+              "y": 736
+            },
+            "navMode": "direct",
+            "pos": [
+              225.88059596470566,
+              713.4925353630254,
+              20.29894397123998
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 2,
+            "navPlans": 2,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            226.54433571695472,
+            714.7251949029167
+          ],
+          "inside": false,
+          "state": {
+            "id": 8,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 238,
+              "y": 736
+            },
+            "goal": {
+              "x": 238,
+              "y": 736
+            },
+            "waypoint": {
+              "x": 238,
+              "y": 736
+            },
+            "navMode": "direct",
+            "pos": [
+              226.54433571695472,
+              714.7251949029167,
+              20.195218719734836
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 2,
+            "navPlans": 3,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            227.09745217716227,
+            715.7524111861594
+          ],
+          "inside": false,
+          "state": {
+            "id": 8,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 238,
+              "y": 736
+            },
+            "goal": {
+              "x": 238,
+              "y": 736
+            },
+            "waypoint": {
+              "x": 238,
+              "y": 736
+            },
+            "navMode": "direct",
+            "pos": [
+              227.09745217716227,
+              715.7524111861594,
+              20.10777011834818
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 3,
+            "navPlans": 3,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            227.98243851349434,
+            717.3959572393478
+          ],
+          "inside": false,
+          "state": {
+            "id": 8,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 238,
+              "y": 736
+            },
+            "goal": {
+              "x": 238,
+              "y": 736
+            },
+            "waypoint": {
+              "x": 238,
+              "y": 736
+            },
+            "navMode": "direct",
+            "pos": [
+              227.98243851349434,
+              717.3959572393478,
+              19.96429422766782
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 3,
+            "navPlans": 3,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            228.86742484982642,
+            719.0395032925362
+          ],
+          "inside": false,
+          "state": {
+            "id": 8,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 238,
+              "y": 736
+            },
+            "goal": {
+              "x": 238,
+              "y": 736
+            },
+            "waypoint": {
+              "x": 238,
+              "y": 736
+            },
+            "navMode": "direct",
+            "pos": [
+              228.86742484982642,
+              719.0395032925362,
+              19.81802313335053
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 4,
+            "navPlans": 4,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            229.80772283217925,
+            720.7857709740489
+          ],
+          "inside": false,
+          "state": {
+            "id": 8,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 238,
+              "y": 736
+            },
+            "goal": {
+              "x": 238,
+              "y": 736
+            },
+            "waypoint": {
+              "x": 238,
+              "y": 736
+            },
+            "navMode": "direct",
+            "pos": [
+              229.80772283217925,
+              720.7857709740489,
+              19.662764440513374
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 5,
+            "navPlans": 4,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            230.13959270830378,
+            721.4021007439945
+          ],
+          "inside": false,
+          "state": {
+            "id": 8,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 238,
+              "y": 736
+            },
+            "goal": {
+              "x": 238,
+              "y": 736
+            },
+            "waypoint": {
+              "x": 238,
+              "y": 736
+            },
+            "navMode": "direct",
+            "pos": [
+              230.13959270830378,
+              721.4021007439945,
+              19.60723127210539
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 5,
+            "navPlans": 5,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            231.13520233667737,
+            723.2510900538315
+          ],
+          "inside": false,
+          "state": {
+            "id": 8,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 238,
+              "y": 736
+            },
+            "goal": {
+              "x": 238,
+              "y": 736
+            },
+            "waypoint": {
+              "x": 238,
+              "y": 736
+            },
+            "navMode": "direct",
+            "pos": [
+              231.13520233667737,
+              723.2510900538315,
+              19.43758358022005
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 6,
+            "navPlans": 5,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            231.9648770269887,
+            724.7919144786956
+          ],
+          "inside": false,
+          "state": {
+            "id": 8,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 238,
+              "y": 736
+            },
+            "goal": {
+              "x": 238,
+              "y": 736
+            },
+            "waypoint": {
+              "x": 238,
+              "y": 736
+            },
+            "navMode": "direct",
+            "pos": [
+              231.9648770269887,
+              724.7919144786956,
+              19.296427809664166
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 6,
+            "navPlans": 6,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            232.84986336332076,
+            726.435460531884
+          ],
+          "inside": false,
+          "state": {
+            "id": 8,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 238,
+              "y": 736
+            },
+            "goal": {
+              "x": 238,
+              "y": 736
+            },
+            "waypoint": {
+              "x": 238,
+              "y": 736
+            },
+            "navMode": "direct",
+            "pos": [
+              232.84986336332076,
+              726.435460531884,
+              19.106474722135662
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 7,
+            "navPlans": 6,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            233.73484969965284,
+            728.0790065850724
+          ],
+          "inside": false,
+          "state": {
+            "id": 8,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 238,
+              "y": 736
+            },
+            "goal": {
+              "x": 238,
+              "y": 736
+            },
+            "waypoint": {
+              "x": 238,
+              "y": 736
+            },
+            "navMode": "direct",
+            "pos": [
+              233.73484969965284,
+              728.0790065850724,
+              18.930147177934266
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 8,
+            "navPlans": 6,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            234.56452438996445,
+            729.6198310099365
+          ],
+          "inside": false,
+          "state": {
+            "id": 8,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 238,
+              "y": 736
+            },
+            "goal": {
+              "x": 238,
+              "y": 736
+            },
+            "waypoint": {
+              "x": 238,
+              "y": 736
+            },
+            "navMode": "direct",
+            "pos": [
+              234.56452438996445,
+              729.6198310099365,
+              18.797292153619086
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 8,
+            "navPlans": 7,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            235.44951072629698,
+            731.263377063125
+          ],
+          "inside": false,
+          "state": {
+            "id": 8,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 238,
+              "y": 736
+            },
+            "goal": {
+              "x": 238,
+              "y": 736
+            },
+            "waypoint": {
+              "x": 238,
+              "y": 736
+            },
+            "navMode": "direct",
+            "pos": [
+              235.44951072629698,
+              731.263377063125,
+              18.654995859868677
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 9,
+            "navPlans": 7,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            236.3898087086503,
+            733.0096447446376
+          ],
+          "inside": false,
+          "state": {
+            "id": 8,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 238,
+              "y": 736
+            },
+            "goal": {
+              "x": 238,
+              "y": 736
+            },
+            "waypoint": {
+              "x": 238,
+              "y": 736
+            },
+            "navMode": "direct",
+            "pos": [
+              236.3898087086503,
+              733.0096447446376,
+              18.50299441672186
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 10,
+            "navPlans": 8,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        }
+      ],
+      "heights": {
+        "from": 20.57975120544433,
+        "to": 18.2488208770752
+      }
+    },
+    {
+      "label": "Gamma-descent",
+      "samples": [
+        {
+          "pos": [
+            537.8491594412553,
+            580.2550564746562
+          ],
+          "inside": false,
+          "state": {
+            "id": 9,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 565,
+              "y": 584
+            },
+            "goal": {
+              "x": 565,
+              "y": 584
+            },
+            "waypoint": {
+              "x": 565,
+              "y": 584
+            },
+            "navMode": "direct",
+            "pos": [
+              537.8491594412553,
+              580.2550564746562,
+              1.27124205060526
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 1,
+            "navPlans": 2,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            539.6983188825106,
+            580.5101129493123
+          ],
+          "inside": false,
+          "state": {
+            "id": 9,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 565,
+              "y": 584
+            },
+            "goal": {
+              "x": 565,
+              "y": 584
+            },
+            "waypoint": {
+              "x": 565,
+              "y": 584
+            },
+            "navMode": "direct",
+            "pos": [
+              539.6983188825106,
+              580.5101129493123,
+              1.2837337340459105
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 1,
+            "navPlans": 2,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            541.4319058586875,
+            580.7492283943025
+          ],
+          "inside": false,
+          "state": {
+            "id": 9,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 565,
+              "y": 584
+            },
+            "goal": {
+              "x": 565,
+              "y": 584
+            },
+            "waypoint": {
+              "x": 565,
+              "y": 584
+            },
+            "navMode": "direct",
+            "pos": [
+              541.4319058586875,
+              580.7492283943025,
+              1.2948917772150925
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 2,
+            "navPlans": 3,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            543.3966377650213,
+            581.0202258986246
+          ],
+          "inside": false,
+          "state": {
+            "id": 9,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 565,
+              "y": 584
+            },
+            "goal": {
+              "x": 565,
+              "y": 584
+            },
+            "waypoint": {
+              "x": 565,
+              "y": 584
+            },
+            "navMode": "direct",
+            "pos": [
+              543.3966377650213,
+              581.0202258986246,
+              1.3068904300519881
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 3,
+            "navPlans": 3,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            545.2457972062766,
+            581.2752823732808
+          ],
+          "inside": false,
+          "state": {
+            "id": 9,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 565,
+              "y": 584
+            },
+            "goal": {
+              "x": 565,
+              "y": 584
+            },
+            "waypoint": {
+              "x": 565,
+              "y": 584
+            },
+            "navMode": "direct",
+            "pos": [
+              545.2457972062766,
+              581.2752823732808,
+              1.3172815000555989
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 3,
+            "navPlans": 3,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            546.9793841824535,
+            581.5143978182709
+          ],
+          "inside": false,
+          "state": {
+            "id": 9,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 565,
+              "y": 584
+            },
+            "goal": {
+              "x": 565,
+              "y": 584
+            },
+            "waypoint": {
+              "x": 565,
+              "y": 584
+            },
+            "navMode": "direct",
+            "pos": [
+              546.9793841824535,
+              581.5143978182709,
+              1.326059438020783
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 4,
+            "navPlans": 4,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            548.9441160887873,
+            581.7853953225931
+          ],
+          "inside": false,
+          "state": {
+            "id": 9,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 565,
+              "y": 584
+            },
+            "goal": {
+              "x": 565,
+              "y": 584
+            },
+            "waypoint": {
+              "x": 565,
+              "y": 584
+            },
+            "navMode": "direct",
+            "pos": [
+              548.9441160887873,
+              581.7853953225931,
+              1.3340312908921927
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 5,
+            "navPlans": 4,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            550.7932755300426,
+            582.0404517972493
+          ],
+          "inside": false,
+          "state": {
+            "id": 9,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 565,
+              "y": 584
+            },
+            "goal": {
+              "x": 565,
+              "y": 584
+            },
+            "waypoint": {
+              "x": 565,
+              "y": 584
+            },
+            "navMode": "direct",
+            "pos": [
+              550.7932755300426,
+              582.0404517972493,
+              1.3079109769744772
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 5,
+            "navPlans": 5,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            552.7580074363764,
+            582.3114493015714
+          ],
+          "inside": false,
+          "state": {
+            "id": 9,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 565,
+              "y": 584
+            },
+            "goal": {
+              "x": 565,
+              "y": 584
+            },
+            "waypoint": {
+              "x": 565,
+              "y": 584
+            },
+            "navMode": "direct",
+            "pos": [
+              552.7580074363764,
+              582.3114493015714,
+              1.2402307128492416
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 6,
+            "navPlans": 5,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            554.7227393427102,
+            582.5824468058936
+          ],
+          "inside": false,
+          "state": {
+            "id": 9,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 565,
+              "y": 584
+            },
+            "goal": {
+              "x": 565,
+              "y": 584
+            },
+            "waypoint": {
+              "x": 565,
+              "y": 584
+            },
+            "navMode": "direct",
+            "pos": [
+              554.7227393427102,
+              582.5824468058936,
+              1.2233229105448329
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 7,
+            "navPlans": 6,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            556.6874712490439,
+            582.8534443102154
+          ],
+          "inside": false,
+          "state": {
+            "id": 9,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 565,
+              "y": 584
+            },
+            "goal": {
+              "x": 565,
+              "y": 584
+            },
+            "waypoint": {
+              "x": 565,
+              "y": 584
+            },
+            "navMode": "direct",
+            "pos": [
+              556.6874712490439,
+              582.8534443102154,
+              1.201315223035266
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 7,
+            "navPlans": 6,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            558.5366306902993,
+            583.1085007848708
+          ],
+          "inside": false,
+          "state": {
+            "id": 9,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 565,
+              "y": 584
+            },
+            "goal": {
+              "x": 565,
+              "y": 584
+            },
+            "waypoint": {
+              "x": 565,
+              "y": 584
+            },
+            "navMode": "direct",
+            "pos": [
+              558.5366306902993,
+              583.1085007848708,
+              1.1759823917028378
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 8,
+            "navPlans": 7,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            560.3857901315546,
+            583.3635572595261
+          ],
+          "inside": false,
+          "state": {
+            "id": 9,
+            "type": "shielded",
+            "role": "assault",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 565,
+              "y": 584
+            },
+            "goal": {
+              "x": 565,
+              "y": 584
+            },
+            "waypoint": {
+              "x": 565,
+              "y": 584
+            },
+            "navMode": "direct",
+            "pos": [
+              560.3857901315546,
+              583.3635572595261,
+              1.1465214742825864
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 9,
+            "navPlans": 7,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        }
+      ],
+      "heights": {
+        "from": 1.2568053722381591,
+        "to": 1.0515091419219966
+      }
+    },
+    {
+      "label": "Power-generator-detour",
+      "samples": [
+        {
+          "pos": [
+            426.6503566257961,
+            766.2944840695327
+          ],
+          "inside": false,
+          "state": {
+            "id": 10,
+            "type": "skitter",
+            "role": "flank",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 442,
+              "y": 766
+            },
+            "waypoint": {
+              "x": 430.75,
+              "y": 766.75
+            },
+            "navMode": "detour",
+            "pos": [
+              426.6503566257961,
+              766.2944840695327,
+              0
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 1,
+            "navPlans": 1,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            429.31226633889634,
+            766.4354825304503
+          ],
+          "inside": false,
+          "state": {
+            "id": 10,
+            "type": "skitter",
+            "role": "flank",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 442,
+              "y": 766
+            },
+            "goal": {
+              "x": 442,
+              "y": 766
+            },
+            "waypoint": {
+              "x": 437.25,
+              "y": 766.75
+            },
+            "navMode": "detour",
+            "pos": [
+              429.31226633889634,
+              766.4354825304503,
+              0
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 2,
+            "navPlans": 2,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            432.1433781372024,
+            766.5476599046017
+          ],
+          "inside": false,
+          "state": {
+            "id": 10,
+            "type": "skitter",
+            "role": "flank",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 442,
+              "y": 766
+            },
+            "goal": {
+              "x": 442,
+              "y": 766
+            },
+            "waypoint": {
+              "x": 437.25,
+              "y": 766.75
+            },
+            "navMode": "detour",
+            "pos": [
+              432.1433781372024,
+              766.5476599046017,
+              0
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 3,
+            "navPlans": 2,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            434.6414179592371,
+            766.6466399406175
+          ],
+          "inside": false,
+          "state": {
+            "id": 10,
+            "type": "skitter",
+            "role": "flank",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 442,
+              "y": 766
+            },
+            "goal": {
+              "x": 442,
+              "y": 766
+            },
+            "waypoint": {
+              "x": 437.25,
+              "y": 766.75
+            },
+            "navMode": "detour",
+            "pos": [
+              434.6414179592371,
+              766.6466399406175,
+              0
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 4,
+            "navPlans": 3,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            437.13945778127186,
+            766.7456199766335
+          ],
+          "inside": false,
+          "state": {
+            "id": 10,
+            "type": "skitter",
+            "role": "flank",
+            "awareness": "ENGAGE",
+            "visible": true,
+            "focus": "COMMANDER",
+            "lastSeen": {
+              "x": 442,
+              "y": 766
+            },
+            "goal": {
+              "x": 442,
+              "y": 766
+            },
+            "waypoint": {
+              "x": 437.25,
+              "y": 766.75
+            },
+            "navMode": "detour",
+            "pos": [
+              437.13945778127186,
+              766.7456199766335,
+              0
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 5,
+            "navPlans": 3,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        }
+      ]
+    },
+    {
+      "label": "M4-north-wall",
+      "samples": [
+        {
+          "pos": [
+            348,
+            742
+          ],
+          "inside": false,
+          "state": {
+            "id": 17,
+            "type": "skitter",
+            "role": "flank",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 348,
+              "y": 728
+            },
+            "waypoint": {
+              "x": 352.75,
+              "y": 736.45
+            },
+            "navMode": "detour",
+            "pos": [
+              348,
+              742,
+              0
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 1,
+            "navPlans": 1,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            348,
+            742
+          ],
+          "inside": false,
+          "state": {
+            "id": 17,
+            "type": "skitter",
+            "role": "flank",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 348,
+              "y": 728
+            },
+            "waypoint": {
+              "x": 352.75,
+              "y": 736.45
+            },
+            "navMode": "detour",
+            "pos": [
+              348,
+              742,
+              0
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 2,
+            "navPlans": 1,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            348,
+            742
+          ],
+          "inside": false,
+          "state": {
+            "id": 17,
+            "type": "skitter",
+            "role": "flank",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 348,
+              "y": 728
+            },
+            "waypoint": {
+              "x": 352.75,
+              "y": 736.45
+            },
+            "navMode": "detour",
+            "pos": [
+              348,
+              742,
+              0
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 3,
+            "navPlans": 2,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            348,
+            742
+          ],
+          "inside": false,
+          "state": {
+            "id": 17,
+            "type": "skitter",
+            "role": "flank",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 348,
+              "y": 728
+            },
+            "waypoint": {
+              "x": 352.75,
+              "y": 736.45
+            },
+            "navMode": "detour",
+            "pos": [
+              348,
+              742,
+              0
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 3,
+            "navPlans": 2,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            348,
+            742
+          ],
+          "inside": false,
+          "state": {
+            "id": 17,
+            "type": "skitter",
+            "role": "flank",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 348,
+              "y": 728
+            },
+            "waypoint": {
+              "x": 352.75,
+              "y": 736.45
+            },
+            "navMode": "detour",
+            "pos": [
+              348,
+              742,
+              0
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 4,
+            "navPlans": 3,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            348,
+            742
+          ],
+          "inside": false,
+          "state": {
+            "id": 17,
+            "type": "skitter",
+            "role": "flank",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 348,
+              "y": 728
+            },
+            "waypoint": {
+              "x": 352.75,
+              "y": 736.45
+            },
+            "navMode": "detour",
+            "pos": [
+              348,
+              742,
+              0
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 5,
+            "navPlans": 3,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            348,
+            742
+          ],
+          "inside": false,
+          "state": {
+            "id": 17,
+            "type": "skitter",
+            "role": "flank",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 348,
+              "y": 728
+            },
+            "waypoint": {
+              "x": 352.75,
+              "y": 736.45
+            },
+            "navMode": "detour",
+            "pos": [
+              348,
+              742,
+              0
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 5,
+            "navPlans": 4,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            348,
+            742
+          ],
+          "inside": false,
+          "state": {
+            "id": 17,
+            "type": "skitter",
+            "role": "flank",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 348,
+              "y": 728
+            },
+            "waypoint": {
+              "x": 352.75,
+              "y": 736.45
+            },
+            "navMode": "detour",
+            "pos": [
+              348,
+              742,
+              0
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 6,
+            "navPlans": 4,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            348,
+            742
+          ],
+          "inside": false,
+          "state": {
+            "id": 17,
+            "type": "skitter",
+            "role": "flank",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 348,
+              "y": 728
+            },
+            "waypoint": {
+              "x": 352.75,
+              "y": 736.45
+            },
+            "navMode": "detour",
+            "pos": [
+              348,
+              742,
+              0
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 7,
+            "navPlans": 4,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            348,
+            742
+          ],
+          "inside": false,
+          "state": {
+            "id": 17,
+            "type": "skitter",
+            "role": "flank",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 348,
+              "y": 728
+            },
+            "waypoint": {
+              "x": 352.75,
+              "y": 736.45
+            },
+            "navMode": "detour",
+            "pos": [
+              348,
+              742,
+              0
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 8,
+            "navPlans": 5,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            348,
+            742
+          ],
+          "inside": false,
+          "state": {
+            "id": 17,
+            "type": "skitter",
+            "role": "flank",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 348,
+              "y": 728
+            },
+            "waypoint": {
+              "x": 352.75,
+              "y": 736.45
+            },
+            "navMode": "detour",
+            "pos": [
+              348,
+              742,
+              0
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 8,
+            "navPlans": 5,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            348,
+            742
+          ],
+          "inside": false,
+          "state": {
+            "id": 17,
+            "type": "skitter",
+            "role": "flank",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 348,
+              "y": 728
+            },
+            "waypoint": {
+              "x": 352.75,
+              "y": 736.45
+            },
+            "navMode": "detour",
+            "pos": [
+              348,
+              742,
+              0
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 9,
+            "navPlans": 6,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            348,
+            742
+          ],
+          "inside": false,
+          "state": {
+            "id": 17,
+            "type": "skitter",
+            "role": "flank",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 348,
+              "y": 728
+            },
+            "waypoint": {
+              "x": 352.75,
+              "y": 736.45
+            },
+            "navMode": "detour",
+            "pos": [
+              348,
+              742,
+              0
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 10,
+            "navPlans": 6,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            348,
+            742
+          ],
+          "inside": false,
+          "state": {
+            "id": 17,
+            "type": "skitter",
+            "role": "flank",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 348,
+              "y": 728
+            },
+            "waypoint": {
+              "x": 352.75,
+              "y": 736.45
+            },
+            "navMode": "detour",
+            "pos": [
+              348,
+              742,
+              0
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 11,
+            "navPlans": 7,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            348,
+            742
+          ],
+          "inside": false,
+          "state": {
+            "id": 17,
+            "type": "skitter",
+            "role": "flank",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 348,
+              "y": 728
+            },
+            "waypoint": {
+              "x": 352.75,
+              "y": 736.45
+            },
+            "navMode": "detour",
+            "pos": [
+              348,
+              742,
+              0
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 11,
+            "navPlans": 7,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        },
+        {
+          "pos": [
+            348,
+            742
+          ],
+          "inside": false,
+          "state": {
+            "id": 17,
+            "type": "skitter",
+            "role": "flank",
+            "awareness": "INVESTIGATE",
+            "visible": false,
+            "focus": "COMMANDER",
+            "lastSeen": null,
+            "goal": {
+              "x": 348,
+              "y": 728
+            },
+            "waypoint": {
+              "x": 352.75,
+              "y": 736.45
+            },
+            "navMode": "detour",
+            "pos": [
+              348,
+              742,
+              0
+            ],
+            "windup": 0,
+            "attacks": 0,
+            "perceptionChecks": 12,
+            "navPlans": 8,
+            "advanceReplans": 0,
+            "relayGoal": null,
+            "dead": false
+          }
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "hashes": {
+    "chargefront.html": "92d72718ef0d56ad50d77e87d4b126bb57ce9e17c19c60347ec2e3cad0174485",
+    "src/enemy-tactics.js": "11423bbb894f4ec3edbf2d06cdbf9f1c789451ee454bd6f8cf024962c86e11b0",
+    "src/world/facility.js": "a3d31339c7972a9a366b5ae823dd0c792568b41ff3c396e8ec73f77fe0c308e1",
+    "src/progression.js": "dc1f128a51ed4954a99e725af3a27f23b98736bfce3d2b90c2b746785f066058"
+  },
+  "passed": true
+}

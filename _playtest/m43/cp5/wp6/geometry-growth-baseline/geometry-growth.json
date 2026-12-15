@@ -1,0 +1,96 @@
+{
+  "samples": [
+    {
+      "geometries": 257,
+      "live": 47,
+      "enemies": 7,
+      "children": 108,
+      "t": 15
+    },
+    {
+      "geometries": 276,
+      "live": 88,
+      "enemies": 11,
+      "children": 119,
+      "t": 30
+    },
+    {
+      "geometries": 288,
+      "live": 151,
+      "enemies": 12,
+      "children": 134,
+      "t": 45
+    },
+    {
+      "geometries": 301,
+      "live": 213,
+      "enemies": 12,
+      "children": 133,
+      "t": 60
+    },
+    {
+      "geometries": 309,
+      "live": 276,
+      "enemies": 12,
+      "children": 140,
+      "t": 75
+    },
+    {
+      "geometries": 317,
+      "live": 338,
+      "enemies": 12,
+      "children": 123,
+      "t": 90
+    }
+  ],
+  "report": [
+    [
+      "SphereGeometry | Mesh: | at THREE.Object3D.add (L15889:53) < at new EnemyShot (L8447:61) < at spawnEnemyShot (L8490:58) < at Infested.fireDroneShot (L7646:20) < at Infested.updateAttack (L7703:22)",
+      162
+    ],
+    [
+      "SphereGeometry | Mesh: | at THREE.Object3D.add (L15889:53) < at new Acid (L8311:14) < at spawnAcid (L8368:55) < at Infested.updateAttack (L7694:72) < at Infested.updateAttack (L8285:123)",
+      127
+    ],
+    [
+      "BufferGeometry | Line: | at THREE.Object3D.add (L15889:53) < at emitSparks (L9732:15) < at spawnImpact (L9643:5) < at Acid.update (L8346:17) < at gameUpdate (L12214:56)",
+      14
+    ],
+    [
+      "BufferGeometry | Mesh: | at THREE.Object3D.add (L15889:53) < at Group.copy (three.js:8140:10) < at Group.clone (three.js:8099:33) < at Group.copy (three.js:8140:21) < at Group.clone (three.js:8099:33)",
+      9
+    ],
+    [
+      "BufferGeometry | Line: | at THREE.Object3D.add (L15889:53) < at emitSparks (L9732:15) < at spawnImpact (L9643:5) < at Infested.update (L7902:17) < at Infested.update (L8279:99)",
+      7
+    ],
+    [
+      "BufferGeometry | Line: | at THREE.Object3D.add (L15889:53) < at emitSparks (L9732:15) < at spawnImpact (L9643:5) < at explodeEnemyShot (L10108:9) < at EnemyShot.update (L8480:13)",
+      7
+    ],
+    [
+      "BufferGeometry | Mesh: | at THREE.Object3D.add (L15889:53) < at cgRig (L1872:11) < at buildInfestedTemplate (L2159:76) < at makeInfested (L1721:58) < at new Infested (L7501:22)",
+      4
+    ],
+    [
+      "DodecahedronGeometry | Mesh: | at THREE.Object3D.add (L15889:53) < at makeInfested (L1735:11) < at new Infested (L7501:22) < at spawnEndlessGroup (L5097:19) < at updateEndlessWaves (L5142:29)",
+      3
+    ],
+    [
+      "BufferGeometry | Mesh: | at THREE.Object3D.add (L15889:53) < at Group.copy (three.js:8140:10) < at Group.clone (three.js:8099:33) < at makeInfested (L1723:29) < at new Infested (L7501:22)",
+      2
+    ],
+    [
+      "SphereGeometry | Mesh: | at THREE.Object3D.add (L15889:53) < at spawnImpact (L9641:11) < at Infested.update (L7902:17) < at Infested.update (L8279:99) < at (L15418:114",
+      1
+    ],
+    [
+      "SphereGeometry | Mesh: | at THREE.Object3D.add (L15889:53) < at new AcidPool (L8391:18) < at spawnAcidPool (L8429:47) < at Acid.update (L8347:17) < at gameUpdate (L12214:56)",
+      1
+    ],
+    [
+      "BufferGeometry | Mesh: | at THREE.Object3D.add (L15889:53) < at buildInfestedTemplate (L2166:7) < at makeInfested (L1721:58) < at new Infested (L7501:22) < at spawnEndlessGroup (L5097:19)",
+      1
+    ]
+  ]
+}

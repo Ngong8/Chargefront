@@ -1,0 +1,481 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "fr3-sectors-vfx",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "92d72718ef0d56ad50d77e87d4b126bb57ce9e17c19c60347ec2e3cad0174485",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "m3_sectors",
+      "pass": true
+    },
+    {
+      "key": "m3_actual_positions",
+      "pass": true
+    },
+    {
+      "key": "hold_priority",
+      "pass": true
+    },
+    {
+      "key": "spread_still_sectors",
+      "pass": true
+    },
+    {
+      "key": "blocked_sector_recovers",
+      "pass": true
+    },
+    {
+      "key": "ability_vfx",
+      "pass": true
+    },
+    {
+      "key": "ability_vfx_cleanup",
+      "pass": true
+    }
+  ],
+  "data": {
+    "m3_sectors": {
+      "late": 21,
+      "first": {
+        "t": 6.649999999999982,
+        "minPair": 9.360555539069281,
+        "fromVial": [
+          6.3,
+          8,
+          6.6
+        ],
+        "side": [
+          -3.9,
+          5.8,
+          5.4
+        ],
+        "slotCount": 3,
+        "slotMinPair": 9.219544457292887,
+        "slotSide": [
+          -4.5,
+          4.8,
+          4.5
+        ],
+        "slotVial": [
+          6.1,
+          7.1,
+          6.1
+        ],
+        "modes": "DEFEND_OBJECTIVE,DEFEND_OBJECTIVE,DEFEND_OBJECTIVE"
+      },
+      "mid": {
+        "t": 16.583333333333673,
+        "minPair": 8.077747210701808,
+        "fromVial": [
+          6.3,
+          6.1,
+          6.6
+        ],
+        "side": [
+          -3.9,
+          4.4,
+          5.4
+        ],
+        "slotCount": 3,
+        "slotMinPair": 9.219544457292887,
+        "slotSide": [
+          -4.5,
+          4.8,
+          4.5
+        ],
+        "slotVial": [
+          6.1,
+          7.1,
+          6.1
+        ],
+        "modes": "DEFEND_OBJECTIVE,DEFEND_OBJECTIVE,DEFEND_OBJECTIVE"
+      },
+      "last": {
+        "t": 26.6833333333331,
+        "minPair": 8.077747210701808,
+        "fromVial": [
+          6.3,
+          6.1,
+          6.6
+        ],
+        "side": [
+          -3.9,
+          4.4,
+          5.4
+        ],
+        "slotCount": 3,
+        "slotMinPair": 9.219544457292887,
+        "slotSide": [
+          -4.5,
+          4.8,
+          4.5
+        ],
+        "slotVial": [
+          6.1,
+          7.1,
+          6.1
+        ],
+        "modes": "DEFEND_OBJECTIVE,DEFEND_OBJECTIVE,DEFEND_OBJECTIVE"
+      },
+      "minPairOverall": 7.605918747922569,
+      "slotSideMin": -4.5,
+      "slotVialMin": 6.1,
+      "slotPairMin": 9.219544457292887,
+      "downedEver": false
+    },
+    "m3_actual_positions": {
+      "mid": {
+        "t": 16.583333333333673,
+        "minPair": 8.077747210701808,
+        "fromVial": [
+          6.3,
+          6.1,
+          6.6
+        ],
+        "side": [
+          -3.9,
+          4.4,
+          5.4
+        ],
+        "slotCount": 3,
+        "slotMinPair": 9.219544457292887,
+        "slotSide": [
+          -4.5,
+          4.8,
+          4.5
+        ],
+        "slotVial": [
+          6.1,
+          7.1,
+          6.1
+        ],
+        "modes": "DEFEND_OBJECTIVE,DEFEND_OBJECTIVE,DEFEND_OBJECTIVE"
+      },
+      "worst": {
+        "t": 8.616666666666674,
+        "minPair": 7.605918747922569,
+        "fromVial": [
+          6.3,
+          5.5,
+          6.6
+        ],
+        "side": [
+          -3.9,
+          4.1,
+          5.4
+        ],
+        "slotCount": 3,
+        "slotMinPair": 9.219544457292887,
+        "slotSide": [
+          -4.5,
+          4.8,
+          4.5
+        ],
+        "slotVial": [
+          6.1,
+          7.1,
+          6.1
+        ],
+        "modes": "DEFEND_OBJECTIVE,DEFEND_OBJECTIVE,DEFEND_OBJECTIVE"
+      },
+      "tail": [
+        {
+          "t": 24.666666666666547,
+          "minPair": 8.077747210701808,
+          "fromVial": [
+            6.3,
+            6.1,
+            6.6
+          ],
+          "side": [
+            -3.9,
+            4.4,
+            5.4
+          ],
+          "slotCount": 3,
+          "slotMinPair": 9.219544457292887,
+          "slotSide": [
+            -4.5,
+            4.8,
+            4.5
+          ],
+          "slotVial": [
+            6.1,
+            7.1,
+            6.1
+          ],
+          "modes": "DEFEND_OBJECTIVE,DEFEND_OBJECTIVE,DEFEND_OBJECTIVE"
+        },
+        {
+          "t": 25.683333333333156,
+          "minPair": 8.077747210701808,
+          "fromVial": [
+            6.3,
+            6.1,
+            6.6
+          ],
+          "side": [
+            -3.9,
+            4.4,
+            5.4
+          ],
+          "slotCount": 3,
+          "slotMinPair": 9.219544457292887,
+          "slotSide": [
+            -4.5,
+            4.8,
+            4.5
+          ],
+          "slotVial": [
+            6.1,
+            7.1,
+            6.1
+          ],
+          "modes": "DEFEND_OBJECTIVE,DEFEND_OBJECTIVE,DEFEND_OBJECTIVE"
+        },
+        {
+          "t": 26.6833333333331,
+          "minPair": 8.077747210701808,
+          "fromVial": [
+            6.3,
+            6.1,
+            6.6
+          ],
+          "side": [
+            -3.9,
+            4.4,
+            5.4
+          ],
+          "slotCount": 3,
+          "slotMinPair": 9.219544457292887,
+          "slotSide": [
+            -4.5,
+            4.8,
+            4.5
+          ],
+          "slotVial": [
+            6.1,
+            7.1,
+            6.1
+          ],
+          "modes": "DEFEND_OBJECTIVE,DEFEND_OBJECTIVE,DEFEND_OBJECTIVE"
+        }
+      ]
+    },
+    "hold_priority": {
+      "cmd": [
+        {
+          "fs": [
+            353.7061222630078,
+            774.0448973547751
+          ],
+          "hold": [
+            353.7061222630078,
+            774.0448973547751
+          ]
+        },
+        {
+          "fs": [
+            359.3866323651536,
+            767.918828057671
+          ],
+          "hold": [
+            359.3866323651536,
+            767.918828057671
+          ]
+        },
+        {
+          "fs": [
+            366.3390306502587,
+            772.0676657117874
+          ],
+          "hold": [
+            366.3390306502587,
+            772.0676657117874
+          ]
+        }
+      ]
+    },
+    "spread_still_sectors": {
+      "slots": [
+        {
+          "x": 354,
+          "y": 775
+        },
+        {
+          "x": 359,
+          "y": 767
+        },
+        {
+          "x": 366,
+          "y": 773
+        }
+      ],
+      "cmd": "spread"
+    },
+    "blocked_sector_recovers": {
+      "before": {
+        "x": 354,
+        "y": 775
+      },
+      "after": {
+        "slot": {
+          "x": 354,
+          "y": 775
+        },
+        "pos": [
+          353.7061222630078,
+          774.0448973547751
+        ]
+      }
+    },
+    "ability_vfx": {
+      "base": {
+        "live": [],
+        "halos": 0,
+        "free": {
+          "ring": 1,
+          "dome": 0,
+          "beam": 1,
+          "plus": 0,
+          "arc": 0
+        },
+        "sceneKids": 419,
+        "fxInScene": 0
+      },
+      "rook": true,
+      "afterRook": {
+        "live": [
+          "ring",
+          "dome"
+        ],
+        "halos": 1,
+        "free": {
+          "ring": 0,
+          "dome": 0,
+          "beam": 1,
+          "plus": 0,
+          "arc": 0
+        },
+        "sceneKids": 430,
+        "fxInScene": 3
+      },
+      "vex": true,
+      "afterVex": {
+        "live": [
+          "dome",
+          "ring",
+          "plus",
+          "plus",
+          "plus",
+          "plus"
+        ],
+        "halos": 1,
+        "free": {
+          "ring": 1,
+          "dome": 0,
+          "beam": 1,
+          "plus": 0,
+          "arc": 0
+        },
+        "sceneKids": 449,
+        "fxInScene": 7
+      },
+      "kade": true,
+      "afterKade": {
+        "live": [
+          "ring",
+          "plus",
+          "plus",
+          "plus",
+          "plus",
+          "beam",
+          "ring"
+        ],
+        "halos": 1,
+        "free": {
+          "ring": 0,
+          "dome": 1,
+          "beam": 0,
+          "plus": 0,
+          "arc": 0
+        },
+        "sceneKids": 440,
+        "fxInScene": 8
+      },
+      "surge": {
+        "ok": true,
+        "cdBefore": 0
+      },
+      "afterSurge": {
+        "live": [
+          "plus",
+          "plus",
+          "plus",
+          "plus",
+          "ring",
+          "ring",
+          "ring",
+          "arc",
+          "arc",
+          "arc",
+          "arc",
+          "arc",
+          "arc"
+        ],
+        "halos": 1,
+        "free": {
+          "ring": 0,
+          "dome": 1,
+          "beam": 1,
+          "plus": 0,
+          "arc": 0
+        },
+        "sceneKids": 441,
+        "fxInScene": 14
+      },
+      "settled": {
+        "live": [],
+        "halos": 1,
+        "free": {
+          "ring": 3,
+          "dome": 1,
+          "beam": 1,
+          "plus": 4,
+          "arc": 6
+        },
+        "sceneKids": 446,
+        "fxInScene": 1
+      },
+      "fail": {
+        "n0": 0,
+        "n1": 0,
+        "r": [
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "ability_vfx_cleanup": {
+      "live": [],
+      "halos": 0,
+      "free": {
+        "ring": 4,
+        "dome": 1,
+        "beam": 1,
+        "plus": 4,
+        "arc": 6
+      },
+      "sceneKids": 429,
+      "fxInScene": 0
+    }
+  },
+  "passed": true
+}

@@ -1,0 +1,1083 @@
+{
+  "browser": "firefox",
+  "baseline": false,
+  "play": false,
+  "late": false,
+  "states": [
+    {
+      "label": "fresh-M1",
+      "mission": "dead_signal",
+      "phase": "DEPLOY",
+      "position": [
+        450,
+        80
+      ],
+      "combat": {
+        "version": 3,
+        "activeId": "rifle",
+        "cartridges": 4,
+        "weapons": {
+          "rifle": {
+            "mag": 50
+          },
+          "scatter": {
+            "mag": 20
+          }
+        }
+      },
+      "shots": 0,
+      "chapters": [],
+      "craft": {
+        "scraps": 0,
+        "powerCells": 0,
+        "medkits": 3
+      },
+      "grenades": 3,
+      "squad": [
+        {
+          "mag": 30,
+          "reserve": 3,
+          "downed": false
+        },
+        {
+          "mag": 70,
+          "reserve": 3,
+          "downed": false
+        },
+        {
+          "mag": 50,
+          "reserve": 3,
+          "downed": false
+        }
+      ],
+      "stats": {
+        "activeSeconds": 0,
+        "kills": 0,
+        "cartridgesCrafted": 0,
+        "medkitsCrafted": 0
+      },
+      "world": [
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 430,
+          "y": 165
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 372,
+          "y": 320
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 352,
+          "y": 470
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 405,
+          "y": 600
+        },
+        {
+          "kind": "power",
+          "quantity": 0,
+          "x": 336,
+          "y": 662
+        },
+        {
+          "kind": "power",
+          "quantity": 0,
+          "x": 384,
+          "y": 662
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 290,
+          "y": 395
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 470,
+          "y": 270
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 418,
+          "y": 396
+        },
+        {
+          "kind": "grenade",
+          "quantity": 0,
+          "x": 330,
+          "y": 480
+        },
+        {
+          "kind": "grenade",
+          "quantity": 0,
+          "x": 462,
+          "y": 208
+        }
+      ],
+      "cache": {
+        "used": false,
+        "visible": false
+      }
+    },
+    {
+      "label": "legacy-Continue-keeps-stored-quantities",
+      "mission": "dead_signal",
+      "phase": "M1_MOVE_FAC",
+      "position": [
+        436,
+        90
+      ],
+      "combat": {
+        "version": 3,
+        "activeId": "rifle",
+        "cartridges": 11,
+        "weapons": {
+          "rifle": {
+            "mag": 7
+          },
+          "scatter": {
+            "mag": 3
+          }
+        }
+      },
+      "shots": 0,
+      "chapters": [],
+      "craft": {
+        "scraps": 33,
+        "powerCells": 5,
+        "medkits": 2
+      },
+      "grenades": 3,
+      "squad": [
+        {
+          "mag": 30,
+          "reserve": 3,
+          "downed": false
+        },
+        {
+          "mag": 70,
+          "reserve": 3,
+          "downed": false
+        },
+        {
+          "mag": 50,
+          "reserve": 3,
+          "downed": false
+        }
+      ],
+      "stats": {
+        "activeSeconds": 0.49999999999999994,
+        "kills": 0,
+        "cartridgesCrafted": 1,
+        "medkitsCrafted": 0
+      },
+      "world": [
+        {
+          "kind": "scrap",
+          "quantity": 0,
+          "x": 430,
+          "y": 165
+        },
+        {
+          "kind": "scrap",
+          "quantity": 4,
+          "x": 372,
+          "y": 320
+        }
+      ],
+      "cache": {
+        "used": false,
+        "visible": false
+      }
+    },
+    {
+      "label": "failure-retry-new-supply",
+      "mission": "dead_signal",
+      "phase": "M1_MOVE_FAC",
+      "position": [
+        450,
+        80
+      ],
+      "combat": {
+        "version": 3,
+        "activeId": "rifle",
+        "cartridges": 4,
+        "weapons": {
+          "rifle": {
+            "mag": 50
+          },
+          "scatter": {
+            "mag": 20
+          }
+        }
+      },
+      "shots": 0,
+      "chapters": [],
+      "craft": {
+        "scraps": 0,
+        "powerCells": 0,
+        "medkits": 3
+      },
+      "grenades": 3,
+      "squad": [
+        {
+          "mag": 30,
+          "reserve": 3,
+          "downed": false
+        },
+        {
+          "mag": 70,
+          "reserve": 3,
+          "downed": false
+        },
+        {
+          "mag": 50,
+          "reserve": 3,
+          "downed": false
+        }
+      ],
+      "stats": {
+        "activeSeconds": 4.8333333333333215,
+        "kills": 0,
+        "cartridgesCrafted": 0,
+        "medkitsCrafted": 0
+      },
+      "world": [
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 430,
+          "y": 165
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 372,
+          "y": 320
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 352,
+          "y": 470
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 405,
+          "y": 600
+        },
+        {
+          "kind": "power",
+          "quantity": 0,
+          "x": 336,
+          "y": 662
+        },
+        {
+          "kind": "power",
+          "quantity": 0,
+          "x": 384,
+          "y": 662
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 290,
+          "y": 395
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 470,
+          "y": 270
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 418,
+          "y": 396
+        },
+        {
+          "kind": "grenade",
+          "quantity": 0,
+          "x": 330,
+          "y": 480
+        },
+        {
+          "kind": "grenade",
+          "quantity": 0,
+          "x": 462,
+          "y": 208
+        }
+      ],
+      "cache": {
+        "used": false,
+        "visible": false
+      }
+    },
+    {
+      "label": "Mission-Select-power_through",
+      "mission": "power_through",
+      "phase": "DEPLOY",
+      "position": [
+        360,
+        580
+      ],
+      "combat": {
+        "version": 3,
+        "activeId": "rifle",
+        "cartridges": 4,
+        "weapons": {
+          "rifle": {
+            "mag": 50
+          },
+          "scatter": {
+            "mag": 20
+          }
+        }
+      },
+      "shots": 0,
+      "chapters": [],
+      "craft": {
+        "scraps": 0,
+        "powerCells": 0,
+        "medkits": 3
+      },
+      "grenades": 3,
+      "squad": [
+        {
+          "mag": 30,
+          "reserve": 2,
+          "downed": false
+        },
+        {
+          "mag": 70,
+          "reserve": 2,
+          "downed": false
+        },
+        {
+          "mag": 50,
+          "reserve": 2,
+          "downed": false
+        }
+      ],
+      "stats": {
+        "activeSeconds": 0,
+        "kills": 0,
+        "cartridgesCrafted": 0,
+        "medkitsCrafted": 0
+      },
+      "world": [
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 430,
+          "y": 165
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 372,
+          "y": 320
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 352,
+          "y": 470
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 405,
+          "y": 600
+        },
+        {
+          "kind": "power",
+          "quantity": 0,
+          "x": 336,
+          "y": 662
+        },
+        {
+          "kind": "power",
+          "quantity": 0,
+          "x": 384,
+          "y": 662
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 290,
+          "y": 395
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 470,
+          "y": 270
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 418,
+          "y": 396
+        },
+        {
+          "kind": "grenade",
+          "quantity": 0,
+          "x": 330,
+          "y": 480
+        },
+        {
+          "kind": "grenade",
+          "quantity": 0,
+          "x": 462,
+          "y": 208
+        }
+      ],
+      "cache": {
+        "used": false,
+        "visible": false
+      }
+    },
+    {
+      "label": "Mission-Select-sample_zero",
+      "mission": "sample_zero",
+      "phase": "DEPLOY",
+      "position": [
+        382,
+        646
+      ],
+      "combat": {
+        "version": 3,
+        "activeId": "rifle",
+        "cartridges": 4,
+        "weapons": {
+          "rifle": {
+            "mag": 50
+          },
+          "scatter": {
+            "mag": 20
+          }
+        }
+      },
+      "shots": 0,
+      "chapters": [],
+      "craft": {
+        "scraps": 0,
+        "powerCells": 0,
+        "medkits": 2
+      },
+      "grenades": 2,
+      "squad": [
+        {
+          "mag": 30,
+          "reserve": 2,
+          "downed": false
+        },
+        {
+          "mag": 70,
+          "reserve": 2,
+          "downed": false
+        },
+        {
+          "mag": 50,
+          "reserve": 2,
+          "downed": false
+        }
+      ],
+      "stats": {
+        "activeSeconds": 0,
+        "kills": 0,
+        "cartridgesCrafted": 0,
+        "medkitsCrafted": 0
+      },
+      "world": [
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 430,
+          "y": 165
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 372,
+          "y": 320
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 352,
+          "y": 470
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 405,
+          "y": 600
+        },
+        {
+          "kind": "power",
+          "quantity": 0,
+          "x": 336,
+          "y": 662
+        },
+        {
+          "kind": "power",
+          "quantity": 0,
+          "x": 384,
+          "y": 662
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 290,
+          "y": 395
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 470,
+          "y": 270
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 418,
+          "y": 396
+        },
+        {
+          "kind": "grenade",
+          "quantity": 0,
+          "x": 330,
+          "y": 480
+        },
+        {
+          "kind": "grenade",
+          "quantity": 0,
+          "x": 462,
+          "y": 208
+        }
+      ],
+      "cache": {
+        "used": false,
+        "visible": false
+      }
+    },
+    {
+      "label": "Mission-Select-break_contact",
+      "mission": "break_contact",
+      "phase": "DEPLOY",
+      "position": [
+        360,
+        774
+      ],
+      "combat": {
+        "version": 3,
+        "activeId": "rifle",
+        "cartridges": 3,
+        "weapons": {
+          "rifle": {
+            "mag": 50
+          },
+          "scatter": {
+            "mag": 20
+          }
+        }
+      },
+      "shots": 0,
+      "chapters": [],
+      "craft": {
+        "scraps": 0,
+        "powerCells": 0,
+        "medkits": 2
+      },
+      "grenades": 2,
+      "squad": [
+        {
+          "mag": 30,
+          "reserve": 2,
+          "downed": false
+        },
+        {
+          "mag": 70,
+          "reserve": 2,
+          "downed": false
+        },
+        {
+          "mag": 50,
+          "reserve": 2,
+          "downed": false
+        }
+      ],
+      "stats": {
+        "activeSeconds": 0,
+        "kills": 0,
+        "cartridgesCrafted": 0,
+        "medkitsCrafted": 0
+      },
+      "world": [
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 430,
+          "y": 165
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 372,
+          "y": 320
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 352,
+          "y": 470
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 405,
+          "y": 600
+        },
+        {
+          "kind": "power",
+          "quantity": 0,
+          "x": 336,
+          "y": 662
+        },
+        {
+          "kind": "power",
+          "quantity": 0,
+          "x": 384,
+          "y": 662
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 290,
+          "y": 395
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 470,
+          "y": 270
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 418,
+          "y": 396
+        },
+        {
+          "kind": "grenade",
+          "quantity": 0,
+          "x": 330,
+          "y": 480
+        },
+        {
+          "kind": "grenade",
+          "quantity": 0,
+          "x": 462,
+          "y": 208
+        }
+      ],
+      "cache": {
+        "used": false,
+        "visible": true
+      }
+    },
+    {
+      "label": "Mission-Select-dead_signal",
+      "mission": "dead_signal",
+      "phase": "DEPLOY",
+      "position": [
+        450,
+        80
+      ],
+      "combat": {
+        "version": 3,
+        "activeId": "rifle",
+        "cartridges": 4,
+        "weapons": {
+          "rifle": {
+            "mag": 50
+          },
+          "scatter": {
+            "mag": 20
+          }
+        }
+      },
+      "shots": 0,
+      "chapters": [],
+      "craft": {
+        "scraps": 0,
+        "powerCells": 0,
+        "medkits": 3
+      },
+      "grenades": 3,
+      "squad": [
+        {
+          "mag": 30,
+          "reserve": 3,
+          "downed": false
+        },
+        {
+          "mag": 70,
+          "reserve": 3,
+          "downed": false
+        },
+        {
+          "mag": 50,
+          "reserve": 3,
+          "downed": false
+        }
+      ],
+      "stats": {
+        "activeSeconds": 0,
+        "kills": 0,
+        "cartridgesCrafted": 0,
+        "medkitsCrafted": 0
+      },
+      "world": [
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 430,
+          "y": 165
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 372,
+          "y": 320
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 352,
+          "y": 470
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 405,
+          "y": 600
+        },
+        {
+          "kind": "power",
+          "quantity": 0,
+          "x": 336,
+          "y": 662
+        },
+        {
+          "kind": "power",
+          "quantity": 0,
+          "x": 384,
+          "y": 662
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 290,
+          "y": 395
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 470,
+          "y": 270
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 418,
+          "y": 396
+        },
+        {
+          "kind": "grenade",
+          "quantity": 0,
+          "x": 330,
+          "y": 480
+        },
+        {
+          "kind": "grenade",
+          "quantity": 0,
+          "x": 462,
+          "y": 208
+        }
+      ],
+      "cache": {
+        "used": false,
+        "visible": false
+      }
+    },
+    {
+      "label": "M4-cache-remains-one-shot-through-reseal",
+      "mission": "break_contact",
+      "phase": "M4_REACH_LZ",
+      "position": [
+        438,
+        96
+      ],
+      "combat": {
+        "version": 3,
+        "activeId": "rifle",
+        "cartridges": 4,
+        "weapons": {
+          "rifle": {
+            "mag": 50
+          },
+          "scatter": {
+            "mag": 20
+          }
+        }
+      },
+      "shots": 0,
+      "chapters": [],
+      "craft": {
+        "scraps": 0,
+        "powerCells": 0,
+        "medkits": 2
+      },
+      "grenades": 3,
+      "squad": [
+        {
+          "mag": 30,
+          "reserve": 2,
+          "downed": false
+        },
+        {
+          "mag": 70,
+          "reserve": 2,
+          "downed": false
+        },
+        {
+          "mag": 50,
+          "reserve": 2,
+          "downed": false
+        }
+      ],
+      "stats": {
+        "activeSeconds": 0,
+        "kills": 0,
+        "cartridgesCrafted": 0,
+        "medkitsCrafted": 0
+      },
+      "world": [
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 430,
+          "y": 165
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 372,
+          "y": 320
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 352,
+          "y": 470
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 405,
+          "y": 600
+        },
+        {
+          "kind": "power",
+          "quantity": 0,
+          "x": 336,
+          "y": 662
+        },
+        {
+          "kind": "power",
+          "quantity": 0,
+          "x": 384,
+          "y": 662
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 290,
+          "y": 395
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 470,
+          "y": 270
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 418,
+          "y": 396
+        },
+        {
+          "kind": "grenade",
+          "quantity": 0,
+          "x": 330,
+          "y": 480
+        },
+        {
+          "kind": "grenade",
+          "quantity": 0,
+          "x": 462,
+          "y": 208
+        }
+      ],
+      "cache": {
+        "used": true,
+        "visible": false
+      }
+    },
+    {
+      "label": "M4-cache-Continue-used-state",
+      "mission": "break_contact",
+      "phase": "M4_REACH_LZ",
+      "position": [
+        438,
+        96
+      ],
+      "combat": {
+        "version": 3,
+        "activeId": "rifle",
+        "cartridges": 4,
+        "weapons": {
+          "rifle": {
+            "mag": 50
+          },
+          "scatter": {
+            "mag": 20
+          }
+        }
+      },
+      "shots": 0,
+      "chapters": [],
+      "craft": {
+        "scraps": 0,
+        "powerCells": 0,
+        "medkits": 2
+      },
+      "grenades": 3,
+      "squad": [
+        {
+          "mag": 30,
+          "reserve": 2,
+          "downed": false
+        },
+        {
+          "mag": 70,
+          "reserve": 2,
+          "downed": false
+        },
+        {
+          "mag": 50,
+          "reserve": 2,
+          "downed": false
+        }
+      ],
+      "stats": {
+        "activeSeconds": 0,
+        "kills": 0,
+        "cartridgesCrafted": 0,
+        "medkitsCrafted": 0
+      },
+      "world": [
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 430,
+          "y": 165
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 372,
+          "y": 320
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 352,
+          "y": 470
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 405,
+          "y": 600
+        },
+        {
+          "kind": "power",
+          "quantity": 0,
+          "x": 336,
+          "y": 662
+        },
+        {
+          "kind": "power",
+          "quantity": 0,
+          "x": 384,
+          "y": 662
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 290,
+          "y": 395
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 470,
+          "y": 270
+        },
+        {
+          "kind": "scrap",
+          "quantity": 2,
+          "x": 418,
+          "y": 396
+        },
+        {
+          "kind": "grenade",
+          "quantity": 0,
+          "x": 330,
+          "y": 480
+        },
+        {
+          "kind": "grenade",
+          "quantity": 0,
+          "x": 462,
+          "y": 208
+        }
+      ],
+      "cache": {
+        "used": true,
+        "visible": false
+      }
+    }
+  ],
+  "events": [],
+  "drySamples": {},
+  "errors": [],
+  "passed": true
+}

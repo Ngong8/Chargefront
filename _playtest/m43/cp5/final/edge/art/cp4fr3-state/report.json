@@ -1,0 +1,424 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "fr3-state",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "afc4fc49ab79cceb478ed97350591d402c65c2204878a6977cc5d5955bdfb13b",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "m3_mission_select",
+      "pass": true
+    },
+    {
+      "key": "m3_garrison_positions",
+      "pass": true
+    },
+    {
+      "key": "m3_retry",
+      "pass": true
+    },
+    {
+      "key": "m3_continue",
+      "pass": true
+    },
+    {
+      "key": "m3_from_m2",
+      "pass": true
+    },
+    {
+      "key": "runner_still_available",
+      "pass": true
+    },
+    {
+      "key": "turret_layout",
+      "pass": true
+    },
+    {
+      "key": "turrets_restored",
+      "pass": true
+    },
+    {
+      "key": "turret_balance_and_priority",
+      "pass": true
+    },
+    {
+      "key": "drone_prioritises_turret",
+      "pass": true
+    },
+    {
+      "key": "turret_destruction",
+      "pass": true
+    },
+    {
+      "key": "turret_destroyed_persists",
+      "pass": true
+    },
+    {
+      "key": "turret_hp_reset_on_new_run",
+      "pass": true
+    }
+  ],
+  "data": {
+    "m3_mission_select": {
+      "drones": [
+        {
+          "x": 372,
+          "y": 708,
+          "sky": 0,
+          "src": "authored",
+          "ambient": true
+        },
+        {
+          "x": 349,
+          "y": 728,
+          "sky": 0,
+          "src": "authored",
+          "ambient": true
+        },
+        {
+          "x": 336,
+          "y": 716,
+          "sky": 0,
+          "src": "authored",
+          "ambient": true
+        },
+        {
+          "x": 348,
+          "y": 706,
+          "sky": 0,
+          "src": "authored",
+          "ambient": true
+        }
+      ],
+      "runners": 0,
+      "total": 4,
+      "flag": true,
+      "mission": "sample_zero",
+      "phase": "M3_ENTER_LAB",
+      "sky": {
+        "max": 0,
+        "ever": 0
+      }
+    },
+    "m3_garrison_positions": {
+      "spots": [
+        [
+          372,
+          708
+        ],
+        [
+          349,
+          728
+        ],
+        [
+          336,
+          716
+        ],
+        [
+          348,
+          706
+        ]
+      ]
+    },
+    "m3_retry": {
+      "drones": [
+        {
+          "x": 372,
+          "y": 708,
+          "sky": 0,
+          "src": "authored",
+          "ambient": true
+        },
+        {
+          "x": 349,
+          "y": 728,
+          "sky": 0,
+          "src": "authored",
+          "ambient": true
+        },
+        {
+          "x": 336,
+          "y": 716,
+          "sky": 0,
+          "src": "authored",
+          "ambient": true
+        },
+        {
+          "x": 348,
+          "y": 706,
+          "sky": 0,
+          "src": "authored",
+          "ambient": true
+        }
+      ],
+      "runners": 0,
+      "total": 4,
+      "flag": true,
+      "mission": "sample_zero",
+      "phase": "M3_ENTER_LAB",
+      "sky": {
+        "max": 0,
+        "ever": 0
+      }
+    },
+    "m3_continue": {
+      "drones": [
+        {
+          "x": 349,
+          "y": 728,
+          "sky": 0,
+          "src": "authored",
+          "ambient": true
+        },
+        {
+          "x": 336,
+          "y": 716,
+          "sky": 0,
+          "src": "authored",
+          "ambient": true
+        },
+        {
+          "x": 348,
+          "y": 706,
+          "sky": 0,
+          "src": "authored",
+          "ambient": true
+        }
+      ],
+      "runners": 0,
+      "total": 3,
+      "flag": true,
+      "mission": "sample_zero",
+      "phase": "M3_ENTER_LAB"
+    },
+    "m3_from_m2": {
+      "drones": [
+        {
+          "x": 372,
+          "y": 708,
+          "sky": 0,
+          "src": "authored",
+          "ambient": true
+        },
+        {
+          "x": 349,
+          "y": 728,
+          "sky": 0,
+          "src": "authored",
+          "ambient": true
+        },
+        {
+          "x": 336,
+          "y": 716,
+          "sky": 0,
+          "src": "authored",
+          "ambient": true
+        },
+        {
+          "x": 348,
+          "y": 706,
+          "sky": 0,
+          "src": "authored",
+          "ambient": true
+        }
+      ],
+      "runners": 0,
+      "total": 4,
+      "flag": true,
+      "mission": "sample_zero",
+      "phase": "M3_ENTER_LAB",
+      "sky": {
+        "max": 0,
+        "ever": 0
+      }
+    },
+    "runner_still_available": {
+      "ok": true
+    },
+    "turret_layout": [
+      {
+        "pos": [
+          355,
+          762
+        ],
+        "hp": 120,
+        "destroyed": false,
+        "active": false,
+        "shots": 0
+      },
+      {
+        "pos": [
+          372,
+          764
+        ],
+        "hp": 120,
+        "destroyed": false,
+        "active": false,
+        "shots": 0
+      }
+    ],
+    "turrets_restored": [
+      {
+        "pos": [
+          355,
+          762
+        ],
+        "hp": 120,
+        "destroyed": false,
+        "active": true,
+        "shots": 0
+      },
+      {
+        "pos": [
+          372,
+          764
+        ],
+        "hp": 120,
+        "destroyed": false,
+        "active": true,
+        "shots": 0
+      }
+    ],
+    "turret_balance_and_priority": {
+      "hp": 221.50000000000009,
+      "focus": "t1",
+      "shots": 11,
+      "dmg": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "turretHp": [
+        48,
+        120
+      ],
+      "attacks": 3
+    },
+    "drone_prioritises_turret": {
+      "focusTurret": true,
+      "hpBefore": [
+        48,
+        120
+      ],
+      "hpAfter": [
+        48,
+        36
+      ]
+    },
+    "turret_destruction": {
+      "destroyed": {
+        "r0": {
+          "hp": 0,
+          "destroyed": true,
+          "active": false
+        },
+        "states": [
+          {
+            "pos": [
+              355,
+              762
+            ],
+            "hp": 0,
+            "destroyed": true,
+            "active": false,
+            "shots": 13
+          },
+          {
+            "pos": [
+              372,
+              764
+            ],
+            "hp": 120,
+            "destroyed": false,
+            "active": true,
+            "shots": 13
+          }
+        ],
+        "shotsBefore": 13
+      },
+      "afterKill": {
+        "states": [
+          {
+            "pos": [
+              355,
+              762
+            ],
+            "hp": 0,
+            "destroyed": true,
+            "active": false,
+            "shots": 13
+          },
+          {
+            "pos": [
+              372,
+              764
+            ],
+            "hp": 120,
+            "destroyed": false,
+            "active": true,
+            "shots": 16
+          }
+        ],
+        "focus0": false
+      }
+    },
+    "turret_destroyed_persists": [
+      {
+        "pos": [
+          355,
+          762
+        ],
+        "hp": 0,
+        "destroyed": true,
+        "active": false,
+        "shots": 13
+      },
+      {
+        "pos": [
+          372,
+          764
+        ],
+        "hp": 120,
+        "destroyed": false,
+        "active": true,
+        "shots": 16
+      }
+    ],
+    "turret_hp_reset_on_new_run": [
+      {
+        "pos": [
+          355,
+          762
+        ],
+        "hp": 120,
+        "destroyed": false,
+        "active": false,
+        "shots": 13
+      },
+      {
+        "pos": [
+          372,
+          764
+        ],
+        "hp": 120,
+        "destroyed": false,
+        "active": false,
+        "shots": 16
+      }
+    ]
+  },
+  "passed": true
+}

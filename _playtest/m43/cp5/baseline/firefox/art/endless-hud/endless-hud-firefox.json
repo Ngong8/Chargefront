@@ -1,0 +1,5566 @@
+{
+  "results": {
+    "runs": [
+      {
+        "deployed": {
+          "config": {
+            "player": {
+              "slot1": "rifle",
+              "slot2": "scatter",
+              "ability": "surge"
+            },
+            "squad": {
+              "rook": {
+                "weapon": "arc",
+                "ability": "medic_pulse"
+              },
+              "vex": {
+                "weapon": "plasma",
+                "ability": "target_designator"
+              },
+              "kade": {
+                "weapon": "scatter",
+                "ability": "bulwark"
+              }
+            },
+            "posture": "escort"
+          },
+          "combat": {
+            "version": 3,
+            "activeId": "rifle",
+            "cartridges": 6,
+            "weapons": {
+              "rifle": {
+                "mag": 49
+              },
+              "scatter": {
+                "mag": 20
+              }
+            }
+          },
+          "squad": [
+            {
+              "name": "ROOK",
+              "role": "heavy",
+              "mode": "RECOVER",
+              "hp": 130,
+              "shield": 104,
+              "downed": false,
+              "position": {
+                "x": 398.1820913175807,
+                "y": 439.713092206901
+              },
+              "formation": {
+                "x": 398.04,
+                "y": 440.46
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "medic_pulse",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            },
+            {
+              "name": "VEX",
+              "role": "medic",
+              "mode": "RECOVER",
+              "hp": 100,
+              "shield": 80,
+              "downed": false,
+              "position": {
+                "x": 398.690895894086,
+                "y": 442.79937012611225
+              },
+              "formation": {
+                "x": 398.04,
+                "y": 443.54
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "target_designator",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            },
+            {
+              "name": "KADE",
+              "role": "rifle",
+              "mode": "RECOVER",
+              "hp": 110,
+              "shield": 88,
+              "downed": false,
+              "position": {
+                "x": 396.92207163000586,
+                "y": 441.1918614688352
+              },
+              "formation": {
+                "x": 396.15,
+                "y": 442
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "bulwark",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            }
+          ],
+          "weaponTuning": [
+            {
+              "weapon": "arc",
+              "preferred": 26,
+              "cadence": 0.42,
+              "damage": 20.16,
+              "ability": "medic_pulse"
+            },
+            {
+              "weapon": "plasma",
+              "preferred": 32,
+              "cadence": 0.8,
+              "damage": 35.519999999999996,
+              "ability": "target_designator"
+            },
+            {
+              "weapon": "scatter",
+              "preferred": 18,
+              "cadence": 0.68,
+              "damage": 6.24,
+              "ability": "bulwark"
+            }
+          ]
+        },
+        "weapons": [
+          {
+            "before": {
+              "mag": 49,
+              "hp": 100000
+            },
+            "after": {
+              "id": "rifle",
+              "mag": 44,
+              "hp": 99890
+            }
+          },
+          {
+            "before": {
+              "mag": 20,
+              "hp": 99890
+            },
+            "after": {
+              "id": "scatter",
+              "mag": 18,
+              "hp": 99708
+            }
+          }
+        ],
+        "reload": [
+          {
+            "x": 205,
+            "y": 91,
+            "width": 100,
+            "height": 5,
+            "progress": 0.009803921568627416,
+            "framed": true
+          },
+          {
+            "x": 205,
+            "y": 91,
+            "width": 100,
+            "height": 5,
+            "progress": 0.22549019607843057,
+            "framed": true
+          }
+        ],
+        "abilities": [
+          {
+            "name": "ROOK",
+            "ability": "medic_pulse",
+            "ok": true,
+            "cooldown": 24,
+            "bulwark": 0,
+            "origin": [
+              419.15466666666634,
+              452
+            ],
+            "effects": [
+              [
+                419.15466666666634,
+                452,
+                7.297997570292149
+              ]
+            ],
+            "lastUser": "ROOK"
+          },
+          {
+            "name": "VEX",
+            "ability": "target_designator",
+            "ok": true,
+            "cooldown": 18,
+            "bulwark": 0,
+            "origin": [
+              423.15466666666634,
+              452
+            ],
+            "effects": [
+              [
+                419.15466666666634,
+                452,
+                7.297997570292149
+              ],
+              [
+                440,
+                450,
+                8.328627967834473
+              ],
+              [
+                423.15466666666634,
+                452,
+                7.852753499348949
+              ]
+            ],
+            "lastUser": "VEX"
+          },
+          {
+            "name": "KADE",
+            "ability": "bulwark",
+            "ok": true,
+            "cooldown": 28,
+            "bulwark": 9,
+            "origin": [
+              427.15466666666634,
+              452
+            ],
+            "effects": [
+              [
+                419.15466666666634,
+                452,
+                7.297997570292149
+              ],
+              [
+                440,
+                450,
+                8.328627967834473
+              ],
+              [
+                423.15466666666634,
+                452,
+                7.852753499348949
+              ],
+              [
+                427.15466666666634,
+                452,
+                7.52809099146523
+              ]
+            ],
+            "lastUser": "KADE"
+          }
+        ],
+        "squadAfter": [
+          {
+            "mag": 27,
+            "position": [
+              419.15466666666634,
+              452
+            ],
+            "preferred": 26,
+            "target": "brute",
+            "range": 70,
+            "fireT": 0.28035477638806516,
+            "reaction": 0
+          },
+          {
+            "mag": 12,
+            "position": [
+              423.15466666666634,
+              452
+            ],
+            "preferred": 32,
+            "target": "brute",
+            "range": 70,
+            "fireT": 0.6203059138617738,
+            "reaction": 0
+          },
+          {
+            "mag": 17,
+            "position": [
+              427.15466666666634,
+              452
+            ],
+            "preferred": 18,
+            "target": "brute",
+            "range": 60,
+            "fireT": 0.11282559219589039,
+            "reaction": 0
+          }
+        ],
+        "mutators": [
+          {
+            "wave": 1,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 2,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 3,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 4,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 5,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 6,
+            "id": "storm",
+            "shield": 0
+          },
+          {
+            "wave": 7,
+            "id": "blackout",
+            "shield": 0
+          },
+          {
+            "wave": 8,
+            "id": "storm",
+            "shield": 0
+          },
+          {
+            "wave": 9,
+            "id": "corrosive",
+            "shield": 0
+          },
+          {
+            "wave": 10,
+            "id": null,
+            "shield": 0
+          },
+          {
+            "wave": 11,
+            "id": "blackout",
+            "shield": 0
+          },
+          {
+            "wave": 12,
+            "id": "armored",
+            "shield": 0
+          },
+          {
+            "wave": 13,
+            "id": null,
+            "shield": 0
+          },
+          {
+            "wave": 14,
+            "id": "blackout",
+            "shield": 0
+          },
+          {
+            "wave": 15,
+            "id": "corrosive",
+            "shield": 0
+          },
+          {
+            "wave": 16,
+            "id": "storm",
+            "shield": 0
+          },
+          {
+            "wave": 17,
+            "id": "blackout",
+            "shield": 0
+          },
+          {
+            "wave": 18,
+            "id": null,
+            "shield": 0
+          },
+          {
+            "wave": 19,
+            "id": "armored",
+            "shield": 0
+          },
+          {
+            "wave": 20,
+            "id": "blackout",
+            "shield": 0
+          },
+          {
+            "wave": 21,
+            "id": "corrosive",
+            "shield": 0
+          },
+          {
+            "wave": 22,
+            "id": "armored",
+            "shield": 0
+          },
+          {
+            "wave": 23,
+            "id": null,
+            "shield": 0
+          },
+          {
+            "wave": 24,
+            "id": "corrosive",
+            "shield": 0
+          }
+        ],
+        "restarted": {
+          "config": {
+            "player": {
+              "slot1": "rifle",
+              "slot2": "scatter",
+              "ability": "surge"
+            },
+            "squad": {
+              "rook": {
+                "weapon": "arc",
+                "ability": "medic_pulse"
+              },
+              "vex": {
+                "weapon": "plasma",
+                "ability": "target_designator"
+              },
+              "kade": {
+                "weapon": "scatter",
+                "ability": "bulwark"
+              }
+            },
+            "posture": "escort"
+          },
+          "combat": {
+            "version": 3,
+            "activeId": "rifle",
+            "cartridges": 6,
+            "weapons": {
+              "rifle": {
+                "mag": 50
+              },
+              "scatter": {
+                "mag": 20
+              }
+            }
+          },
+          "arena": "ridges",
+          "mutator": null,
+          "previous": null,
+          "cooldowns": [
+            0,
+            0,
+            0
+          ],
+          "save": null,
+          "shotsFired": 0,
+          "fullMagazines": {
+            "rifle": {
+              "mag": 50
+            },
+            "scatter": {
+              "mag": 20
+            }
+          }
+        },
+        "performance": {
+          "summary": {
+            "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0",
+            "frames": 118,
+            "sampleWindow": 118,
+            "averageMs": 32.9,
+            "p95Ms": 60.6,
+            "p99Ms": 63.1,
+            "worstMs": 94.5,
+            "over33": 13,
+            "over50": 7,
+            "over100": 0,
+            "counters": {
+              "shadowRefresh": 39,
+              "sceneObjectsAdded": 224,
+              "sceneObjectsRemoved": 212
+            },
+            "hitches": [
+              {
+                "at": 41656,
+                "ms": 62.4,
+                "renderMs": 4,
+                "ops": {
+                  "rebuildSolidGrid": {
+                    "calls": 11,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShots": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShip": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "SquadMember.update": {
+                    "calls": 3,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "Infested.update": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdatePost": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 4,
+                    "maxMs": 4
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 4,
+                    "maxMs": 4
+                  }
+                },
+                "events": [],
+                "delta": {
+                  "sceneObjectsRemoved": 1
+                },
+                "renderer": {
+                  "programs": 43,
+                  "calls": 145,
+                  "triangles": 248074,
+                  "geometries": 544,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.2,
+                  "y": 450,
+                  "z": 6.6,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 42
+                  },
+                  "enemies": 1,
+                  "projectiles": 2,
+                  "world": {
+                    "objects": 808,
+                    "meshes": 609,
+                    "lights": 46
+                  },
+                  "sceneRoots": 114,
+                  "solids": 47
+                }
+              },
+              {
+                "at": 41849.7,
+                "ms": 54.1,
+                "renderMs": 5,
+                "ops": {
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 2,
+                    "maxMs": 2
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildSolidGrid": {
+                    "calls": 6,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 5,
+                    "maxMs": 5
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 5,
+                    "maxMs": 5
+                  }
+                },
+                "events": [],
+                "delta": {},
+                "renderer": {
+                  "programs": 43,
+                  "calls": 145,
+                  "triangles": 248074,
+                  "geometries": 544,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.2,
+                  "y": 450,
+                  "z": 6.6,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 42
+                  },
+                  "enemies": 1,
+                  "projectiles": 2,
+                  "world": {
+                    "objects": 808,
+                    "meshes": 609,
+                    "lights": 46
+                  },
+                  "sceneRoots": 114,
+                  "solids": 47
+                }
+              },
+              {
+                "at": 42097.8,
+                "ms": 62.6,
+                "renderMs": 4,
+                "ops": {
+                  "updateShots": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShip": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 2,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "rebuildSolidGrid": {
+                    "calls": 13,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "SquadMember.update": {
+                    "calls": 6,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "Infested.update": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdatePost": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 5,
+                    "maxMs": 5
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 5,
+                    "maxMs": 5
+                  }
+                },
+                "events": [],
+                "delta": {
+                  "sceneObjectsRemoved": 4
+                },
+                "renderer": {
+                  "programs": 43,
+                  "calls": 126,
+                  "triangles": 246472,
+                  "geometries": 544,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.2,
+                  "y": 450,
+                  "z": 6.6,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 42
+                  },
+                  "enemies": 1,
+                  "projectiles": 0,
+                  "world": {
+                    "objects": 806,
+                    "meshes": 607,
+                    "lights": 46
+                  },
+                  "sceneRoots": 106,
+                  "solids": 47
+                }
+              },
+              {
+                "at": 42316,
+                "ms": 94.5,
+                "renderMs": 7,
+                "ops": {
+                  "rebuildSolidGrid": {
+                    "calls": 28,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShots": {
+                    "calls": 2,
+                    "ms": 2,
+                    "maxMs": 2
+                  },
+                  "updateShip": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 2,
+                    "ms": 2,
+                    "maxMs": 2
+                  },
+                  "SquadMember.update": {
+                    "calls": 6,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "Infested.update": {
+                    "calls": 2,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "gameUpdatePost": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 2,
+                    "maxMs": 2
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 6,
+                    "maxMs": 6
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 6,
+                    "maxMs": 6
+                  }
+                },
+                "events": [
+                  {
+                    "name": "budgetLights",
+                    "at": 42230,
+                    "changed": 7,
+                    "active": 1,
+                    "inRange": 1,
+                    "slots": 8,
+                    "total": 17
+                  }
+                ],
+                "delta": {
+                  "sceneObjectsRemoved": 1
+                },
+                "renderer": {
+                  "programs": 43,
+                  "calls": 154,
+                  "triangles": 248210,
+                  "geometries": 544,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.2,
+                  "y": 450,
+                  "z": 6.6,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 42
+                  },
+                  "enemies": 1,
+                  "projectiles": 8,
+                  "world": {
+                    "objects": 806,
+                    "meshes": 607,
+                    "lights": 46
+                  },
+                  "sceneRoots": 116,
+                  "solids": 47
+                }
+              },
+              {
+                "at": 42530.4,
+                "ms": 60.6,
+                "renderMs": 5,
+                "ops": {
+                  "rebuildSolidGrid": {
+                    "calls": 19,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShots": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShip": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 2,
+                    "ms": 2,
+                    "maxMs": 2
+                  },
+                  "SquadMember.update": {
+                    "calls": 6,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "Infested.update": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdatePost": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 2,
+                    "maxMs": 2
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 5,
+                    "maxMs": 5
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 5,
+                    "maxMs": 5
+                  }
+                },
+                "events": [],
+                "delta": {},
+                "renderer": {
+                  "programs": 43,
+                  "calls": 163,
+                  "triangles": 247858,
+                  "geometries": 544,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.2,
+                  "y": 450,
+                  "z": 6.6,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 42
+                  },
+                  "enemies": 1,
+                  "projectiles": 3,
+                  "world": {
+                    "objects": 806,
+                    "meshes": 607,
+                    "lights": 46
+                  },
+                  "sceneRoots": 126,
+                  "solids": 47
+                }
+              },
+              {
+                "at": 42625,
+                "ms": 62.6,
+                "renderMs": 6,
+                "ops": {
+                  "rebuildSolidGrid": {
+                    "calls": 19,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShots": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShip": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 2,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "SquadMember.update": {
+                    "calls": 6,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "Infested.update": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdatePost": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 2,
+                    "maxMs": 2
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 5,
+                    "maxMs": 5
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 5,
+                    "maxMs": 5
+                  }
+                },
+                "events": [],
+                "delta": {},
+                "renderer": {
+                  "programs": 43,
+                  "calls": 163,
+                  "triangles": 247858,
+                  "geometries": 544,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.2,
+                  "y": 450,
+                  "z": 6.6,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 42
+                  },
+                  "enemies": 1,
+                  "projectiles": 3,
+                  "world": {
+                    "objects": 806,
+                    "meshes": 607,
+                    "lights": 46
+                  },
+                  "sceneRoots": 126,
+                  "solids": 47
+                }
+              },
+              {
+                "at": 43125.4,
+                "ms": 63.1,
+                "renderMs": 2,
+                "ops": {
+                  "rebuildSolidGrid": {
+                    "calls": 28,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShots": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShip": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "SquadMember.update": {
+                    "calls": 6,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "Infested.update": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdatePost": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 3,
+                    "maxMs": 3
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 3,
+                    "maxMs": 3
+                  }
+                },
+                "events": [
+                  {
+                    "name": "budgetLights",
+                    "at": 43066,
+                    "changed": 7,
+                    "active": 1,
+                    "inRange": 1,
+                    "slots": 8,
+                    "total": 17
+                  }
+                ],
+                "delta": {},
+                "renderer": {
+                  "programs": 43,
+                  "calls": 148,
+                  "triangles": 248098,
+                  "geometries": 544,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.2,
+                  "y": 450,
+                  "z": 6.6,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 42
+                  },
+                  "enemies": 1,
+                  "projectiles": 8,
+                  "world": {
+                    "objects": 809,
+                    "meshes": 610,
+                    "lights": 46
+                  },
+                  "sceneRoots": 111,
+                  "solids": 47
+                }
+              }
+            ],
+            "longAnimationFrames": []
+          },
+          "pools": {
+            "shots": 7,
+            "shotPool": 185,
+            "impacts": 1,
+            "impactPool": 40,
+            "sparks": 4,
+            "sparkPool": 156
+          },
+          "effects": {
+            "impacts": [
+              [
+                441.2584447327974,
+                450.1470213282993,
+                12.309894139170638
+              ]
+            ],
+            "arcs": 0,
+            "arcPool": 40
+          }
+        }
+      },
+      {
+        "deployed": {
+          "config": {
+            "player": {
+              "slot1": "arc",
+              "slot2": "plasma",
+              "ability": "surge"
+            },
+            "squad": {
+              "rook": {
+                "weapon": "rifle",
+                "ability": "target_designator"
+              },
+              "vex": {
+                "weapon": "scatter",
+                "ability": "bulwark"
+              },
+              "kade": {
+                "weapon": "arc",
+                "ability": "medic_pulse"
+              }
+            },
+            "posture": "screen"
+          },
+          "combat": {
+            "version": 3,
+            "activeId": "arc",
+            "cartridges": 6,
+            "weapons": {
+              "arc": {
+                "mag": 31
+              },
+              "plasma": {
+                "mag": 15
+              }
+            }
+          },
+          "squad": [
+            {
+              "name": "ROOK",
+              "role": "heavy",
+              "mode": "RECOVER",
+              "hp": 130,
+              "shield": 104,
+              "downed": false,
+              "position": {
+                "x": 396.75962433866187,
+                "y": 438.7262743867448
+              },
+              "formation": {
+                "x": 396.08,
+                "y": 438.92
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "target_designator",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            },
+            {
+              "name": "VEX",
+              "role": "medic",
+              "mode": "RECOVER",
+              "hp": 100,
+              "shield": 80,
+              "downed": false,
+              "position": {
+                "x": 398.2257304222972,
+                "y": 442.9004966077275
+              },
+              "formation": {
+                "x": 396.08,
+                "y": 445.08
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "bulwark",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            },
+            {
+              "name": "KADE",
+              "role": "rifle",
+              "mode": "RECOVER",
+              "hp": 110,
+              "shield": 88,
+              "downed": false,
+              "position": {
+                "x": 396.2328658486944,
+                "y": 440.31448338733827
+              },
+              "formation": {
+                "x": 392.3,
+                "y": 442
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "medic_pulse",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            }
+          ],
+          "weaponTuning": [
+            {
+              "weapon": "rifle",
+              "preferred": 34,
+              "cadence": 0.16,
+              "damage": 10.559999999999999,
+              "ability": "target_designator"
+            },
+            {
+              "weapon": "scatter",
+              "preferred": 18,
+              "cadence": 0.68,
+              "damage": 6.24,
+              "ability": "bulwark"
+            },
+            {
+              "weapon": "arc",
+              "preferred": 26,
+              "cadence": 0.42,
+              "damage": 20.16,
+              "ability": "medic_pulse"
+            }
+          ]
+        },
+        "weapons": [
+          {
+            "before": {
+              "mag": 31,
+              "hp": 100000
+            },
+            "after": {
+              "id": "arc",
+              "mag": 28,
+              "hp": 99874
+            }
+          },
+          {
+            "before": {
+              "mag": 15,
+              "hp": 99874
+            },
+            "after": {
+              "id": "plasma",
+              "mag": 13,
+              "hp": 99746.66356842875
+            }
+          }
+        ],
+        "reload": [
+          {
+            "x": 205,
+            "y": 91,
+            "width": 100,
+            "height": 5,
+            "progress": 0.01754385964912275,
+            "framed": true
+          },
+          {
+            "x": 205,
+            "y": 91,
+            "width": 100,
+            "height": 5,
+            "progress": 0.19298245614035026,
+            "framed": true
+          }
+        ],
+        "abilities": [
+          {
+            "name": "ROOK",
+            "ability": "target_designator",
+            "ok": true,
+            "cooldown": 18,
+            "bulwark": 0,
+            "origin": [
+              419.37999999999965,
+              452
+            ],
+            "effects": [
+              [
+                440,
+                450,
+                4.303082847595215
+              ],
+              [
+                419.37999999999965,
+                452,
+                3.9125328044891217
+              ]
+            ],
+            "lastUser": "ROOK"
+          },
+          {
+            "name": "VEX",
+            "ability": "bulwark",
+            "ok": true,
+            "cooldown": 28,
+            "bulwark": 9,
+            "origin": [
+              423.37999999999965,
+              452
+            ],
+            "effects": [
+              [
+                440,
+                450,
+                4.303082847595215
+              ],
+              [
+                419.37999999999965,
+                452,
+                3.9125328044891217
+              ],
+              [
+                423.37999999999965,
+                452,
+                3.61772776794432
+              ]
+            ],
+            "lastUser": "VEX"
+          },
+          {
+            "name": "KADE",
+            "ability": "medic_pulse",
+            "ok": true,
+            "cooldown": 24,
+            "bulwark": 0,
+            "origin": [
+              427.37999999999965,
+              452
+            ],
+            "effects": [
+              [
+                440,
+                450,
+                4.303082847595215
+              ],
+              [
+                419.37999999999965,
+                452,
+                3.9125328044891217
+              ],
+              [
+                423.37999999999965,
+                452,
+                3.61772776794432
+              ],
+              [
+                427.37999999999965,
+                452,
+                3.7829606685638275
+              ]
+            ],
+            "lastUser": "KADE"
+          }
+        ],
+        "squadAfter": [
+          {
+            "mag": 40,
+            "position": [
+              419.37999999999965,
+              452
+            ],
+            "preferred": 34,
+            "target": "brute",
+            "range": 70,
+            "fireT": 0.05647066447427235,
+            "reaction": 0
+          },
+          {
+            "mag": 17,
+            "position": [
+              423.37999999999965,
+              452
+            ],
+            "preferred": 18,
+            "target": "brute",
+            "range": 60,
+            "fireT": 0.5634857061655392,
+            "reaction": 0
+          },
+          {
+            "mag": 28,
+            "position": [
+              427.37999999999965,
+              452
+            ],
+            "preferred": 26,
+            "target": "brute",
+            "range": 70,
+            "fireT": 0.0015366300008768305,
+            "reaction": 0
+          }
+        ],
+        "mutators": [
+          {
+            "wave": 1,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 2,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 3,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 4,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 5,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 6,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 7,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 8,
+            "id": "blackout",
+            "shield": 100
+          },
+          {
+            "wave": 9,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 10,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 11,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 12,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 13,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 14,
+            "id": "blackout",
+            "shield": 100
+          },
+          {
+            "wave": 15,
+            "id": "corrosive",
+            "shield": 100
+          },
+          {
+            "wave": 16,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 17,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 18,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 19,
+            "id": "corrosive",
+            "shield": 100
+          },
+          {
+            "wave": 20,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 21,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 22,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 23,
+            "id": "corrosive",
+            "shield": 100
+          },
+          {
+            "wave": 24,
+            "id": "blackout",
+            "shield": 100
+          }
+        ],
+        "restarted": {
+          "config": {
+            "player": {
+              "slot1": "arc",
+              "slot2": "plasma",
+              "ability": "surge"
+            },
+            "squad": {
+              "rook": {
+                "weapon": "rifle",
+                "ability": "target_designator"
+              },
+              "vex": {
+                "weapon": "scatter",
+                "ability": "bulwark"
+              },
+              "kade": {
+                "weapon": "arc",
+                "ability": "medic_pulse"
+              }
+            },
+            "posture": "screen"
+          },
+          "combat": {
+            "version": 3,
+            "activeId": "arc",
+            "cartridges": 6,
+            "weapons": {
+              "arc": {
+                "mag": 32
+              },
+              "plasma": {
+                "mag": 15
+              }
+            }
+          },
+          "arena": "crater",
+          "mutator": null,
+          "previous": null,
+          "cooldowns": [
+            0,
+            0,
+            0
+          ],
+          "save": null,
+          "shotsFired": 0,
+          "fullMagazines": {
+            "arc": {
+              "mag": 32
+            },
+            "plasma": {
+              "mag": 15
+            }
+          }
+        },
+        "performance": {
+          "summary": {
+            "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0",
+            "frames": 130,
+            "sampleWindow": 130,
+            "averageMs": 30.2,
+            "p95Ms": 47.4,
+            "p99Ms": 62,
+            "worstMs": 78.2,
+            "over33": 9,
+            "over50": 4,
+            "over100": 0,
+            "counters": {
+              "sceneObjectsRemoved": 179,
+              "shadowRefresh": 39,
+              "sceneObjectsAdded": 150
+            },
+            "hitches": [
+              {
+                "at": 34471.9,
+                "ms": 61.9,
+                "renderMs": 6,
+                "ops": {
+                  "updateShots": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShip": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildSolidGrid": {
+                    "calls": 12,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "SquadMember.update": {
+                    "calls": 6,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "Infested.update": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdatePost": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 5,
+                    "maxMs": 5
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 5,
+                    "maxMs": 5
+                  }
+                },
+                "events": [],
+                "delta": {
+                  "sceneObjectsRemoved": 1
+                },
+                "renderer": {
+                  "programs": 43,
+                  "calls": 124,
+                  "triangles": 246452,
+                  "geometries": 482,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.4,
+                  "y": 450,
+                  "z": 2.7,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 41
+                  },
+                  "enemies": 1,
+                  "projectiles": 0,
+                  "world": {
+                    "objects": 799,
+                    "meshes": 600,
+                    "lights": 46
+                  },
+                  "sceneRoots": 95,
+                  "solids": 47
+                }
+              },
+              {
+                "at": 36161.6,
+                "ms": 78.2,
+                "renderMs": 5,
+                "ops": {
+                  "updateShots": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShip": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildSolidGrid": {
+                    "calls": 9,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "SquadMember.update": {
+                    "calls": 3,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "Infested.update": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdatePost": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 5,
+                    "maxMs": 5
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 5,
+                    "maxMs": 5
+                  }
+                },
+                "events": [],
+                "delta": {
+                  "shadowRefresh": 1
+                },
+                "renderer": {
+                  "programs": 43,
+                  "calls": 153,
+                  "triangles": 247126,
+                  "geometries": 482,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.4,
+                  "y": 450,
+                  "z": 2.7,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 41
+                  },
+                  "enemies": 1,
+                  "projectiles": 0,
+                  "world": {
+                    "objects": 826,
+                    "meshes": 627,
+                    "lights": 46
+                  },
+                  "sceneRoots": 128,
+                  "solids": 47
+                }
+              },
+              {
+                "at": 37158,
+                "ms": 61.1,
+                "renderMs": 5,
+                "ops": {
+                  "updateShots": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShip": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildSolidGrid": {
+                    "calls": 12,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "SquadMember.update": {
+                    "calls": 6,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "Infested.update": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdatePost": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 4,
+                    "maxMs": 4
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 4,
+                    "maxMs": 4
+                  }
+                },
+                "events": [],
+                "delta": {
+                  "shadowRefresh": 1
+                },
+                "renderer": {
+                  "programs": 43,
+                  "calls": 122,
+                  "triangles": 247126,
+                  "geometries": 482,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.4,
+                  "y": 450,
+                  "z": 2.7,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 41
+                  },
+                  "enemies": 1,
+                  "projectiles": 0,
+                  "world": {
+                    "objects": 826,
+                    "meshes": 627,
+                    "lights": 46
+                  },
+                  "sceneRoots": 97,
+                  "solids": 47
+                }
+              },
+              {
+                "at": 37532,
+                "ms": 62,
+                "renderMs": 5,
+                "ops": {
+                  "rebuildSolidGrid": {
+                    "calls": 15,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShots": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShip": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "SquadMember.update": {
+                    "calls": 6,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "Infested.update": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdatePost": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 3,
+                    "maxMs": 3
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 3,
+                    "maxMs": 3
+                  }
+                },
+                "events": [],
+                "delta": {},
+                "renderer": {
+                  "programs": 43,
+                  "calls": 122,
+                  "triangles": 247126,
+                  "geometries": 482,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.4,
+                  "y": 450,
+                  "z": 2.7,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 41
+                  },
+                  "enemies": 1,
+                  "projectiles": 1,
+                  "world": {
+                    "objects": 826,
+                    "meshes": 627,
+                    "lights": 46
+                  },
+                  "sceneRoots": 97,
+                  "solids": 47
+                }
+              }
+            ],
+            "longAnimationFrames": []
+          },
+          "pools": {
+            "shots": 0,
+            "shotPool": 192,
+            "impacts": 2,
+            "impactPool": 39,
+            "sparks": 31,
+            "sparkPool": 129
+          },
+          "effects": {
+            "impacts": [
+              [
+                441.54365996906864,
+                450.03720794885743,
+                8.570666940602827
+              ],
+              [
+                441.54365996906864,
+                450.03720794885743,
+                8.570666940602827
+              ]
+            ],
+            "arcs": 0,
+            "arcPool": 40
+          }
+        }
+      },
+      {
+        "deployed": {
+          "config": {
+            "player": {
+              "slot1": "scatter",
+              "slot2": "arc",
+              "ability": "surge"
+            },
+            "squad": {
+              "rook": {
+                "weapon": "plasma",
+                "ability": "bulwark"
+              },
+              "vex": {
+                "weapon": "arc",
+                "ability": "medic_pulse"
+              },
+              "kade": {
+                "weapon": "rifle",
+                "ability": "target_designator"
+              }
+            },
+            "posture": "balanced"
+          },
+          "combat": {
+            "version": 3,
+            "activeId": "scatter",
+            "cartridges": 6,
+            "weapons": {
+              "scatter": {
+                "mag": 19
+              },
+              "arc": {
+                "mag": 32
+              }
+            }
+          },
+          "squad": [
+            {
+              "name": "ROOK",
+              "role": "heavy",
+              "mode": "RECOVER",
+              "hp": 130,
+              "shield": 104,
+              "downed": false,
+              "position": {
+                "x": 397.7906803008309,
+                "y": 439.3412229837524
+              },
+              "formation": {
+                "x": 397.2,
+                "y": 439.8
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "bulwark",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            },
+            {
+              "name": "VEX",
+              "role": "medic",
+              "mode": "RECOVER",
+              "hp": 100,
+              "shield": 80,
+              "downed": false,
+              "position": {
+                "x": 398.3036412997855,
+                "y": 443.01353580586846
+              },
+              "formation": {
+                "x": 397.2,
+                "y": 444.2
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "medic_pulse",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            },
+            {
+              "name": "KADE",
+              "role": "rifle",
+              "mode": "RECOVER",
+              "hp": 110,
+              "shield": 88,
+              "downed": false,
+              "position": {
+                "x": 396.4754779198061,
+                "y": 440.7457190682037
+              },
+              "formation": {
+                "x": 394.5,
+                "y": 442
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "target_designator",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            }
+          ],
+          "weaponTuning": [
+            {
+              "weapon": "plasma",
+              "preferred": 32,
+              "cadence": 0.8,
+              "damage": 35.519999999999996,
+              "ability": "bulwark"
+            },
+            {
+              "weapon": "arc",
+              "preferred": 26,
+              "cadence": 0.42,
+              "damage": 20.16,
+              "ability": "medic_pulse"
+            },
+            {
+              "weapon": "rifle",
+              "preferred": 34,
+              "cadence": 0.16,
+              "damage": 10.559999999999999,
+              "ability": "target_designator"
+            }
+          ]
+        },
+        "weapons": [
+          {
+            "before": {
+              "mag": 19,
+              "hp": 100000
+            },
+            "after": {
+              "id": "scatter",
+              "mag": 17,
+              "hp": 99805
+            }
+          },
+          {
+            "before": {
+              "mag": 32,
+              "hp": 99805
+            },
+            "after": {
+              "id": "arc",
+              "mag": 29,
+              "hp": 99679
+            }
+          }
+        ],
+        "reload": [
+          {
+            "x": 205,
+            "y": 91,
+            "width": 100,
+            "height": 5,
+            "progress": 0.024390243902438935,
+            "framed": true
+          },
+          {
+            "x": 205,
+            "y": 91,
+            "width": 100,
+            "height": 5,
+            "progress": 0.21138211382113747,
+            "framed": true
+          }
+        ],
+        "abilities": [
+          {
+            "name": "ROOK",
+            "ability": "bulwark",
+            "ok": true,
+            "cooldown": 28,
+            "bulwark": 9,
+            "origin": [
+              419.15466666666634,
+              452
+            ],
+            "effects": [
+              [
+                419.15466666666634,
+                452,
+                5.284641220855684
+              ]
+            ],
+            "lastUser": "ROOK"
+          },
+          {
+            "name": "VEX",
+            "ability": "medic_pulse",
+            "ok": true,
+            "cooldown": 24,
+            "bulwark": 0,
+            "origin": [
+              423.15466666666634,
+              452
+            ],
+            "effects": [
+              [
+                419.15466666666634,
+                452,
+                5.284641220855684
+              ],
+              [
+                423.15466666666634,
+                452,
+                5.682374621073363
+              ]
+            ],
+            "lastUser": "VEX"
+          },
+          {
+            "name": "KADE",
+            "ability": "target_designator",
+            "ok": true,
+            "cooldown": 18,
+            "bulwark": 0,
+            "origin": [
+              427.15466666666634,
+              452
+            ],
+            "effects": [
+              [
+                419.15466666666634,
+                452,
+                5.284641220855684
+              ],
+              [
+                423.15466666666634,
+                452,
+                5.682374621073363
+              ],
+              [
+                440,
+                450,
+                7.684659862518311
+              ],
+              [
+                427.15466666666634,
+                452,
+                6.5750940528869135
+              ]
+            ],
+            "lastUser": "KADE"
+          }
+        ],
+        "squadAfter": [
+          {
+            "mag": 12,
+            "position": [
+              419.15466666666634,
+              452
+            ],
+            "preferred": 32,
+            "target": "brute",
+            "range": 70,
+            "fireT": 0.4601270839505282,
+            "reaction": 0
+          },
+          {
+            "mag": 27,
+            "position": [
+              423.15466666666634,
+              452
+            ],
+            "preferred": 26,
+            "target": "brute",
+            "range": 70,
+            "fireT": 0.09779361256875535,
+            "reaction": 0
+          },
+          {
+            "mag": 38,
+            "position": [
+              427.15466666666634,
+              452
+            ],
+            "preferred": 34,
+            "target": "brute",
+            "range": 70,
+            "fireT": 0.15186581071374264,
+            "reaction": 0
+          }
+        ],
+        "mutators": [
+          {
+            "wave": 1,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 2,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 3,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 4,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 5,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 6,
+            "id": "blackout",
+            "shield": 100
+          },
+          {
+            "wave": 7,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 8,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 9,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 10,
+            "id": "corrosive",
+            "shield": 100
+          },
+          {
+            "wave": 11,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 12,
+            "id": "blackout",
+            "shield": 100
+          },
+          {
+            "wave": 13,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 14,
+            "id": "corrosive",
+            "shield": 100
+          },
+          {
+            "wave": 15,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 16,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 17,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 18,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 19,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 20,
+            "id": "corrosive",
+            "shield": 100
+          },
+          {
+            "wave": 21,
+            "id": "blackout",
+            "shield": 100
+          },
+          {
+            "wave": 22,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 23,
+            "id": "corrosive",
+            "shield": 100
+          },
+          {
+            "wave": 24,
+            "id": null,
+            "shield": 100
+          }
+        ],
+        "restarted": {
+          "config": {
+            "player": {
+              "slot1": "scatter",
+              "slot2": "arc",
+              "ability": "surge"
+            },
+            "squad": {
+              "rook": {
+                "weapon": "plasma",
+                "ability": "bulwark"
+              },
+              "vex": {
+                "weapon": "arc",
+                "ability": "medic_pulse"
+              },
+              "kade": {
+                "weapon": "rifle",
+                "ability": "target_designator"
+              }
+            },
+            "posture": "balanced"
+          },
+          "combat": {
+            "version": 3,
+            "activeId": "scatter",
+            "cartridges": 6,
+            "weapons": {
+              "scatter": {
+                "mag": 20
+              },
+              "arc": {
+                "mag": 32
+              }
+            }
+          },
+          "arena": "valley",
+          "mutator": null,
+          "previous": null,
+          "cooldowns": [
+            0,
+            0,
+            0
+          ],
+          "save": null,
+          "shotsFired": 0,
+          "fullMagazines": {
+            "scatter": {
+              "mag": 20
+            },
+            "arc": {
+              "mag": 32
+            }
+          }
+        },
+        "performance": {
+          "summary": {
+            "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0",
+            "frames": 114,
+            "sampleWindow": 114,
+            "averageMs": 34.5,
+            "p95Ms": 62.1,
+            "p99Ms": 63,
+            "worstMs": 94.1,
+            "over33": 22,
+            "over50": 13,
+            "over100": 0,
+            "counters": {
+              "sceneObjectsRemoved": 249,
+              "shadowRefresh": 39,
+              "sceneObjectsAdded": 213
+            },
+            "hitches": [
+              {
+                "at": 28929.1,
+                "ms": 62.1,
+                "renderMs": 7,
+                "ops": {
+                  "rebuildSolidGrid": {
+                    "calls": 10,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShots": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShip": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "ensureSfxCtx": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "playFileSfx": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "SquadMember.update": {
+                    "calls": 3,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "Infested.update": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdatePost": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 4,
+                    "maxMs": 4
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 4,
+                    "maxMs": 4
+                  }
+                },
+                "events": [
+                  {
+                    "name": "budgetLights",
+                    "at": 28890,
+                    "changed": 7,
+                    "active": 1,
+                    "inRange": 1,
+                    "slots": 8,
+                    "total": 17
+                  }
+                ],
+                "delta": {
+                  "sceneObjectsRemoved": 32,
+                  "shadowRefresh": 1
+                },
+                "renderer": {
+                  "programs": 31,
+                  "calls": 171,
+                  "triangles": 249786,
+                  "geometries": 404,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.2,
+                  "y": 450,
+                  "z": 4.7,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 45
+                  },
+                  "enemies": 1,
+                  "projectiles": 1,
+                  "world": {
+                    "objects": 840,
+                    "meshes": 641,
+                    "lights": 46
+                  },
+                  "sceneRoots": 109,
+                  "solids": 47
+                }
+              },
+              {
+                "at": 29519.1,
+                "ms": 61.9,
+                "renderMs": 6,
+                "ops": {
+                  "updateShots": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShip": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 2,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "rebuildSolidGrid": {
+                    "calls": 12,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "SquadMember.update": {
+                    "calls": 6,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "Infested.update": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdatePost": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 4,
+                    "maxMs": 4
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 4,
+                    "maxMs": 4
+                  }
+                },
+                "events": [],
+                "delta": {},
+                "renderer": {
+                  "programs": 31,
+                  "calls": 197,
+                  "triangles": 249882,
+                  "geometries": 404,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.2,
+                  "y": 450,
+                  "z": 4.7,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 45
+                  },
+                  "enemies": 1,
+                  "projectiles": 0,
+                  "world": {
+                    "objects": 840,
+                    "meshes": 641,
+                    "lights": 46
+                  },
+                  "sceneRoots": 135,
+                  "solids": 47
+                }
+              },
+              {
+                "at": 29720.3,
+                "ms": 61.9,
+                "renderMs": 6,
+                "ops": {
+                  "updateShots": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShip": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 2,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "rebuildSolidGrid": {
+                    "calls": 12,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "SquadMember.update": {
+                    "calls": 6,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "Infested.update": {
+                    "calls": 2,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "gameUpdatePost": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 3,
+                    "maxMs": 3
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 3,
+                    "maxMs": 3
+                  }
+                },
+                "events": [],
+                "delta": {
+                  "sceneObjectsRemoved": 32
+                },
+                "renderer": {
+                  "programs": 31,
+                  "calls": 165,
+                  "triangles": 249882,
+                  "geometries": 404,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.2,
+                  "y": 450,
+                  "z": 4.7,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 45
+                  },
+                  "enemies": 1,
+                  "projectiles": 0,
+                  "world": {
+                    "objects": 840,
+                    "meshes": 641,
+                    "lights": 46
+                  },
+                  "sceneRoots": 103,
+                  "solids": 47
+                }
+              },
+              {
+                "at": 29861.8,
+                "ms": 62.2,
+                "renderMs": 7,
+                "ops": {
+                  "updateShots": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShip": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildSolidGrid": {
+                    "calls": 10,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "SquadMember.update": {
+                    "calls": 3,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "Infested.update": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdatePost": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 7,
+                    "maxMs": 7
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 7,
+                    "maxMs": 7
+                  }
+                },
+                "events": [],
+                "delta": {},
+                "renderer": {
+                  "programs": 31,
+                  "calls": 157,
+                  "triangles": 249498,
+                  "geometries": 404,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.2,
+                  "y": 450,
+                  "z": 4.7,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 45
+                  },
+                  "enemies": 1,
+                  "projectiles": 0,
+                  "world": {
+                    "objects": 840,
+                    "meshes": 641,
+                    "lights": 46
+                  },
+                  "sceneRoots": 95,
+                  "solids": 47
+                }
+              },
+              {
+                "at": 30001.8,
+                "ms": 61.6,
+                "renderMs": 8,
+                "ops": {
+                  "rebuildSolidGrid": {
+                    "calls": 29,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShots": {
+                    "calls": 2,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "updateShip": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 2,
+                    "ms": 2,
+                    "maxMs": 1
+                  },
+                  "SquadMember.update": {
+                    "calls": 6,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "Infested.update": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdatePost": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 5,
+                    "maxMs": 5
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 5,
+                    "maxMs": 5
+                  }
+                },
+                "events": [],
+                "delta": {},
+                "renderer": {
+                  "programs": 31,
+                  "calls": 174,
+                  "triangles": 250330,
+                  "geometries": 404,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.2,
+                  "y": 450,
+                  "z": 4.7,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 45
+                  },
+                  "enemies": 1,
+                  "projectiles": 8,
+                  "world": {
+                    "objects": 793,
+                    "meshes": 594,
+                    "lights": 46
+                  },
+                  "sceneRoots": 111,
+                  "solids": 47
+                }
+              },
+              {
+                "at": 30173.8,
+                "ms": 62.6,
+                "renderMs": 8,
+                "ops": {
+                  "rebuildSolidGrid": {
+                    "calls": 24,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "ensureSfxCtx": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "playFileSfx": {
+                    "calls": 8,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShots": {
+                    "calls": 3,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShip": {
+                    "calls": 3,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 3,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 3,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 3,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 3,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 3,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 3,
+                    "ms": 2,
+                    "maxMs": 1
+                  },
+                  "SquadMember.update": {
+                    "calls": 9,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "Infested.update": {
+                    "calls": 3,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdatePost": {
+                    "calls": 3,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 2,
+                    "maxMs": 2
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 8,
+                    "maxMs": 8
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 8,
+                    "maxMs": 8
+                  }
+                },
+                "events": [],
+                "delta": {
+                  "sceneObjectsAdded": 40,
+                  "sceneObjectsRemoved": 16,
+                  "shadowRefresh": 1
+                },
+                "renderer": {
+                  "programs": 31,
+                  "calls": 197,
+                  "triangles": 249882,
+                  "geometries": 404,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.2,
+                  "y": 450,
+                  "z": 4.7,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 45
+                  },
+                  "enemies": 1,
+                  "projectiles": 0,
+                  "world": {
+                    "objects": 793,
+                    "meshes": 594,
+                    "lights": 46
+                  },
+                  "sceneRoots": 135,
+                  "solids": 47
+                }
+              },
+              {
+                "at": 30267.9,
+                "ms": 63,
+                "renderMs": 8,
+                "ops": {
+                  "updateShots": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShip": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 2,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "rebuildSolidGrid": {
+                    "calls": 13,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "SquadMember.update": {
+                    "calls": 6,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "Infested.update": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdatePost": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 5,
+                    "maxMs": 5
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 5,
+                    "maxMs": 5
+                  }
+                },
+                "events": [],
+                "delta": {
+                  "shadowRefresh": 1
+                },
+                "renderer": {
+                  "programs": 31,
+                  "calls": 197,
+                  "triangles": 249882,
+                  "geometries": 404,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.2,
+                  "y": 450,
+                  "z": 4.7,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 45
+                  },
+                  "enemies": 1,
+                  "projectiles": 0,
+                  "world": {
+                    "objects": 793,
+                    "meshes": 594,
+                    "lights": 46
+                  },
+                  "sceneRoots": 135,
+                  "solids": 47
+                }
+              },
+              {
+                "at": 30392.9,
+                "ms": 61.6,
+                "renderMs": 12,
+                "ops": {
+                  "updateShots": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShip": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "rebuildSolidGrid": {
+                    "calls": 9,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "SquadMember.update": {
+                    "calls": 3,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "Infested.update": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "gameUpdatePost": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 2,
+                    "maxMs": 2
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 9,
+                    "maxMs": 9
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 10,
+                    "maxMs": 10
+                  }
+                },
+                "events": [],
+                "delta": {},
+                "renderer": {
+                  "programs": 31,
+                  "calls": 197,
+                  "triangles": 249882,
+                  "geometries": 404,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.2,
+                  "y": 450,
+                  "z": 4.7,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 45
+                  },
+                  "enemies": 1,
+                  "projectiles": 0,
+                  "world": {
+                    "objects": 793,
+                    "meshes": 594,
+                    "lights": 46
+                  },
+                  "sceneRoots": 135,
+                  "solids": 47
+                }
+              },
+              {
+                "at": 30719.4,
+                "ms": 61.9,
+                "renderMs": 6,
+                "ops": {
+                  "rebuildSolidGrid": {
+                    "calls": 18,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShots": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShip": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "ensureSfxCtx": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "playFileSfx": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "SquadMember.update": {
+                    "calls": 3,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "Infested.update": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdatePost": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 5,
+                    "maxMs": 5
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 5,
+                    "maxMs": 5
+                  }
+                },
+                "events": [],
+                "delta": {},
+                "renderer": {
+                  "programs": 31,
+                  "calls": 171,
+                  "triangles": 250100,
+                  "geometries": 404,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.2,
+                  "y": 450,
+                  "z": 4.7,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 45
+                  },
+                  "enemies": 1,
+                  "projectiles": 8,
+                  "world": {
+                    "objects": 793,
+                    "meshes": 594,
+                    "lights": 46
+                  },
+                  "sceneRoots": 111,
+                  "solids": 47
+                }
+              },
+              {
+                "at": 31062.3,
+                "ms": 60.5,
+                "renderMs": 7,
+                "ops": {
+                  "updateShots": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShip": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildSolidGrid": {
+                    "calls": 9,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "SquadMember.update": {
+                    "calls": 3,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "Infested.update": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdatePost": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 4,
+                    "maxMs": 4
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 4,
+                    "maxMs": 4
+                  }
+                },
+                "events": [],
+                "delta": {},
+                "renderer": {
+                  "programs": 31,
+                  "calls": 195,
+                  "triangles": 249716,
+                  "geometries": 404,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.2,
+                  "y": 450,
+                  "z": 4.7,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 45
+                  },
+                  "enemies": 1,
+                  "projectiles": 0,
+                  "world": {
+                    "objects": 833,
+                    "meshes": 634,
+                    "lights": 46
+                  },
+                  "sceneRoots": 135,
+                  "solids": 47
+                }
+              },
+              {
+                "at": 31455.1,
+                "ms": 94.1,
+                "renderMs": 8,
+                "ops": {
+                  "updateShots": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShip": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildSolidGrid": {
+                    "calls": 10,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "SquadMember.update": {
+                    "calls": 3,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "Infested.update": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdatePost": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 2,
+                    "maxMs": 2
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 10,
+                    "maxMs": 10
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 10,
+                    "maxMs": 10
+                  }
+                },
+                "events": [],
+                "delta": {},
+                "renderer": {
+                  "programs": 31,
+                  "calls": 165,
+                  "triangles": 249480,
+                  "geometries": 404,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.2,
+                  "y": 450,
+                  "z": 4.7,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 45
+                  },
+                  "enemies": 1,
+                  "projectiles": 0,
+                  "world": {
+                    "objects": 833,
+                    "meshes": 634,
+                    "lights": 46
+                  },
+                  "sceneRoots": 105,
+                  "solids": 47
+                }
+              },
+              {
+                "at": 31578.1,
+                "ms": 61.6,
+                "renderMs": 6,
+                "ops": {
+                  "updateShots": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShip": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildSolidGrid": {
+                    "calls": 12,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "SquadMember.update": {
+                    "calls": 6,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "Infested.update": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdatePost": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 4,
+                    "maxMs": 4
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 4,
+                    "maxMs": 4
+                  }
+                },
+                "events": [],
+                "delta": {
+                  "sceneObjectsRemoved": 5
+                },
+                "renderer": {
+                  "programs": 31,
+                  "calls": 160,
+                  "triangles": 249380,
+                  "geometries": 404,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.2,
+                  "y": 450,
+                  "z": 4.7,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 45
+                  },
+                  "enemies": 1,
+                  "projectiles": 0,
+                  "world": {
+                    "objects": 833,
+                    "meshes": 634,
+                    "lights": 46
+                  },
+                  "sceneRoots": 100,
+                  "solids": 47
+                }
+              },
+              {
+                "at": 31982.6,
+                "ms": 62.7,
+                "renderMs": 6,
+                "ops": {
+                  "updateShots": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShip": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildSolidGrid": {
+                    "calls": 12,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "SquadMember.update": {
+                    "calls": 6,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "Infested.update": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdatePost": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 5,
+                    "maxMs": 5
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 5,
+                    "maxMs": 5
+                  }
+                },
+                "events": [
+                  {
+                    "name": "budgetLights",
+                    "at": 31928,
+                    "changed": 7,
+                    "active": 1,
+                    "inRange": 1,
+                    "slots": 8,
+                    "total": 17
+                  }
+                ],
+                "delta": {},
+                "renderer": {
+                  "programs": 31,
+                  "calls": 165,
+                  "triangles": 249480,
+                  "geometries": 404,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.2,
+                  "y": 450,
+                  "z": 4.7,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 45
+                  },
+                  "enemies": 1,
+                  "projectiles": 0,
+                  "world": {
+                    "objects": 803,
+                    "meshes": 604,
+                    "lights": 46
+                  },
+                  "sceneRoots": 105,
+                  "solids": 47
+                }
+              }
+            ],
+            "longAnimationFrames": []
+          },
+          "pools": {
+            "shots": 0,
+            "shotPool": 192,
+            "impacts": 1,
+            "impactPool": 40,
+            "sparks": 4,
+            "sparkPool": 156
+          },
+          "effects": {
+            "impacts": [
+              [
+                438.80560249935763,
+                449.99194905572705,
+                10.238778336882845
+              ]
+            ],
+            "arcs": 5,
+            "arcPool": 35
+          }
+        }
+      },
+      {
+        "deployed": {
+          "config": {
+            "player": {
+              "slot1": "plasma",
+              "slot2": "rifle",
+              "ability": "surge"
+            },
+            "squad": {
+              "rook": {
+                "weapon": "scatter",
+                "ability": "target_designator"
+              },
+              "vex": {
+                "weapon": "rifle",
+                "ability": "medic_pulse"
+              },
+              "kade": {
+                "weapon": "plasma",
+                "ability": "bulwark"
+              }
+            },
+            "posture": "balanced"
+          },
+          "combat": {
+            "version": 3,
+            "activeId": "plasma",
+            "cartridges": 6,
+            "weapons": {
+              "plasma": {
+                "mag": 15
+              },
+              "rifle": {
+                "mag": 50
+              }
+            }
+          },
+          "squad": [
+            {
+              "name": "ROOK",
+              "role": "heavy",
+              "mode": "RECOVER",
+              "hp": 130,
+              "shield": 104,
+              "downed": false,
+              "position": {
+                "x": 397.7906803008309,
+                "y": 439.3412229837524
+              },
+              "formation": {
+                "x": 397.2,
+                "y": 439.8
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "target_designator",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            },
+            {
+              "name": "VEX",
+              "role": "medic",
+              "mode": "RECOVER",
+              "hp": 100,
+              "shield": 80,
+              "downed": false,
+              "position": {
+                "x": 398.191004580733,
+                "y": 443.1346253610765
+              },
+              "formation": {
+                "x": 397.2,
+                "y": 444.2
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "medic_pulse",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            },
+            {
+              "name": "KADE",
+              "role": "rifle",
+              "mode": "RECOVER",
+              "hp": 110,
+              "shield": 88,
+              "downed": false,
+              "position": {
+                "x": 396.2224611269158,
+                "y": 440.91099386893575
+              },
+              "formation": {
+                "x": 394.5,
+                "y": 442
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "bulwark",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            }
+          ],
+          "weaponTuning": [
+            {
+              "weapon": "scatter",
+              "preferred": 18,
+              "cadence": 0.68,
+              "damage": 6.24,
+              "ability": "target_designator"
+            },
+            {
+              "weapon": "rifle",
+              "preferred": 34,
+              "cadence": 0.16,
+              "damage": 10.559999999999999,
+              "ability": "medic_pulse"
+            },
+            {
+              "weapon": "plasma",
+              "preferred": 32,
+              "cadence": 0.8,
+              "damage": 35.519999999999996,
+              "ability": "bulwark"
+            }
+          ]
+        },
+        "weapons": [
+          {
+            "before": {
+              "mag": 15,
+              "hp": 100000
+            },
+            "after": {
+              "id": "plasma",
+              "mag": 13,
+              "hp": 99872.35645226667
+            }
+          },
+          {
+            "before": {
+              "mag": 50,
+              "hp": 99872.35645226667
+            },
+            "after": {
+              "id": "rifle",
+              "mag": 40,
+              "hp": 99652.35645226667
+            }
+          }
+        ],
+        "reload": [
+          {
+            "x": 205,
+            "y": 91,
+            "width": 100,
+            "height": 5,
+            "progress": 0.007575757575757569,
+            "framed": true
+          },
+          {
+            "x": 205,
+            "y": 91,
+            "width": 100,
+            "height": 5,
+            "progress": 0.16666666666666607,
+            "framed": true
+          }
+        ],
+        "abilities": [
+          {
+            "name": "ROOK",
+            "ability": "target_designator",
+            "ok": true,
+            "cooldown": 18,
+            "bulwark": 0,
+            "origin": [
+              419.267333333333,
+              452
+            ],
+            "effects": [
+              [
+                440,
+                450,
+                8.328627967834473
+              ],
+              [
+                419.267333333333,
+                452,
+                7.749138897069289
+              ]
+            ],
+            "lastUser": "ROOK"
+          },
+          {
+            "name": "VEX",
+            "ability": "medic_pulse",
+            "ok": true,
+            "cooldown": 24,
+            "bulwark": 0,
+            "origin": [
+              423.267333333333,
+              452
+            ],
+            "effects": [
+              [
+                440,
+                450,
+                8.328627967834473
+              ],
+              [
+                419.267333333333,
+                452,
+                7.749138897069289
+              ],
+              [
+                423.267333333333,
+                452,
+                7.405452038447054
+              ]
+            ],
+            "lastUser": "VEX"
+          },
+          {
+            "name": "KADE",
+            "ability": "bulwark",
+            "ok": true,
+            "cooldown": 28,
+            "bulwark": 9,
+            "origin": [
+              427.267333333333,
+              452
+            ],
+            "effects": [
+              [
+                440,
+                450,
+                8.328627967834473
+              ],
+              [
+                419.267333333333,
+                452,
+                7.749138897069289
+              ],
+              [
+                423.267333333333,
+                452,
+                7.405452038447054
+              ],
+              [
+                427.267333333333,
+                452,
+                7.535232003911317
+              ]
+            ],
+            "lastUser": "KADE"
+          }
+        ],
+        "squadAfter": [
+          {
+            "mag": 17,
+            "position": [
+              419.472026236051,
+              451.72460169188855
+            ],
+            "preferred": 18,
+            "target": "brute",
+            "range": 60,
+            "fireT": 0.12318226386213843,
+            "reaction": 0
+          },
+          {
+            "mag": 38,
+            "position": [
+              422.92462582589803,
+              452.01717489101713
+            ],
+            "preferred": 34,
+            "target": "brute",
+            "range": 70,
+            "fireT": 0.08652296997943354,
+            "reaction": 0
+          },
+          {
+            "mag": 12,
+            "position": [
+              427.09966707472034,
+              451.70061489974177
+            ],
+            "preferred": 32,
+            "target": "brute",
+            "range": 70,
+            "fireT": 0.6014350564813804,
+            "reaction": 0
+          }
+        ],
+        "mutators": [
+          {
+            "wave": 1,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 2,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 3,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 4,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 5,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 6,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 7,
+            "id": "blackout",
+            "shield": 100
+          },
+          {
+            "wave": 8,
+            "id": "corrosive",
+            "shield": 100
+          },
+          {
+            "wave": 9,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 10,
+            "id": "corrosive",
+            "shield": 100
+          },
+          {
+            "wave": 11,
+            "id": "blackout",
+            "shield": 100
+          },
+          {
+            "wave": 12,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 13,
+            "id": "storm",
+            "shield": 0
+          },
+          {
+            "wave": 14,
+            "id": "armored",
+            "shield": 0
+          },
+          {
+            "wave": 15,
+            "id": null,
+            "shield": 0
+          },
+          {
+            "wave": 16,
+            "id": "corrosive",
+            "shield": 0
+          },
+          {
+            "wave": 17,
+            "id": "blackout",
+            "shield": 0
+          },
+          {
+            "wave": 18,
+            "id": "armored",
+            "shield": 0
+          },
+          {
+            "wave": 19,
+            "id": "storm",
+            "shield": 0
+          },
+          {
+            "wave": 20,
+            "id": "blackout",
+            "shield": 0
+          },
+          {
+            "wave": 21,
+            "id": null,
+            "shield": 0
+          },
+          {
+            "wave": 22,
+            "id": "storm",
+            "shield": 0
+          },
+          {
+            "wave": 23,
+            "id": null,
+            "shield": 0
+          },
+          {
+            "wave": 24,
+            "id": null,
+            "shield": 0
+          }
+        ],
+        "restarted": {
+          "config": {
+            "player": {
+              "slot1": "plasma",
+              "slot2": "rifle",
+              "ability": "surge"
+            },
+            "squad": {
+              "rook": {
+                "weapon": "scatter",
+                "ability": "target_designator"
+              },
+              "vex": {
+                "weapon": "rifle",
+                "ability": "medic_pulse"
+              },
+              "kade": {
+                "weapon": "plasma",
+                "ability": "bulwark"
+              }
+            },
+            "posture": "balanced"
+          },
+          "combat": {
+            "version": 3,
+            "activeId": "plasma",
+            "cartridges": 6,
+            "weapons": {
+              "plasma": {
+                "mag": 15
+              },
+              "rifle": {
+                "mag": 50
+              }
+            }
+          },
+          "arena": "ridges",
+          "mutator": null,
+          "previous": null,
+          "cooldowns": [
+            0,
+            0,
+            0
+          ],
+          "save": null,
+          "shotsFired": 0,
+          "fullMagazines": {
+            "plasma": {
+              "mag": 15
+            },
+            "rifle": {
+              "mag": 50
+            }
+          }
+        },
+        "performance": {
+          "summary": {
+            "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0",
+            "frames": 130,
+            "sampleWindow": 130,
+            "averageMs": 30.1,
+            "p95Ms": 46.8,
+            "p99Ms": 47.6,
+            "worstMs": 62.5,
+            "over33": 9,
+            "over50": 1,
+            "over100": 0,
+            "counters": {
+              "sceneObjectsRemoved": 127,
+              "sceneObjectsAdded": 118,
+              "shadowRefresh": 39
+            },
+            "hitches": [
+              {
+                "at": 29214.4,
+                "ms": 62.5,
+                "renderMs": 6,
+                "ops": {
+                  "updateShots": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateShip": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateBudgetLights": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEncounterDirector": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateEndlessWaves": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildEnemyGrid": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "updateSquadAbilityAutonomy": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "gameUpdate": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "rebuildSolidGrid": {
+                    "calls": 12,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "SquadMember.update": {
+                    "calls": 6,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "Infested.update": {
+                    "calls": 2,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "gameUpdatePost": {
+                    "calls": 2,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawMinimap": {
+                    "calls": 1,
+                    "ms": 1,
+                    "maxMs": 1
+                  },
+                  "drawMarkers": {
+                    "calls": 1,
+                    "ms": 0,
+                    "maxMs": 0
+                  },
+                  "drawHUD": {
+                    "calls": 1,
+                    "ms": 5,
+                    "maxMs": 5
+                  },
+                  "gameRenderPost": {
+                    "calls": 1,
+                    "ms": 5,
+                    "maxMs": 5
+                  }
+                },
+                "events": [
+                  {
+                    "name": "budgetLights",
+                    "at": 29161,
+                    "changed": 6,
+                    "active": 2,
+                    "inRange": 2,
+                    "slots": 8,
+                    "total": 17
+                  }
+                ],
+                "delta": {
+                  "shadowRefresh": 1
+                },
+                "renderer": {
+                  "programs": 31,
+                  "calls": 179,
+                  "triangles": 251978,
+                  "geometries": 349,
+                  "textures": 4,
+                  "shadowPending": false
+                },
+                "state": {
+                  "x": 423.3,
+                  "y": 450,
+                  "z": 6.6,
+                  "mode": "endless",
+                  "mission": "dead_signal",
+                  "phase": "ENDLESS",
+                  "relay": [],
+                  "objective": "WAVE 1 READY — HOLD E AT THE RELAY",
+                  "near": {
+                    "name": "facility staging",
+                    "distance": 145
+                  },
+                  "navigation": {
+                    "route": [],
+                    "squad": "hold",
+                    "enemyGridCells": 1,
+                    "solidGridCells": 50
+                  },
+                  "enemies": 1,
+                  "projectiles": 0,
+                  "world": {
+                    "objects": 807,
+                    "meshes": 608,
+                    "lights": 46
+                  },
+                  "sceneRoots": 107,
+                  "solids": 47
+                }
+              }
+            ],
+            "longAnimationFrames": []
+          },
+          "pools": {
+            "shots": 18,
+            "shotPool": 174,
+            "impacts": 0,
+            "impactPool": 41,
+            "sparks": 0,
+            "sparkPool": 160
+          },
+          "effects": {
+            "impacts": [],
+            "arcs": 0,
+            "arcPool": 40
+          }
+        }
+      }
+    ],
+    "terrains": [
+      {
+        "arena": "ridges",
+        "min": 0,
+        "max": 14.842212677001953,
+        "flatSamples": 4,
+        "samples": 64
+      },
+      {
+        "arena": "crater",
+        "min": 0,
+        "max": 6.151783466339111,
+        "flatSamples": 4,
+        "samples": 64
+      },
+      {
+        "arena": "valley",
+        "min": 0,
+        "max": 9.874077796936035,
+        "flatSamples": 4,
+        "samples": 64
+      },
+      {
+        "arena": "ridges",
+        "min": 0,
+        "max": 14.842212677001953,
+        "flatSamples": 4,
+        "samples": 64
+      }
+    ],
+    "heightCapture": {
+      "arena": "ridges",
+      "min": 0,
+      "max": 14.842212677001953,
+      "flatSamples": 4,
+      "samples": 64
+    },
+    "crwModerate": {
+      "before": {
+        "hp": 100000,
+        "distance": 45,
+        "position": [
+          465,
+          450
+        ],
+        "mag": 18
+      },
+      "after": {
+        "hp": 99675,
+        "position": [
+          465,
+          450
+        ],
+        "mag": 14,
+        "pause": "cf-overlay hidden"
+      },
+      "damage": 325
+    },
+    "lastSquadAttempt": {
+      "squadMags": [
+        20,
+        50,
+        15
+      ],
+      "squadAfter": [
+        {
+          "mag": 17,
+          "position": [
+            419.472026236051,
+            451.72460169188855
+          ],
+          "preferred": 18,
+          "target": "brute",
+          "range": 60,
+          "fireT": 0.12318226386213843,
+          "reaction": 0
+        },
+        {
+          "mag": 38,
+          "position": [
+            422.92462582589803,
+            452.01717489101713
+          ],
+          "preferred": 34,
+          "target": "brute",
+          "range": 70,
+          "fireT": 0.08652296997943354,
+          "reaction": 0
+        },
+        {
+          "mag": 12,
+          "position": [
+            427.09966707472034,
+            451.70061489974177
+          ],
+          "preferred": 32,
+          "target": "brute",
+          "range": 70,
+          "fireT": 0.6014350564813804,
+          "reaction": 0
+        }
+      ]
+    },
+    "flatCapture": {
+      "arena": "crater",
+      "min": 0,
+      "max": 6.151783466339111,
+      "flatSamples": 4,
+      "samples": 64
+    },
+    "projectiles": {
+      "rows": [
+        {
+          "id": "rifle",
+          "full": 0.95,
+          "faded": 0.4749999999999993,
+          "travel": 147.89999999999998,
+          "finalTravel": 153,
+          "pooled": true,
+          "sameMaterial": true
+        },
+        {
+          "id": "scatter",
+          "full": 0.95,
+          "faded": 0.4750000000000002,
+          "travel": 54.89999999999998,
+          "finalTravel": 60,
+          "pooled": true,
+          "sameMaterial": true
+        },
+        {
+          "id": "arc",
+          "mechanism": "hitscan",
+          "range": 72,
+          "projectiles": 0
+        },
+        {
+          "id": "plasma",
+          "full": 0.95,
+          "faded": 0.4749999999999993,
+          "travel": 104.89999999999998,
+          "finalTravel": 109.99999999999994,
+          "pooled": true,
+          "sameMaterial": true
+        }
+      ],
+      "chainDamage": [
+        42,
+        30.24000000000524,
+        25.19999999999709
+      ],
+      "chainStun": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "blastDamage": [
+        72.63384615383984,
+        48.043076923073386
+      ],
+      "edgeChainDamage": [
+        42,
+        0
+      ],
+      "edgeBlastDamage": [
+        69.55999999999767,
+        0
+      ],
+      "blockedDamage": 0,
+      "outOfRangeDamage": 0,
+      "isolationBoundary": {
+        "combat": {
+          "version": 3,
+          "activeId": "rifle",
+          "cartridges": 4,
+          "weapons": {
+            "rifle": {
+              "mag": 50
+            },
+            "scatter": {
+              "mag": 20
+            }
+          }
+        },
+        "abilities": [
+          "bulwark",
+          "medic_pulse",
+          "target_designator"
+        ]
+      },
+      "pool": {
+        "shots": 0,
+        "shotPool": 192,
+        "impacts": 3,
+        "impactPool": 38,
+        "sparks": 35,
+        "sparkPool": 125
+      }
+    },
+    "campaign": [
+      {
+        "origin": "new_campaign",
+        "combat": {
+          "version": 3,
+          "activeId": "rifle",
+          "cartridges": 4,
+          "weapons": {
+            "rifle": {
+              "mag": 50
+            },
+            "scatter": {
+              "mag": 20
+            }
+          }
+        },
+        "squad": [
+          {
+            "role": "heavy",
+            "ability": "bulwark",
+            "preferred": 13
+          },
+          {
+            "role": "medic",
+            "ability": "medic_pulse",
+            "preferred": 22
+          },
+          {
+            "role": "rifle",
+            "ability": "target_designator",
+            "preferred": 34
+          }
+        ],
+        "checkpoint": true
+      },
+      {
+        "origin": "mission_select",
+        "combat": {
+          "version": 3,
+          "activeId": "rifle",
+          "cartridges": 4,
+          "weapons": {
+            "rifle": {
+              "mag": 50
+            },
+            "scatter": {
+              "mag": 20
+            }
+          }
+        },
+        "squad": [
+          {
+            "role": "heavy",
+            "ability": "bulwark",
+            "preferred": 13
+          },
+          {
+            "role": "medic",
+            "ability": "medic_pulse",
+            "preferred": 22
+          },
+          {
+            "role": "rifle",
+            "ability": "target_designator",
+            "preferred": 34
+          }
+        ],
+        "checkpoint": false
+      },
+      {
+        "origin": "continue_campaign",
+        "combat": {
+          "version": 3,
+          "activeId": "rifle",
+          "cartridges": 4,
+          "weapons": {
+            "rifle": {
+              "mag": 50
+            },
+            "scatter": {
+              "mag": 20
+            }
+          }
+        },
+        "squad": [
+          {
+            "role": "heavy",
+            "ability": "bulwark",
+            "preferred": 13
+          },
+          {
+            "role": "medic",
+            "ability": "medic_pulse",
+            "preferred": 22
+          },
+          {
+            "role": "rifle",
+            "ability": "target_designator",
+            "preferred": 34
+          }
+        ],
+        "checkpoint": true
+      }
+    ],
+    "passed": true
+  },
+  "errors": [],
+  "consoles": []
+}

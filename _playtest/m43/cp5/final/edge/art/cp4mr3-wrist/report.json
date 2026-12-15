@@ -1,0 +1,3029 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "cp4mr3-wrist",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "afc4fc49ab79cceb478ed97350591d402c65c2204878a6977cc5d5955bdfb13b",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "rifle-65",
+      "pass": true
+    },
+    {
+      "key": "scatter-65",
+      "pass": true
+    },
+    {
+      "key": "arc-65",
+      "pass": true
+    },
+    {
+      "key": "plasma-65",
+      "pass": true
+    },
+    {
+      "key": "rifle-75",
+      "pass": true
+    },
+    {
+      "key": "scatter-75",
+      "pass": true
+    },
+    {
+      "key": "arc-75",
+      "pass": true
+    },
+    {
+      "key": "plasma-75",
+      "pass": true
+    },
+    {
+      "key": "rifle-85",
+      "pass": true
+    },
+    {
+      "key": "scatter-85",
+      "pass": true
+    },
+    {
+      "key": "arc-85",
+      "pass": true
+    },
+    {
+      "key": "plasma-85",
+      "pass": true
+    }
+  ],
+  "data": {
+    "rifle-65": {
+      "ready": {
+        "bend": 24.11,
+        "grip": 1.1965052322472695e-13,
+        "cuff": 3.973026205757689e-14,
+        "crossings": {
+          "palm": 20,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.45436165506316684,
+          "clip": 0.05
+        },
+        "screen": [
+          0.152,
+          -0.564,
+          0.926
+        ],
+        "contact": {
+          "samples": 72,
+          "min": -0.006215181010351827,
+          "median": 0.03687522596234691,
+          "near": 25
+        }
+      },
+      "firing": {
+        "bend": 23.81,
+        "grip": 8.684641106469567e-14,
+        "cuff": 5.198426665093087e-14,
+        "crossings": {
+          "palm": 20,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.4166790600035596,
+          "clip": 0.05
+        },
+        "screen": [
+          0.153,
+          -0.585,
+          0.924
+        ],
+        "contact": {
+          "samples": 72,
+          "min": -0.006215181010344555,
+          "median": 0.03687522596211981,
+          "near": 25
+        }
+      },
+      "live": {
+        "frames": 87,
+        "bend": [
+          23.80625,
+          24.10501
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0,
+          0.03834
+        ]
+      },
+      "aimed": {
+        "bend": 24.11,
+        "grip": 9.141336646796342e-14,
+        "cuff": 4.846711643373245e-14,
+        "crossings": {
+          "palm": 20,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.47910596678997297,
+          "clip": 0.05
+        },
+        "screen": [
+          0.174,
+          -0.869,
+          0.928
+        ],
+        "contact": {
+          "samples": 72,
+          "min": -0.006215181010259439,
+          "median": 0.03687522596191113,
+          "near": 25
+        }
+      },
+      "aimedFire": {
+        "bend": [
+          23.80634,
+          24.10501
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0,
+          0.03834
+        ]
+      },
+      "reload": [
+        {
+          "t": 0.03,
+          "stage": "REACH",
+          "bend": 29.94,
+          "cuff": 5.790180962818377e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4656744564420592,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.08,
+          "stage": "REACH",
+          "bend": 60.79,
+          "cuff": 4.002031587256378e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5065263840190823,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.2,
+          "stage": "REACH",
+          "bend": 82.16,
+          "cuff": 5.1407222463559104e-14,
+          "crossings": {
+            "palm": 38,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5281072379504508,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.32,
+          "stage": "CARRY_OUT",
+          "bend": 79,
+          "cuff": 8.334183656604107e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5111074261224644,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.76,
+          "stage": "INSERT",
+          "bend": 80.93,
+          "cuff": 5.386024336890293e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5219102462025944,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.9,
+          "stage": "RETURN",
+          "bend": 82.32,
+          "cuff": 2.1518609763575465e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5326852235233446,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.95,
+          "stage": "RETURN",
+          "bend": 55,
+          "cuff": 5.035984367108072e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4873230187250215,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 1,
+          "stage": "COMPLETE",
+          "bend": 24.1,
+          "cuff": 2.891151909968439e-14,
+          "crossings": {
+            "palm": 20,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.45532708516969933,
+            "clip": 0.05
+          }
+        }
+      ]
+    },
+    "scatter-65": {
+      "ready": {
+        "bend": 26.61,
+        "grip": 5.838379887828465e-14,
+        "cuff": 3.001291644518071e-14,
+        "crossings": {
+          "palm": 20,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.42278809978637355,
+          "clip": 0.05
+        },
+        "screen": [
+          0.117,
+          -0.669,
+          0.923
+        ],
+        "contact": {
+          "samples": 56,
+          "min": -0.005968468524686514,
+          "median": 0.014928591619262709,
+          "near": 25
+        }
+      },
+      "firing": {
+        "bend": 26.58,
+        "grip": 1.1368683772161603e-13,
+        "cuff": 7.173572288045016e-14,
+        "crossings": {
+          "palm": 20,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.40963781951427336,
+          "clip": 0.05
+        },
+        "screen": [
+          0.119,
+          -0.67,
+          0.922
+        ],
+        "contact": {
+          "samples": 56,
+          "min": -0.005968468524766717,
+          "median": 0.01492859161920538,
+          "near": 25
+        }
+      },
+      "live": {
+        "frames": 88,
+        "bend": [
+          26.57545,
+          26.65927
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0,
+          0.08509
+        ]
+      },
+      "aimed": {
+        "bend": 26.61,
+        "grip": 8.881784197001252e-16,
+        "cuff": 3.6446199228774776e-14,
+        "crossings": {
+          "palm": 20,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.4355095547261385,
+          "clip": 0.05
+        },
+        "screen": [
+          0.131,
+          -0.895,
+          0.925
+        ],
+        "contact": {
+          "samples": 56,
+          "min": -0.00596846852483222,
+          "median": 0.014928591619142638,
+          "near": 25
+        }
+      },
+      "aimedFire": {
+        "bend": [
+          26.57545,
+          26.6575
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0,
+          0.085
+        ]
+      },
+      "reload": [
+        {
+          "t": 0.03,
+          "stage": "REACH",
+          "bend": 32.72,
+          "cuff": 6.69668131849868e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4341099727275832,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.08,
+          "stage": "REACH",
+          "bend": 63.01,
+          "cuff": 6.274216473721745e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.47845629586561245,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.2,
+          "stage": "REACH",
+          "bend": 85.42,
+          "cuff": 1.434050309750991e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5034013821240251,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.32,
+          "stage": "CARRY_OUT",
+          "bend": 80.07,
+          "cuff": 4.454450815461161e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4873807406999049,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.76,
+          "stage": "INSERT",
+          "bend": 83.44,
+          "cuff": 4.3568014658517224e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.497509101548701,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.9,
+          "stage": "RETURN",
+          "bend": 84.19,
+          "cuff": 5.6789379577088003e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5071699793478501,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.95,
+          "stage": "RETURN",
+          "bend": 57.44,
+          "cuff": 3.124227560122529e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4573337739377621,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 1,
+          "stage": "COMPLETE",
+          "bend": 26.61,
+          "cuff": 1.2082854851430885e-13,
+          "crossings": {
+            "palm": 20,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4228772204008351,
+            "clip": 0.05
+          }
+        }
+      ]
+    },
+    "arc-65": {
+      "ready": {
+        "bend": 24.89,
+        "grip": 2.220446049250313e-14,
+        "cuff": 5.2109598239464125e-14,
+        "crossings": {
+          "palm": 26,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.44214171108228584,
+          "clip": 0.05
+        },
+        "screen": [
+          0.145,
+          -0.66,
+          0.921
+        ],
+        "contact": {
+          "samples": 71,
+          "min": -0.009030137444777188,
+          "median": 0.03149178467836649,
+          "near": 25
+        }
+      },
+      "firing": {
+        "bend": 24.67,
+        "grip": 5.695433295429594e-14,
+        "cuff": 5.200009128626187e-14,
+        "crossings": {
+          "palm": 26,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.3999408797974412,
+          "clip": 0.05
+        },
+        "screen": [
+          0.152,
+          -0.691,
+          0.918
+        ],
+        "contact": {
+          "samples": 71,
+          "min": -0.009030137444843708,
+          "median": 0.03149178467832979,
+          "near": 25
+        }
+      },
+      "live": {
+        "frames": 65,
+        "bend": [
+          24.66781,
+          24.88861
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0,
+          0.04516
+        ]
+      },
+      "aimed": {
+        "bend": 24.89,
+        "grip": 7.611953329368443e-14,
+        "cuff": 4.7217284028861924e-14,
+        "crossings": {
+          "palm": 26,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.4605869091839737,
+          "clip": 0.05
+        },
+        "screen": [
+          0.162,
+          -0.887,
+          0.923
+        ],
+        "contact": {
+          "samples": 71,
+          "min": -0.00903013744480937,
+          "median": 0.031491784678374796,
+          "near": 25
+        }
+      },
+      "aimedFire": {
+        "bend": [
+          24.66784,
+          24.88861
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0,
+          0.04516
+        ]
+      },
+      "reload": [
+        {
+          "t": 0.03,
+          "stage": "REACH",
+          "bend": 30.36,
+          "cuff": 5.957218190172552e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.44985274786881746,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.08,
+          "stage": "REACH",
+          "bend": 51.25,
+          "cuff": 1.770318150914148e-13,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4762263103733062,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.2,
+          "stage": "REACH",
+          "bend": 37.94,
+          "cuff": 5.586516194564418e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.49154443322720454,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.32,
+          "stage": "CARRY_OUT",
+          "bend": 42.54,
+          "cuff": 5.832385143104848e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4833698209632189,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.76,
+          "stage": "INSERT",
+          "bend": 39.15,
+          "cuff": 6.13250508492329e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4886840329528468,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.9,
+          "stage": "RETURN",
+          "bend": 49.09,
+          "cuff": 7.375158886578622e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.49139835464427506,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.95,
+          "stage": "RETURN",
+          "bend": 48.03,
+          "cuff": 5.745801700428545e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.463526369716476,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 1,
+          "stage": "COMPLETE",
+          "bend": 24.89,
+          "cuff": 1.5783580669667457e-13,
+          "crossings": {
+            "palm": 26,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.44330162832227415,
+            "clip": 0.05
+          }
+        }
+      ]
+    },
+    "plasma-65": {
+      "ready": {
+        "bend": 28.86,
+        "grip": 1.2755182205393283e-13,
+        "cuff": 3.9709101872344994e-14,
+        "crossings": {
+          "palm": 32,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.4511997952171214,
+          "clip": 0.05
+        },
+        "screen": [
+          0.144,
+          -0.728,
+          0.921
+        ],
+        "contact": {
+          "samples": 48,
+          "min": -0.00842709010349385,
+          "median": 0.0010425903663644938,
+          "near": 25
+        }
+      },
+      "firing": {
+        "bend": 29.08,
+        "grip": 5.783398860650275e-14,
+        "cuff": 2.9708840012928516e-14,
+        "crossings": {
+          "palm": 32,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.4334254342038547,
+          "clip": 0.05
+        },
+        "screen": [
+          0.149,
+          -0.734,
+          0.92
+        ],
+        "contact": {
+          "samples": 48,
+          "min": -0.00842709010351126,
+          "median": 0.001042590366350831,
+          "near": 25
+        }
+      },
+      "live": {
+        "frames": 88,
+        "bend": [
+          28.86013,
+          29.48754
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0,
+          0.075
+        ]
+      },
+      "aimed": {
+        "bend": 28.86,
+        "grip": 6.040266291023252e-14,
+        "cuff": 9.76378702060557e-14,
+        "crossings": {
+          "palm": 32,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.46581132295915484,
+          "clip": 0.05
+        },
+        "screen": [
+          0.181,
+          -0.885,
+          0.923
+        ],
+        "contact": {
+          "samples": 48,
+          "min": -0.008427090103481149,
+          "median": 0.0010425903663391668,
+          "near": 25
+        }
+      },
+      "aimedFire": {
+        "bend": [
+          28.86013,
+          29.48747
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0,
+          0.075
+        ]
+      },
+      "reload": [
+        {
+          "t": 0.03,
+          "stage": "REACH",
+          "bend": 35.31,
+          "cuff": 1.1070282019885397e-13,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.47466002250160955,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.08,
+          "stage": "REACH",
+          "bend": 62.97,
+          "cuff": 1.064373454060027e-13,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.542661672357724,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.2,
+          "stage": "REACH",
+          "bend": 75.57,
+          "cuff": 5.6170380010835203e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5626031565230392,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.32,
+          "stage": "CARRY_OUT",
+          "bend": 77.32,
+          "cuff": 6.595322839099869e-15,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5630337000079635,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.76,
+          "stage": "INSERT",
+          "bend": 76.09,
+          "cuff": 5.86409039785642e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5626818977697781,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.9,
+          "stage": "RETURN",
+          "bend": 78.34,
+          "cuff": 4.62152254550566e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5555978838611395,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.95,
+          "stage": "RETURN",
+          "bend": 58.12,
+          "cuff": 9.349870929718509e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.524801653000452,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 1,
+          "stage": "COMPLETE",
+          "bend": 28.86,
+          "cuff": 2.970515762072472e-14,
+          "crossings": {
+            "palm": 32,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4516702183404959,
+            "clip": 0.05
+          }
+        }
+      ]
+    },
+    "rifle-75": {
+      "ready": {
+        "bend": 24.11,
+        "grip": 5.838379887828465e-14,
+        "cuff": 7.878769581119538e-14,
+        "crossings": {
+          "palm": 20,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.45418734694993645,
+          "clip": 0.05
+        },
+        "screen": [
+          0.126,
+          -0.469,
+          0.926
+        ],
+        "contact": {
+          "samples": 72,
+          "min": -0.0062151810102856996,
+          "median": 0.036875225961715066,
+          "near": 25
+        }
+      },
+      "firing": {
+        "bend": 23.98,
+        "grip": 1.5158736526565415e-13,
+        "cuff": 4.853107438474692e-14,
+        "crossings": {
+          "palm": 20,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.44402572199425083,
+          "clip": 0.05
+        },
+        "screen": [
+          0.125,
+          -0.474,
+          0.926
+        ],
+        "contact": {
+          "samples": 72,
+          "min": -0.00621518101044128,
+          "median": 0.03687522596268997,
+          "near": 25
+        }
+      },
+      "live": {
+        "frames": 69,
+        "bend": [
+          23.80625,
+          24.10453
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0.00714,
+          0.03834
+        ]
+      },
+      "aimed": {
+        "bend": 24.11,
+        "grip": 1.2434497875801753e-14,
+        "cuff": 4.016435109933038e-14,
+        "crossings": {
+          "palm": 20,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.47923570496988077,
+          "clip": 0.05
+        },
+        "screen": [
+          0.148,
+          -0.739,
+          0.928
+        ],
+        "contact": {
+          "samples": 72,
+          "min": -0.00621518101034077,
+          "median": 0.0368752259618816,
+          "near": 25
+        }
+      },
+      "aimedFire": {
+        "bend": [
+          23.80628,
+          24.10501
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0.00714,
+          0.03834
+        ]
+      },
+      "reload": [
+        {
+          "t": 0.03,
+          "stage": "REACH",
+          "bend": 29.94,
+          "cuff": 1.1211613544632376e-13,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4659685986135855,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.08,
+          "stage": "REACH",
+          "bend": 60.78,
+          "cuff": 4.0781819885177015e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5068027693933459,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.2,
+          "stage": "REACH",
+          "bend": 82.15,
+          "cuff": 8.102626484499334e-14,
+          "crossings": {
+            "palm": 38,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.528365930296502,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.32,
+          "stage": "CARRY_OUT",
+          "bend": 78.99,
+          "cuff": 4.4981881614952325e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5113487830326449,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.76,
+          "stage": "INSERT",
+          "bend": 80.93,
+          "cuff": 3.138905276610727e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5221464895415693,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.9,
+          "stage": "RETURN",
+          "bend": 82.32,
+          "cuff": 8.244387624380243e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5329208466426962,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.95,
+          "stage": "RETURN",
+          "bend": 55,
+          "cuff": 6.782552386409277e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4875487226008772,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 1,
+          "stage": "COMPLETE",
+          "bend": 24.1,
+          "cuff": 4.8568577591655756e-14,
+          "crossings": {
+            "palm": 20,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.45554393706220253,
+            "clip": 0.05
+          }
+        }
+      ]
+    },
+    "scatter-75": {
+      "ready": {
+        "bend": 26.61,
+        "grip": 7.000288524934473e-14,
+        "cuff": 4.151822210799704e-14,
+        "crossings": {
+          "palm": 20,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.4222377861730706,
+          "clip": 0.05
+        },
+        "screen": [
+          0.098,
+          -0.556,
+          0.923
+        ],
+        "contact": {
+          "samples": 56,
+          "min": -0.005968468524761749,
+          "median": 0.014928591619202139,
+          "near": 25
+        }
+      },
+      "firing": {
+        "bend": 26.58,
+        "grip": 1.1370071466249427e-13,
+        "cuff": 3.670878183063095e-14,
+        "crossings": {
+          "palm": 20,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.4110967860273149,
+          "clip": 0.05
+        },
+        "screen": [
+          0.099,
+          -0.555,
+          0.922
+        ],
+        "contact": {
+          "samples": 56,
+          "min": -0.00596846852479355,
+          "median": 0.014928591619162233,
+          "near": 25
+        }
+      },
+      "live": {
+        "frames": 88,
+        "bend": [
+          26.57545,
+          26.65927
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0,
+          0.08509
+        ]
+      },
+      "aimed": {
+        "bend": 26.61,
+        "grip": 5.783398860650275e-14,
+        "cuff": 7.86966312271343e-14,
+        "crossings": {
+          "palm": 20,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.435667693256903,
+          "clip": 0.05
+        },
+        "screen": [
+          0.112,
+          -0.765,
+          0.925
+        ],
+        "contact": {
+          "samples": 56,
+          "min": -0.005968468524773982,
+          "median": 0.014928591619173613,
+          "near": 25
+        }
+      },
+      "aimedFire": {
+        "bend": [
+          26.57545,
+          26.6575
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0,
+          0.085
+        ]
+      },
+      "reload": [
+        {
+          "t": 0.03,
+          "stage": "REACH",
+          "bend": 32.72,
+          "cuff": 4.6682270870737073e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.434590791721007,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.08,
+          "stage": "REACH",
+          "bend": 63.01,
+          "cuff": 1.215690156348559e-13,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4789425289243354,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.2,
+          "stage": "REACH",
+          "bend": 85.42,
+          "cuff": 4.3532007959239964e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5038094172510341,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.32,
+          "stage": "CARRY_OUT",
+          "bend": 80.07,
+          "cuff": 9.219616808544628e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4877654150826629,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.76,
+          "stage": "INSERT",
+          "bend": 83.44,
+          "cuff": 1.3588506213696782e-13,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.49790967055497504,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.9,
+          "stage": "RETURN",
+          "bend": 84.19,
+          "cuff": 2.4569266262978997e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5076584044282413,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.95,
+          "stage": "RETURN",
+          "bend": 57.44,
+          "cuff": 3.128268858058644e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4578238257583962,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 1,
+          "stage": "COMPLETE",
+          "bend": 26.61,
+          "cuff": 5.6621517115283136e-14,
+          "crossings": {
+            "palm": 20,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.42336127710348137,
+            "clip": 0.05
+          }
+        }
+      ]
+    },
+    "arc-75": {
+      "ready": {
+        "bend": 24.89,
+        "grip": 2.1316282072803006e-14,
+        "cuff": 5.826210026274287e-14,
+        "crossings": {
+          "palm": 26,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.4420789758502224,
+          "clip": 0.05
+        },
+        "screen": [
+          0.12,
+          -0.548,
+          0.921
+        ],
+        "contact": {
+          "samples": 71,
+          "min": -0.009030137444841154,
+          "median": 0.031491784678370736,
+          "near": 25
+        }
+      },
+      "firing": {
+        "bend": 24.79,
+        "grip": 1.7053025658242404e-13,
+        "cuff": 1.2824229661370746e-13,
+        "crossings": {
+          "palm": 26,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.4308169415541556,
+          "clip": 0.05
+        },
+        "screen": [
+          0.12,
+          -0.555,
+          0.92
+        ],
+        "contact": {
+          "samples": 71,
+          "min": -0.009030137444876747,
+          "median": 0.03149178467830967,
+          "near": 25
+        }
+      },
+      "live": {
+        "frames": 84,
+        "bend": [
+          24.66781,
+          24.88786
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0.0002,
+          0.04516
+        ]
+      },
+      "aimed": {
+        "bend": 24.89,
+        "grip": 3.197442310920451e-14,
+        "cuff": 9.368322131922147e-14,
+        "crossings": {
+          "palm": 26,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.4605759070090585,
+          "clip": 0.05
+        },
+        "screen": [
+          0.138,
+          -0.755,
+          0.923
+        ],
+        "contact": {
+          "samples": 71,
+          "min": -0.009030137444813388,
+          "median": 0.03149178467830201,
+          "near": 25
+        }
+      },
+      "aimedFire": {
+        "bend": [
+          24.66784,
+          24.88861
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0,
+          0.04516
+        ]
+      },
+      "reload": [
+        {
+          "t": 0.03,
+          "stage": "REACH",
+          "bend": 30.36,
+          "cuff": 1.8305975222190924e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4497846780998884,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.08,
+          "stage": "REACH",
+          "bend": 51.25,
+          "cuff": 6.50131568776533e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.47615864507292827,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.2,
+          "stage": "REACH",
+          "bend": 37.94,
+          "cuff": 2.105761213689259e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4914654395873299,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.32,
+          "stage": "CARRY_OUT",
+          "bend": 42.54,
+          "cuff": 5.84220583281944e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.48332041261403447,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.76,
+          "stage": "INSERT",
+          "bend": 39.15,
+          "cuff": 3.671487776920872e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.48862907738993044,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.9,
+          "stage": "RETURN",
+          "bend": 49.09,
+          "cuff": 3.151430195593686e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.49132859134442697,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.95,
+          "stage": "RETURN",
+          "bend": 48.03,
+          "cuff": 9.167741833648111e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.46345732802973316,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 1,
+          "stage": "COMPLETE",
+          "bend": 24.89,
+          "cuff": 8.079100273363545e-14,
+          "crossings": {
+            "palm": 26,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.44323306725038947,
+            "clip": 0.05
+          }
+        }
+      ]
+    },
+    "plasma-75": {
+      "ready": {
+        "bend": 28.86,
+        "grip": 1.1550759494510729e-13,
+        "cuff": 8.440428103492397e-14,
+        "crossings": {
+          "palm": 32,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.4514152403897924,
+          "clip": 0.05
+        },
+        "screen": [
+          0.119,
+          -0.604,
+          0.921
+        ],
+        "contact": {
+          "samples": 48,
+          "min": -0.008427090103551065,
+          "median": 0.0010425903663062626,
+          "near": 25
+        }
+      },
+      "firing": {
+        "bend": 29,
+        "grip": 1.227101338881947e-13,
+        "cuff": 8.22431193227379e-14,
+        "crossings": {
+          "palm": 32,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.43968719567112646,
+          "clip": 0.05
+        },
+        "screen": [
+          0.123,
+          -0.607,
+          0.92
+        ],
+        "contact": {
+          "samples": 48,
+          "min": -0.008427090103507735,
+          "median": 0.001042590366331194,
+          "near": 25
+        }
+      },
+      "live": {
+        "frames": 84,
+        "bend": [
+          28.8602,
+          29.48754
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0,
+          0.075
+        ]
+      },
+      "aimed": {
+        "bend": 28.86,
+        "grip": 8.046720021259634e-14,
+        "cuff": 3.326637449432309e-14,
+        "crossings": {
+          "palm": 32,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.4658154600020338,
+          "clip": 0.05
+        },
+        "screen": [
+          0.154,
+          -0.756,
+          0.923
+        ],
+        "contact": {
+          "samples": 48,
+          "min": -0.008427090103510424,
+          "median": 0.0010425903663571906,
+          "near": 25
+        }
+      },
+      "aimedFire": {
+        "bend": [
+          28.86013,
+          29.48747
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0,
+          0.075
+        ]
+      },
+      "reload": [
+        {
+          "t": 0.03,
+          "stage": "REACH",
+          "bend": 35.31,
+          "cuff": 4.83857306374988e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.47467904001609884,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.08,
+          "stage": "REACH",
+          "bend": 62.97,
+          "cuff": 2.9525723318269335e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5425934857435663,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.2,
+          "stage": "REACH",
+          "bend": 75.57,
+          "cuff": 1.2244236203981947e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5625557886478417,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.32,
+          "stage": "CARRY_OUT",
+          "bend": 77.32,
+          "cuff": 1.4625055175269968e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5629999969632989,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.76,
+          "stage": "INSERT",
+          "bend": 76.09,
+          "cuff": 5.621777932992204e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5626584836176675,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.9,
+          "stage": "RETURN",
+          "bend": 78.34,
+          "cuff": 6.76490556759882e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5555814371361406,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.95,
+          "stage": "RETURN",
+          "bend": 58.12,
+          "cuff": 5.0324035149417374e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5248665268268268,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 1,
+          "stage": "COMPLETE",
+          "bend": 28.86,
+          "cuff": 1.1197033004817782e-13,
+          "crossings": {
+            "palm": 32,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4517346032702675,
+            "clip": 0.05
+          }
+        }
+      ]
+    },
+    "rifle-85": {
+      "ready": {
+        "bend": 24.11,
+        "grip": 5.818755025955795e-14,
+        "cuff": 4.39251167054406e-14,
+        "crossings": {
+          "palm": 20,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.45409892630925697,
+          "clip": 0.05
+        },
+        "screen": [
+          0.106,
+          -0.393,
+          0.926
+        ],
+        "contact": {
+          "samples": 72,
+          "min": -0.006215181010304521,
+          "median": 0.03687522596168795,
+          "near": 25
+        }
+      },
+      "firing": {
+        "bend": 23.81,
+        "grip": 5.718241383625821e-14,
+        "cuff": 4.0904609474940446e-14,
+        "crossings": {
+          "palm": 20,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.416661149852132,
+          "clip": 0.05
+        },
+        "screen": [
+          0.106,
+          -0.407,
+          0.924
+        ],
+        "contact": {
+          "samples": 72,
+          "min": -0.006215181010282445,
+          "median": 0.036875225962673314,
+          "near": 25
+        }
+      },
+      "live": {
+        "frames": 77,
+        "bend": [
+          23.80625,
+          24.10501
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0,
+          0.03834
+        ]
+      },
+      "aimed": {
+        "bend": 24.11,
+        "grip": 5.838379887828465e-14,
+        "cuff": 7.219041672077424e-14,
+        "crossings": {
+          "palm": 20,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.47913484131674977,
+          "clip": 0.05
+        },
+        "screen": [
+          0.129,
+          -0.644,
+          0.928
+        ],
+        "contact": {
+          "samples": 72,
+          "min": -0.006215181010328127,
+          "median": 0.03687522596248695,
+          "near": 25
+        }
+      },
+      "aimedFire": {
+        "bend": [
+          23.80628,
+          24.10501
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0.00714,
+          0.03834
+        ]
+      },
+      "reload": [
+        {
+          "t": 0.03,
+          "stage": "REACH",
+          "bend": 29.94,
+          "cuff": 5.392311199915843e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.46587480182313346,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.08,
+          "stage": "REACH",
+          "bend": 60.77,
+          "cuff": 9.417592372326128e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5067157202362295,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.2,
+          "stage": "REACH",
+          "bend": 82.14,
+          "cuff": 3.1407503450736255e-14,
+          "crossings": {
+            "palm": 38,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.528292746733939,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.32,
+          "stage": "CARRY_OUT",
+          "bend": 78.98,
+          "cuff": 3.137161033439432e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5112843127369046,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.76,
+          "stage": "INSERT",
+          "bend": 80.92,
+          "cuff": 5.138199538107422e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5220814138308468,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.9,
+          "stage": "RETURN",
+          "bend": 82.31,
+          "cuff": 4.5188941223206965e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5328530251018718,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.95,
+          "stage": "RETURN",
+          "bend": 54.99,
+          "cuff": 6.782552386409277e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.48748447386549276,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 1,
+          "stage": "COMPLETE",
+          "bend": 24.1,
+          "cuff": 2.8892914310786814e-14,
+          "crossings": {
+            "palm": 20,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4554840183370742,
+            "clip": 0.05
+          }
+        }
+      ]
+    },
+    "scatter-85": {
+      "ready": {
+        "bend": 26.61,
+        "grip": 5.838379887828465e-14,
+        "cuff": 3.0167757175307574e-14,
+        "crossings": {
+          "palm": 20,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.4224889954522836,
+          "clip": 0.05
+        },
+        "screen": [
+          0.082,
+          -0.466,
+          0.923
+        ],
+        "contact": {
+          "samples": 56,
+          "min": -0.005968468524772452,
+          "median": 0.014928591619159999,
+          "near": 25
+        }
+      },
+      "firing": {
+        "bend": 26.58,
+        "grip": 1.6966067773827117e-13,
+        "cuff": 9.992434339966805e-14,
+        "crossings": {
+          "palm": 20,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.41248792445867366,
+          "clip": 0.05
+        },
+        "screen": [
+          0.083,
+          -0.465,
+          0.922
+        ],
+        "contact": {
+          "samples": 56,
+          "min": -0.0059684685247355825,
+          "median": 0.014928591619243953,
+          "near": 25
+        }
+      },
+      "live": {
+        "frames": 87,
+        "bend": [
+          26.57545,
+          26.65927
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0.00011,
+          0.08509
+        ]
+      },
+      "aimed": {
+        "bend": 26.61,
+        "grip": 5.904883742358415e-14,
+        "cuff": 3.016319860678345e-14,
+        "crossings": {
+          "palm": 20,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.43561417039842354,
+          "clip": 0.05
+        },
+        "screen": [
+          0.097,
+          -0.666,
+          0.925
+        ],
+        "contact": {
+          "samples": 56,
+          "min": -0.005968468524800791,
+          "median": 0.014928591619148252,
+          "near": 25
+        }
+      },
+      "aimedFire": {
+        "bend": [
+          26.57545,
+          26.6575
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0,
+          0.085
+        ]
+      },
+      "reload": [
+        {
+          "t": 0.03,
+          "stage": "REACH",
+          "bend": 32.72,
+          "cuff": 1.942874432700364e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4344598719978876,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.08,
+          "stage": "REACH",
+          "bend": 63.01,
+          "cuff": 6.060610277495424e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.47880882601305075,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.2,
+          "stage": "REACH",
+          "bend": 85.42,
+          "cuff": 5.693161973596477e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5036945084436297,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.32,
+          "stage": "CARRY_OUT",
+          "bend": 80.07,
+          "cuff": 4.454450815461161e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4876562192173992,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.76,
+          "stage": "INSERT",
+          "bend": 83.44,
+          "cuff": 7.01467250635895e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4977965303713745,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.9,
+          "stage": "RETURN",
+          "bend": 84.19,
+          "cuff": 8.155400998188522e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5075229697037571,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.95,
+          "stage": "RETURN",
+          "bend": 57.44,
+          "cuff": 3.1543866724866384e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4576898191867258,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 1,
+          "stage": "COMPLETE",
+          "bend": 26.61,
+          "cuff": 3.668543793128732e-14,
+          "crossings": {
+            "palm": 20,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.42322972973204287,
+            "clip": 0.05
+          }
+        }
+      ]
+    },
+    "arc-85": {
+      "ready": {
+        "bend": 24.89,
+        "grip": 8.293893593196879e-14,
+        "cuff": 4.723148450637023e-14,
+        "crossings": {
+          "palm": 26,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.4420157084364291,
+          "clip": 0.05
+        },
+        "screen": [
+          0.101,
+          -0.459,
+          0.921
+        ],
+        "contact": {
+          "samples": 71,
+          "min": -0.009030137444761496,
+          "median": 0.03149178467836813,
+          "near": 25
+        }
+      },
+      "firing": {
+        "bend": 24.69,
+        "grip": 9.271153338872217e-14,
+        "cuff": 8.297645732061269e-14,
+        "crossings": {
+          "palm": 26,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.4075749332862415,
+          "clip": 0.05
+        },
+        "screen": [
+          0.105,
+          -0.477,
+          0.919
+        ],
+        "contact": {
+          "samples": 71,
+          "min": -0.009030137444767484,
+          "median": 0.03149178467837846,
+          "near": 25
+        }
+      },
+      "live": {
+        "frames": 88,
+        "bend": [
+          24.66781,
+          24.88861
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0,
+          0.04516
+        ]
+      },
+      "aimed": {
+        "bend": 24.89,
+        "grip": 7.731234751874765e-14,
+        "cuff": 5.82951736287198e-14,
+        "crossings": {
+          "palm": 26,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.4605673993811479,
+          "clip": 0.05
+        },
+        "screen": [
+          0.12,
+          -0.657,
+          0.923
+        ],
+        "contact": {
+          "samples": 71,
+          "min": -0.009030137444854619,
+          "median": 0.03149178467837333,
+          "near": 25
+        }
+      },
+      "aimedFire": {
+        "bend": [
+          24.66784,
+          24.88861
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0,
+          0.04516
+        ]
+      },
+      "reload": [
+        {
+          "t": 0.03,
+          "stage": "REACH",
+          "bend": 30.36,
+          "cuff": 5.950681488761634e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.44976940600020043,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.08,
+          "stage": "REACH",
+          "bend": 51.25,
+          "cuff": 5.940134141811267e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4761434693498927,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.2,
+          "stage": "REACH",
+          "bend": 37.94,
+          "cuff": 9.319616390619592e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.49144770625599676,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.32,
+          "stage": "CARRY_OUT",
+          "bend": 42.54,
+          "cuff": 9.253487878656942e-15,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.48330934633122524,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.76,
+          "stage": "INSERT",
+          "bend": 39.15,
+          "cuff": 8.561193238623715e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.48861676498307816,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.9,
+          "stage": "RETURN",
+          "bend": 49.09,
+          "cuff": 1.0692275246480592e-13,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.491312925922216,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.95,
+          "stage": "RETURN",
+          "bend": 48.03,
+          "cuff": 5.352985675256354e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.46344184038918,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 1,
+          "stage": "COMPLETE",
+          "bend": 24.89,
+          "cuff": 3.680954442025807e-14,
+          "crossings": {
+            "palm": 26,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.44321768371838743,
+            "clip": 0.05
+          }
+        }
+      ]
+    },
+    "plasma-85": {
+      "ready": {
+        "bend": 28.86,
+        "grip": 5.753312400962914e-14,
+        "cuff": 2.970572816207543e-14,
+        "crossings": {
+          "palm": 32,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.4514152403897356,
+          "clip": 0.05
+        },
+        "screen": [
+          0.1,
+          -0.506,
+          0.921
+        ],
+        "contact": {
+          "samples": 48,
+          "min": -0.008427090103495016,
+          "median": 0.0010425903663912883,
+          "near": 25
+        }
+      },
+      "firing": {
+        "bend": 29.04,
+        "grip": 1.2810722958606954e-13,
+        "cuff": 4.494248249591795e-14,
+        "crossings": {
+          "palm": 32,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.436985179843532,
+          "clip": 0.05
+        },
+        "screen": [
+          0.103,
+          -0.509,
+          0.92
+        ],
+        "contact": {
+          "samples": 48,
+          "min": -0.008427090103506292,
+          "median": 0.0010425903663566598,
+          "near": 25
+        }
+      },
+      "live": {
+        "frames": 88,
+        "bend": [
+          28.86013,
+          29.48754
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0,
+          0.075
+        ]
+      },
+      "aimed": {
+        "bend": 28.86,
+        "grip": 6.43668973480993e-14,
+        "cuff": 8.092811940057663e-14,
+        "crossings": {
+          "palm": 32,
+          "thumb": 0,
+          "cuff": 0,
+          "sleeve": 0
+        },
+        "near": {
+          "nearest": 0.4658072955646162,
+          "clip": 0.05
+        },
+        "screen": [
+          0.134,
+          -0.656,
+          0.923
+        ],
+        "contact": {
+          "samples": 48,
+          "min": -0.008427090103554514,
+          "median": 0.0010425903663298063,
+          "near": 25
+        }
+      },
+      "aimedFire": {
+        "bend": [
+          28.86013,
+          29.48747
+        ],
+        "grip": [
+          0,
+          0
+        ],
+        "cuff": [
+          0,
+          0
+        ],
+        "kick": [
+          0,
+          0.075
+        ]
+      },
+      "reload": [
+        {
+          "t": 0.03,
+          "stage": "REACH",
+          "bend": 35.31,
+          "cuff": 6.309945503743927e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.474805577096447,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.08,
+          "stage": "REACH",
+          "bend": 62.97,
+          "cuff": 7.087984988371057e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.542686667924329,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.2,
+          "stage": "REACH",
+          "bend": 75.57,
+          "cuff": 5.582214174669218e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5626345346440758,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.32,
+          "stage": "CARRY_OUT",
+          "bend": 77.32,
+          "cuff": 5.0983910038691934e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5630654515673541,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.76,
+          "stage": "INSERT",
+          "bend": 76.09,
+          "cuff": 1.125085464253323e-13,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5627135076366585,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.9,
+          "stage": "RETURN",
+          "bend": 78.34,
+          "cuff": 6.014594170479676e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5556273650163348,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 0.95,
+          "stage": "RETURN",
+          "bend": 58.12,
+          "cuff": 2.5037006176840662e-14,
+          "crossings": {
+            "palm": 0,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.5249526371119373,
+            "clip": 0.05
+          }
+        },
+        {
+          "t": 1,
+          "stage": "COMPLETE",
+          "bend": 28.86,
+          "cuff": 1.1312443979558265e-13,
+          "crossings": {
+            "palm": 32,
+            "thumb": 0,
+            "cuff": 0,
+            "sleeve": 0
+          },
+          "near": {
+            "nearest": 0.4518152187359874,
+            "clip": 0.05
+          }
+        }
+      ]
+    }
+  },
+  "passed": true
+}

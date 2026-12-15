@@ -16,7 +16,8 @@ export async function openSession({tag,sourceHtml,expose='',recordVideo=false}) 
  assert(!existsSync(out),'Use a fresh evidence directory');mkdirSync(out,{recursive:true});
  const pkg=process.env.PLAYWRIGHT_PACKAGE||'C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1105-1297-0_26.1105.1297.0_x64__3k8sg7r9htsxt/dependencies/node/node_modules/playwright/index.mjs';
  const {chromium,firefox}=await import(pathToFileURL(pkg).href);
- let html=sourceHtml??readFileSync(baseline?BASE+'/prepatch/chargefront.html':'chargefront.html','utf8');
+ // CP5 test-only: CF_SOURCE_HTML serves a staged candidate copy; unset, behaviour is unchanged.
+ let html=sourceHtml??readFileSync(baseline?BASE+'/prepatch/chargefront.html':process.env.CF_SOURCE_HTML||'chargefront.html','utf8');
  const sha=s=>createHash('sha256').update(s).digest('hex');
  const sourceHashes={html:sha(html),support:existsSync('src/squad-support.js')?sha(readFileSync('src/squad-support.js')):null,formation:sha(readFileSync('src/squad-formation.js'))};
  html=html.replace('https://unpkg.com/three@0.160.0/build/three.module.js','/_playtest/m43/cp3/e-a/runtime/three.js').replace('https://cdn.jsdelivr.net/npm/littlejsengine@1.18.25/dist/littlejs.esm.min.js','/_playtest/m43/cp3/e-a/runtime/littlejs.js');

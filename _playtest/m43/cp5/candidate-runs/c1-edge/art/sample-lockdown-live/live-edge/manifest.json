@@ -1,0 +1,1189 @@
+{
+  "browser": "edge",
+  "enableTurret": false,
+  "hashes": {
+    "chargefront.html": "92d72718ef0d56ad50d77e87d4b126bb57ce9e17c19c60347ec2e3cad0174485",
+    "src/world/facility.js": "a3d31339c7972a9a366b5ae823dd0c792568b41ff3c396e8ec73f77fe0c308e1"
+  },
+  "samples": [
+    {
+      "label": "defence-start",
+      "mission": "sample_zero",
+      "phase": "M3_STABILIZE",
+      "t": 0.03333333333333333,
+      "state": "defence",
+      "transferT": 0,
+      "payload": true,
+      "glass": true,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "disabled": false,
+          "openT": 0.026853916340842287
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "disabled": false,
+          "openT": 0
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "disabled": false,
+          "openT": 0
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 708
+        },
+        {
+          "type": "drone",
+          "x": 349,
+          "y": 728
+        },
+        {
+          "type": "drone",
+          "x": 336,
+          "y": 716
+        },
+        {
+          "type": "drone",
+          "x": 348,
+          "y": 706
+        }
+      ],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "squad": [
+        {
+          "x": 353.2394260086047,
+          "y": 768.7055519228791,
+          "mag": 30,
+          "downed": false
+        },
+        {
+          "x": 359.5447218430311,
+          "y": 766.187144391518,
+          "mag": 70,
+          "downed": false
+        },
+        {
+          "x": 367.09355935752365,
+          "y": 768.684627637989,
+          "mag": 50,
+          "downed": false
+        }
+      ],
+      "director": {
+        "phase": "SCRIPTED_STABILIZATION",
+        "pressure": "LOW",
+        "activeHostiles": 4,
+        "engagedHostiles": 0,
+        "activeCap": 18,
+        "budgetUsed": 8,
+        "budgetAvailable": 22,
+        "ammoPressure": 0.5714285714285714,
+        "squadCondition": 1,
+        "requests": 0,
+        "accepted": 0,
+        "rejected": 0,
+        "acceptance": 1,
+        "lastSpawnSource": null,
+        "lastRejectReason": null,
+        "sourceCounts": {
+          "authored": 4
+        },
+        "rejectReasons": {}
+      }
+    },
+    {
+      "label": "live-15",
+      "mission": "sample_zero",
+      "phase": "M3_STABILIZE",
+      "t": 15.016666666666993,
+      "state": "defence",
+      "transferT": 0,
+      "payload": true,
+      "glass": true,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "disabled": false,
+          "openT": 1.0719816245169145e-23
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "disabled": true,
+          "openT": 0.8950778904148121
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "disabled": false,
+          "openT": 0
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 366.57485747194704,
+          "y": 698.3442016595727
+        },
+        {
+          "type": "drone",
+          "x": 340.1359173104176,
+          "y": 731.1806706802229
+        },
+        {
+          "type": "drone",
+          "x": 333.2080524191508,
+          "y": 711.4672034245024
+        },
+        {
+          "type": "drone",
+          "x": 356.99969408126026,
+          "y": 736.6127662796417
+        },
+        {
+          "type": "drone",
+          "x": 354.82361689434777,
+          "y": 699.589948973803
+        },
+        {
+          "type": "drone",
+          "x": 374.267241117191,
+          "y": 715.1602015644501
+        }
+      ],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "squad": [
+        {
+          "x": 353.91000721530236,
+          "y": 774.2552270824359,
+          "mag": 21,
+          "downed": false
+        },
+        {
+          "x": 359.41765433150243,
+          "y": 766.3767595881978,
+          "mag": 34,
+          "downed": false
+        },
+        {
+          "x": 366.1843300934811,
+          "y": 772.2726019073199,
+          "mag": 30,
+          "downed": false
+        }
+      ],
+      "director": {
+        "phase": "SCRIPTED_STABILIZATION",
+        "pressure": "ELEVATED",
+        "activeHostiles": 6,
+        "engagedHostiles": 1,
+        "activeCap": 18,
+        "budgetUsed": 12,
+        "budgetAvailable": 22,
+        "ammoPressure": 0.5714285714285714,
+        "squadCondition": 1,
+        "requests": 6,
+        "accepted": 6,
+        "rejected": 0,
+        "acceptance": 1,
+        "lastSpawnSource": "m3_stabilization",
+        "lastRejectReason": null,
+        "sourceCounts": {
+          "authored": 3,
+          "m3_stabilization": 3
+        },
+        "rejectReasons": {}
+      }
+    },
+    {
+      "label": "live-30",
+      "mission": "sample_zero",
+      "phase": "M3_STABILIZE",
+      "t": 30.016666666666243,
+      "state": "defence",
+      "transferT": 0,
+      "payload": true,
+      "glass": true,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "disabled": false,
+          "openT": 4.051017651646215e-45
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "disabled": true,
+          "openT": 0.9941718056666352
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "disabled": false,
+          "openT": 0
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 367.3167532309408,
+          "y": 691.816734970949
+        },
+        {
+          "type": "drone",
+          "x": 356.126839915262,
+          "y": 733.8735856009408
+        },
+        {
+          "type": "drone",
+          "x": 338.8694615829324,
+          "y": 695.2140090652863
+        },
+        {
+          "type": "drone",
+          "x": 356.97573417138665,
+          "y": 724.3234191200096
+        },
+        {
+          "type": "drone",
+          "x": 362.1545803907107,
+          "y": 741.5879227063481
+        },
+        {
+          "type": "drone",
+          "x": 349.9,
+          "y": 692.682512306591
+        },
+        {
+          "type": "drone",
+          "x": 377.4,
+          "y": 706.4825123065909
+        }
+      ],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "squad": [
+        {
+          "x": 353.9100299957803,
+          "y": 774.2554156118057,
+          "mag": 9,
+          "downed": false
+        },
+        {
+          "x": 359.41751959738366,
+          "y": 766.3769606438109,
+          "mag": 56,
+          "downed": false
+        },
+        {
+          "x": 366.1842343957925,
+          "y": 772.2729795467757,
+          "mag": 1,
+          "downed": false
+        }
+      ],
+      "director": {
+        "phase": "SCRIPTED_STABILIZATION",
+        "pressure": "ELEVATED",
+        "activeHostiles": 7,
+        "engagedHostiles": 2,
+        "activeCap": 18,
+        "budgetUsed": 14,
+        "budgetAvailable": 22,
+        "ammoPressure": 0.5714285714285714,
+        "squadCondition": 1,
+        "requests": 12,
+        "accepted": 12,
+        "rejected": 0,
+        "acceptance": 1,
+        "lastSpawnSource": "m3_stabilization",
+        "lastRejectReason": null,
+        "sourceCounts": {
+          "authored": 3,
+          "m3_stabilization": 4
+        },
+        "rejectReasons": {}
+      }
+    },
+    {
+      "label": "live-45",
+      "mission": "sample_zero",
+      "phase": "M3_STABILIZE",
+      "t": 45.016666666665394,
+      "state": "defence",
+      "transferT": 0,
+      "payload": true,
+      "glass": true,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "disabled": false,
+          "openT": 1.5308792276495104e-66
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "disabled": false,
+          "openT": 0.3321746771675932
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "disabled": false,
+          "openT": 0
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 359.02956112043245,
+          "y": 712.2611340231099
+        },
+        {
+          "type": "drone",
+          "x": 358.8592386929198,
+          "y": 691.1246884318966
+        },
+        {
+          "type": "drone",
+          "x": 356.9148517400877,
+          "y": 714.2355742235154
+        },
+        {
+          "type": "drone",
+          "x": 363.2557056411267,
+          "y": 732.5017018275478
+        },
+        {
+          "type": "drone",
+          "x": 349.9,
+          "y": 691.95
+        },
+        {
+          "type": "drone",
+          "x": 377.4,
+          "y": 705.75
+        }
+      ],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "squad": [
+        {
+          "x": 353.91003003679083,
+          "y": 774.2554159512039,
+          "mag": 28,
+          "downed": false
+        },
+        {
+          "x": 359.4175193548304,
+          "y": 766.376961005759,
+          "mag": 0,
+          "downed": false
+        },
+        {
+          "x": 366.18423422353305,
+          "y": 772.2729802265403,
+          "mag": 26,
+          "downed": false
+        }
+      ],
+      "director": {
+        "phase": "SCRIPTED_STABILIZATION",
+        "pressure": "ELEVATED",
+        "activeHostiles": 6,
+        "engagedHostiles": 1,
+        "activeCap": 18,
+        "budgetUsed": 12,
+        "budgetAvailable": 22,
+        "ammoPressure": 0.5714285714285714,
+        "squadCondition": 1,
+        "requests": 18,
+        "accepted": 18,
+        "rejected": 0,
+        "acceptance": 1,
+        "lastSpawnSource": "m3_stabilization",
+        "lastRejectReason": null,
+        "sourceCounts": {
+          "authored": 2,
+          "m3_stabilization": 4
+        },
+        "rejectReasons": {}
+      }
+    },
+    {
+      "label": "live-60",
+      "mission": "sample_zero",
+      "phase": "M3_STABILIZE",
+      "t": 60.04999999999787,
+      "state": "defence",
+      "transferT": 0,
+      "payload": true,
+      "glass": true,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "disabled": false,
+          "openT": 5.18455988812853e-88
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "disabled": true,
+          "openT": 0.5373639147671561
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "disabled": false,
+          "openT": 0
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 367.24999093504954,
+          "y": 723.7944745247885
+        },
+        {
+          "type": "drone",
+          "x": 356.963850805145,
+          "y": 710.4794613223195
+        },
+        {
+          "type": "drone",
+          "x": 363.2557056411267,
+          "y": 732.5017018275478
+        },
+        {
+          "type": "drone",
+          "x": 349.9,
+          "y": 691.95
+        },
+        {
+          "type": "drone",
+          "x": 377.4,
+          "y": 705.75
+        }
+      ],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "squad": [
+        {
+          "x": 353.91003003679083,
+          "y": 774.2554159512043,
+          "mag": 12,
+          "downed": false
+        },
+        {
+          "x": 359.4175193548294,
+          "y": 766.37696100576,
+          "mag": 14,
+          "downed": false
+        },
+        {
+          "x": 366.1842342235132,
+          "y": 772.2729802266188,
+          "mag": 45,
+          "downed": false
+        }
+      ],
+      "director": {
+        "phase": "SCRIPTED_STABILIZATION",
+        "pressure": "ELEVATED",
+        "activeHostiles": 5,
+        "engagedHostiles": 1,
+        "activeCap": 18,
+        "budgetUsed": 10,
+        "budgetAvailable": 22,
+        "ammoPressure": 0.5714285714285714,
+        "squadCondition": 1,
+        "requests": 24,
+        "accepted": 24,
+        "rejected": 0,
+        "acceptance": 1,
+        "lastSpawnSource": "m3_stabilization",
+        "lastRejectReason": null,
+        "sourceCounts": {
+          "authored": 1,
+          "m3_stabilization": 4
+        },
+        "rejectReasons": {}
+      }
+    },
+    {
+      "label": "live-75",
+      "mission": "sample_zero",
+      "phase": "M3_STABILIZE",
+      "t": 75.0166666666637,
+      "state": "defence",
+      "transferT": 0,
+      "payload": true,
+      "glass": true,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "disabled": false,
+          "openT": 2.186223304625099e-109
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "disabled": true,
+          "openT": 0.5125913510426362
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "disabled": false,
+          "openT": 0
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 343.90984408399805,
+          "y": 706.0819458997634
+        },
+        {
+          "type": "drone",
+          "x": 356.9221120642174,
+          "y": 715.8355577508355
+        },
+        {
+          "type": "drone",
+          "x": 363.2347353995883,
+          "y": 733.0346227348261
+        },
+        {
+          "type": "drone",
+          "x": 349.9,
+          "y": 691.9502310858106
+        },
+        {
+          "type": "drone",
+          "x": 377.4,
+          "y": 705.7502310858106
+        }
+      ],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "squad": [
+        {
+          "x": 353.91003003679083,
+          "y": 774.2554159512043,
+          "mag": 29,
+          "downed": false
+        },
+        {
+          "x": 359.4175193548294,
+          "y": 766.37696100576,
+          "mag": 38,
+          "downed": false
+        },
+        {
+          "x": 366.1842342235132,
+          "y": 772.2729802266188,
+          "mag": 17,
+          "downed": false
+        }
+      ],
+      "director": {
+        "phase": "SCRIPTED_STABILIZATION",
+        "pressure": "ELEVATED",
+        "activeHostiles": 5,
+        "engagedHostiles": 1,
+        "activeCap": 18,
+        "budgetUsed": 10,
+        "budgetAvailable": 22,
+        "ammoPressure": 0.5714285714285714,
+        "squadCondition": 1,
+        "requests": 30,
+        "accepted": 30,
+        "rejected": 0,
+        "acceptance": 1,
+        "lastSpawnSource": "m3_stabilization",
+        "lastRejectReason": null,
+        "sourceCounts": {
+          "authored": 1,
+          "m3_stabilization": 4
+        },
+        "rejectReasons": {}
+      }
+    },
+    {
+      "label": "live-89",
+      "mission": "sample_zero",
+      "phase": "M3_STABILIZE",
+      "t": 89.03333333332957,
+      "state": "defence",
+      "transferT": 0,
+      "payload": true,
+      "glass": true,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "disabled": false,
+          "openT": 2.0962509855176084e-129
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "disabled": false,
+          "openT": 0.022886963132429904
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "disabled": false,
+          "openT": 0
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 359.74833988901554,
+          "y": 692.2901192086305
+        },
+        {
+          "type": "drone",
+          "x": 358.0805238858192,
+          "y": 743.8999823341715
+        },
+        {
+          "type": "drone",
+          "x": 356.962133168085,
+          "y": 711.3474083904653
+        },
+        {
+          "type": "drone",
+          "x": 363.5600751719478,
+          "y": 731.9085714597938
+        }
+      ],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "squad": [
+        {
+          "x": 353.91003003679083,
+          "y": 774.2554159512043,
+          "mag": 13,
+          "downed": false
+        },
+        {
+          "x": 359.4175193548294,
+          "y": 766.37696100576,
+          "mag": 0,
+          "downed": false
+        },
+        {
+          "x": 366.1842342235132,
+          "y": 772.2729802266188,
+          "mag": 35,
+          "downed": false
+        }
+      ],
+      "director": {
+        "phase": "SCRIPTED_STABILIZATION",
+        "pressure": "LOW",
+        "activeHostiles": 4,
+        "engagedHostiles": 2,
+        "activeCap": 18,
+        "budgetUsed": 8,
+        "budgetAvailable": 22,
+        "ammoPressure": 0.5714285714285714,
+        "squadCondition": 1,
+        "requests": 34,
+        "accepted": 34,
+        "rejected": 0,
+        "acceptance": 1,
+        "lastSpawnSource": "m3_stabilization",
+        "lastRejectReason": null,
+        "sourceCounts": {
+          "authored": 1,
+          "m3_stabilization": 3
+        },
+        "rejectReasons": {}
+      }
+    },
+    {
+      "label": "transfer-start",
+      "mission": "sample_zero",
+      "phase": "M3_STABILIZE",
+      "t": 90,
+      "state": "transfer",
+      "transferT": 0,
+      "payload": true,
+      "glass": true,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "disabled": false,
+          "openT": 8.261736017599826e-131
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "disabled": true,
+          "openT": 0.9490646920388097
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "disabled": false,
+          "openT": 0
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 367.4999973259077,
+          "y": 692.4552295524558
+        },
+        {
+          "type": "drone",
+          "x": 356.97589065699094,
+          "y": 719.2140630273425
+        },
+        {
+          "type": "drone",
+          "x": 363.08270114843435,
+          "y": 736.8982993125943
+        }
+      ],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "squad": [
+        {
+          "x": 353.91003003679083,
+          "y": 774.2554159512043,
+          "mag": 13,
+          "downed": false
+        },
+        {
+          "x": 359.4175193548294,
+          "y": 766.37696100576,
+          "mag": 0,
+          "downed": false
+        },
+        {
+          "x": 366.1842342235132,
+          "y": 772.2729802266188,
+          "mag": 33,
+          "downed": false
+        }
+      ],
+      "director": {
+        "phase": "SCRIPTED_STABILIZATION",
+        "pressure": "LOW",
+        "activeHostiles": 3,
+        "engagedHostiles": 1,
+        "activeCap": 18,
+        "budgetUsed": 6,
+        "budgetAvailable": 22,
+        "ammoPressure": 0.5714285714285714,
+        "squadCondition": 1,
+        "requests": 34,
+        "accepted": 34,
+        "rejected": 0,
+        "acceptance": 1,
+        "lastSpawnSource": "m3_stabilization",
+        "lastRejectReason": null,
+        "sourceCounts": {
+          "authored": 1,
+          "m3_stabilization": 2
+        },
+        "rejectReasons": {}
+      }
+    },
+    {
+      "label": "transfer-mid",
+      "mission": "sample_zero",
+      "phase": "M3_STABILIZE",
+      "t": 90,
+      "state": "transfer",
+      "transferT": 1.733333333333332,
+      "payload": true,
+      "glass": true,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "disabled": false,
+          "openT": 2.764191888171232e-133
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "disabled": false,
+          "openT": 0.32365198024275865
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "disabled": false,
+          "openT": 0
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 377.0123735296098,
+          "y": 691.9500897003943
+        },
+        {
+          "type": "drone",
+          "x": 356.99897525702136,
+          "y": 732.4140428417636
+        }
+      ],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "squad": [
+        {
+          "x": 353.91003003679083,
+          "y": 774.2554159512043,
+          "mag": 10,
+          "downed": false
+        },
+        {
+          "x": 359.4175193548294,
+          "y": 766.37696100576,
+          "mag": 0,
+          "downed": false
+        },
+        {
+          "x": 366.1842342235132,
+          "y": 772.2729802266188,
+          "mag": 25,
+          "downed": false
+        }
+      ],
+      "director": {
+        "phase": "SCRIPTED_STABILIZATION",
+        "pressure": "LOW",
+        "activeHostiles": 2,
+        "engagedHostiles": 1,
+        "activeCap": 18,
+        "budgetUsed": 4,
+        "budgetAvailable": 22,
+        "ammoPressure": 0.5714285714285714,
+        "squadCondition": 1,
+        "requests": 34,
+        "accepted": 34,
+        "rejected": 0,
+        "acceptance": 1,
+        "lastSpawnSource": "m3_stabilization",
+        "lastRejectReason": null,
+        "sourceCounts": {
+          "authored": 1,
+          "m3_stabilization": 1
+        },
+        "rejectReasons": {}
+      }
+    },
+    {
+      "label": "completed",
+      "mission": "break_contact",
+      "phase": "M4_BREAK_CONTACT",
+      "t": 0,
+      "payload": false,
+      "glass": true,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "disabled": false,
+          "openT": 7.427683734474484e-136
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "disabled": false,
+          "openT": 0.03759453952243273
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": false,
+          "disabled": false,
+          "openT": 0.05333333333333334
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 380.92589284031783,
+          "y": 692.0933398350255
+        },
+        {
+          "type": "drone",
+          "x": 358.58673997802447,
+          "y": 745.8627743079898
+        }
+      ],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "squad": [
+        {
+          "x": 353.91003003679083,
+          "y": 774.2554159512043,
+          "mag": 8,
+          "downed": false
+        },
+        {
+          "x": 359.4175193548294,
+          "y": 766.37696100576,
+          "mag": 0,
+          "downed": false
+        },
+        {
+          "x": 366.1842342235132,
+          "y": 772.2729802266188,
+          "mag": 20,
+          "downed": false
+        }
+      ],
+      "director": {
+        "phase": "FACILITY",
+        "pressure": "LOW",
+        "activeHostiles": 2,
+        "engagedHostiles": 1,
+        "activeCap": 12,
+        "budgetUsed": 4,
+        "budgetAvailable": 19,
+        "ammoPressure": 0.5714285714285714,
+        "squadCondition": 1,
+        "requests": 0,
+        "accepted": 0,
+        "rejected": 0,
+        "acceptance": 1,
+        "lastSpawnSource": null,
+        "lastRejectReason": null,
+        "sourceCounts": {
+          "authored": 1,
+          "m3_stabilization": 1
+        },
+        "rejectReasons": {}
+      }
+    },
+    {
+      "label": "exit-after",
+      "mission": "break_contact",
+      "phase": "M4_REACH_LZ",
+      "t": 0,
+      "payload": false,
+      "glass": true,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "disabled": false,
+          "openT": 1.0929093494616874e-139
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "disabled": false,
+          "openT": 0.000005531660367022974
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": false,
+          "disabled": true,
+          "openT": 0.9998607074711564
+        }
+      ],
+      "enemies": [],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "squad": [
+        {
+          "x": 374.87046646025493,
+          "y": 765.0148985290729,
+          "mag": 8,
+          "downed": false
+        },
+        {
+          "x": 380.1174671986937,
+          "y": 759.6898100086697,
+          "mag": 0,
+          "downed": false
+        },
+        {
+          "x": 385.33681360314625,
+          "y": 762.7599928878961,
+          "mag": 20,
+          "downed": false
+        }
+      ],
+      "director": {
+        "phase": "FACILITY",
+        "pressure": "LOW",
+        "activeHostiles": 0,
+        "engagedHostiles": 0,
+        "activeCap": 12,
+        "budgetUsed": 0,
+        "budgetAvailable": 19,
+        "ammoPressure": 0.5714285714285714,
+        "squadCondition": 1,
+        "requests": 0,
+        "accepted": 0,
+        "rejected": 0,
+        "acceptance": 1,
+        "lastSpawnSource": null,
+        "lastRejectReason": null,
+        "sourceCounts": {},
+        "rejectReasons": {}
+      }
+    }
+  ],
+  "errors": [],
+  "closing": {
+    "state": "locking",
+    "t": 0,
+    "positions": [
+      [
+        352.59442534435834,
+        763.3675792381282
+      ],
+      [
+        360.5935360708375,
+        764.6220620687966
+      ],
+      [
+        368.3342990651022,
+        763.7884564281758
+      ]
+    ],
+    "same": true
+  },
+  "exitBlocked": true,
+  "blockedPosition": [
+    449,
+    752
+  ],
+  "elapsedWallSeconds": 98.368,
+  "exitAfter": {
+    "mission": "break_contact",
+    "phase": "M4_REACH_LZ",
+    "t": 0,
+    "payload": false,
+    "glass": true,
+    "doors": [
+      {
+        "id": "front",
+        "locked": true,
+        "disabled": false,
+        "openT": 1.0929093494616874e-139
+      },
+      {
+        "id": "lab_security",
+        "locked": false,
+        "disabled": false,
+        "openT": 0.000005531660367022974
+      },
+      {
+        "id": "lab_emergency_exit",
+        "locked": false,
+        "disabled": true,
+        "openT": 0.9998607074711564
+      }
+    ],
+    "enemies": [],
+    "turret": {
+      "active": false,
+      "shots": 0,
+      "events": []
+    },
+    "squad": [
+      {
+        "x": 374.87046646025493,
+        "y": 765.0148985290729,
+        "mag": 8,
+        "downed": false
+      },
+      {
+        "x": 380.1174671986937,
+        "y": 759.6898100086697,
+        "mag": 0,
+        "downed": false
+      },
+      {
+        "x": 385.33681360314625,
+        "y": 762.7599928878961,
+        "mag": 20,
+        "downed": false
+      }
+    ],
+    "director": {
+      "phase": "FACILITY",
+      "pressure": "LOW",
+      "activeHostiles": 0,
+      "engagedHostiles": 0,
+      "activeCap": 12,
+      "budgetUsed": 0,
+      "budgetAvailable": 19,
+      "ammoPressure": 0.5714285714285714,
+      "squadCondition": 1,
+      "requests": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "acceptance": 1,
+      "lastSpawnSource": null,
+      "lastRejectReason": null,
+      "sourceCounts": {},
+      "rejectReasons": {}
+    }
+  },
+  "passed": true
+}

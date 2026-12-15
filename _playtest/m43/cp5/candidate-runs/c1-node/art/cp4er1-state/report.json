@@ -1,0 +1,246 @@
+{
+  "sourceHashes": {
+    "chargefront.html": "85b2d13ad959a66e4f15392927c5b8074a388bb46b0dbda2aaf5690754097178",
+    "src/combat.js": "62c74a82c0cc433a1c69d7bd619ebf754de53f1f1d22386d18205eea45aada46",
+    "src/endless-director.js": "a6697e0fd531c932923e084ce50c7cc41419a0f16596b7ea2aba4fbd9838d305",
+    "src/enemy-tactics.js": "11423bbb894f4ec3edbf2d06cdbf9f1c789451ee454bd6f8cf024962c86e11b0",
+    "src/faceted-geometry.js": "fb056da0ba60436a6c3f56eda7cffa46064f661af9899432e2e80eda8316d79d",
+    "src/fps-reload.js": "1a926f94f8e58b6592f7a47fc83d47b8dfa56ff4f44b199c0ac62c6f812f5664",
+    "src/hud-objectives.js": "1054bc3d4729520dc9c4e43f9d23263567dd73520f00253f72cdeb9a804c9e0e",
+    "src/presentation-ribbons.js": "b3accf305b777fe4d80414a83ace6c077acb348976eaf1eb2c6740595a15c7f0",
+    "src/progression.js": "677ab0c1bbb8d1706360fda6796fdd61be0b2da5152d29c5cf59cade0d8161b9",
+    "src/relay-routing.js": "7ffbfbc5a8b8e5ec46d53cba7aa5fc048caca7ffa473b6d01bfc0ff68cee12ba",
+    "src/render-visibility.js": "2953a64e23752e10d81e56eff7349b253b9468f43d52d8bb648f5982e81b1106",
+    "src/results.js": "98e01e663b3b0ecbd55c6e7993278cb37f031c45579782d07567da07e17a07b2",
+    "src/squad-formation.js": "c669b5812561d8596828cedb4997ada2204eb3009a2538ba7022a42f3d354d9b",
+    "src/squad-navigation.js": "fdcb16cade2a4482e512979112d3c7df778ed30fbf69c5bf52b281ff85cded43",
+    "src/squad-support.js": "4a8b030813157cad5350abd42f03b04b7c921d48bfa83043e122becd81f29b22",
+    "src/weapon-models.js": "3e2fc7523e3ef8520ba10f20ecf179860d2ef950f4fc10b68c2306414c2dadd1",
+    "src/world/campaign-exterior.js": "7f32fce45072801cc2ce179dbcc33d9e1e55cc958f7082456c71127a1daa6e56",
+    "src/world/campaign-terrain.js": "924cc40bf9c5f9a845492a877777b1fba8eb21f7f5913a57fdb54e276a327c13",
+    "src/world/endless-terrain.js": "c896ba0358ab29803337b926bb70d946a476010e8df9f4a347883961104f0bad",
+    "src/world/environment-placement.js": "4c2bed8edb1cb748f748583fb698ab64f97a1740d21183a88ac767b8f7e227b7",
+    "src/world/facility.js": "e332cd5818bc9949fef5d7f89e2f843a7f5219e605fc148472da4c703c23c78b"
+  },
+  "flight": [
+    {
+      "type": "screecher",
+      "cycles": 335,
+      "evaluations": 256,
+      "evasions": 80,
+      "suppressed": 78,
+      "minGap": 3.0500000000004768,
+      "delay": 1,
+      "recovery": 0.25,
+      "seededRate": {
+        "seed": 1903,
+        "cycles": 10000,
+        "evaluations": 10000,
+        "successes": 3026,
+        "rate": 0.3026
+      }
+    },
+    {
+      "type": "drone",
+      "cycles": 335,
+      "evaluations": 283,
+      "evasions": 52,
+      "suppressed": 51,
+      "minGap": 3.599999999996726,
+      "delay": 1,
+      "recovery": 0.25,
+      "seededRate": {
+        "seed": 1903,
+        "cycles": 10000,
+        "evaluations": 10000,
+        "successes": 2022,
+        "rate": 0.2022
+      }
+    }
+  ],
+  "arc": [
+    {
+      "type": "skitter",
+      "tier": "ordinary",
+      "chance": 1,
+      "interval": 0,
+      "successStun": 0.65,
+      "failedStun": 0.65,
+      "firstInterval": 0
+    },
+    {
+      "type": "runner",
+      "tier": "ordinary",
+      "chance": 1,
+      "interval": 0,
+      "successStun": 0.65,
+      "failedStun": 0.65,
+      "firstInterval": 0
+    },
+    {
+      "type": "spitter",
+      "tier": "medium",
+      "chance": 0.35,
+      "interval": 0.9,
+      "successStun": 0.65,
+      "failedStun": 0,
+      "firstInterval": 0.9
+    },
+    {
+      "type": "screecher",
+      "tier": "medium",
+      "chance": 0.35,
+      "interval": 0.9,
+      "successStun": 0.65,
+      "failedStun": 0,
+      "firstInterval": 0.9
+    },
+    {
+      "type": "shielded",
+      "tier": "medium",
+      "chance": 0.35,
+      "interval": 0.9,
+      "successStun": 0.65,
+      "failedStun": 0,
+      "firstInterval": 0.9
+    },
+    {
+      "type": "tunneler",
+      "tier": "medium",
+      "chance": 0.35,
+      "interval": 0.9,
+      "successStun": 0.65,
+      "failedStun": 0,
+      "firstInterval": 0.9
+    },
+    {
+      "type": "support",
+      "tier": "medium",
+      "chance": 0.35,
+      "interval": 0.9,
+      "successStun": 0.65,
+      "failedStun": 0,
+      "firstInterval": 0.9
+    },
+    {
+      "type": "artillery",
+      "tier": "medium",
+      "chance": 0.35,
+      "interval": 0.9,
+      "successStun": 0.65,
+      "failedStun": 0,
+      "firstInterval": 0.9
+    },
+    {
+      "type": "brute",
+      "tier": "large",
+      "chance": 0.05,
+      "interval": 3,
+      "successStun": 0.65,
+      "failedStun": 0,
+      "firstInterval": 3,
+      "rapidHits": {
+        "hits": 60000,
+        "seconds": 600,
+        "rolls": 200,
+        "successes": 7,
+        "stunnedSeconds": 4.479999999999949
+      }
+    },
+    {
+      "type": "carrier",
+      "tier": "large",
+      "chance": 0.05,
+      "interval": 3,
+      "successStun": 0.65,
+      "failedStun": 0,
+      "firstInterval": 3,
+      "rapidHits": {
+        "hits": 60000,
+        "seconds": 600,
+        "rolls": 200,
+        "successes": 7,
+        "stunnedSeconds": 4.479999999999949
+      }
+    },
+    {
+      "type": "boss",
+      "tier": "large",
+      "chance": 0.05,
+      "interval": 3,
+      "successStun": 0.65,
+      "failedStun": 0,
+      "firstInterval": 3,
+      "rapidHits": {
+        "hits": 60000,
+        "seconds": 600,
+        "rolls": 200,
+        "successes": 7,
+        "stunnedSeconds": 4.479999999999949
+      }
+    },
+    {
+      "type": "drone",
+      "tier": "drone",
+      "chance": 0,
+      "interval": 0,
+      "successStun": 0,
+      "failedStun": 0,
+      "firstInterval": 0
+    }
+  ],
+  "relay": [
+    {
+      "narrow": false,
+      "first": [
+        {
+          "x": 15,
+          "y": 0
+        },
+        {
+          "x": -9.520240083494821,
+          "y": 7.3051371481046505
+        },
+        {
+          "x": -0.9136833455403675,
+          "y": -6.940114029616672
+        }
+      ],
+      "blockedReplacement": {
+        "x": 13.858192987669302,
+        "y": 5.740251485476347
+      },
+      "minSeparation": 16.643316977093235
+    },
+    {
+      "narrow": true,
+      "first": [
+        {
+          "x": 15,
+          "y": 0
+        },
+        {
+          "x": -7.733269918715722,
+          "y": -1.0181042993164005
+        },
+        {
+          "x": -3.8637033051562737,
+          "y": -1.0352761804100805
+        }
+      ],
+      "blockedReplacement": {
+        "x": 9.75,
+        "y": 0
+      },
+      "minSeparation": 3.86960471499018
+    }
+  ],
+  "droneSlow": {
+    "moveMultiplier": 0.75,
+    "attackRateMultiplier": 0.75,
+    "duration": 2,
+    "refreshOnly": true,
+    "expiryCrossingAttackDt": 0.095
+  },
+  "passed": true
+}

@@ -1,0 +1,649 @@
+{
+ "weapons": [
+  {
+   "id": "rifle",
+   "name": "BUL-117",
+   "kind": "bolt",
+   "dmg": 22,
+   "cd": 0.095,
+   "magSize": 50,
+   "range": 153,
+   "pellets": 1,
+   "chains": 0,
+   "splash": 0,
+   "reloadTime": 1.7
+  },
+  {
+   "id": "scatter",
+   "name": "CRW-8",
+   "kind": "scatter",
+   "dmg": 13,
+   "cd": 0.68,
+   "magSize": 20,
+   "range": 60,
+   "pellets": 8,
+   "chains": 0,
+   "splash": 0,
+   "reloadTime": 2.05
+  },
+  {
+   "id": "arc",
+   "name": "ARC-9",
+   "kind": "arc",
+   "dmg": 42,
+   "cd": 0.42,
+   "magSize": 32,
+   "range": 72,
+   "pellets": 1,
+   "chains": 3,
+   "splash": 0,
+   "reloadTime": 1.9
+  },
+  {
+   "id": "plasma",
+   "name": "PX-4",
+   "kind": "plasma",
+   "dmg": 74,
+   "cd": 0.8,
+   "magSize": 15,
+   "range": 110,
+   "pellets": 1,
+   "chains": 0,
+   "splash": 6.5,
+   "reloadTime": 2.2
+  }
+ ],
+ "upgrades": [
+  {
+   "id": "r_dmg",
+   "name": "OVERCHARGE RIFLES",
+   "tier": 1,
+   "rarity": "common",
+   "max": 3,
+   "cost": {
+    "s": 9
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Squad lasers +12% dmg"
+  },
+  {
+   "id": "r_rate",
+   "name": "RAPID CYCLERS",
+   "tier": 1,
+   "rarity": "common",
+   "max": 3,
+   "cost": {
+    "s": 9
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Fire rate +10%"
+  },
+  {
+   "id": "r_vit",
+   "name": "HARDENED PLATING",
+   "tier": 1,
+   "rarity": "common",
+   "max": 3,
+   "cost": {
+    "s": 8
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Increase fireteam max health by 20%"
+  },
+  {
+   "id": "r_shield",
+   "name": "CAPACITOR BANK",
+   "tier": 1,
+   "rarity": "common",
+   "max": 3,
+   "cost": {
+    "s": 8
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Increase fireteam max shield by 20%"
+  },
+  {
+   "id": "r_mag",
+   "name": "DEEP MAGAZINES",
+   "tier": 1,
+   "rarity": "common",
+   "max": 3,
+   "cost": {
+    "s": 10
+   },
+   "requiresWeapon": "rifle",
+   "requiresTurret": false,
+   "desc": "BUL-117 magazine +10"
+  },
+  {
+   "id": "r_field",
+   "name": "FIELD KITS",
+   "tier": 1,
+   "rarity": "common",
+   "max": 2,
+   "cost": {
+    "s": 6
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "+1 medkit cap, start each wave with +1"
+  },
+  {
+   "id": "r_player",
+   "name": "PERSONAL RAIL",
+   "tier": 1,
+   "rarity": "rare",
+   "max": 3,
+   "cost": {
+    "s": 12
+   },
+   "requiresWeapon": "rifle",
+   "requiresTurret": false,
+   "desc": "Player rifle +15% dmg (player only)"
+  },
+  {
+   "id": "r_crit",
+   "name": "TARGETING COMP",
+   "tier": 1,
+   "rarity": "common",
+   "max": 2,
+   "cost": {
+    "s": 11
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Crit chance +8% (player + squad)"
+  },
+  {
+   "id": "r_stam",
+   "name": "STAMINA CYCLE",
+   "tier": 1,
+   "rarity": "common",
+   "max": 2,
+   "cost": {
+    "s": 9
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Sprint drain −25%, regen +25%"
+  },
+  {
+   "id": "r_mob",
+   "name": "MOBILITY SERVOS",
+   "tier": 1,
+   "rarity": "common",
+   "max": 3,
+   "cost": {
+    "s": 9
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Increase move speed by 6%"
+  },
+  {
+   "id": "r_reload",
+   "name": "AUTO-LOADER",
+   "tier": 1,
+   "rarity": "rare",
+   "max": 3,
+   "cost": {
+    "s": 12
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Reload time −15% (player + squad)"
+  },
+  {
+   "id": "r_bal",
+   "name": "BALLISTIC COMPUTER",
+   "tier": 2,
+   "rarity": "common",
+   "max": 2,
+   "cost": {
+    "s": 13
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Weapon spread −40%"
+  },
+  {
+   "id": "r_ammo",
+   "name": "AMMO FORGE",
+   "tier": 2,
+   "rarity": "common",
+   "max": 2,
+   "cost": {
+    "s": 13
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Ammo crafts at 3 scrap, +2 reserve cap"
+  },
+  {
+   "id": "r_supply",
+   "name": "SUPPLY DROP",
+   "tier": 2,
+   "rarity": "rare",
+   "max": 1,
+   "cost": {
+    "s": 13
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Wave-clear drops +3 scrap pickups"
+  },
+  {
+   "id": "r_ap",
+   "name": "ARMOR PIERCING",
+   "tier": 2,
+   "rarity": "rare",
+   "max": 1,
+   "cost": {
+    "s": 14
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "+20% dmg to brutes/boss"
+  },
+  {
+   "id": "r_gren",
+   "name": "GRENADE FAB",
+   "tier": 2,
+   "rarity": "rare",
+   "max": 2,
+   "cost": {
+    "p": 1
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "+1 grenade cap, start each wave with 1"
+  },
+  {
+   "id": "r_scmag",
+   "name": "SHELL BANDOLIER",
+   "tier": 1,
+   "rarity": "common",
+   "max": 2,
+   "cost": {
+    "s": 12
+   },
+   "requiresWeapon": "scatter",
+   "requiresTurret": false,
+   "desc": "CRW-8 magazine +6 shells"
+  },
+  {
+   "id": "r_arcmag",
+   "name": "CELL ECONOMIZER",
+   "tier": 1,
+   "rarity": "common",
+   "max": 2,
+   "cost": {
+    "s": 12
+   },
+   "requiresWeapon": "arc",
+   "requiresTurret": false,
+   "desc": "ARC-9 magazine +8 charges"
+  },
+  {
+   "id": "r_pxmag",
+   "name": "PLASMA CAPS",
+   "tier": 1,
+   "rarity": "common",
+   "max": 2,
+   "cost": {
+    "s": 13
+   },
+   "requiresWeapon": "plasma",
+   "requiresTurret": false,
+   "desc": "PX-4 magazine +5 rounds"
+  },
+  {
+   "id": "r_pellet",
+   "name": "CLUSTER SHELLS",
+   "tier": 2,
+   "rarity": "rare",
+   "max": 2,
+   "cost": {
+    "s": 20,
+    "p": 1
+   },
+   "requiresWeapon": "scatter",
+   "requiresTurret": false,
+   "desc": "CRW-8 fires +2 pellets"
+  },
+  {
+   "id": "r_arcchain",
+   "name": "CHAIN COILS",
+   "tier": 2,
+   "rarity": "rare",
+   "max": 2,
+   "cost": {
+    "s": 10,
+    "p": 1
+   },
+   "requiresWeapon": "arc",
+   "requiresTurret": false,
+   "desc": "ARC-9 chains to +1 target"
+  },
+  {
+   "id": "r_arcrange",
+   "name": "ARC GROUNDING",
+   "tier": 2,
+   "rarity": "rare",
+   "max": 2,
+   "cost": {
+    "s": 18
+   },
+   "requiresWeapon": "arc",
+   "requiresTurret": false,
+   "desc": "ARC-9 chain jump +4 m"
+  },
+  {
+   "id": "r_pxblast",
+   "name": "PLASMA BLOOM",
+   "tier": 2,
+   "rarity": "rare",
+   "max": 2,
+   "cost": {
+    "s": 10,
+    "p": 1
+   },
+   "requiresWeapon": "plasma",
+   "requiresTurret": false,
+   "desc": "PX-4 blast radius +1.5 m"
+  },
+  {
+   "id": "r_esgblast",
+   "name": "BLAST DIFFUSER",
+   "tier": 2,
+   "rarity": "rare",
+   "max": 2,
+   "cost": {
+    "s": 10,
+    "p": 1
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "ESG-180 blast radius +2 m"
+  },
+  {
+   "id": "r_esgdur",
+   "name": "STATIC LATTICE",
+   "tier": 2,
+   "rarity": "rare",
+   "max": 2,
+   "cost": {
+    "s": 12,
+    "p": 1
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "ESG-180 stun +0.2 s (not heavies)"
+  },
+  {
+   "id": "r_sarray",
+   "name": "SHIELD ARRAY",
+   "tier": 2,
+   "rarity": "rare",
+   "max": 1,
+   "cost": {
+    "p": 1
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "50% less damage for first 10s of each wave"
+  },
+  {
+   "id": "r_regen",
+   "name": "NANO REGEN",
+   "tier": 2,
+   "rarity": "rare",
+   "max": 2,
+   "cost": {
+    "s": 14
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Slow continuous health recovery at any threshold, 6 s after the last hit"
+  },
+  {
+   "id": "r_leech",
+   "name": "VAMPIRIC CIRCUIT",
+   "tier": 2,
+   "rarity": "rare",
+   "max": 1,
+   "cost": {
+    "s": 16
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Commander recovers health on kills"
+  },
+  {
+   "id": "r_jump",
+   "name": "JUMP JETS",
+   "tier": 2,
+   "rarity": "rare",
+   "max": 1,
+   "cost": {
+    "s": 12
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Jump height +40%"
+  },
+  {
+   "id": "r_cell",
+   "name": "CELL REFINERY",
+   "tier": 2,
+   "rarity": "rare",
+   "max": 1,
+   "cost": {
+    "s": 15
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Power cell drop chance +8%"
+  },
+  {
+   "id": "r_super",
+   "name": "SUPERCHARGE CORE",
+   "tier": 3,
+   "rarity": "rare",
+   "max": 1,
+   "cost": {
+    "s": 22
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "+20% all damage"
+  },
+  {
+   "id": "r_uplink",
+   "name": "TARGETING UPLINK",
+   "tier": 3,
+   "rarity": "rare",
+   "max": 1,
+   "cost": {
+    "s": 20
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Squad +25% damage, +15% fire rate"
+  },
+  {
+   "id": "r_dnasync",
+   "name": "DNA SYNC",
+   "tier": 3,
+   "rarity": "rare",
+   "max": 1,
+   "cost": {
+    "s": 16
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "DNA milestone rewards: +50% Scrap and Power Cells"
+  },
+  {
+   "id": "r_craft",
+   "name": "AUTO-CRAFT MATRIX",
+   "tier": 3,
+   "rarity": "rare",
+   "max": 1,
+   "cost": {
+    "s": 20
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Medkit: 4 Scrap. Cartridge: 2 Scrap."
+  },
+  {
+   "id": "r_turret",
+   "name": "RELAY TURRET",
+   "tier": 3,
+   "rarity": "epic",
+   "max": 3,
+   "cost": [
+    {
+     "s": 24,
+     "p": 0
+    },
+    {
+     "s": 50,
+     "p": 3
+    },
+    {
+     "s": 80,
+     "p": 5
+    }
+   ],
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Deploy a relay auto-turret (45 m, 14 dmg), up to 3"
+  },
+  {
+   "id": "r_tdmg",
+   "name": "TURRET COILS",
+   "tier": 3,
+   "rarity": "rare",
+   "max": 2,
+   "cost": {
+    "s": 26,
+    "p": 1
+   },
+   "requiresWeapon": null,
+   "requiresTurret": true,
+   "desc": "Relay turrets +40% damage"
+  },
+  {
+   "id": "r_trate",
+   "name": "TURRET FEED",
+   "tier": 3,
+   "rarity": "rare",
+   "max": 2,
+   "cost": {
+    "s": 26,
+    "p": 1
+   },
+   "requiresWeapon": null,
+   "requiresTurret": true,
+   "desc": "Relay turrets +25% fire rate"
+  },
+  {
+   "id": "r_trange",
+   "name": "TURRET OPTICS",
+   "tier": 3,
+   "rarity": "rare",
+   "max": 2,
+   "cost": {
+    "s": 12,
+    "p": 1
+   },
+   "requiresWeapon": null,
+   "requiresTurret": true,
+   "desc": "Relay turrets +10 m range"
+  },
+  {
+   "id": "r_bastion",
+   "name": "BASTION FIELD",
+   "tier": 3,
+   "rarity": "epic",
+   "max": 1,
+   "cost": {
+    "p": 2
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Once per wave, auto-revive all squad"
+  },
+  {
+   "id": "r_haste",
+   "name": "HASTE SERUM",
+   "tier": 3,
+   "rarity": "epic",
+   "max": 2,
+   "cost": {
+    "p": 1
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Increase move speed by 10%"
+  },
+  {
+   "id": "r_lucky",
+   "name": "LUCKY SHOT",
+   "tier": 3,
+   "rarity": "epic",
+   "max": 1,
+   "cost": {
+    "p": 2
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Crit chance +12% (player + squad)"
+  },
+  {
+   "id": "r_heal",
+   "name": "COMBAT MEDICS",
+   "tier": 3,
+   "rarity": "rare",
+   "max": 2,
+   "cost": {
+    "s": 20
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Wave-clear heals squad 30% HP"
+  },
+  {
+   "id": "r_vacuum",
+   "name": "SCRAP VACUUM",
+   "tier": 3,
+   "rarity": "rare",
+   "max": 1,
+   "cost": {
+    "s": 18
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "Pickups magnet to you within 12 m"
+  },
+  {
+   "id": "r_twin",
+   "name": "TWIN BARRELS",
+   "tier": 3,
+   "rarity": "epic",
+   "max": 1,
+   "cost": {
+    "p": 2
+   },
+   "requiresWeapon": null,
+   "requiresTurret": false,
+   "desc": "20% chance to fire a 2nd bolt"
+  }
+ ]
+}

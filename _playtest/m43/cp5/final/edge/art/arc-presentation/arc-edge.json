@@ -1,0 +1,80 @@
+{
+  "results": {
+    "magazine": {
+      "bolt": 1,
+      "window": 1
+    },
+    "channelReady": {
+      "min": 0.587,
+      "max": 0.972
+    },
+    "firing": {
+      "hit": {
+        "id": 1,
+        "kind": "terrain",
+        "mechanism": "hitscan",
+        "origin": [
+          400,
+          442,
+          3.740204305648809
+        ],
+        "muzzle": [
+          400.8157735522978,
+          441.2225723170922,
+          2.54507558538017
+        ],
+        "position": [
+          402.18387422418857,
+          440.6465354595766,
+          2.046881249124774
+        ],
+        "range": 72,
+        "primaryDamage": 0,
+        "chainTargets": 0
+      },
+      "arcs": 5
+    },
+    "chain": {
+      "emitted": 6,
+      "damage": [
+        true,
+        true
+      ]
+    },
+    "reloadMid": {
+      "visible": true,
+      "reloadEnergy": 0.24,
+      "magazineBoltOpacity": 1,
+      "magazineWindowOpacity": 1,
+      "magazineTransparent": false,
+      "magazineColor": 1628140,
+      "magazineScale": [
+        1,
+        1,
+        1
+      ],
+      "channelIntensity": [
+        0.147,
+        0.147
+      ]
+    },
+    "reloadDone": {
+      "maxChannel": 0.979,
+      "energy": 1
+    },
+    "cancel": {
+      "maxChannel": 0.951,
+      "energy": 1
+    },
+    "counters": {
+      "sceneObjectsAdded": 2,
+      "shadowRefresh": 7,
+      "sceneObjectsRemoved": 2
+    }
+  },
+  "errors": [],
+  "consoles": [
+    "The AudioContext encountered an error from the audio device or the WebAudio renderer."
+  ],
+  "missing": []
+}

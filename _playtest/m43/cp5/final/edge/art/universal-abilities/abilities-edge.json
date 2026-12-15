@@ -1,0 +1,7604 @@
+{
+  "results": {
+    "matrix": [
+      {
+        "owner": 0,
+        "source": [
+          420,
+          450
+        ],
+        "hp": 30,
+        "shield": 0,
+        "enemyHp": 9968,
+        "nearIndex": 1,
+        "farIndex": 2,
+        "ability": {
+          "name": "COMMANDER",
+          "ability": "surge",
+          "cooldown": 21.866666666666674,
+          "bulwark": 0,
+          "lastSource": "manual",
+          "lastTime": 3.15
+        },
+        "actors": [
+          {
+            "hp": 30,
+            "shield": 35,
+            "maxHp": 100,
+            "maxShield": 100
+          },
+          {
+            "hp": 30,
+            "shield": 35,
+            "maxHp": 130,
+            "maxShield": 104
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 100,
+            "maxShield": 80
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 110,
+            "maxShield": 88
+          }
+        ],
+        "marked": 0,
+        "stun": 1.4666666666666672,
+        "impacts": [
+          [
+            420,
+            450,
+            3.5685007572174072
+          ]
+        ],
+        "hud": [
+          {
+            "value": "MAIN OBJECTIVE",
+            "x": 1264,
+            "y": 178,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.42,
+              0.78,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "WAVE 1 READY — HOLD E AT THE RELAY",
+            "x": 1264,
+            "y": 202,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "OPTIONAL",
+            "x": 1264,
+            "y": 233,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.58,
+              0.92,
+              0.78
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "EXTRACTION LOCKED — DNA MILESTONE 50",
+            "x": 1264,
+            "y": 257,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "(0/50)",
+            "x": 1264,
+            "y": 272,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "E",
+            "x": 640,
+            "y": 8,
+            "size": 10,
+            "align": "center",
+            "color": [
+              0.8,
+              0.9,
+              1
+            ],
+            "alpha": 0.9,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMMANDER — SURGE PULSE // shields restored, hostiles disrupted",
+            "x": 640,
+            "y": 24,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.5333333333333333,
+              0.9333333333333333,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VITALS",
+            "x": 30,
+            "y": 422,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMMANDER",
+            "x": 32,
+            "y": 443,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.88,
+              0.95,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[F] SURGE PULSE 21.9s",
+            "x": 32,
+            "y": 504,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "ROOK",
+            "x": 32,
+            "y": 530,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 530,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RECOVER",
+            "x": 262,
+            "y": 530,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Z] Surge Pulse 1000s",
+            "x": 32,
+            "y": 568,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VEX",
+            "x": 32,
+            "y": 586,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 586,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 586,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[X] Surge Pulse 1000s",
+            "x": 32,
+            "y": 624,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "KADE",
+            "x": 32,
+            "y": 642,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 642,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 642,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Y] Surge Pulse 1000s",
+            "x": 32,
+            "y": 680,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMBAT",
+            "x": 32,
+            "y": 27,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[1] ARC-9",
+            "x": 32,
+            "y": 51,
+            "size": 14,
+            "align": "left",
+            "color": [
+              0.85,
+              0.93,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "32 / 32",
+            "x": 256,
+            "y": 51,
+            "size": 18,
+            "align": "right",
+            "color": [
+              0.55,
+              0.9,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[2] PX-4",
+            "x": 32,
+            "y": 73,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "15 / 15",
+            "x": 256,
+            "y": 73,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "CARTRIDGES",
+            "x": 32,
+            "y": 115,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "6",
+            "x": 256,
+            "y": 115,
+            "size": 14,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "GRENADES",
+            "x": 32,
+            "y": 137,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "3 / 5",
+            "x": 256,
+            "y": 137,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "MEDKITS",
+            "x": 32,
+            "y": 159,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "3 / 3",
+            "x": 256,
+            "y": 159,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SUPPLIES",
+            "x": 32,
+            "y": 179,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SCRAP 0  /  POWER CELLS 0",
+            "x": 32,
+            "y": 196,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[4] ASSIST",
+            "x": 550,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[5] SPREAD",
+            "x": 640,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[6] HOLD",
+            "x": 730,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.68,
+              1,
+              0.68
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "N",
+            "x": 1189,
+            "y": 22,
+            "size": 11,
+            "align": "center",
+            "color": [
+              1,
+              1,
+              1
+            ],
+            "alpha": 0.85,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "ROOK  23% HEALTH  •  34% SHIELD  •  RES 3/4",
+            "x": 640.0000000000085,
+            "y": 334.56186214607123,
+            "size": 15,
+            "align": "center",
+            "color": [
+              0.72,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[H] USE MEDKIT ON ROOK",
+            "x": 640.0000000000085,
+            "y": 366.56186214607123,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.6,
+              1,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[T] GIVE CARTRIDGE (RES 3/4)",
+            "x": 640.0000000000085,
+            "y": 380.56186214607123,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.6,
+              1,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          }
+        ],
+        "operator": "player",
+        "key": "F"
+      },
+      {
+        "owner": 1,
+        "source": [
+          460,
+          450
+        ],
+        "hp": 30,
+        "shield": 0,
+        "enemyHp": 9968,
+        "nearIndex": 2,
+        "farIndex": 3,
+        "ability": {
+          "name": "ROOK",
+          "ability": "surge",
+          "cooldown": 21.950000000000003,
+          "bulwark": 0,
+          "lastSource": "manual",
+          "lastTime": 3.3333333333333335
+        },
+        "actors": [
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 100,
+            "maxShield": 100
+          },
+          {
+            "hp": 30,
+            "shield": 35,
+            "maxHp": 130,
+            "maxShield": 104
+          },
+          {
+            "hp": 30,
+            "shield": 35,
+            "maxHp": 100,
+            "maxShield": 80
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 110,
+            "maxShield": 88
+          }
+        ],
+        "marked": 0,
+        "stun": 1.5500000000000003,
+        "impacts": [
+          [
+            460,
+            450,
+            4.6130900382995605
+          ]
+        ],
+        "hud": [
+          {
+            "value": "MAIN OBJECTIVE",
+            "x": 1264,
+            "y": 178,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.42,
+              0.78,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "WAVE 1 READY — HOLD E AT THE RELAY",
+            "x": 1264,
+            "y": 202,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "OPTIONAL",
+            "x": 1264,
+            "y": 233,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.58,
+              0.92,
+              0.78
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "EXTRACTION LOCKED — DNA MILESTONE 50",
+            "x": 1264,
+            "y": 257,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "(0/50)",
+            "x": 1264,
+            "y": 272,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "E",
+            "x": 640,
+            "y": 8,
+            "size": 10,
+            "align": "center",
+            "color": [
+              0.8,
+              0.9,
+              1
+            ],
+            "alpha": 0.9,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "ROOK — SURGE PULSE // shields restored, hostiles disrupted",
+            "x": 640,
+            "y": 24,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.5333333333333333,
+              0.9333333333333333,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VITALS",
+            "x": 30,
+            "y": 422,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMMANDER",
+            "x": 32,
+            "y": 443,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.88,
+              0.95,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[F] SURGE PULSE 1000.0s",
+            "x": 32,
+            "y": 504,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "ROOK",
+            "x": 32,
+            "y": 530,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 530,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 530,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Z] Surge Pulse 22s",
+            "x": 32,
+            "y": 568,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VEX",
+            "x": 32,
+            "y": 586,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 586,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 586,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[X] Surge Pulse 1000s",
+            "x": 32,
+            "y": 624,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "KADE",
+            "x": 32,
+            "y": 642,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 642,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 642,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Y] Surge Pulse 1000s",
+            "x": 32,
+            "y": 680,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMBAT",
+            "x": 32,
+            "y": 27,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[1] ARC-9",
+            "x": 32,
+            "y": 51,
+            "size": 14,
+            "align": "left",
+            "color": [
+              0.85,
+              0.93,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "32 / 32",
+            "x": 256,
+            "y": 51,
+            "size": 18,
+            "align": "right",
+            "color": [
+              0.55,
+              0.9,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[2] PX-4",
+            "x": 32,
+            "y": 73,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "15 / 15",
+            "x": 256,
+            "y": 73,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "CARTRIDGES",
+            "x": 32,
+            "y": 115,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "6",
+            "x": 256,
+            "y": 115,
+            "size": 14,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "GRENADES",
+            "x": 32,
+            "y": 137,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "3 / 5",
+            "x": 256,
+            "y": 137,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "MEDKITS",
+            "x": 32,
+            "y": 159,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "3 / 3",
+            "x": 256,
+            "y": 159,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SUPPLIES",
+            "x": 32,
+            "y": 179,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SCRAP 0  /  POWER CELLS 0",
+            "x": 32,
+            "y": 196,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[4] ASSIST",
+            "x": 550,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[5] SPREAD",
+            "x": 640,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[6] HOLD",
+            "x": 730,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.68,
+              1,
+              0.68
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "N",
+            "x": 1189,
+            "y": 22,
+            "size": 11,
+            "align": "center",
+            "color": [
+              1,
+              1,
+              1
+            ],
+            "alpha": 0.85,
+            "outlineAlpha": 0.95
+          }
+        ],
+        "operator": "rook",
+        "key": "Z"
+      },
+      {
+        "owner": 2,
+        "source": [
+          420,
+          490
+        ],
+        "hp": 30,
+        "shield": 0,
+        "enemyHp": 9968,
+        "nearIndex": 3,
+        "farIndex": 0,
+        "ability": {
+          "name": "VEX",
+          "ability": "surge",
+          "cooldown": 21.950000000000003,
+          "bulwark": 0,
+          "lastSource": "manual",
+          "lastTime": 3.4833333333333334
+        },
+        "actors": [
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 100,
+            "maxShield": 100
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 130,
+            "maxShield": 104
+          },
+          {
+            "hp": 30,
+            "shield": 35,
+            "maxHp": 100,
+            "maxShield": 80
+          },
+          {
+            "hp": 30,
+            "shield": 35,
+            "maxHp": 110,
+            "maxShield": 88
+          }
+        ],
+        "marked": 0,
+        "stun": 1.5500000000000003,
+        "impacts": [
+          [
+            420,
+            490,
+            4.632590055465701
+          ]
+        ],
+        "hud": [
+          {
+            "value": "MAIN OBJECTIVE",
+            "x": 1264,
+            "y": 178,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.42,
+              0.78,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "WAVE 1 READY — HOLD E AT THE RELAY",
+            "x": 1264,
+            "y": 202,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "OPTIONAL",
+            "x": 1264,
+            "y": 233,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.58,
+              0.92,
+              0.78
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "EXTRACTION LOCKED — DNA MILESTONE 50",
+            "x": 1264,
+            "y": 257,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "(0/50)",
+            "x": 1264,
+            "y": 272,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "N",
+            "x": 611.7251688149495,
+            "y": 8,
+            "size": 10,
+            "align": "center",
+            "color": [
+              0.8,
+              0.9,
+              1
+            ],
+            "alpha": 0.9,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VEX — SURGE PULSE // shields restored, hostiles disrupted",
+            "x": 640,
+            "y": 24,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.5333333333333333,
+              0.9333333333333333,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VITALS",
+            "x": 30,
+            "y": 422,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMMANDER",
+            "x": 32,
+            "y": 443,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.88,
+              0.95,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[F] SURGE PULSE 1000.0s",
+            "x": 32,
+            "y": 504,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "ROOK",
+            "x": 32,
+            "y": 530,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 530,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 530,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Z] Surge Pulse 1000s",
+            "x": 32,
+            "y": 568,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VEX",
+            "x": 32,
+            "y": 586,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 586,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 586,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[X] Surge Pulse 22s",
+            "x": 32,
+            "y": 624,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "KADE",
+            "x": 32,
+            "y": 642,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 642,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 642,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Y] Surge Pulse 1000s",
+            "x": 32,
+            "y": 680,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMBAT",
+            "x": 32,
+            "y": 27,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[1] ARC-9",
+            "x": 32,
+            "y": 51,
+            "size": 14,
+            "align": "left",
+            "color": [
+              0.85,
+              0.93,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "32 / 32",
+            "x": 256,
+            "y": 51,
+            "size": 18,
+            "align": "right",
+            "color": [
+              0.55,
+              0.9,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[2] PX-4",
+            "x": 32,
+            "y": 73,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "15 / 15",
+            "x": 256,
+            "y": 73,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "CARTRIDGES",
+            "x": 32,
+            "y": 115,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "6",
+            "x": 256,
+            "y": 115,
+            "size": 14,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "GRENADES",
+            "x": 32,
+            "y": 137,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "3 / 5",
+            "x": 256,
+            "y": 137,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "MEDKITS",
+            "x": 32,
+            "y": 159,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "3 / 3",
+            "x": 256,
+            "y": 159,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SUPPLIES",
+            "x": 32,
+            "y": 179,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SCRAP 0  /  POWER CELLS 0",
+            "x": 32,
+            "y": 196,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[4] ASSIST",
+            "x": 550,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[5] SPREAD",
+            "x": 640,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[6] HOLD",
+            "x": 730,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.68,
+              1,
+              0.68
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "N",
+            "x": 1189,
+            "y": 22,
+            "size": 11,
+            "align": "center",
+            "color": [
+              1,
+              1,
+              1
+            ],
+            "alpha": 0.85,
+            "outlineAlpha": 0.95
+          }
+        ],
+        "operator": "vex",
+        "key": "X"
+      },
+      {
+        "owner": 3,
+        "source": [
+          460,
+          490
+        ],
+        "hp": 30,
+        "shield": 0,
+        "enemyHp": 9968,
+        "nearIndex": 0,
+        "farIndex": 1,
+        "ability": {
+          "name": "KADE",
+          "ability": "surge",
+          "cooldown": 21.983333333333334,
+          "bulwark": 0,
+          "lastSource": "manual",
+          "lastTime": 3.65
+        },
+        "actors": [
+          {
+            "hp": 30,
+            "shield": 35,
+            "maxHp": 100,
+            "maxShield": 100
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 130,
+            "maxShield": 104
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 100,
+            "maxShield": 80
+          },
+          {
+            "hp": 30,
+            "shield": 35,
+            "maxHp": 110,
+            "maxShield": 88
+          }
+        ],
+        "marked": 0,
+        "stun": 1.5833333333333335,
+        "impacts": [
+          [
+            460,
+            490,
+            5.886277675628666
+          ]
+        ],
+        "hud": [
+          {
+            "value": "MAIN OBJECTIVE",
+            "x": 1264,
+            "y": 178,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.42,
+              0.78,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "WAVE 1 READY — HOLD E AT THE RELAY",
+            "x": 1264,
+            "y": 202,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "OPTIONAL",
+            "x": 1264,
+            "y": 233,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.58,
+              0.92,
+              0.78
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "EXTRACTION LOCKED — DNA MILESTONE 50",
+            "x": 1264,
+            "y": 257,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "(0/50)",
+            "x": 1264,
+            "y": 272,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "E",
+            "x": 640,
+            "y": 8,
+            "size": 10,
+            "align": "center",
+            "color": [
+              0.8,
+              0.9,
+              1
+            ],
+            "alpha": 0.9,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "KADE — SURGE PULSE // shields restored, hostiles disrupted",
+            "x": 640,
+            "y": 24,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.5333333333333333,
+              0.9333333333333333,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VITALS",
+            "x": 30,
+            "y": 422,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMMANDER",
+            "x": 32,
+            "y": 443,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.88,
+              0.95,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[F] SURGE PULSE 1000.0s",
+            "x": 32,
+            "y": 504,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "ROOK",
+            "x": 32,
+            "y": 530,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 530,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 530,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Z] Surge Pulse 1000s",
+            "x": 32,
+            "y": 568,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VEX",
+            "x": 32,
+            "y": 586,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 586,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 586,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[X] Surge Pulse 1000s",
+            "x": 32,
+            "y": 624,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "KADE",
+            "x": 32,
+            "y": 642,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 642,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RECOVER",
+            "x": 262,
+            "y": 642,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Y] Surge Pulse 22s",
+            "x": 32,
+            "y": 680,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMBAT",
+            "x": 32,
+            "y": 27,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[1] ARC-9",
+            "x": 32,
+            "y": 51,
+            "size": 14,
+            "align": "left",
+            "color": [
+              0.85,
+              0.93,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "32 / 32",
+            "x": 256,
+            "y": 51,
+            "size": 18,
+            "align": "right",
+            "color": [
+              0.55,
+              0.9,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[2] PX-4",
+            "x": 32,
+            "y": 73,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "15 / 15",
+            "x": 256,
+            "y": 73,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "CARTRIDGES",
+            "x": 32,
+            "y": 115,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "6",
+            "x": 256,
+            "y": 115,
+            "size": 14,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "GRENADES",
+            "x": 32,
+            "y": 137,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "3 / 5",
+            "x": 256,
+            "y": 137,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "MEDKITS",
+            "x": 32,
+            "y": 159,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "3 / 3",
+            "x": 256,
+            "y": 159,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SUPPLIES",
+            "x": 32,
+            "y": 179,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SCRAP 0  /  POWER CELLS 0",
+            "x": 32,
+            "y": 196,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[4] ASSIST",
+            "x": 550,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[5] SPREAD",
+            "x": 640,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[6] HOLD",
+            "x": 730,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.68,
+              1,
+              0.68
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "N",
+            "x": 1189,
+            "y": 22,
+            "size": 11,
+            "align": "center",
+            "color": [
+              1,
+              1,
+              1
+            ],
+            "alpha": 0.85,
+            "outlineAlpha": 0.95
+          }
+        ],
+        "operator": "kade",
+        "key": "Y"
+      },
+      {
+        "owner": 0,
+        "source": [
+          420,
+          450
+        ],
+        "hp": 30,
+        "shield": 0,
+        "enemyHp": 10000,
+        "nearIndex": 1,
+        "farIndex": 2,
+        "ability": {
+          "name": "COMMANDER",
+          "ability": "bulwark",
+          "cooldown": 27.866666666666674,
+          "bulwark": 8.86666666666666,
+          "lastSource": "manual",
+          "lastTime": 3.05
+        },
+        "actors": [
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 100,
+            "maxShield": 100
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 130,
+            "maxShield": 104
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 100,
+            "maxShield": 80
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 110,
+            "maxShield": 88
+          }
+        ],
+        "marked": 0,
+        "stun": 0,
+        "impacts": [
+          [
+            420,
+            450,
+            3.368500757217407
+          ]
+        ],
+        "hud": [
+          {
+            "value": "MAIN OBJECTIVE",
+            "x": 1264,
+            "y": 178,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.42,
+              0.78,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "WAVE 1 READY — HOLD E AT THE RELAY",
+            "x": 1264,
+            "y": 202,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "OPTIONAL",
+            "x": 1264,
+            "y": 233,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.58,
+              0.92,
+              0.78
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "EXTRACTION LOCKED — DNA MILESTONE 50",
+            "x": 1264,
+            "y": 257,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "(0/50)",
+            "x": 1264,
+            "y": 272,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "E",
+            "x": 640,
+            "y": 8,
+            "size": 10,
+            "align": "center",
+            "color": [
+              0.8,
+              0.9,
+              1
+            ],
+            "alpha": 0.9,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMMANDER — BULWARK ARMOUR ACTIVE",
+            "x": 640,
+            "y": 24,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.6666666666666666,
+              1,
+              0.5333333333333333
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VITALS",
+            "x": 30,
+            "y": 422,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMMANDER",
+            "x": 32,
+            "y": 443,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.88,
+              0.95,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[F] BULWARK 27.9s",
+            "x": 32,
+            "y": 504,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "ROOK",
+            "x": 32,
+            "y": 530,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 530,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RECOVER",
+            "x": 262,
+            "y": 530,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Z] Bulwark 1000s",
+            "x": 32,
+            "y": 568,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VEX",
+            "x": 32,
+            "y": 586,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 586,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 586,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[X] Bulwark 1000s",
+            "x": 32,
+            "y": 624,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "KADE",
+            "x": 32,
+            "y": 642,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 642,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 642,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Y] Bulwark 1000s",
+            "x": 32,
+            "y": 680,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMBAT",
+            "x": 32,
+            "y": 27,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[1] ARC-9",
+            "x": 32,
+            "y": 51,
+            "size": 14,
+            "align": "left",
+            "color": [
+              0.85,
+              0.93,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "32 / 32",
+            "x": 256,
+            "y": 51,
+            "size": 18,
+            "align": "right",
+            "color": [
+              0.55,
+              0.9,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[2] PX-4",
+            "x": 32,
+            "y": 73,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "15 / 15",
+            "x": 256,
+            "y": 73,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "CARTRIDGES",
+            "x": 32,
+            "y": 115,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "6",
+            "x": 256,
+            "y": 115,
+            "size": 14,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "GRENADES",
+            "x": 32,
+            "y": 137,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "3 / 5",
+            "x": 256,
+            "y": 137,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "MEDKITS",
+            "x": 32,
+            "y": 159,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "3 / 3",
+            "x": 256,
+            "y": 159,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SUPPLIES",
+            "x": 32,
+            "y": 179,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SCRAP 0  /  POWER CELLS 0",
+            "x": 32,
+            "y": 196,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[4] ASSIST",
+            "x": 550,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[5] SPREAD",
+            "x": 640,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[6] HOLD",
+            "x": 730,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.68,
+              1,
+              0.68
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "N",
+            "x": 1189,
+            "y": 22,
+            "size": 11,
+            "align": "center",
+            "color": [
+              1,
+              1,
+              1
+            ],
+            "alpha": 0.85,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "ROOK  23% HEALTH  •  0% SHIELD  •  RES 3/4",
+            "x": 640.0000000000085,
+            "y": 334.56186214607123,
+            "size": 15,
+            "align": "center",
+            "color": [
+              0.72,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[H] USE MEDKIT ON ROOK",
+            "x": 640.0000000000085,
+            "y": 366.56186214607123,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.6,
+              1,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[T] GIVE CARTRIDGE (RES 3/4)",
+            "x": 640.0000000000085,
+            "y": 380.56186214607123,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.6,
+              1,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          }
+        ],
+        "protection": {
+          "unprotected": 12,
+          "protectedDamage": 5.400000000000006
+        },
+        "operator": "player",
+        "key": "F"
+      },
+      {
+        "owner": 1,
+        "source": [
+          460,
+          450
+        ],
+        "hp": 30,
+        "shield": 0,
+        "enemyHp": 10000,
+        "nearIndex": 2,
+        "farIndex": 3,
+        "ability": {
+          "name": "ROOK",
+          "ability": "bulwark",
+          "cooldown": 27.96666666666667,
+          "bulwark": 8.966666666666665,
+          "lastSource": "manual",
+          "lastTime": 3.3
+        },
+        "actors": [
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 100,
+            "maxShield": 100
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 130,
+            "maxShield": 104
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 100,
+            "maxShield": 80
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 110,
+            "maxShield": 88
+          }
+        ],
+        "marked": 0,
+        "stun": 0,
+        "impacts": [
+          [
+            460,
+            450,
+            4.41309003829956
+          ]
+        ],
+        "hud": [
+          {
+            "value": "MAIN OBJECTIVE",
+            "x": 1264,
+            "y": 178,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.42,
+              0.78,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "WAVE 1 READY — HOLD E AT THE RELAY",
+            "x": 1264,
+            "y": 202,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "OPTIONAL",
+            "x": 1264,
+            "y": 233,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.58,
+              0.92,
+              0.78
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "EXTRACTION LOCKED — DNA MILESTONE 50",
+            "x": 1264,
+            "y": 257,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "(0/50)",
+            "x": 1264,
+            "y": 272,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "E",
+            "x": 640,
+            "y": 8,
+            "size": 10,
+            "align": "center",
+            "color": [
+              0.8,
+              0.9,
+              1
+            ],
+            "alpha": 0.9,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "ROOK — BULWARK ARMOUR ACTIVE",
+            "x": 640,
+            "y": 24,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.6666666666666666,
+              1,
+              0.5333333333333333
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VITALS",
+            "x": 30,
+            "y": 422,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMMANDER",
+            "x": 32,
+            "y": 443,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.88,
+              0.95,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[F] BULWARK 1000.0s",
+            "x": 32,
+            "y": 504,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "ROOK",
+            "x": 32,
+            "y": 530,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 530,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 530,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Z] Bulwark 28s",
+            "x": 32,
+            "y": 568,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VEX",
+            "x": 32,
+            "y": 586,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 586,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 586,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[X] Bulwark 1000s",
+            "x": 32,
+            "y": 624,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "KADE",
+            "x": 32,
+            "y": 642,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 642,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 642,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Y] Bulwark 1000s",
+            "x": 32,
+            "y": 680,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMBAT",
+            "x": 32,
+            "y": 27,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[1] ARC-9",
+            "x": 32,
+            "y": 51,
+            "size": 14,
+            "align": "left",
+            "color": [
+              0.85,
+              0.93,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "32 / 32",
+            "x": 256,
+            "y": 51,
+            "size": 18,
+            "align": "right",
+            "color": [
+              0.55,
+              0.9,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[2] PX-4",
+            "x": 32,
+            "y": 73,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "15 / 15",
+            "x": 256,
+            "y": 73,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "CARTRIDGES",
+            "x": 32,
+            "y": 115,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "6",
+            "x": 256,
+            "y": 115,
+            "size": 14,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "GRENADES",
+            "x": 32,
+            "y": 137,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "3 / 5",
+            "x": 256,
+            "y": 137,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "MEDKITS",
+            "x": 32,
+            "y": 159,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "3 / 3",
+            "x": 256,
+            "y": 159,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SUPPLIES",
+            "x": 32,
+            "y": 179,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SCRAP 0  /  POWER CELLS 0",
+            "x": 32,
+            "y": 196,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[4] ASSIST",
+            "x": 550,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[5] SPREAD",
+            "x": 640,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[6] HOLD",
+            "x": 730,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.68,
+              1,
+              0.68
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "N",
+            "x": 1189,
+            "y": 22,
+            "size": 11,
+            "align": "center",
+            "color": [
+              1,
+              1,
+              1
+            ],
+            "alpha": 0.85,
+            "outlineAlpha": 0.95
+          }
+        ],
+        "protection": {
+          "unprotected": 12,
+          "protectedDamage": 5.400000000000006
+        },
+        "operator": "rook",
+        "key": "Z"
+      },
+      {
+        "owner": 2,
+        "source": [
+          420,
+          490
+        ],
+        "hp": 30,
+        "shield": 0,
+        "enemyHp": 10000,
+        "nearIndex": 3,
+        "farIndex": 0,
+        "ability": {
+          "name": "VEX",
+          "ability": "bulwark",
+          "cooldown": 27.96666666666667,
+          "bulwark": 8.966666666666665,
+          "lastSource": "manual",
+          "lastTime": 3.466666666666667
+        },
+        "actors": [
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 100,
+            "maxShield": 100
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 130,
+            "maxShield": 104
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 100,
+            "maxShield": 80
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 110,
+            "maxShield": 88
+          }
+        ],
+        "marked": 0,
+        "stun": 0,
+        "impacts": [
+          [
+            420,
+            490,
+            4.432590055465701
+          ]
+        ],
+        "hud": [
+          {
+            "value": "MAIN OBJECTIVE",
+            "x": 1264,
+            "y": 178,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.42,
+              0.78,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "WAVE 1 READY — HOLD E AT THE RELAY",
+            "x": 1264,
+            "y": 202,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "OPTIONAL",
+            "x": 1264,
+            "y": 233,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.58,
+              0.92,
+              0.78
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "EXTRACTION LOCKED — DNA MILESTONE 50",
+            "x": 1264,
+            "y": 257,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "(0/50)",
+            "x": 1264,
+            "y": 272,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "N",
+            "x": 611.7251688149495,
+            "y": 8,
+            "size": 10,
+            "align": "center",
+            "color": [
+              0.8,
+              0.9,
+              1
+            ],
+            "alpha": 0.9,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VEX — BULWARK ARMOUR ACTIVE",
+            "x": 640,
+            "y": 24,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.6666666666666666,
+              1,
+              0.5333333333333333
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VITALS",
+            "x": 30,
+            "y": 422,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMMANDER",
+            "x": 32,
+            "y": 443,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.88,
+              0.95,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[F] BULWARK 1000.0s",
+            "x": 32,
+            "y": 504,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "ROOK",
+            "x": 32,
+            "y": 530,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 530,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 530,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Z] Bulwark 1000s",
+            "x": 32,
+            "y": 568,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VEX",
+            "x": 32,
+            "y": 586,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 586,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 586,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[X] Bulwark 28s",
+            "x": 32,
+            "y": 624,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "KADE",
+            "x": 32,
+            "y": 642,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 642,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 642,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Y] Bulwark 1000s",
+            "x": 32,
+            "y": 680,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMBAT",
+            "x": 32,
+            "y": 27,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[1] ARC-9",
+            "x": 32,
+            "y": 51,
+            "size": 14,
+            "align": "left",
+            "color": [
+              0.85,
+              0.93,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "32 / 32",
+            "x": 256,
+            "y": 51,
+            "size": 18,
+            "align": "right",
+            "color": [
+              0.55,
+              0.9,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[2] PX-4",
+            "x": 32,
+            "y": 73,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "15 / 15",
+            "x": 256,
+            "y": 73,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "CARTRIDGES",
+            "x": 32,
+            "y": 115,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "6",
+            "x": 256,
+            "y": 115,
+            "size": 14,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "GRENADES",
+            "x": 32,
+            "y": 137,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "3 / 5",
+            "x": 256,
+            "y": 137,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "MEDKITS",
+            "x": 32,
+            "y": 159,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "3 / 3",
+            "x": 256,
+            "y": 159,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SUPPLIES",
+            "x": 32,
+            "y": 179,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SCRAP 0  /  POWER CELLS 0",
+            "x": 32,
+            "y": 196,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[4] ASSIST",
+            "x": 550,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[5] SPREAD",
+            "x": 640,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[6] HOLD",
+            "x": 730,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.68,
+              1,
+              0.68
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "N",
+            "x": 1189,
+            "y": 22,
+            "size": 11,
+            "align": "center",
+            "color": [
+              1,
+              1,
+              1
+            ],
+            "alpha": 0.85,
+            "outlineAlpha": 0.95
+          }
+        ],
+        "protection": {
+          "unprotected": 12,
+          "protectedDamage": 5.400000000000006
+        },
+        "operator": "vex",
+        "key": "X"
+      },
+      {
+        "owner": 3,
+        "source": [
+          460,
+          490
+        ],
+        "hp": 30,
+        "shield": 0,
+        "enemyHp": 10000,
+        "nearIndex": 0,
+        "farIndex": 1,
+        "ability": {
+          "name": "KADE",
+          "ability": "bulwark",
+          "cooldown": 27.983333333333334,
+          "bulwark": 8.983333333333333,
+          "lastSource": "manual",
+          "lastTime": 3.6166666666666667
+        },
+        "actors": [
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 100,
+            "maxShield": 100
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 130,
+            "maxShield": 104
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 100,
+            "maxShield": 80
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 110,
+            "maxShield": 88
+          }
+        ],
+        "marked": 0,
+        "stun": 0,
+        "impacts": [
+          [
+            460,
+            490,
+            5.6862776756286655
+          ]
+        ],
+        "hud": [
+          {
+            "value": "MAIN OBJECTIVE",
+            "x": 1264,
+            "y": 178,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.42,
+              0.78,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "WAVE 1 READY — HOLD E AT THE RELAY",
+            "x": 1264,
+            "y": 202,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "OPTIONAL",
+            "x": 1264,
+            "y": 233,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.58,
+              0.92,
+              0.78
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "EXTRACTION LOCKED — DNA MILESTONE 50",
+            "x": 1264,
+            "y": 257,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "(0/50)",
+            "x": 1264,
+            "y": 272,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "E",
+            "x": 640,
+            "y": 8,
+            "size": 10,
+            "align": "center",
+            "color": [
+              0.8,
+              0.9,
+              1
+            ],
+            "alpha": 0.9,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "KADE — BULWARK ARMOUR ACTIVE",
+            "x": 640,
+            "y": 24,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.6666666666666666,
+              1,
+              0.5333333333333333
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VITALS",
+            "x": 30,
+            "y": 422,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMMANDER",
+            "x": 32,
+            "y": 443,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.88,
+              0.95,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[F] BULWARK 1000.0s",
+            "x": 32,
+            "y": 504,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "ROOK",
+            "x": 32,
+            "y": 530,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 530,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 530,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Z] Bulwark 1000s",
+            "x": 32,
+            "y": 568,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VEX",
+            "x": 32,
+            "y": 586,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 586,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 586,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[X] Bulwark 1000s",
+            "x": 32,
+            "y": 624,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "KADE",
+            "x": 32,
+            "y": 642,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 642,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RECOVER",
+            "x": 262,
+            "y": 642,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Y] Bulwark 28s",
+            "x": 32,
+            "y": 680,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMBAT",
+            "x": 32,
+            "y": 27,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[1] ARC-9",
+            "x": 32,
+            "y": 51,
+            "size": 14,
+            "align": "left",
+            "color": [
+              0.85,
+              0.93,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "32 / 32",
+            "x": 256,
+            "y": 51,
+            "size": 18,
+            "align": "right",
+            "color": [
+              0.55,
+              0.9,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[2] PX-4",
+            "x": 32,
+            "y": 73,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "15 / 15",
+            "x": 256,
+            "y": 73,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "CARTRIDGES",
+            "x": 32,
+            "y": 115,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "6",
+            "x": 256,
+            "y": 115,
+            "size": 14,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "GRENADES",
+            "x": 32,
+            "y": 137,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "3 / 5",
+            "x": 256,
+            "y": 137,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "MEDKITS",
+            "x": 32,
+            "y": 159,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "3 / 3",
+            "x": 256,
+            "y": 159,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SUPPLIES",
+            "x": 32,
+            "y": 179,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SCRAP 0  /  POWER CELLS 0",
+            "x": 32,
+            "y": 196,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[4] ASSIST",
+            "x": 550,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[5] SPREAD",
+            "x": 640,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[6] HOLD",
+            "x": 730,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.68,
+              1,
+              0.68
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "N",
+            "x": 1189,
+            "y": 22,
+            "size": 11,
+            "align": "center",
+            "color": [
+              1,
+              1,
+              1
+            ],
+            "alpha": 0.85,
+            "outlineAlpha": 0.95
+          }
+        ],
+        "protection": {
+          "unprotected": 12,
+          "protectedDamage": 5.400000000000006
+        },
+        "operator": "kade",
+        "key": "Y"
+      },
+      {
+        "owner": 0,
+        "source": [
+          420,
+          450
+        ],
+        "hp": 30,
+        "shield": 0,
+        "enemyHp": 10000,
+        "nearIndex": 1,
+        "farIndex": 2,
+        "ability": {
+          "name": "COMMANDER",
+          "ability": "medic_pulse",
+          "cooldown": 23.88333333333334,
+          "bulwark": 0,
+          "lastSource": "manual",
+          "lastTime": 3.066666666666667
+        },
+        "actors": [
+          {
+            "hp": 62,
+            "shield": 18,
+            "maxHp": 100,
+            "maxShield": 100
+          },
+          {
+            "hp": 62,
+            "shield": 18,
+            "maxHp": 130,
+            "maxShield": 104
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 100,
+            "maxShield": 80
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 110,
+            "maxShield": 88
+          }
+        ],
+        "marked": 0,
+        "stun": 0,
+        "impacts": [
+          [
+            420,
+            450,
+            3.368500757217407
+          ]
+        ],
+        "hud": [
+          {
+            "value": "MAIN OBJECTIVE",
+            "x": 1264,
+            "y": 178,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.42,
+              0.78,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "WAVE 1 READY — HOLD E AT THE RELAY",
+            "x": 1264,
+            "y": 202,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "OPTIONAL",
+            "x": 1264,
+            "y": 233,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.58,
+              0.92,
+              0.78
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "EXTRACTION LOCKED — DNA MILESTONE 50",
+            "x": 1264,
+            "y": 257,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "(0/50)",
+            "x": 1264,
+            "y": 272,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "E",
+            "x": 640,
+            "y": 8,
+            "size": 10,
+            "align": "center",
+            "color": [
+              0.8,
+              0.9,
+              1
+            ],
+            "alpha": 0.9,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMMANDER — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)",
+            "x": 640,
+            "y": 24,
+            "size": 13,
+            "align": "center",
+            "color": [
+              1,
+              0.5333333333333333,
+              0.7333333333333333
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VITALS",
+            "x": 30,
+            "y": 422,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMMANDER",
+            "x": 32,
+            "y": 443,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.88,
+              0.95,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[F] MEDIC PULSE 23.9s",
+            "x": 32,
+            "y": 504,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "ROOK",
+            "x": 32,
+            "y": 530,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 530,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RECOVER",
+            "x": 262,
+            "y": 530,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Z] Medic Pulse 1000s",
+            "x": 32,
+            "y": 568,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VEX",
+            "x": 32,
+            "y": 586,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 586,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 586,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[X] Medic Pulse 1000s",
+            "x": 32,
+            "y": 624,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "KADE",
+            "x": 32,
+            "y": 642,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 642,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 642,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Y] Medic Pulse 1000s",
+            "x": 32,
+            "y": 680,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMBAT",
+            "x": 32,
+            "y": 27,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[1] ARC-9",
+            "x": 32,
+            "y": 51,
+            "size": 14,
+            "align": "left",
+            "color": [
+              0.85,
+              0.93,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "32 / 32",
+            "x": 256,
+            "y": 51,
+            "size": 18,
+            "align": "right",
+            "color": [
+              0.55,
+              0.9,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[2] PX-4",
+            "x": 32,
+            "y": 73,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "15 / 15",
+            "x": 256,
+            "y": 73,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "CARTRIDGES",
+            "x": 32,
+            "y": 115,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "6",
+            "x": 256,
+            "y": 115,
+            "size": 14,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "GRENADES",
+            "x": 32,
+            "y": 137,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "3 / 5",
+            "x": 256,
+            "y": 137,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "MEDKITS",
+            "x": 32,
+            "y": 159,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "2 / 3",
+            "x": 256,
+            "y": 159,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SUPPLIES",
+            "x": 32,
+            "y": 179,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SCRAP 0  /  POWER CELLS 0",
+            "x": 32,
+            "y": 196,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[4] ASSIST",
+            "x": 550,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[5] SPREAD",
+            "x": 640,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[6] HOLD",
+            "x": 730,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.68,
+              1,
+              0.68
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "N",
+            "x": 1189,
+            "y": 22,
+            "size": 11,
+            "align": "center",
+            "color": [
+              1,
+              1,
+              1
+            ],
+            "alpha": 0.85,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "ROOK  48% HEALTH  •  17% SHIELD  •  RES 3/4",
+            "x": 640.0000000000078,
+            "y": 330.4993566151053,
+            "size": 15,
+            "align": "center",
+            "color": [
+              0.72,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[H] USE MEDKIT ON ROOK",
+            "x": 640.0000000000078,
+            "y": 362.4993566151053,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.6,
+              1,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[T] GIVE CARTRIDGE (RES 3/4)",
+            "x": 640.0000000000078,
+            "y": 376.4993566151053,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.6,
+              1,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          }
+        ],
+        "operator": "player",
+        "key": "F"
+      },
+      {
+        "owner": 1,
+        "source": [
+          460,
+          450
+        ],
+        "hp": 30,
+        "shield": 0,
+        "enemyHp": 10000,
+        "nearIndex": 2,
+        "farIndex": 3,
+        "ability": {
+          "name": "ROOK",
+          "ability": "medic_pulse",
+          "cooldown": 23.950000000000003,
+          "bulwark": 0,
+          "lastSource": "manual",
+          "lastTime": 3.2666666666666666
+        },
+        "actors": [
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 100,
+            "maxShield": 100
+          },
+          {
+            "hp": 62,
+            "shield": 18,
+            "maxHp": 130,
+            "maxShield": 104
+          },
+          {
+            "hp": 62,
+            "shield": 18,
+            "maxHp": 100,
+            "maxShield": 80
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 110,
+            "maxShield": 88
+          }
+        ],
+        "marked": 0,
+        "stun": 0,
+        "impacts": [
+          [
+            460,
+            450,
+            4.41309003829956
+          ]
+        ],
+        "hud": [
+          {
+            "value": "MAIN OBJECTIVE",
+            "x": 1264,
+            "y": 178,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.42,
+              0.78,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "WAVE 1 READY — HOLD E AT THE RELAY",
+            "x": 1264,
+            "y": 202,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "OPTIONAL",
+            "x": 1264,
+            "y": 233,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.58,
+              0.92,
+              0.78
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "EXTRACTION LOCKED — DNA MILESTONE 50",
+            "x": 1264,
+            "y": 257,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "(0/50)",
+            "x": 1264,
+            "y": 272,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "E",
+            "x": 640,
+            "y": 8,
+            "size": 10,
+            "align": "center",
+            "color": [
+              0.8,
+              0.9,
+              1
+            ],
+            "alpha": 0.9,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "ROOK — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)",
+            "x": 640,
+            "y": 24,
+            "size": 13,
+            "align": "center",
+            "color": [
+              1,
+              0.5333333333333333,
+              0.7333333333333333
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VITALS",
+            "x": 30,
+            "y": 422,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMMANDER",
+            "x": 32,
+            "y": 443,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.88,
+              0.95,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[F] MEDIC PULSE 1000.0s",
+            "x": 32,
+            "y": 504,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "ROOK",
+            "x": 32,
+            "y": 530,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 530,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 530,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Z] Medic Pulse 24s",
+            "x": 32,
+            "y": 568,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VEX",
+            "x": 32,
+            "y": 586,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 586,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 586,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[X] Medic Pulse 1000s",
+            "x": 32,
+            "y": 624,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "KADE",
+            "x": 32,
+            "y": 642,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 642,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 642,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Y] Medic Pulse 1000s",
+            "x": 32,
+            "y": 680,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMBAT",
+            "x": 32,
+            "y": 27,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[1] ARC-9",
+            "x": 32,
+            "y": 51,
+            "size": 14,
+            "align": "left",
+            "color": [
+              0.85,
+              0.93,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "32 / 32",
+            "x": 256,
+            "y": 51,
+            "size": 18,
+            "align": "right",
+            "color": [
+              0.55,
+              0.9,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[2] PX-4",
+            "x": 32,
+            "y": 73,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "15 / 15",
+            "x": 256,
+            "y": 73,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "CARTRIDGES",
+            "x": 32,
+            "y": 115,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "6",
+            "x": 256,
+            "y": 115,
+            "size": 14,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "GRENADES",
+            "x": 32,
+            "y": 137,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "3 / 5",
+            "x": 256,
+            "y": 137,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "MEDKITS",
+            "x": 32,
+            "y": 159,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "2 / 3",
+            "x": 256,
+            "y": 159,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SUPPLIES",
+            "x": 32,
+            "y": 179,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SCRAP 0  /  POWER CELLS 0",
+            "x": 32,
+            "y": 196,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[4] ASSIST",
+            "x": 550,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[5] SPREAD",
+            "x": 640,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[6] HOLD",
+            "x": 730,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.68,
+              1,
+              0.68
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "N",
+            "x": 1189,
+            "y": 22,
+            "size": 11,
+            "align": "center",
+            "color": [
+              1,
+              1,
+              1
+            ],
+            "alpha": 0.85,
+            "outlineAlpha": 0.95
+          }
+        ],
+        "operator": "rook",
+        "key": "Z"
+      },
+      {
+        "owner": 2,
+        "source": [
+          420,
+          490
+        ],
+        "hp": 30,
+        "shield": 0,
+        "enemyHp": 10000,
+        "nearIndex": 3,
+        "farIndex": 0,
+        "ability": {
+          "name": "VEX",
+          "ability": "medic_pulse",
+          "cooldown": 23.950000000000003,
+          "bulwark": 0,
+          "lastSource": "manual",
+          "lastTime": 3.45
+        },
+        "actors": [
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 100,
+            "maxShield": 100
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 130,
+            "maxShield": 104
+          },
+          {
+            "hp": 62,
+            "shield": 18,
+            "maxHp": 100,
+            "maxShield": 80
+          },
+          {
+            "hp": 62,
+            "shield": 18,
+            "maxHp": 110,
+            "maxShield": 88
+          }
+        ],
+        "marked": 0,
+        "stun": 0,
+        "impacts": [
+          [
+            420,
+            490,
+            4.432590055465701
+          ]
+        ],
+        "hud": [
+          {
+            "value": "MAIN OBJECTIVE",
+            "x": 1264,
+            "y": 178,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.42,
+              0.78,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "WAVE 1 READY — HOLD E AT THE RELAY",
+            "x": 1264,
+            "y": 202,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "OPTIONAL",
+            "x": 1264,
+            "y": 233,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.58,
+              0.92,
+              0.78
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "EXTRACTION LOCKED — DNA MILESTONE 50",
+            "x": 1264,
+            "y": 257,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "(0/50)",
+            "x": 1264,
+            "y": 272,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "N",
+            "x": 611.7251688149495,
+            "y": 8,
+            "size": 10,
+            "align": "center",
+            "color": [
+              0.8,
+              0.9,
+              1
+            ],
+            "alpha": 0.9,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)",
+            "x": 640,
+            "y": 24,
+            "size": 13,
+            "align": "center",
+            "color": [
+              1,
+              0.5333333333333333,
+              0.7333333333333333
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VITALS",
+            "x": 30,
+            "y": 422,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMMANDER",
+            "x": 32,
+            "y": 443,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.88,
+              0.95,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[F] MEDIC PULSE 1000.0s",
+            "x": 32,
+            "y": 504,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "ROOK",
+            "x": 32,
+            "y": 530,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 530,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 530,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Z] Medic Pulse 1000s",
+            "x": 32,
+            "y": 568,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VEX",
+            "x": 32,
+            "y": 586,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 586,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 586,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[X] Medic Pulse 24s",
+            "x": 32,
+            "y": 624,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "KADE",
+            "x": 32,
+            "y": 642,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 642,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 642,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Y] Medic Pulse 1000s",
+            "x": 32,
+            "y": 680,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMBAT",
+            "x": 32,
+            "y": 27,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[1] ARC-9",
+            "x": 32,
+            "y": 51,
+            "size": 14,
+            "align": "left",
+            "color": [
+              0.85,
+              0.93,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "32 / 32",
+            "x": 256,
+            "y": 51,
+            "size": 18,
+            "align": "right",
+            "color": [
+              0.55,
+              0.9,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[2] PX-4",
+            "x": 32,
+            "y": 73,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "15 / 15",
+            "x": 256,
+            "y": 73,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "CARTRIDGES",
+            "x": 32,
+            "y": 115,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "6",
+            "x": 256,
+            "y": 115,
+            "size": 14,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "GRENADES",
+            "x": 32,
+            "y": 137,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "3 / 5",
+            "x": 256,
+            "y": 137,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "MEDKITS",
+            "x": 32,
+            "y": 159,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "2 / 3",
+            "x": 256,
+            "y": 159,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SUPPLIES",
+            "x": 32,
+            "y": 179,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SCRAP 0  /  POWER CELLS 0",
+            "x": 32,
+            "y": 196,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[4] ASSIST",
+            "x": 550,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[5] SPREAD",
+            "x": 640,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[6] HOLD",
+            "x": 730,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.68,
+              1,
+              0.68
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "N",
+            "x": 1189,
+            "y": 22,
+            "size": 11,
+            "align": "center",
+            "color": [
+              1,
+              1,
+              1
+            ],
+            "alpha": 0.85,
+            "outlineAlpha": 0.95
+          }
+        ],
+        "operator": "vex",
+        "key": "X"
+      },
+      {
+        "owner": 3,
+        "source": [
+          460,
+          490
+        ],
+        "hp": 30,
+        "shield": 0,
+        "enemyHp": 10000,
+        "nearIndex": 0,
+        "farIndex": 1,
+        "ability": {
+          "name": "KADE",
+          "ability": "medic_pulse",
+          "cooldown": 23.96666666666667,
+          "bulwark": 0,
+          "lastSource": "manual",
+          "lastTime": 3.6
+        },
+        "actors": [
+          {
+            "hp": 62,
+            "shield": 18,
+            "maxHp": 100,
+            "maxShield": 100
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 130,
+            "maxShield": 104
+          },
+          {
+            "hp": 30,
+            "shield": 0,
+            "maxHp": 100,
+            "maxShield": 80
+          },
+          {
+            "hp": 62,
+            "shield": 18,
+            "maxHp": 110,
+            "maxShield": 88
+          }
+        ],
+        "marked": 0,
+        "stun": 0,
+        "impacts": [
+          [
+            460,
+            490,
+            5.6862776756286655
+          ]
+        ],
+        "hud": [
+          {
+            "value": "MAIN OBJECTIVE",
+            "x": 1264,
+            "y": 178,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.42,
+              0.78,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "WAVE 1 READY — HOLD E AT THE RELAY",
+            "x": 1264,
+            "y": 202,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "OPTIONAL",
+            "x": 1264,
+            "y": 233,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.58,
+              0.92,
+              0.78
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "EXTRACTION LOCKED — DNA MILESTONE 50",
+            "x": 1264,
+            "y": 257,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "(0/50)",
+            "x": 1264,
+            "y": 272,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "E",
+            "x": 640,
+            "y": 8,
+            "size": 10,
+            "align": "center",
+            "color": [
+              0.8,
+              0.9,
+              1
+            ],
+            "alpha": 0.9,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "KADE — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)",
+            "x": 640,
+            "y": 24,
+            "size": 13,
+            "align": "center",
+            "color": [
+              1,
+              0.5333333333333333,
+              0.7333333333333333
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VITALS",
+            "x": 30,
+            "y": 422,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMMANDER",
+            "x": 32,
+            "y": 443,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.88,
+              0.95,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[F] MEDIC PULSE 1000.0s",
+            "x": 32,
+            "y": 504,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "ROOK",
+            "x": 32,
+            "y": 530,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 530,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 530,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Z] Medic Pulse 1000s",
+            "x": 32,
+            "y": 568,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "VEX",
+            "x": 32,
+            "y": 586,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 586,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "DISTANT",
+            "x": 262,
+            "y": 586,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[X] Medic Pulse 1000s",
+            "x": 32,
+            "y": 624,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "KADE",
+            "x": 32,
+            "y": 642,
+            "size": 13,
+            "align": "left",
+            "color": [
+              0.72,
+              0.86,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RESERVE 3",
+            "x": 113,
+            "y": 642,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.5
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "RECOVER",
+            "x": 262,
+            "y": 642,
+            "size": 10,
+            "align": "right",
+            "color": [
+              0.82,
+              0.86,
+              0.97
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[Y] Medic Pulse 24s",
+            "x": 32,
+            "y": 680,
+            "size": 10,
+            "align": "left",
+            "color": [
+              0.6,
+              0.75,
+              0.95
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "COMBAT",
+            "x": 32,
+            "y": 27,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[1] ARC-9",
+            "x": 32,
+            "y": 51,
+            "size": 14,
+            "align": "left",
+            "color": [
+              0.85,
+              0.93,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "32 / 32",
+            "x": 256,
+            "y": 51,
+            "size": 18,
+            "align": "right",
+            "color": [
+              0.55,
+              0.9,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[2] PX-4",
+            "x": 32,
+            "y": 73,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "15 / 15",
+            "x": 256,
+            "y": 73,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.45,
+              0.5,
+              0.62
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "CARTRIDGES",
+            "x": 32,
+            "y": 115,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "6",
+            "x": 256,
+            "y": 115,
+            "size": 14,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "GRENADES",
+            "x": 32,
+            "y": 137,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "3 / 5",
+            "x": 256,
+            "y": 137,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "MEDKITS",
+            "x": 32,
+            "y": 159,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.72,
+              0.72,
+              0.88
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "2 / 3",
+            "x": 256,
+            "y": 159,
+            "size": 12,
+            "align": "right",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SUPPLIES",
+            "x": 32,
+            "y": 179,
+            "size": 11,
+            "align": "left",
+            "color": [
+              0.78,
+              0.92,
+              1
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "SCRAP 0  /  POWER CELLS 0",
+            "x": 32,
+            "y": 196,
+            "size": 12,
+            "align": "left",
+            "color": [
+              0.95,
+              0.85,
+              0.6
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[4] ASSIST",
+            "x": 550,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[5] SPREAD",
+            "x": 640,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.84,
+              0.8,
+              0.94
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "[6] HOLD",
+            "x": 730,
+            "y": 702,
+            "size": 13,
+            "align": "center",
+            "color": [
+              0.68,
+              1,
+              0.68
+            ],
+            "alpha": 1,
+            "outlineAlpha": 0.95
+          },
+          {
+            "value": "N",
+            "x": 1189,
+            "y": 22,
+            "size": 11,
+            "align": "center",
+            "color": [
+              1,
+              1,
+              1
+            ],
+            "alpha": 0.85,
+            "outlineAlpha": 0.95
+          }
+        ],
+        "operator": "kade",
+        "key": "Y"
+      }
+    ],
+    "layouts": [],
+    "saves": [
+      {
+        "ability": "surge",
+        "configuration": {
+          "player": {
+            "slot1": "arc",
+            "slot2": "plasma",
+            "ability": "surge"
+          },
+          "squad": {
+            "rook": {
+              "weapon": "scatter",
+              "ability": "surge"
+            },
+            "vex": {
+              "weapon": "arc",
+              "ability": "surge"
+            },
+            "kade": {
+              "weapon": "rifle",
+              "ability": "surge"
+            }
+          },
+          "posture": "balanced"
+        },
+        "continued": true,
+        "restarted": true
+      },
+      {
+        "ability": "bulwark",
+        "configuration": {
+          "player": {
+            "slot1": "arc",
+            "slot2": "plasma",
+            "ability": "bulwark"
+          },
+          "squad": {
+            "rook": {
+              "weapon": "scatter",
+              "ability": "bulwark"
+            },
+            "vex": {
+              "weapon": "arc",
+              "ability": "bulwark"
+            },
+            "kade": {
+              "weapon": "rifle",
+              "ability": "bulwark"
+            }
+          },
+          "posture": "balanced"
+        },
+        "continued": true,
+        "restarted": true
+      },
+      {
+        "ability": "medic_pulse",
+        "configuration": {
+          "player": {
+            "slot1": "arc",
+            "slot2": "plasma",
+            "ability": "medic_pulse"
+          },
+          "squad": {
+            "rook": {
+              "weapon": "scatter",
+              "ability": "medic_pulse"
+            },
+            "vex": {
+              "weapon": "arc",
+              "ability": "medic_pulse"
+            },
+            "kade": {
+              "weapon": "rifle",
+              "ability": "medic_pulse"
+            }
+          },
+          "posture": "balanced"
+        },
+        "continued": true,
+        "restarted": true
+      }
+    ],
+    "duplicateSurge": {
+      "abilities": [
+        {
+          "name": "COMMANDER",
+          "ability": "surge",
+          "cooldown": 21.900000000000006,
+          "bulwark": 0,
+          "lastSource": "manual",
+          "lastTime": 6.7
+        },
+        {
+          "name": "ROOK",
+          "ability": "surge",
+          "cooldown": 21.900000000000006,
+          "bulwark": 0,
+          "lastSource": "manual",
+          "lastTime": 6.7
+        },
+        {
+          "name": "VEX",
+          "ability": "surge",
+          "cooldown": 21.900000000000006,
+          "bulwark": 0,
+          "lastSource": "manual",
+          "lastTime": 6.7
+        },
+        {
+          "name": "KADE",
+          "ability": "surge",
+          "cooldown": 21.900000000000006,
+          "bulwark": 0,
+          "lastSource": "manual",
+          "lastTime": 6.7
+        }
+      ],
+      "damage": 128,
+      "shields": [
+        100,
+        104,
+        80,
+        88
+      ],
+      "maxShields": [
+        100,
+        104,
+        80,
+        88
+      ]
+    },
+    "duplicate-bulwark": {
+      "abilities": [
+        {
+          "name": "COMMANDER",
+          "ability": "bulwark",
+          "cooldown": 27.900000000000006,
+          "bulwark": 8.899999999999995,
+          "lastSource": "manual",
+          "lastTime": 3.0166666666666666
+        },
+        {
+          "name": "ROOK",
+          "ability": "bulwark",
+          "cooldown": 27.900000000000006,
+          "bulwark": 8.899999999999995,
+          "lastSource": "manual",
+          "lastTime": 3.0166666666666666
+        },
+        {
+          "name": "VEX",
+          "ability": "bulwark",
+          "cooldown": 27.900000000000006,
+          "bulwark": 8.899999999999995,
+          "lastSource": "manual",
+          "lastTime": 3.0166666666666666
+        },
+        {
+          "name": "KADE",
+          "ability": "bulwark",
+          "cooldown": 27.900000000000006,
+          "bulwark": 8.899999999999995,
+          "lastSource": "manual",
+          "lastTime": 3.0166666666666666
+        }
+      ],
+      "actors": [
+        {
+          "hp": 20,
+          "shield": 0,
+          "maxHp": 100
+        },
+        {
+          "hp": 20,
+          "shield": 0,
+          "maxHp": 130
+        },
+        {
+          "hp": 20,
+          "shield": 0,
+          "maxHp": 100
+        },
+        {
+          "hp": 20,
+          "shield": 0,
+          "maxHp": 110
+        }
+      ],
+      "marked": []
+    }
+  },
+  "errors": [],
+  "consoles": [
+    "The AudioContext encountered an error from the audio device or the WebAudio renderer."
+  ]
+}

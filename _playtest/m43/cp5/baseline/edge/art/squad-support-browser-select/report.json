@@ -1,0 +1,1829 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "select",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "551dff80232e8571c1cd42bc3f2b8367f49d879ab651298287bcf87fb002b1ee",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "tSelect",
+      "pass": false,
+      "message": "beyond 5 m an aimed transfer is not made; the intentional remote fallback applies\n\n-1 !== 2\n"
+    }
+  ],
+  "data": {
+    "tSelect": [
+      {
+        "label": "centered",
+        "W": 1280,
+        "H": 720,
+        "fov": 75,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 59.5,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "offset-inside-legacy",
+        "W": 1280,
+        "H": 720,
+        "fov": 75,
+        "dist": 3,
+        "offsetPx": [
+          21.8,
+          0.1
+        ],
+        "gapPx": 0,
+        "tolPx": 59.5,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK | Move out — Enter the unlocked bio-lab from command",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "offset-beyond-legacy-inside-new",
+        "W": 1280,
+        "H": 720,
+        "fov": 75,
+        "dist": 3,
+        "offsetPx": [
+          105.8,
+          0
+        ],
+        "gapPx": 51.5,
+        "tolPx": 59.5,
+        "legacyHit": false,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "offset-just-outside-new",
+        "W": 1280,
+        "H": 720,
+        "fov": 75,
+        "dist": 3,
+        "offsetPx": [
+          123.8,
+          0
+        ],
+        "gapPx": 69.5,
+        "tolPx": 59.5,
+        "legacyHit": false,
+        "candidateAim": null,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK (lowest reserve within 5 m)",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "feet-vertical-offset",
+        "W": 1280,
+        "H": 720,
+        "fov": 75,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          -189.2
+        ],
+        "gapPx": 0,
+        "tolPx": 59.5,
+        "legacyHit": false,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "head-vertical-offset",
+        "W": 1280,
+        "H": 720,
+        "fov": 75,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          88.5
+        ],
+        "gapPx": 0,
+        "tolPx": 59.5,
+        "legacyHit": false,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "range-4.9m",
+        "W": 1280,
+        "H": 720,
+        "fov": 75,
+        "dist": 4.9,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 59.5,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "range-5.1m",
+        "W": 1280,
+        "H": 720,
+        "fov": 75,
+        "dist": 5.1,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 59.5,
+        "legacyHit": true,
+        "candidateAim": null,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "No squadmate within 5 m",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "full-reserve-aimed",
+        "W": 1280,
+        "H": 720,
+        "fov": 75,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 59.5,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "ROOK reserve is full (4/4)",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "no-cartridges-aimed",
+        "W": 1280,
+        "H": 720,
+        "fov": 75,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 59.5,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "No reserve cartridges to give",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "downed-aimed",
+        "W": 1280,
+        "H": 720,
+        "fov": 75,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 59.5,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "ROOK is DOWN",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "remote-fallback",
+        "W": 1280,
+        "H": 720,
+        "fov": 75,
+        "dist": 3,
+        "offsetPx": [
+          293.9,
+          0.3
+        ],
+        "gapPx": 238.3,
+        "tolPx": 59.5,
+        "legacyHit": false,
+        "candidateAim": null,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK (lowest reserve within 5 m)",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "offscreen-behind",
+        "W": 1280,
+        "H": 720,
+        "fov": 75,
+        "behind": true,
+        "spent": 1,
+        "delta": [
+          1,
+          0,
+          0
+        ],
+        "recipient": 0,
+        "candidateAim": null,
+        "toast": "Gave 1 cartridge to ROOK (lowest reserve within 5 m)"
+      },
+      {
+        "label": "occluded-by-wall",
+        "W": 1280,
+        "H": 720,
+        "fov": 75,
+        "dist": 4,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 59.5,
+        "legacyHit": true,
+        "candidateAim": null,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "No squadmate within 5 m",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "overlap-two-members-crosshair-on-near",
+        "W": 1280,
+        "H": 720,
+        "fov": 75,
+        "dist": 4.6,
+        "offsetPx": [
+          0,
+          -0.1
+        ],
+        "gapPx": 0,
+        "tolPx": 59.5,
+        "legacyHit": true,
+        "candidateAim": 1,
+        "recipient": 1,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to VEX",
+        "delta": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "overlap-two-members-crosshair-on-far",
+        "W": 1280,
+        "H": 720,
+        "fov": 75,
+        "dist": 4.6,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 59.5,
+        "legacyHit": true,
+        "candidateAim": 1,
+        "recipient": 1,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to VEX",
+        "delta": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "centered",
+        "W": 1920,
+        "H": 1080,
+        "fov": 65,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 89.3,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "offset-inside-legacy",
+        "W": 1920,
+        "H": 1080,
+        "fov": 65,
+        "dist": 3,
+        "offsetPx": [
+          21.8,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 89.3,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "offset-beyond-legacy-inside-new",
+        "W": 1920,
+        "H": 1080,
+        "fov": 65,
+        "dist": 3,
+        "offsetPx": [
+          179.2,
+          0
+        ],
+        "gapPx": 81.1,
+        "tolPx": 89.3,
+        "legacyHit": false,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "offset-just-outside-new",
+        "W": 1920,
+        "H": 1080,
+        "fov": 65,
+        "dist": 3,
+        "offsetPx": [
+          197.3,
+          0.1
+        ],
+        "gapPx": 99.1,
+        "tolPx": 89.3,
+        "legacyHit": false,
+        "candidateAim": null,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK (lowest reserve within 5 m)",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "feet-vertical-offset",
+        "W": 1920,
+        "H": 1080,
+        "fov": 65,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          -346.1
+        ],
+        "gapPx": 0,
+        "tolPx": 89.3,
+        "legacyHit": false,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "head-vertical-offset",
+        "W": 1920,
+        "H": 1080,
+        "fov": 65,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          164.7
+        ],
+        "gapPx": 0,
+        "tolPx": 89.3,
+        "legacyHit": false,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "range-4.9m",
+        "W": 1920,
+        "H": 1080,
+        "fov": 65,
+        "dist": 4.9,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 89.3,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "range-5.1m",
+        "W": 1920,
+        "H": 1080,
+        "fov": 65,
+        "dist": 5.1,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 89.3,
+        "legacyHit": true,
+        "candidateAim": null,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "No squadmate within 5 m",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "full-reserve-aimed",
+        "W": 1920,
+        "H": 1080,
+        "fov": 65,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 89.3,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "ROOK reserve is full (4/4)",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "no-cartridges-aimed",
+        "W": 1920,
+        "H": 1080,
+        "fov": 65,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 89.3,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "No reserve cartridges to give",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "downed-aimed",
+        "W": 1920,
+        "H": 1080,
+        "fov": 65,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 89.3,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "ROOK is DOWN",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "remote-fallback",
+        "W": 1920,
+        "H": 1080,
+        "fov": 65,
+        "dist": 3,
+        "offsetPx": [
+          426.7,
+          0.3
+        ],
+        "gapPx": 327.5,
+        "tolPx": 89.3,
+        "legacyHit": false,
+        "candidateAim": null,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK (lowest reserve within 5 m)",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "offscreen-behind",
+        "W": 1920,
+        "H": 1080,
+        "fov": 65,
+        "behind": true,
+        "spent": 1,
+        "delta": [
+          1,
+          0,
+          0
+        ],
+        "recipient": 0,
+        "candidateAim": null,
+        "toast": "Gave 1 cartridge to ROOK (lowest reserve within 5 m)"
+      },
+      {
+        "label": "occluded-by-wall",
+        "W": 1920,
+        "H": 1080,
+        "fov": 65,
+        "dist": 4,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 89.3,
+        "legacyHit": true,
+        "candidateAim": null,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "No squadmate within 5 m",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "overlap-two-members-crosshair-on-near",
+        "W": 1920,
+        "H": 1080,
+        "fov": 65,
+        "dist": 4.6,
+        "offsetPx": [
+          0,
+          -0.1
+        ],
+        "gapPx": 0,
+        "tolPx": 89.3,
+        "legacyHit": true,
+        "candidateAim": 1,
+        "recipient": 1,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to VEX",
+        "delta": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "overlap-two-members-crosshair-on-far",
+        "W": 1920,
+        "H": 1080,
+        "fov": 65,
+        "dist": 4.6,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 89.3,
+        "legacyHit": true,
+        "candidateAim": 1,
+        "recipient": 1,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to VEX",
+        "delta": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "centered",
+        "W": 1024,
+        "H": 576,
+        "fov": 100,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 47.6,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "offset-inside-legacy",
+        "W": 1024,
+        "H": 576,
+        "fov": 100,
+        "dist": 3,
+        "offsetPx": [
+          21.8,
+          0.1
+        ],
+        "gapPx": 0,
+        "tolPx": 47.6,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "offset-beyond-legacy-inside-new",
+        "W": 1024,
+        "H": 576,
+        "fov": 100,
+        "dist": 3,
+        "offsetPx": [
+          67,
+          1.2
+        ],
+        "gapPx": 39,
+        "tolPx": 47.6,
+        "legacyHit": false,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "offset-just-outside-new",
+        "W": 1024,
+        "H": 576,
+        "fov": 100,
+        "dist": 3,
+        "offsetPx": [
+          85.7,
+          0
+        ],
+        "gapPx": 57.6,
+        "tolPx": 47.6,
+        "legacyHit": false,
+        "candidateAim": null,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK (lowest reserve within 5 m)",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "feet-vertical-offset",
+        "W": 1024,
+        "H": 576,
+        "fov": 100,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          -95.6
+        ],
+        "gapPx": 0,
+        "tolPx": 47.6,
+        "legacyHit": false,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "head-vertical-offset",
+        "W": 1024,
+        "H": 576,
+        "fov": 100,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          42.6
+        ],
+        "gapPx": 0,
+        "tolPx": 47.6,
+        "legacyHit": false,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "range-4.9m",
+        "W": 1024,
+        "H": 576,
+        "fov": 100,
+        "dist": 4.9,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 47.6,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "range-5.1m",
+        "W": 1024,
+        "H": 576,
+        "fov": 100,
+        "dist": 5.1,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 47.6,
+        "legacyHit": true,
+        "candidateAim": null,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "No squadmate within 5 m",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "full-reserve-aimed",
+        "W": 1024,
+        "H": 576,
+        "fov": 100,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 47.6,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "ROOK reserve is full (4/4)",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "no-cartridges-aimed",
+        "W": 1024,
+        "H": 576,
+        "fov": 100,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 47.6,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "No reserve cartridges to give",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "downed-aimed",
+        "W": 1024,
+        "H": 576,
+        "fov": 100,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 47.6,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "ROOK is DOWN",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "remote-fallback",
+        "W": 1024,
+        "H": 576,
+        "fov": 100,
+        "dist": 3,
+        "offsetPx": [
+          228.9,
+          -0.4
+        ],
+        "gapPx": 197.6,
+        "tolPx": 47.6,
+        "legacyHit": false,
+        "candidateAim": null,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK (lowest reserve within 5 m)",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "offscreen-behind",
+        "W": 1024,
+        "H": 576,
+        "fov": 100,
+        "behind": true,
+        "spent": 1,
+        "delta": [
+          1,
+          0,
+          0
+        ],
+        "recipient": 0,
+        "candidateAim": null,
+        "toast": "Gave 1 cartridge to ROOK (lowest reserve within 5 m)"
+      },
+      {
+        "label": "occluded-by-wall",
+        "W": 1024,
+        "H": 576,
+        "fov": 100,
+        "dist": 4,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 47.6,
+        "legacyHit": true,
+        "candidateAim": null,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "No squadmate within 5 m",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "overlap-two-members-crosshair-on-near",
+        "W": 1024,
+        "H": 576,
+        "fov": 100,
+        "dist": 4.6,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 47.6,
+        "legacyHit": true,
+        "candidateAim": 1,
+        "recipient": 1,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to VEX",
+        "delta": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "overlap-two-members-crosshair-on-far",
+        "W": 1024,
+        "H": 576,
+        "fov": 100,
+        "dist": 4.6,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 47.6,
+        "legacyHit": true,
+        "candidateAim": 1,
+        "recipient": 1,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to VEX",
+        "delta": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "centered",
+        "W": 1366,
+        "H": 768,
+        "fov": 75,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 63.5,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "offset-inside-legacy",
+        "W": 1366,
+        "H": 768,
+        "fov": 75,
+        "dist": 3,
+        "offsetPx": [
+          21.8,
+          0.1
+        ],
+        "gapPx": 0,
+        "tolPx": 63.5,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "offset-beyond-legacy-inside-new",
+        "W": 1366,
+        "H": 768,
+        "fov": 75,
+        "dist": 3,
+        "offsetPx": [
+          113.4,
+          0
+        ],
+        "gapPx": 55.5,
+        "tolPx": 63.5,
+        "legacyHit": false,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "offset-just-outside-new",
+        "W": 1366,
+        "H": 768,
+        "fov": 75,
+        "dist": 3,
+        "offsetPx": [
+          131.4,
+          0
+        ],
+        "gapPx": 73.5,
+        "tolPx": 63.5,
+        "legacyHit": false,
+        "candidateAim": null,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK (lowest reserve within 5 m)",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "feet-vertical-offset",
+        "W": 1366,
+        "H": 768,
+        "fov": 75,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          -202.1
+        ],
+        "gapPx": 0,
+        "tolPx": 63.5,
+        "legacyHit": false,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "head-vertical-offset",
+        "W": 1366,
+        "H": 768,
+        "fov": 75,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          94.8
+        ],
+        "gapPx": 0,
+        "tolPx": 63.5,
+        "legacyHit": false,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "range-4.9m",
+        "W": 1366,
+        "H": 768,
+        "fov": 75,
+        "dist": 4.9,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 63.5,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "range-5.1m",
+        "W": 1366,
+        "H": 768,
+        "fov": 75,
+        "dist": 5.1,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 63.5,
+        "legacyHit": true,
+        "candidateAim": null,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "No squadmate within 5 m",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "full-reserve-aimed",
+        "W": 1366,
+        "H": 768,
+        "fov": 75,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 63.5,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "ROOK reserve is full (4/4)",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "no-cartridges-aimed",
+        "W": 1366,
+        "H": 768,
+        "fov": 75,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 63.5,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "No reserve cartridges to give",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "downed-aimed",
+        "W": 1366,
+        "H": 768,
+        "fov": 75,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 63.5,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "ROOK is DOWN",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "remote-fallback",
+        "W": 1366,
+        "H": 768,
+        "fov": 75,
+        "dist": 3,
+        "offsetPx": [
+          309.5,
+          0.3
+        ],
+        "gapPx": 250.2,
+        "tolPx": 63.5,
+        "legacyHit": false,
+        "candidateAim": null,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK (lowest reserve within 5 m)",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "offscreen-behind",
+        "W": 1366,
+        "H": 768,
+        "fov": 75,
+        "behind": true,
+        "spent": 1,
+        "delta": [
+          1,
+          0,
+          0
+        ],
+        "recipient": 0,
+        "candidateAim": null,
+        "toast": "Gave 1 cartridge to ROOK (lowest reserve within 5 m)"
+      },
+      {
+        "label": "occluded-by-wall",
+        "W": 1366,
+        "H": 768,
+        "fov": 75,
+        "dist": 4,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 63.5,
+        "legacyHit": true,
+        "candidateAim": null,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "No squadmate within 5 m",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "overlap-two-members-crosshair-on-near",
+        "W": 1366,
+        "H": 768,
+        "fov": 75,
+        "dist": 4.6,
+        "offsetPx": [
+          0,
+          -0.1
+        ],
+        "gapPx": 0,
+        "tolPx": 63.5,
+        "legacyHit": true,
+        "candidateAim": 1,
+        "recipient": 1,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to VEX",
+        "delta": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "overlap-two-members-crosshair-on-far",
+        "W": 1366,
+        "H": 768,
+        "fov": 75,
+        "dist": 4.6,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 63.5,
+        "legacyHit": true,
+        "candidateAim": 1,
+        "recipient": 1,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to VEX",
+        "delta": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "centered",
+        "W": 800,
+        "H": 600,
+        "fov": 90,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 49.6,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "offset-inside-legacy",
+        "W": 800,
+        "H": 600,
+        "fov": 90,
+        "dist": 3,
+        "offsetPx": [
+          21.8,
+          0.1
+        ],
+        "gapPx": 0,
+        "tolPx": 49.6,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "offset-beyond-legacy-inside-new",
+        "W": 800,
+        "H": 600,
+        "fov": 90,
+        "dist": 3,
+        "offsetPx": [
+          75.6,
+          1.2
+        ],
+        "gapPx": 40.9,
+        "tolPx": 49.6,
+        "legacyHit": false,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "offset-just-outside-new",
+        "W": 800,
+        "H": 600,
+        "fov": 90,
+        "dist": 3,
+        "offsetPx": [
+          94.4,
+          0
+        ],
+        "gapPx": 59.6,
+        "tolPx": 49.6,
+        "legacyHit": false,
+        "candidateAim": null,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK (lowest reserve within 5 m)",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "feet-vertical-offset",
+        "W": 800,
+        "H": 600,
+        "fov": 90,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          -120.2
+        ],
+        "gapPx": 0,
+        "tolPx": 49.6,
+        "legacyHit": false,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "head-vertical-offset",
+        "W": 800,
+        "H": 600,
+        "fov": 90,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          54.4
+        ],
+        "gapPx": 0,
+        "tolPx": 49.6,
+        "legacyHit": false,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "range-4.9m",
+        "W": 800,
+        "H": 600,
+        "fov": 90,
+        "dist": 4.9,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 49.6,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "range-5.1m",
+        "W": 800,
+        "H": 600,
+        "fov": 90,
+        "dist": 5.1,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 49.6,
+        "legacyHit": true,
+        "candidateAim": null,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "No squadmate within 5 m",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "full-reserve-aimed",
+        "W": 800,
+        "H": 600,
+        "fov": 90,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 49.6,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "ROOK reserve is full (4/4)",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "no-cartridges-aimed",
+        "W": 800,
+        "H": 600,
+        "fov": 90,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 49.6,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "No reserve cartridges to give",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "downed-aimed",
+        "W": 800,
+        "H": 600,
+        "fov": 90,
+        "dist": 3,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 49.6,
+        "legacyHit": true,
+        "candidateAim": 0,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "ROOK is DOWN",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "remote-fallback",
+        "W": 800,
+        "H": 600,
+        "fov": 90,
+        "dist": 3,
+        "offsetPx": [
+          242.3,
+          -0.3
+        ],
+        "gapPx": 205.3,
+        "tolPx": 49.6,
+        "legacyHit": false,
+        "candidateAim": null,
+        "recipient": 0,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to ROOK (lowest reserve within 5 m)",
+        "delta": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "offscreen-behind",
+        "W": 800,
+        "H": 600,
+        "fov": 90,
+        "behind": true,
+        "spent": 1,
+        "delta": [
+          1,
+          0,
+          0
+        ],
+        "recipient": 0,
+        "candidateAim": null,
+        "toast": "Gave 1 cartridge to ROOK (lowest reserve within 5 m)"
+      },
+      {
+        "label": "occluded-by-wall",
+        "W": 800,
+        "H": 600,
+        "fov": 90,
+        "dist": 4,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 49.6,
+        "legacyHit": true,
+        "candidateAim": null,
+        "recipient": -1,
+        "spent": 0,
+        "toast": "No squadmate within 5 m",
+        "delta": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "overlap-two-members-crosshair-on-near",
+        "W": 800,
+        "H": 600,
+        "fov": 90,
+        "dist": 4.6,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 49.6,
+        "legacyHit": true,
+        "candidateAim": 1,
+        "recipient": 1,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to VEX",
+        "delta": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "overlap-two-members-crosshair-on-far",
+        "W": 800,
+        "H": 600,
+        "fov": 90,
+        "dist": 4.6,
+        "offsetPx": [
+          0,
+          0
+        ],
+        "gapPx": 0,
+        "tolPx": 49.6,
+        "legacyHit": true,
+        "candidateAim": 1,
+        "recipient": 1,
+        "spent": 1,
+        "toast": "Gave 1 cartridge to VEX",
+        "delta": [
+          0,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "passed": false
+}

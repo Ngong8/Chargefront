@@ -1,0 +1,1838 @@
+{
+  "name": "firefox",
+  "baseline": false,
+  "sections": [
+    "sim"
+  ],
+  "version": "159.0",
+  "sourceHashes": {
+    "html": "897f08a09892d1c70de038cbc392a5fe01b59573e2b5d83e2f82acc4ee268a8f",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c",
+    "navigation": "fdcb16cade2a4482e512979112d3c7df778ed30fbf69c5bf52b281ff85cded43"
+  },
+  "errors": [],
+  "sim": {
+    "openRecovery": {
+      "formedAt": 12.83,
+      "swaps": 0,
+      "maxStep": 0.106,
+      "inSolid": 0,
+      "slotSolid": 0,
+      "spotJump": 0,
+      "plans": 3,
+      "stallMax": 0.03,
+      "minPair": 0.86,
+      "final": [
+        {
+          "n": "ROOK",
+          "p": [
+            437.46,
+            417.1
+          ],
+          "spot": [
+            438.2,
+            417.2
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        },
+        {
+          "n": "VEX",
+          "p": [
+            437.46,
+            422.69
+          ],
+          "spot": [
+            438.2,
+            422.8
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        },
+        {
+          "n": "KADE",
+          "p": [
+            433.94,
+            420.35
+          ],
+          "spot": [
+            434.6,
+            420
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        }
+      ],
+      "player": [
+        441.6,
+        420
+      ]
+    },
+    "corridor": {
+      "label": "corridor",
+      "exitAt": 22.92,
+      "slotSolid": 0,
+      "compressedTicks": 734,
+      "expandedAfterExit": 2.27,
+      "maxLateral": 5.6,
+      "widthAtExit": 2.52,
+      "crowdMax": 0,
+      "minPairInPassage": 2.52,
+      "stallMax": 0.03,
+      "swaps": 0,
+      "maxStep": 0.085,
+      "inSolid": 0,
+      "plans": 7,
+      "final": [
+        {
+          "n": "ROOK",
+          "p": [
+            497.92,
+            417.25
+          ],
+          "spot": [
+            498.67,
+            417.2
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        },
+        {
+          "n": "VEX",
+          "p": [
+            497.92,
+            422.75
+          ],
+          "spot": [
+            498.67,
+            422.8
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        },
+        {
+          "n": "KADE",
+          "p": [
+            494.32,
+            420
+          ],
+          "spot": [
+            495.07,
+            420
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        }
+      ]
+    },
+    "corridorNarrow": {
+      "label": "corridorNarrow",
+      "exitAt": 23.1,
+      "slotSolid": 0,
+      "compressedTicks": 799,
+      "expandedAfterExit": 3.13,
+      "maxLateral": 5.6,
+      "widthAtExit": 0,
+      "crowdMax": 0,
+      "minPairInPassage": 2.1,
+      "stallMax": 0.03,
+      "swaps": 0,
+      "maxStep": 0.089,
+      "inSolid": 0,
+      "plans": 21,
+      "final": [
+        {
+          "n": "ROOK",
+          "p": [
+            497.92,
+            417.31
+          ],
+          "spot": [
+            498.67,
+            417.2
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        },
+        {
+          "n": "VEX",
+          "p": [
+            497.93,
+            422.68
+          ],
+          "spot": [
+            498.67,
+            422.8
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        },
+        {
+          "n": "KADE",
+          "p": [
+            494.32,
+            420
+          ],
+          "spot": [
+            495.07,
+            420
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        }
+      ]
+    },
+    "doorway": {
+      "label": "doorway",
+      "exitAt": 13.27,
+      "slotSolid": 0,
+      "compressedTicks": 240,
+      "expandedAfterExit": 3.05,
+      "maxLateral": 5.6,
+      "widthAtExit": 0,
+      "crowdMax": 0,
+      "minPairInPassage": 2.1,
+      "stallMax": 0.03,
+      "swaps": 0,
+      "maxStep": 0.089,
+      "inSolid": 0,
+      "plans": 21,
+      "final": [
+        {
+          "n": "ROOK",
+          "p": [
+            449.91,
+            417.31
+          ],
+          "spot": [
+            450.65,
+            417.2
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        },
+        {
+          "n": "VEX",
+          "p": [
+            449.91,
+            422.68
+          ],
+          "spot": [
+            450.65,
+            422.8
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        },
+        {
+          "n": "KADE",
+          "p": [
+            446.3,
+            420
+          ],
+          "spot": [
+            447.05,
+            420
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        }
+      ]
+    },
+    "doorwayNarrow": {
+      "label": "doorwayNarrow",
+      "exitAt": 13.27,
+      "slotSolid": 0,
+      "compressedTicks": 240,
+      "expandedAfterExit": 3.05,
+      "maxLateral": 5.6,
+      "widthAtExit": 0,
+      "crowdMax": 0,
+      "minPairInPassage": 2.1,
+      "stallMax": 0.03,
+      "swaps": 0,
+      "maxStep": 0.089,
+      "inSolid": 0,
+      "plans": 21,
+      "final": [
+        {
+          "n": "ROOK",
+          "p": [
+            449.91,
+            417.31
+          ],
+          "spot": [
+            450.65,
+            417.2
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        },
+        {
+          "n": "VEX",
+          "p": [
+            449.91,
+            422.68
+          ],
+          "spot": [
+            450.65,
+            422.8
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        },
+        {
+          "n": "KADE",
+          "p": [
+            446.3,
+            420
+          ],
+          "spot": [
+            447.05,
+            420
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        }
+      ]
+    },
+    "combatToFollow": {
+      "engagedTicks": 1041,
+      "engagedSnap": [
+        {
+          "n": "ROOK",
+          "p": [
+            412.37,
+            414.39
+          ],
+          "spot": [
+            396.5,
+            415.2
+          ],
+          "mode": "ENGAGE",
+          "down": false,
+          "tgt": true,
+          "evade": false
+        },
+        {
+          "n": "VEX",
+          "p": [
+            404.31,
+            427.72
+          ],
+          "spot": [
+            396.5,
+            424.8
+          ],
+          "mode": "ENGAGE",
+          "down": false,
+          "tgt": true,
+          "evade": false
+        },
+        {
+          "n": "KADE",
+          "p": [
+            392.93,
+            411.76
+          ],
+          "spot": [
+            393.5,
+            420
+          ],
+          "mode": "ENGAGE",
+          "down": false,
+          "tgt": true,
+          "evade": false
+        }
+      ],
+      "spacingAtEngage": [
+        14.74,
+        23.02,
+        34.08
+      ],
+      "regroupAfterStop": 0.45,
+      "modesEnd": [
+        "FOLLOW",
+        "FOLLOW",
+        "FOLLOW"
+      ],
+      "maxStep": 0.081,
+      "inSolid": 0,
+      "modeChanges": 3,
+      "final": [
+        {
+          "n": "ROOK",
+          "p": [
+            437.36,
+            417.2
+          ],
+          "spot": [
+            438.11,
+            417.2
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        },
+        {
+          "n": "VEX",
+          "p": [
+            437.36,
+            422.8
+          ],
+          "spot": [
+            438.11,
+            422.8
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        },
+        {
+          "n": "KADE",
+          "p": [
+            433.76,
+            420
+          ],
+          "spot": [
+            434.51,
+            420
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        }
+      ],
+      "plans": 11,
+      "lastSeenCleared": true
+    },
+    "playerLeavesDuringEngagement": {
+      "engagedBefore": 3,
+      "tAllNear": 24.83,
+      "farthest": 28.97,
+      "disengagedAt": [
+        3.23,
+        3.23,
+        3.23
+      ],
+      "final": [
+        {
+          "n": "ROOK",
+          "p": [
+            300.09,
+            422.5
+          ],
+          "spot": [
+            299.4,
+            422.8
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        },
+        {
+          "n": "VEX",
+          "p": [
+            300.05,
+            416.82
+          ],
+          "spot": [
+            299.4,
+            417.2
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        },
+        {
+          "n": "KADE",
+          "p": [
+            303.58,
+            419.52
+          ],
+          "spot": [
+            303,
+            420
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        }
+      ],
+      "maxStep": 0.106,
+      "inSolid": 0,
+      "stallMax": 0.55
+    },
+    "pursuitMemory": {
+      "pursuitEndedAt": 2.53,
+      "maxNorth": 12.06,
+      "formedAfter": true,
+      "final": [
+        {
+          "n": "ROOK",
+          "p": [
+            395.92,
+            416.89
+          ],
+          "spot": [
+            396.6,
+            417.2
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        },
+        {
+          "n": "VEX",
+          "p": [
+            395.92,
+            423.11
+          ],
+          "spot": [
+            396.6,
+            422.8
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        },
+        {
+          "n": "KADE",
+          "p": [
+            392.9,
+            420.74
+          ],
+          "spot": [
+            393,
+            420
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        }
+      ],
+      "playerAwayMaxDist": 35.02,
+      "playerAwayFinalDist": 30.9
+    },
+    "evasionTether": {
+      "tetherFarProgress": 27.56,
+      "tetherFarEvadeTicks": 230,
+      "tetherFarFinal": 42.44,
+      "dutyCycle": 0.401,
+      "detourPlans": 3,
+      "detourEvades": 516,
+      "detourInSolid": 0,
+      "detourArrived": true,
+      "detourEnd": [
+        440.59,
+        416.9,
+        436.6,
+        417.2
+      ]
+    },
+    "holdRevive": {
+      "fell": {
+        "x": 437.45,
+        "y": 422.8
+      },
+      "anchorAtHold": {
+        "x": 437.45,
+        "y": 422.8
+      },
+      "staleDistance": 0,
+      "endPos": [
+        437.45,
+        422.8
+      ],
+      "maxDeparture": 0,
+      "anchorAfter": [
+        437.45,
+        422.8
+      ],
+      "others": [
+        [
+          437.45,
+          417.2
+        ],
+        [
+          437.45,
+          422.8
+        ],
+        [
+          433.85,
+          420
+        ]
+      ],
+      "holdBefore": [
+        [
+          437.45,
+          417.2
+        ],
+        [
+          437.45,
+          422.8
+        ],
+        [
+          433.85,
+          420
+        ]
+      ],
+      "mode": "FOLLOW",
+      "maxStep": 0.081,
+      "inSolid": 0
+    },
+    "reviveAssist": {
+      "gapAtRevive": 49.17,
+      "fell": [
+        413.31,
+        422.8
+      ],
+      "formedAfterRevive": 10.3,
+      "regroupSeen": true,
+      "recoverSeen": true,
+      "modesSeen": [
+        "FOLLOW",
+        "RECOVER"
+      ],
+      "finalMode": "FOLLOW",
+      "holdAnchor": [
+        413.31,
+        422.8
+      ],
+      "maxStep": 0.106,
+      "inSolid": 0,
+      "final": [
+        {
+          "n": "ROOK",
+          "p": [
+            473.85,
+            417.2
+          ],
+          "spot": [
+            474.6,
+            417.2
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        },
+        {
+          "n": "VEX",
+          "p": [
+            473.85,
+            422.78
+          ],
+          "spot": [
+            474.6,
+            422.8
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        },
+        {
+          "n": "KADE",
+          "p": [
+            470.25,
+            420
+          ],
+          "spot": [
+            471,
+            420
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        }
+      ]
+    },
+    "combatDuringFollow": {
+      "engaged": true,
+      "endedAt": 8.02,
+      "formedAfterStop": 1.35,
+      "modeChanges": [
+        2,
+        2,
+        3
+      ],
+      "finalModes": [
+        "FOLLOW",
+        "FOLLOW",
+        "FOLLOW"
+      ],
+      "maxStep": 0.081,
+      "inSolid": 0,
+      "plans": 14,
+      "stallMax": 0.08
+    },
+    "reversal": {
+      "minPlayerDist": 1.37,
+      "memberPath": [
+        84.2,
+        77.3,
+        79.5
+      ],
+      "swaps": 4,
+      "formedAfterStop": 0.35,
+      "maxStep": 0.098,
+      "inSolid": 0,
+      "stallMax": 0,
+      "plans": 51
+    },
+    "modeFlicker": {
+      "modeChanges": [
+        1,
+        1,
+        1
+      ],
+      "spotJump": 2.002,
+      "spotTravel": 4.5,
+      "maxStep": 0.081,
+      "inSolid": 0,
+      "final": [
+        {
+          "n": "ROOK",
+          "p": [
+            398.26,
+            415.24
+          ],
+          "spot": [
+            396.5,
+            415.2
+          ],
+          "mode": "ENGAGE",
+          "down": false,
+          "tgt": true,
+          "evade": false
+        },
+        {
+          "n": "VEX",
+          "p": [
+            398.3,
+            425.05
+          ],
+          "spot": [
+            396.5,
+            424.8
+          ],
+          "mode": "ENGAGE",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        },
+        {
+          "n": "KADE",
+          "p": [
+            394.86,
+            417.22
+          ],
+          "spot": [
+            393.5,
+            420
+          ],
+          "mode": "ENGAGE",
+          "down": false,
+          "tgt": true,
+          "evade": false
+        }
+      ]
+    },
+    "combatSpotBlocked": {
+      "rookDistance": 16.1,
+      "rookTargetTicks": 322,
+      "rookMag": 22,
+      "rookSpot": [
+        421.91,
+        415.49
+      ],
+      "inSolid": 0,
+      "maxStep": 0.081
+    },
+    "defenseRegroup": {
+      "defendSeen": true,
+      "regroupSeen": true,
+      "recoverSeen": true,
+      "modesSeen": [
+        [
+          "FOLLOW",
+          "DEFEND_OBJECTIVE",
+          "RECOVER"
+        ],
+        [
+          "FOLLOW",
+          "DEFEND_OBJECTIVE",
+          "RECOVER"
+        ],
+        [
+          "FOLLOW",
+          "DEFEND_OBJECTIVE",
+          "RECOVER"
+        ]
+      ],
+      "formedAfterStop": 4.48,
+      "finalModes": [
+        "FOLLOW",
+        "FOLLOW",
+        "FOLLOW"
+      ],
+      "maxStep": 0.106,
+      "inSolid": 0,
+      "info": [
+        {
+          "name": "ROOK",
+          "mode": "FOLLOW",
+          "regroup": false,
+          "transitions": 11,
+          "regroups": 2,
+          "evadeDebt": 0,
+          "hold": {
+            "x": 394,
+            "y": 416
+          }
+        },
+        {
+          "name": "VEX",
+          "mode": "FOLLOW",
+          "regroup": false,
+          "transitions": 13,
+          "regroups": 3,
+          "evadeDebt": 0,
+          "hold": {
+            "x": 394,
+            "y": 424
+          }
+        },
+        {
+          "name": "KADE",
+          "mode": "FOLLOW",
+          "regroup": false,
+          "transitions": 16,
+          "regroups": 3,
+          "evadeDebt": 0,
+          "hold": {
+            "x": 391,
+            "y": 420
+          }
+        }
+      ]
+    },
+    "holdToAssistOpen": {
+      "holdDrift": [
+        0,
+        0,
+        0
+      ],
+      "regroupS": 9.68,
+      "modesSeen": [
+        [
+          "FOLLOW",
+          "RECOVER"
+        ],
+        [
+          "FOLLOW",
+          "RECOVER"
+        ],
+        [
+          "FOLLOW",
+          "RECOVER"
+        ]
+      ],
+      "plans": 3,
+      "maxStep": 0.143,
+      "inSolid": 0,
+      "final": [
+        {
+          "n": "ROOK",
+          "p": [
+            455.85,
+            417.22
+          ],
+          "spot": [
+            456.6,
+            417.2
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        },
+        {
+          "n": "VEX",
+          "p": [
+            455.85,
+            422.78
+          ],
+          "spot": [
+            456.6,
+            422.8
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        },
+        {
+          "n": "KADE",
+          "p": [
+            452.25,
+            420
+          ],
+          "spot": [
+            453,
+            420
+          ],
+          "mode": "FOLLOW",
+          "down": false,
+          "tgt": false,
+          "evade": false
+        }
+      ]
+    },
+    "roleSpacing": {
+      "mode": "campaign",
+      "names": [
+        "ROOK",
+        "VEX",
+        "KADE"
+      ],
+      "preferred": [
+        13,
+        22,
+        34
+      ],
+      "distance": [
+        15.71,
+        23.38,
+        34.45
+      ],
+      "weapon": [
+        null,
+        null,
+        null
+      ],
+      "engagedMean": [
+        16.06,
+        23.2,
+        34.31
+      ],
+      "engagedTicks": [
+        181,
+        181,
+        181
+      ],
+      "trace": [
+        [
+          [
+            394,
+            416,
+            "F",
+            0,
+            0,
+            0
+          ],
+          [
+            394,
+            424,
+            "F",
+            0,
+            0,
+            0
+          ],
+          [
+            391,
+            420,
+            "F",
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            398,
+            416.4,
+            "E",
+            1,
+            0,
+            0
+          ],
+          [
+            397.9,
+            424,
+            "E",
+            1,
+            0,
+            0
+          ],
+          [
+            393.9,
+            417.9,
+            "E",
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            401.9,
+            416.3,
+            "E",
+            1,
+            0,
+            0
+          ],
+          [
+            401.7,
+            424.6,
+            "E",
+            1,
+            0,
+            0
+          ],
+          [
+            395.2,
+            415.6,
+            "E",
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            405.8,
+            416.2,
+            "E",
+            1,
+            0,
+            0
+          ],
+          [
+            405.4,
+            425.8,
+            "E",
+            1,
+            0,
+            0
+          ],
+          [
+            395.7,
+            414.4,
+            "E",
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            409.7,
+            415.9,
+            "E",
+            1,
+            0,
+            0
+          ],
+          [
+            407.5,
+            426.9,
+            "E",
+            1,
+            0,
+            0
+          ],
+          [
+            396.1,
+            413.2,
+            "E",
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            413.6,
+            415.4,
+            "E",
+            1,
+            0,
+            0
+          ],
+          [
+            407.8,
+            427.2,
+            "E",
+            1,
+            0,
+            0
+          ],
+          [
+            396.7,
+            411.4,
+            "E",
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            416,
+            414.6,
+            "E",
+            1,
+            0,
+            0
+          ],
+          [
+            408.1,
+            427.6,
+            "E",
+            1,
+            0,
+            0
+          ],
+          [
+            397.1,
+            410.4,
+            "E",
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            416.3,
+            414.5,
+            "E",
+            1,
+            0,
+            0
+          ],
+          [
+            408.4,
+            428,
+            "E",
+            1,
+            0,
+            0
+          ],
+          [
+            397.5,
+            409.3,
+            "E",
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            412.5,
+            414.6,
+            "E",
+            0,
+            0,
+            0
+          ],
+          [
+            404.8,
+            427,
+            "E",
+            0,
+            0,
+            0
+          ],
+          [
+            396.5,
+            411.9,
+            "E",
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            407.7,
+            415.4,
+            "R",
+            0,
+            0,
+            0
+          ],
+          [
+            400.4,
+            424.9,
+            "F",
+            0,
+            0,
+            0
+          ],
+          [
+            394.6,
+            416.4,
+            "F",
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            403,
+            416.5,
+            "R",
+            0,
+            0,
+            0
+          ],
+          [
+            397.3,
+            423.2,
+            "F",
+            0,
+            0,
+            0
+          ],
+          [
+            393.3,
+            419.3,
+            "F",
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            403.4,
+            416.8,
+            "F",
+            1,
+            0,
+            0
+          ],
+          [
+            401.2,
+            423.9,
+            "E",
+            1,
+            0,
+            0
+          ],
+          [
+            394.5,
+            417.5,
+            "E",
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            407.3,
+            416.6,
+            "E",
+            1,
+            0,
+            0
+          ],
+          [
+            404.9,
+            425,
+            "E",
+            1,
+            0,
+            0
+          ],
+          [
+            395.4,
+            415.4,
+            "E",
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            411.2,
+            416.1,
+            "E",
+            1,
+            0,
+            0
+          ],
+          [
+            406.9,
+            426.2,
+            "E",
+            1,
+            0,
+            0
+          ],
+          [
+            395.8,
+            414.4,
+            "E",
+            1,
+            0,
+            0
+          ]
+        ]
+      ],
+      "engaged": [
+        true,
+        true,
+        true
+      ],
+      "mags": [
+        13,
+        0,
+        0
+      ],
+      "maxStep": 0.081,
+      "inSolid": 0
+    },
+    "roleSpacingEndless": {
+      "mode": "endless",
+      "names": [
+        "ROOK",
+        "VEX",
+        "KADE"
+      ],
+      "preferred": [
+        18,
+        26,
+        34
+      ],
+      "distance": [
+        19.61,
+        25.03,
+        33.42
+      ],
+      "weapon": [
+        "scatter",
+        "arc",
+        "rifle"
+      ],
+      "engagedMean": [
+        19.64,
+        25.42,
+        33.79
+      ],
+      "engagedTicks": [
+        190,
+        181,
+        181
+      ],
+      "trace": [
+        [
+          [
+            394,
+            416,
+            "F",
+            0,
+            0,
+            0
+          ],
+          [
+            394,
+            424,
+            "F",
+            0,
+            0,
+            0
+          ],
+          [
+            391,
+            420,
+            "F",
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            399.3,
+            415.5,
+            "R",
+            1,
+            0,
+            0
+          ],
+          [
+            395,
+            423.8,
+            "R",
+            1,
+            0,
+            0
+          ],
+          [
+            388.6,
+            417.6,
+            "R",
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            400.8,
+            414.9,
+            "R",
+            1,
+            0,
+            0
+          ],
+          [
+            395,
+            424,
+            "R",
+            1,
+            0,
+            0
+          ],
+          [
+            387.5,
+            415,
+            "R",
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            401,
+            414.8,
+            "R",
+            1,
+            0,
+            0
+          ],
+          [
+            395,
+            424.2,
+            "R",
+            1,
+            0,
+            0
+          ],
+          [
+            387.3,
+            413.8,
+            "R",
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            401.1,
+            414.7,
+            "R",
+            1,
+            0,
+            0
+          ],
+          [
+            395,
+            424.4,
+            "R",
+            1,
+            0,
+            0
+          ],
+          [
+            387.4,
+            412.4,
+            "R",
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            401.1,
+            414.7,
+            "R",
+            1,
+            0,
+            0
+          ],
+          [
+            395,
+            424.5,
+            "R",
+            1,
+            0,
+            0
+          ],
+          [
+            387.6,
+            410.6,
+            "R",
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            401.1,
+            414.7,
+            "R",
+            1,
+            0,
+            0
+          ],
+          [
+            395,
+            424.6,
+            "R",
+            1,
+            0,
+            0
+          ],
+          [
+            387.8,
+            409.6,
+            "R",
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            401.1,
+            414.7,
+            "R",
+            1,
+            0,
+            0
+          ],
+          [
+            395,
+            424.8,
+            "R",
+            1,
+            0,
+            0
+          ],
+          [
+            388.2,
+            408.3,
+            "R",
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            397.9,
+            417.2,
+            "R",
+            0,
+            0,
+            0
+          ],
+          [
+            396.7,
+            422.8,
+            "R",
+            0,
+            0,
+            0
+          ],
+          [
+            390.6,
+            412,
+            "R",
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            397.8,
+            417.3,
+            "R",
+            0,
+            0,
+            0
+          ],
+          [
+            396.7,
+            422.8,
+            "R",
+            0,
+            0,
+            0
+          ],
+          [
+            393.5,
+            417.9,
+            "R",
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            398.6,
+            417,
+            "R",
+            1,
+            0,
+            0
+          ],
+          [
+            396.7,
+            422.8,
+            "R",
+            0,
+            0,
+            0
+          ],
+          [
+            394.2,
+            419.3,
+            "R",
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            400.5,
+            416.1,
+            "R",
+            1,
+            0,
+            0
+          ],
+          [
+            395.9,
+            424.1,
+            "R",
+            1,
+            0,
+            0
+          ],
+          [
+            390.4,
+            417.2,
+            "R",
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            400.7,
+            415.8,
+            "R",
+            1,
+            0,
+            0
+          ],
+          [
+            395.7,
+            424.9,
+            "R",
+            1,
+            0,
+            0
+          ],
+          [
+            388,
+            413.8,
+            "R",
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            400.9,
+            415.7,
+            "R",
+            1,
+            0,
+            0
+          ],
+          [
+            395.7,
+            425.2,
+            "R",
+            1,
+            0,
+            0
+          ],
+          [
+            387.8,
+            412.5,
+            "R",
+            1,
+            0,
+            1
+          ]
+        ]
+      ],
+      "engaged": [
+        true,
+        true,
+        true
+      ],
+      "mags": [
+        5,
+        9,
+        0
+      ],
+      "maxStep": 0.11,
+      "inSolid": 0
+    }
+  },
+  "native": {},
+  "perf": [],
+  "checks": [
+    {
+      "key": "openRecovery",
+      "pass": true
+    },
+    {
+      "key": "corridor",
+      "pass": true
+    },
+    {
+      "key": "corridorNarrow",
+      "pass": true
+    },
+    {
+      "key": "doorway",
+      "pass": true
+    },
+    {
+      "key": "doorwayNarrow",
+      "pass": true
+    },
+    {
+      "key": "combatToFollow",
+      "pass": true
+    },
+    {
+      "key": "playerLeavesDuringEngagement",
+      "pass": true
+    },
+    {
+      "key": "pursuitMemory",
+      "pass": true
+    },
+    {
+      "key": "evasionTether",
+      "pass": true
+    },
+    {
+      "key": "holdRevive",
+      "pass": true
+    },
+    {
+      "key": "reviveAssist",
+      "pass": true
+    },
+    {
+      "key": "combatDuringFollow",
+      "pass": true
+    },
+    {
+      "key": "reversal",
+      "pass": true
+    },
+    {
+      "key": "modeFlicker",
+      "pass": true
+    },
+    {
+      "key": "combatSpotBlocked",
+      "pass": true
+    },
+    {
+      "key": "defenseRegroup",
+      "pass": true
+    },
+    {
+      "key": "holdToAssistOpen",
+      "pass": true
+    },
+    {
+      "key": "roleSpacing",
+      "pass": true
+    },
+    {
+      "key": "roleSpacingEndless",
+      "pass": true
+    }
+  ],
+  "formationActive": true,
+  "passed": true
+}

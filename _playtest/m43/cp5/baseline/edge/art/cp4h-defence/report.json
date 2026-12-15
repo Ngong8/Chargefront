@@ -1,0 +1,67 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "h-defence",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "551dff80232e8571c1cd42bc3f2b8367f49d879ab651298287bcf87fb002b1ee",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "survivors",
+      "pass": true
+    }
+  ],
+  "data": {
+    "survivors": {
+      "rows": [
+        {
+          "id": 1,
+          "powered": true,
+          "scatter": false,
+          "dead": false,
+          "removed": false,
+          "n": 1,
+          "after": 1,
+          "phase": 4
+        },
+        {
+          "id": 2,
+          "powered": true,
+          "scatter": false,
+          "dead": false,
+          "removed": false,
+          "n": 2,
+          "after": 2,
+          "phase": 6
+        },
+        {
+          "id": 3,
+          "powered": true,
+          "scatter": false,
+          "dead": false,
+          "removed": false,
+          "n": 3,
+          "after": 3,
+          "phase": 18
+        }
+      ],
+      "m3": {
+        "state": "transfer",
+        "dead": false,
+        "removed": false,
+        "scatter": false,
+        "t": 90,
+        "afterTransition": {
+          "alive": true,
+          "scatter": false,
+          "mission": "break_contact"
+        }
+      }
+    }
+  },
+  "passed": true
+}

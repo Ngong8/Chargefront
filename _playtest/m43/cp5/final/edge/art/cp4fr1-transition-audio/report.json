@@ -1,0 +1,67 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "fr1-transition-audio",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "afc4fc49ab79cceb478ed97350591d402c65c2204878a6977cc5d5955bdfb13b",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "m3-first-14s-at-terminal",
+      "pass": true
+    },
+    {
+      "key": "m3-garrison-no-runner",
+      "pass": true
+    }
+  ],
+  "data": {
+    "m3-first-14s-at-terminal": {
+      "tDone": 1561,
+      "player": [
+        382,
+        650
+      ],
+      "combatEvents": [],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 369,
+          "y": 750,
+          "d": 101
+        },
+        {
+          "type": "drone",
+          "x": 362,
+          "y": 745,
+          "d": 97
+        },
+        {
+          "type": "drone",
+          "x": 332,
+          "y": 708,
+          "d": 77
+        },
+        {
+          "type": "drone",
+          "x": 378,
+          "y": 692,
+          "d": 42
+        }
+      ],
+      "conflictSpawned": false,
+      "all": [
+        "file:accessOk@1506"
+      ]
+    },
+    "m3-garrison-no-runner": {
+      "drones": 4,
+      "runners": 0
+    }
+  },
+  "passed": true
+}

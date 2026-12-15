@@ -1,0 +1,926 @@
+{
+  "browser": "edge",
+  "hashes": {
+    "chargefront.html": "afc4fc49ab79cceb478ed97350591d402c65c2204878a6977cc5d5955bdfb13b",
+    "src/world/facility.js": "a3d31339c7972a9a366b5ae823dd0c792568b41ff3c396e8ec73f77fe0c308e1",
+    "Credits.txt": "c25baf059cf23fc8c11b0b3aa8742551179b5de76148be82e9b1fba7b1337f8d"
+  },
+  "states": [
+    {
+      "label": "disabled",
+      "mission": "sample_zero",
+      "phase": "M3_OVERRIDE",
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": false,
+        "securityTurret": false,
+        "emergency": false,
+        "dnaSecured": false,
+        "sampleOperationStarted": false,
+        "containmentSynchronized": false,
+        "extractionRouteActive": false,
+        "extractionBeaconActive": false,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_LOCKED",
+        "labGarrisonSpawned": true
+      },
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "stats": [
+        {
+          "missionId": "dead_signal",
+          "mainCompleted": 8,
+          "optionalCount": 0,
+          "activeSeconds": 0,
+          "kills": 0,
+          "cartridgesCrafted": 0,
+          "medkitsCrafted": 0
+        },
+        {
+          "missionId": "power_through",
+          "kills": 0,
+          "activeSeconds": 0,
+          "cartridgesCrafted": 0,
+          "medkitsCrafted": 0,
+          "mainCompleted": 6,
+          "optionalCount": 0
+        }
+      ],
+      "turret": {
+        "active": false,
+        "fireT": 0,
+        "shots": 0,
+        "events": [],
+        "yaw": 0,
+        "pitch": 0,
+        "barrelParent": "LaboratoryTurretPitch",
+        "optional": false
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": false,
+          "forceOpen": false,
+          "openT": 0,
+          "disabled": false,
+          "visible": true
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "forceOpen": false,
+          "openT": 0,
+          "disabled": false,
+          "visible": true
+        },
+        {
+          "id": "lab_access",
+          "locked": false,
+          "forceOpen": false,
+          "openT": 0,
+          "disabled": false,
+          "visible": true
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "forceOpen": false,
+          "openT": 0,
+          "disabled": false,
+          "visible": true
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "forceOpen": false,
+          "openT": 0,
+          "disabled": false,
+          "visible": true
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "forceOpen": false,
+          "openT": 0,
+          "disabled": false,
+          "visible": true
+        }
+      ],
+      "solids": 306,
+      "map": 28,
+      "fixtures": 32,
+      "slots": 8,
+      "exposure": 0.78,
+      "positions": [
+        [
+          345,
+          711
+        ],
+        [
+          360.2394052582446,
+          631.7323194685712
+        ],
+        [
+          360.2369067426095,
+          630.8333104855706
+        ],
+        [
+          360.095325158462,
+          630.2636495702264
+        ]
+      ]
+    },
+    {
+      "label": "activated-firing-before-emergency",
+      "mission": "sample_zero",
+      "phase": "M3_OVERRIDE",
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": false,
+        "securityTurret": true,
+        "emergency": false,
+        "dnaSecured": false,
+        "sampleOperationStarted": false,
+        "containmentSynchronized": false,
+        "extractionRouteActive": false,
+        "extractionBeaconActive": false,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_LOCKED",
+        "labGarrisonSpawned": true
+      },
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "stats": [
+        {
+          "missionId": "dead_signal",
+          "mainCompleted": 8,
+          "optionalCount": 0,
+          "activeSeconds": 0,
+          "kills": 0,
+          "cartridgesCrafted": 0,
+          "medkitsCrafted": 0
+        },
+        {
+          "missionId": "power_through",
+          "kills": 0,
+          "activeSeconds": 0,
+          "cartridgesCrafted": 0,
+          "medkitsCrafted": 0,
+          "mainCompleted": 6,
+          "optionalCount": 0
+        }
+      ],
+      "turret": {
+        "active": true,
+        "fireT": 1.0666666666666669,
+        "shots": 3,
+        "events": [
+          {
+            "shot": 1,
+            "time": 4.05,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 986,
+            "hpAfter": 967.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.28333333333333255,
+            "from": [
+              354.243589876644,
+              759.8260589119442,
+              1.7236284101984962
+            ],
+            "to": [
+              350,
+              750,
+              3.888124580253959
+            ],
+            "beam": true
+          },
+          {
+            "shot": 2,
+            "time": 5.15,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 948.2,
+            "hpAfter": 929.3000000000001,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.28333333333333255,
+            "from": [
+              354.11467481143023,
+              759.8752195474326,
+              1.7232941356823614
+            ],
+            "to": [
+              350,
+              750,
+              3.96545003636947
+            ],
+            "beam": true
+          },
+          {
+            "shot": 3,
+            "time": 6.25,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 910.4000000000001,
+            "hpAfter": 891.5000000000001,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.28333333333333255,
+            "from": [
+              354.1180307575445,
+              759.8832738181067,
+              1.7639071183101551
+            ],
+            "to": [
+              350,
+              750,
+              4.152540816571125
+            ],
+            "beam": true
+          }
+        ],
+        "yaw": -1.965587446494658,
+        "pitch": -0.22033308250155298,
+        "barrelParent": "LaboratoryTurretPitch",
+        "optional": true
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": false,
+          "forceOpen": false,
+          "openT": 0,
+          "disabled": false,
+          "visible": true
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "forceOpen": false,
+          "openT": 0.025336652128152427,
+          "disabled": false,
+          "visible": true
+        },
+        {
+          "id": "lab_access",
+          "locked": false,
+          "forceOpen": false,
+          "openT": 0,
+          "disabled": false,
+          "visible": true
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "forceOpen": false,
+          "openT": 0,
+          "disabled": false,
+          "visible": true
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "forceOpen": false,
+          "openT": 0,
+          "disabled": false,
+          "visible": true
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "forceOpen": false,
+          "openT": 0,
+          "disabled": false,
+          "visible": true
+        }
+      ],
+      "solids": 306,
+      "map": 28,
+      "fixtures": 32,
+      "slots": 8,
+      "exposure": 0.78,
+      "positions": [
+        [
+          345,
+          711
+        ],
+        [
+          359.95836628573693,
+          675.6656247606546
+        ],
+        [
+          360.1873030899801,
+          673.3699732674851
+        ],
+        [
+          360.106601403805,
+          670.9902413603255
+        ]
+      ]
+    },
+    {
+      "label": "firing-cooldown-restored",
+      "mission": "sample_zero",
+      "phase": "M3_OVERRIDE",
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": false,
+        "securityTurret": true,
+        "emergency": false,
+        "dnaSecured": false,
+        "sampleOperationStarted": false,
+        "containmentSynchronized": false,
+        "extractionRouteActive": false,
+        "extractionBeaconActive": false,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_LOCKED",
+        "labGarrisonSpawned": true
+      },
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "stats": [
+        {
+          "missionId": "dead_signal",
+          "mainCompleted": 8,
+          "optionalCount": 0,
+          "activeSeconds": 0,
+          "kills": 0,
+          "cartridgesCrafted": 0,
+          "medkitsCrafted": 0
+        },
+        {
+          "missionId": "power_through",
+          "kills": 0,
+          "activeSeconds": 0,
+          "cartridgesCrafted": 0,
+          "medkitsCrafted": 0,
+          "mainCompleted": 6,
+          "optionalCount": 0
+        }
+      ],
+      "turret": {
+        "active": true,
+        "fireT": 0.72,
+        "shots": 3,
+        "events": [
+          {
+            "shot": 1,
+            "time": 4.05,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 986,
+            "hpAfter": 967.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.28333333333333255,
+            "from": [
+              354.243589876644,
+              759.8260589119442,
+              1.7236284101984962
+            ],
+            "to": [
+              350,
+              750,
+              3.888124580253959
+            ],
+            "beam": true
+          },
+          {
+            "shot": 2,
+            "time": 5.15,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 948.2,
+            "hpAfter": 929.3000000000001,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.28333333333333255,
+            "from": [
+              354.11467481143023,
+              759.8752195474326,
+              1.7232941356823614
+            ],
+            "to": [
+              350,
+              750,
+              3.96545003636947
+            ],
+            "beam": true
+          },
+          {
+            "shot": 3,
+            "time": 6.25,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 910.4000000000001,
+            "hpAfter": 891.5000000000001,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.28333333333333255,
+            "from": [
+              354.1180307575445,
+              759.8832738181067,
+              1.7639071183101551
+            ],
+            "to": [
+              350,
+              750,
+              4.152540816571125
+            ],
+            "beam": true
+          }
+        ],
+        "yaw": -1.965587446494658,
+        "pitch": -0.22033308250155298,
+        "barrelParent": "LaboratoryTurretPitch",
+        "optional": true
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": false,
+          "forceOpen": false,
+          "openT": 0,
+          "disabled": false,
+          "visible": true
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "forceOpen": false,
+          "openT": 0.025336652128152427,
+          "disabled": false,
+          "visible": true
+        },
+        {
+          "id": "lab_access",
+          "locked": false,
+          "forceOpen": false,
+          "openT": 0,
+          "disabled": false,
+          "visible": true
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "forceOpen": false,
+          "openT": 0,
+          "disabled": false,
+          "visible": true
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "forceOpen": false,
+          "openT": 0,
+          "disabled": false,
+          "visible": true
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "forceOpen": false,
+          "openT": 0,
+          "disabled": false,
+          "visible": true
+        }
+      ],
+      "solids": 306,
+      "map": 28,
+      "fixtures": 32,
+      "slots": 8,
+      "exposure": 0.78,
+      "positions": [
+        [
+          345,
+          711
+        ],
+        [
+          359.95836628573693,
+          675.6656247606546
+        ],
+        [
+          360.1873030899801,
+          673.3699732674851
+        ],
+        [
+          360.106601403805,
+          670.9902413603255
+        ]
+      ]
+    }
+  ],
+  "errors": [],
+  "fireBoundary": {
+    "version": 4,
+    "rewards": {},
+    "chapterStats": [
+      {
+        "missionId": "dead_signal",
+        "mainCompleted": 8,
+        "optionalCount": 0,
+        "activeSeconds": 0,
+        "kills": 0,
+        "cartridgesCrafted": 0,
+        "medkitsCrafted": 0
+      },
+      {
+        "missionId": "power_through",
+        "kills": 0,
+        "activeSeconds": 0,
+        "cartridgesCrafted": 0,
+        "medkitsCrafted": 0,
+        "mainCompleted": 6,
+        "optionalCount": 0
+      }
+    ],
+    "pickups": [
+      {
+        "kind": "scrap",
+        "quantity": 2,
+        "x": 430,
+        "y": 165
+      },
+      {
+        "kind": "scrap",
+        "quantity": 2,
+        "x": 372,
+        "y": 320
+      },
+      {
+        "kind": "scrap",
+        "quantity": 2,
+        "x": 352,
+        "y": 470
+      },
+      {
+        "kind": "scrap",
+        "quantity": 2,
+        "x": 405,
+        "y": 600
+      },
+      {
+        "kind": "power",
+        "quantity": 0,
+        "x": 336,
+        "y": 662
+      },
+      {
+        "kind": "power",
+        "quantity": 0,
+        "x": 384,
+        "y": 662
+      },
+      {
+        "kind": "scrap",
+        "quantity": 2,
+        "x": 290,
+        "y": 395
+      },
+      {
+        "kind": "scrap",
+        "quantity": 2,
+        "x": 470,
+        "y": 270
+      },
+      {
+        "kind": "scrap",
+        "quantity": 2,
+        "x": 418,
+        "y": 396
+      },
+      {
+        "kind": "grenade",
+        "quantity": 0,
+        "x": 330,
+        "y": 480
+      },
+      {
+        "kind": "grenade",
+        "quantity": 0,
+        "x": 462,
+        "y": 208
+      }
+    ],
+    "hostiles": [
+      {
+        "type": "drone",
+        "x": 350,
+        "y": 750,
+        "hp": 891.5000000000001,
+        "maxHp": 1000,
+        "shield": 0,
+        "speed": 0,
+        "dmg": 12,
+        "ambient": false,
+        "scale": 1,
+        "focus": -1,
+        "extractionNode": null,
+        "enemyFocus": -1,
+        "relayFocus": -1,
+        "escortFocus": false,
+        "attackT": 100,
+        "armed": false,
+        "armT": 0,
+        "armBeep": 0,
+        "source": "debug"
+      }
+    ],
+    "missionId": "sample_zero",
+    "phase": 21,
+    "mainIndex": 0,
+    "missionTime": 5.633333333333319,
+    "kills": 0,
+    "totalAmmoCrafted": 0,
+    "totalMedkitsCrafted": 0,
+    "worldState": {
+      "localPower": true,
+      "maintenanceBatteryInstalled": true,
+      "relaysOnline": true,
+      "betaSurvey": false,
+      "shortcutOpen": true,
+      "labAccess": true,
+      "labOverride": false,
+      "securityTurret": true,
+      "emergency": false,
+      "dnaSecured": false,
+      "sampleOperationStarted": false,
+      "containmentSynchronized": false,
+      "extractionRouteActive": false,
+      "extractionBeaconActive": false,
+      "extractionInfestationStarted": false,
+      "extractionInfestationCleared": false,
+      "containmentIntact": true,
+      "spacecraftState": "LANDED_LOCKED",
+      "labGarrisonSpawned": true
+    },
+    "optional": {
+      "security_turret": true
+    },
+    "discovered": {
+      "turret": true
+    },
+    "enemyIntel": true,
+    "player": {
+      "maxHp": 100,
+      "hp": 100,
+      "maxShield": 56,
+      "shield": 56,
+      "abilityCd": 0,
+      "bulwarkT": 0,
+      "stamina": 100,
+      "shieldDelayT": 0,
+      "hpDelayT": 0,
+      "speed": 5.2,
+      "dmgTakenMult": 1,
+      "staminaDrainMult": 1,
+      "staminaRegenMult": 1,
+      "critChance": 0,
+      "reloadMult": 1,
+      "jumpMult": 1,
+      "grenadeDmgMult": 1,
+      "critMult": 2,
+      "grenades": 3,
+      "grenadeCd": 0,
+      "downed": false,
+      "dead": false,
+      "ability": "surge",
+      "weaponStats": {
+        "rifle": {
+          "mag": 50,
+          "magSize": 50,
+          "dmgMult": 1,
+          "rateMult": 1,
+          "spread": 0.012,
+          "reloadTime": 1.7,
+          "range": 153
+        },
+        "scatter": {
+          "mag": 20,
+          "magSize": 20,
+          "dmgMult": 1,
+          "rateMult": 1,
+          "spread": 0.105,
+          "reloadTime": 2.05,
+          "range": 60
+        }
+      },
+      "position": {
+        "x": 345,
+        "y": 711
+      },
+      "yaw": 1.748889265026094,
+      "combat": {
+        "version": 3,
+        "activeId": "rifle",
+        "cartridges": 4,
+        "weapons": {
+          "rifle": {
+            "mag": 50
+          },
+          "scatter": {
+            "mag": 20
+          }
+        }
+      }
+    },
+    "craft": {
+      "scraps": 0,
+      "powerCells": 0,
+      "medkits": 3
+    },
+    "squadCommand": "assist",
+    "squad": [
+      {
+        "maxHp": 130,
+        "hp": 130,
+        "maxShield": 60,
+        "shield": 60,
+        "mag": 30,
+        "magSize": 30,
+        "reserve": 3,
+        "abilityCd": 0,
+        "bulwarkT": 0,
+        "shieldDelayT": 0,
+        "hpDelayT": 0,
+        "dmgMult": 1,
+        "rateMult": 1,
+        "dmgTakenMult": 1,
+        "critChance": 0,
+        "reloadMult": 1,
+        "critMult": 2,
+        "speedMult": 1,
+        "downed": false,
+        "dead": false,
+        "weapon": "heavy",
+        "ability": "bulwark",
+        "position": {
+          "x": 359.95836628573693,
+          "y": 675.6656247606546
+        }
+      },
+      {
+        "maxHp": 100,
+        "hp": 100,
+        "maxShield": 50,
+        "shield": 50,
+        "mag": 70,
+        "magSize": 70,
+        "reserve": 3,
+        "abilityCd": 0,
+        "bulwarkT": 0,
+        "shieldDelayT": 0,
+        "hpDelayT": 0,
+        "dmgMult": 1,
+        "rateMult": 1,
+        "dmgTakenMult": 1,
+        "critChance": 0,
+        "reloadMult": 1,
+        "critMult": 2,
+        "speedMult": 1,
+        "downed": false,
+        "dead": false,
+        "weapon": "medic",
+        "ability": "medic_pulse",
+        "position": {
+          "x": 360.1873030899801,
+          "y": 673.3699732674851
+        }
+      },
+      {
+        "maxHp": 110,
+        "hp": 110,
+        "maxShield": 54,
+        "shield": 54,
+        "mag": 50,
+        "magSize": 50,
+        "reserve": 3,
+        "abilityCd": 0,
+        "bulwarkT": 0,
+        "shieldDelayT": 0,
+        "hpDelayT": 0,
+        "dmgMult": 1,
+        "rateMult": 1,
+        "dmgTakenMult": 1,
+        "critChance": 0,
+        "reloadMult": 1,
+        "critMult": 2,
+        "speedMult": 1,
+        "downed": false,
+        "dead": false,
+        "weapon": "rifle",
+        "ability": "target_designator",
+        "position": {
+          "x": 360.106601403805,
+          "y": 670.9902413603255
+        }
+      }
+    ],
+    "mission": {
+      "maintenanceBatteryCarried": false,
+      "scanned": false,
+      "cellCarried": false,
+      "cellUsed": false,
+      "cellDestination": null,
+      "relays": [
+        {
+          "powered": true,
+          "powering": false,
+          "progress": 1,
+          "hp": 620,
+          "defenseT": 0,
+          "budgetLeft": 24,
+          "spawnT": 0,
+          "spawnIndex": 0
+        },
+        {
+          "powered": true,
+          "powering": false,
+          "progress": 1,
+          "hp": 760,
+          "defenseT": 0,
+          "budgetLeft": 40,
+          "spawnT": 0,
+          "spawnIndex": 0
+        },
+        {
+          "powered": true,
+          "powering": false,
+          "progress": 1,
+          "hp": 920,
+          "defenseT": 0,
+          "budgetLeft": 55,
+          "spawnT": 0,
+          "spawnIndex": 0
+        }
+      ],
+      "escort": {
+        "state": "dormant",
+        "hp": 260,
+        "routeIndex": 1,
+        "position": {
+          "x": 205,
+          "y": 600
+        },
+        "scanT": 0,
+        "ambushesLeft": 2,
+        "spawnT": 5,
+        "disableCount": 0,
+        "emergencyRepairT": 0
+      },
+      "surveyComplete": false,
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "lockdownDoors": null,
+      "turretFireT": 1.0666666666666669
+    }
+  }
+}

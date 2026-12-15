@@ -1,0 +1,61 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "r1-relay-pressure",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "551dff80232e8571c1cd42bc3f2b8367f49d879ab651298287bcf87fb002b1ee",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "native-multi-approach-attacks",
+      "pass": false,
+      "message": "The expression evaluated to a falsy value:\n\n  assert(r.endErrors.every(d=>d<12))\n"
+    }
+  ],
+  "data": {
+    "native-multi-approach-attacks": {
+      "first": "[{\"x\":191.1418070123307,\"y\":569.2597485145236},{\"x\":213.48528137423858,\"y\":566.5147186257615},{\"x\":209.94974746830584,\"y\":570.0502525316941}]",
+      "changes": 0,
+      "minPair": 1.7560409661514567,
+      "maxStep": 0.9697509694569233,
+      "inSolid": 0,
+      "last": [
+        {
+          "x": 190.43417430027398,
+          "y": 569.5082562286376
+        },
+        {
+          "x": 204.78231118217397,
+          "y": 568.2630229464515
+        },
+        {
+          "x": 191.71804276807572,
+          "y": 566.987676380867
+        }
+      ],
+      "samples": 140,
+      "attacks": [
+        7,
+        7,
+        8,
+        0
+      ],
+      "alive": [
+        true,
+        true,
+        true
+      ],
+      "endErrors": [
+        0.7500000927646046,
+        8.876838297598347,
+        18.487142260392986
+      ],
+      "phase": "DEFEND_R1"
+    }
+  },
+  "passed": false
+}

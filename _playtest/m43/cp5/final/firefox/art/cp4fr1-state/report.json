@@ -1,0 +1,314 @@
+{
+  "name": "firefox",
+  "baseline": false,
+  "tag": "cp4f",
+  "version": "159.0",
+  "sourceHashes": {
+    "html": "afc4fc49ab79cceb478ed97350591d402c65c2204878a6977cc5d5955bdfb13b",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "shield_campaign",
+      "pass": true
+    },
+    {
+      "key": "m1_to_m2",
+      "pass": true
+    },
+    {
+      "key": "m3_start",
+      "pass": true
+    },
+    {
+      "key": "m3_bay_idle",
+      "pass": true
+    },
+    {
+      "key": "turret2_inactive",
+      "pass": true
+    },
+    {
+      "key": "m3_stab_state",
+      "pass": true
+    },
+    {
+      "key": "m3_restore_mid_launch",
+      "pass": true
+    },
+    {
+      "key": "m3_deploy",
+      "pass": true
+    },
+    {
+      "key": "m3_launch_areas",
+      "pass": true
+    },
+    {
+      "key": "turret2_unrestored_idle",
+      "pass": true
+    },
+    {
+      "key": "turret2_restored_fires",
+      "pass": true
+    },
+    {
+      "key": "m4_start",
+      "pass": true
+    },
+    {
+      "key": "m4_deploy",
+      "pass": true
+    },
+    {
+      "key": "m4_restore",
+      "pass": true
+    },
+    {
+      "key": "shield_m4",
+      "pass": true
+    },
+    {
+      "key": "shield_endless",
+      "pass": true
+    }
+  ],
+  "data": {
+    "shield_campaign": {
+      "commander": {
+        "max": 56,
+        "shield": 56
+      },
+      "squad": [
+        {
+          "max": 60,
+          "shield": 60
+        },
+        {
+          "max": 50,
+          "shield": 50
+        },
+        {
+          "max": 54,
+          "shield": 54
+        }
+      ],
+      "table": {
+        "COMMANDER": 56,
+        "ROOK": 60,
+        "VEX": 50,
+        "KADE": 54
+      },
+      "regen": 20,
+      "mode": "campaign"
+    },
+    "m1_to_m2": {
+      "mission": "power_through",
+      "drones": [],
+      "total": 0
+    },
+    "m3_start": {
+      "mission": "sample_zero",
+      "phase": "M3_ENTER_LAB"
+    },
+    "m3_bay_idle": {
+      "slots": 12,
+      "m4slots": 4,
+      "hasShutter": false
+    },
+    "turret2_inactive": {
+      "t1": {
+        "active": false,
+        "reason": "inactive",
+        "scan": null,
+        "shots": 0,
+        "cooldown": 0,
+        "target": null,
+        "muzzle": [
+          0,
+          0,
+          0
+        ],
+        "lastShot": null
+      },
+      "t2": {
+        "active": false,
+        "reason": "inactive",
+        "shots": 0,
+        "target": null,
+        "pos": [
+          372,
+          764
+        ],
+        "hp": 120,
+        "destroyed": false
+      }
+    },
+    "m3_stab_state": {
+      "phase": "M3_STABILIZE",
+      "enc": "defence"
+    },
+    "m3_restore_mid_launch": {
+      "before": 4,
+      "launching": 2,
+      "after": 3,
+      "stuck": 0
+    },
+    "m3_deploy": {
+      "maxLive": 4,
+      "maxLaunching": 2,
+      "limits": [
+        4,
+        5,
+        6
+      ],
+      "drones": 3,
+      "outside": 0,
+      "inRoomIdle": 0
+    },
+    "m3_launch_areas": {
+      "areas": [
+        "south",
+        "southEast"
+      ]
+    },
+    "turret2_unrestored_idle": {
+      "hp": 988.2050757780605,
+      "t2": {
+        "active": false,
+        "reason": "inactive",
+        "shots": 0,
+        "target": null,
+        "pos": [
+          372,
+          764
+        ],
+        "hp": 120,
+        "destroyed": false
+      }
+    },
+    "turret2_restored_fires": {
+      "hp": 917.7155954493633,
+      "t2": {
+        "active": true,
+        "reason": "cooldown",
+        "shots": 1,
+        "target": "drone",
+        "pos": [
+          372,
+          764
+        ],
+        "hp": 120,
+        "destroyed": false
+      },
+      "t1": {
+        "active": true,
+        "reason": "occluded",
+        "scan": {
+          "inRange": 1,
+          "outOfRange": 0,
+          "occluded": 1
+        },
+        "shots": 0,
+        "cooldown": 0,
+        "target": null,
+        "muzzle": [
+          0,
+          0,
+          0
+        ],
+        "lastShot": null
+      }
+    },
+    "m4_start": {
+      "mission": "break_contact",
+      "phase": "M4_BREAK_CONTACT",
+      "enemies": [],
+      "unburrowing": 0
+    },
+    "m4_deploy": {
+      "m4maxLaunching": 4,
+      "m4firstWave": {
+        "launching": 4,
+        "units": [
+          "m4n",
+          "m4n",
+          "m4s",
+          "m4s"
+        ]
+      },
+      "m4max": 4,
+      "launched": 4,
+      "world": 4,
+      "live": 0,
+      "limit": 4,
+      "total": 4
+    },
+    "m4_restore": {
+      "launchedBefore": 4,
+      "worldAfter": 4,
+      "dronesBefore": 0,
+      "dronesAfter": 0,
+      "creatures": 0
+    },
+    "shield_m4": {
+      "commander": {
+        "max": 56,
+        "shield": 56
+      },
+      "squad": [
+        {
+          "max": 60,
+          "shield": 60
+        },
+        {
+          "max": 50,
+          "shield": 50
+        },
+        {
+          "max": 54,
+          "shield": 54
+        }
+      ],
+      "table": {
+        "COMMANDER": 56,
+        "ROOK": 60,
+        "VEX": 50,
+        "KADE": 54
+      },
+      "regen": 20,
+      "mode": "campaign"
+    },
+    "shield_endless": {
+      "commander": {
+        "max": 100,
+        "shield": 100
+      },
+      "squad": [
+        {
+          "max": 104,
+          "shield": 104
+        },
+        {
+          "max": 80,
+          "shield": 80
+        },
+        {
+          "max": 88,
+          "shield": 88
+        }
+      ],
+      "table": {
+        "COMMANDER": 56,
+        "ROOK": 60,
+        "VEX": 50,
+        "KADE": 54
+      },
+      "regen": 20,
+      "mode": "endless"
+    }
+  },
+  "passed": true
+}

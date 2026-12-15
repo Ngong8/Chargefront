@@ -1,0 +1,14 @@
+WAVE-SWEEP edge after {"table":[{"wave":1,"planHasBoss":false,"elites":0,"roarsAtWaveStart":0,"roarsTotal":0,"spawnedBoss":0,"budgetLeft":0,"bossesAlive":0},{"wave":2,"planHasBoss":false,"elites":0,"roarsAtWaveStart":0,"roarsTotal":0,"spawnedBoss":0,"budgetLeft":0,"bossesAlive":0},{"wave":3,"planHasBoss":false,"elites":0,"roarsAtWaveStart":0,"roarsTotal":0,"spawnedBoss":0,"budgetLeft":0,"bossesAlive":0},{"wave":4,"planHasBoss":false,"elites":5,"roarsAtWaveStart":0,"roarsTotal":0,"spawnedBoss":0,"budgetLeft":0,"bossesAlive":0},{"wave":5,"planHasBoss":false,"elites":7,"roarsAtWaveStart":0,"roarsTotal":0,"spawnedBoss":0,"budgetLeft":0,"bossesAlive":0},{"wave":6,"planHasBoss":false,"elites":3,"roarsAtWaveStart":0,"ro
+CHECK PASS wave-sweep
+REQUESTS edge after {"log":[{"key":"bossRoar","wave":8,"t":7350,"vol":0.75,"bossAlive":1,"waveT":6,"admittedBefore":1,"admittedAfter":2},{"key":"bossRoar","wave":16,"t":7481,"vol":0.75,"bossAlive":1,"waveT":6,"admittedBefore":3,"admittedAfter":4}]}
+RECEIPTS edge after {"log":[{"key":"bossRoar","wave":8,"t":7350,"vol":0.75,"bossAlive":1,"waveT":6,"admittedBefore":1,"admittedAfter":2},{"key":"bossRoar","wave":16,"t":7481,"vol":0.75,"bossAlive":1,"waveT":6,"admittedBefore":3,"admittedAfter":4}],"helper":[{"context":"endless_spawn","wave":8,"actor":134,"t":7350,"admitted":true},{"context":"endless_spawn","wave":16,"actor":415,"t":7481,"admitted":true}]}
+CHECK PASS receipts
+ALIVE-DEATH-LATER-BOSS edge after {"w8":{"wave":8,"planHasBoss":true,"elites":8,"roarsAtWaveStart":0,"roarsTotal":1,"spawnedBoss":1,"budgetLeft":0,"bossesAlive":1},"aliveAcross":[{"wave":9,"roarsTotal":0,"bossesAlive":1},{"wave":10,"roarsTotal":0,"bossesAlive":1},{"wave":11,"roarsTotal":0,"bossesAlive":1}],"logBeforeOthers":1,"logAfterAlive":1,"w12":{"wave":12,"planHasBoss":false,"elites":8,"roarsAtWaveStart":0,"roarsTotal":0,"spawnedBoss":0,"budgetLeft":0,"bossesAlive":0},"w16":{"wave":16,"planHasBoss":true,"elites":23,"roarsAtWaveStart":0,"roarsTotal":1,"spawnedBoss":1,"budgetLeft":0,"bossesAlive":1},"total":2}
+CHECK PASS alive-death-later-boss
+CONTINUE-BOUNDARY edge after {"resumeStart":0,"resumed":{"boss":1,"roars":1}}
+CHECK PASS continue-boundary
+RESTORE-EXISTING-BOSS edge after {"boss":true,"requests":0,"receipts":0,"hp":2000}
+CHECK PASS restore-existing-boss
+AUDIO-UNAVAILABLE edge after {"boss":1,"requestsWhileUnavailable":1,"requestsAfterAvailable":1,"receipt":{"context":"endless_spawn","wave":8,"actor":6,"t":18414,"admitted":false}}
+CHECK PASS audio-unavailable
+PASS CP4-D browser edge after r2-endless

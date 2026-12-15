@@ -1,0 +1,493 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "r3r-gates",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "0e2da6e16e62b8965b4dcf2a4e29b25025e82d7894a0b6f99aa356b917aa7287",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "availability",
+      "pass": true
+    },
+    {
+      "key": "blocked-before-wave",
+      "pass": true
+    },
+    {
+      "key": "prices",
+      "pass": true
+    },
+    {
+      "key": "featured-card",
+      "pass": true
+    },
+    {
+      "key": "continue-gates",
+      "pass": true
+    },
+    {
+      "key": "fourth-and-retry",
+      "pass": true
+    },
+    {
+      "key": "wave-gated-upgrades",
+      "pass": true
+    },
+    {
+      "key": "upgrade-wave-edges",
+      "pass": true
+    }
+  ],
+  "data": {
+    "availability": {
+      "avail": [
+        {
+          "count": 0,
+          "wave": 9,
+          "buyable": false,
+          "nextUnlock": 10
+        },
+        {
+          "count": 0,
+          "wave": 10,
+          "buyable": true,
+          "nextUnlock": 15
+        },
+        {
+          "count": 1,
+          "wave": 17,
+          "buyable": false,
+          "nextUnlock": 18
+        },
+        {
+          "count": 1,
+          "wave": 18,
+          "buyable": true,
+          "nextUnlock": 19
+        },
+        {
+          "count": 2,
+          "wave": 29,
+          "buyable": false,
+          "nextUnlock": 30
+        },
+        {
+          "count": 2,
+          "wave": 30,
+          "buyable": true,
+          "nextUnlock": null
+        }
+      ]
+    },
+    "blocked-before-wave": {
+      "blocked": [
+        {
+          "count": 0,
+          "wave": 9,
+          "before": {
+            "s": 500,
+            "p": 50,
+            "n": 0
+          },
+          "after": {
+            "s": 500,
+            "p": 50,
+            "n": 0
+          },
+          "toast": "RELAY TURRET is locked until wave 10"
+        },
+        {
+          "count": 1,
+          "wave": 17,
+          "before": {
+            "s": 500,
+            "p": 50,
+            "n": 1
+          },
+          "after": {
+            "s": 500,
+            "p": 50,
+            "n": 1
+          },
+          "toast": "RELAY TURRET is locked until wave 18"
+        },
+        {
+          "count": 2,
+          "wave": 29,
+          "before": {
+            "s": 500,
+            "p": 50,
+            "n": 2
+          },
+          "after": {
+            "s": 500,
+            "p": 50,
+            "n": 2
+          },
+          "toast": "RELAY TURRET is locked until wave 30"
+        }
+      ]
+    },
+    "prices": {
+      "buys": [
+        {
+          "count": 0,
+          "wave": 10,
+          "need": [
+            24,
+            0
+          ],
+          "noScrap": {
+            "before": {
+              "s": 23,
+              "p": 50,
+              "n": 0
+            },
+            "after": {
+              "s": 23,
+              "p": 50,
+              "n": 0
+            },
+            "toast": "Need 24 scrap"
+          },
+          "noCell": null,
+          "ok": {
+            "before": {
+              "s": 24,
+              "p": 0,
+              "n": 0
+            },
+            "after": {
+              "s": 0,
+              "p": 0,
+              "n": 1
+            },
+            "toast": "RELAY TURRET 1/3 DEPLOYED"
+          }
+        },
+        {
+          "count": 1,
+          "wave": 18,
+          "need": [
+            50,
+            3
+          ],
+          "noScrap": {
+            "before": {
+              "s": 49,
+              "p": 50,
+              "n": 1
+            },
+            "after": {
+              "s": 49,
+              "p": 50,
+              "n": 1
+            },
+            "toast": "Need 50 scrap"
+          },
+          "noCell": {
+            "before": {
+              "s": 500,
+              "p": 2,
+              "n": 1
+            },
+            "after": {
+              "s": 500,
+              "p": 2,
+              "n": 1
+            },
+            "toast": "Need 3 power cells"
+          },
+          "ok": {
+            "before": {
+              "s": 50,
+              "p": 3,
+              "n": 1
+            },
+            "after": {
+              "s": 0,
+              "p": 0,
+              "n": 2
+            },
+            "toast": "RELAY TURRET 2/3 DEPLOYED"
+          }
+        },
+        {
+          "count": 2,
+          "wave": 30,
+          "need": [
+            80,
+            5
+          ],
+          "noScrap": {
+            "before": {
+              "s": 79,
+              "p": 50,
+              "n": 2
+            },
+            "after": {
+              "s": 79,
+              "p": 50,
+              "n": 2
+            },
+            "toast": "Need 80 scrap"
+          },
+          "noCell": {
+            "before": {
+              "s": 500,
+              "p": 4,
+              "n": 2
+            },
+            "after": {
+              "s": 500,
+              "p": 4,
+              "n": 2
+            },
+            "toast": "Need 5 power cells"
+          },
+          "ok": {
+            "before": {
+              "s": 80,
+              "p": 5,
+              "n": 2
+            },
+            "after": {
+              "s": 0,
+              "p": 0,
+              "n": 3
+            },
+            "toast": "RELAY TURRET 3/3 DEPLOYED — MAX"
+          }
+        }
+      ]
+    },
+    "featured-card": {
+      "feat": [
+        {
+          "wave": 10,
+          "n": 0,
+          "hits": 200,
+          "total": 200,
+          "sizes": [
+            3
+          ],
+          "buyable": true
+        },
+        {
+          "wave": 15,
+          "n": 1,
+          "hits": 0,
+          "total": 200,
+          "sizes": [
+            3
+          ],
+          "buyable": false
+        },
+        {
+          "wave": 18,
+          "n": 1,
+          "hits": 200,
+          "total": 200,
+          "sizes": [
+            3
+          ],
+          "buyable": true
+        },
+        {
+          "wave": 25,
+          "n": 2,
+          "hits": 0,
+          "total": 200,
+          "sizes": [
+            3
+          ],
+          "buyable": false
+        },
+        {
+          "wave": 30,
+          "n": 2,
+          "hits": 200,
+          "total": 200,
+          "sizes": [
+            3
+          ],
+          "buyable": true
+        },
+        {
+          "wave": 40,
+          "n": 3,
+          "hits": 0,
+          "total": 200,
+          "sizes": [
+            3
+          ],
+          "buyable": false
+        },
+        {
+          "wave": 9,
+          "n": 0,
+          "hits": 0,
+          "total": 200,
+          "sizes": [
+            3
+          ],
+          "buyable": false
+        }
+      ]
+    },
+    "continue-gates": {
+      "conts": [
+        {
+          "count": 1,
+          "wave": 17,
+          "restored": {
+            "turrets": 1,
+            "wave": 17,
+            "offers": [
+              "r_dmg"
+            ],
+            "buyable": false
+          }
+        },
+        {
+          "count": 1,
+          "wave": 18,
+          "restored": {
+            "turrets": 1,
+            "wave": 18,
+            "offers": [
+              "r_turret",
+              "r_dmg"
+            ],
+            "buyable": true
+          }
+        },
+        {
+          "count": 2,
+          "wave": 29,
+          "restored": {
+            "turrets": 2,
+            "wave": 29,
+            "offers": [
+              "r_dmg"
+            ],
+            "buyable": false
+          }
+        },
+        {
+          "count": 2,
+          "wave": 30,
+          "restored": {
+            "turrets": 2,
+            "wave": 30,
+            "offers": [
+              "r_turret",
+              "r_dmg"
+            ],
+            "buyable": true
+          }
+        }
+      ]
+    },
+    "fourth-and-retry": {
+      "fourth": {
+        "before": {
+          "s": 999,
+          "p": 99,
+          "n": 3
+        },
+        "after": {
+          "s": 999,
+          "p": 99,
+          "n": 3
+        },
+        "toast": "RELAY TURRETS — MAX DEPLOYED"
+      },
+      "afterRetry": {
+        "turrets": 0,
+        "wave": 0,
+        "buyable": false
+      },
+      "priceRetry": "24 SCRAP"
+    },
+    "wave-gated-upgrades": {
+      "byWave": {
+        "1": 9,
+        "5": 19,
+        "9": 21,
+        "10": 32,
+        "15": 33,
+        "18": 36,
+        "20": 37,
+        "25": 37,
+        "30": 37,
+        "34": 37,
+        "40": 37
+      }
+    },
+    "upgrade-wave-edges": {
+      "edges": [
+        {
+          "id": "r_gren",
+          "before": false,
+          "at": true,
+          "first": 5
+        },
+        {
+          "id": "r_scmag",
+          "before": false,
+          "at": false,
+          "first": 8
+        },
+        {
+          "id": "r_arcmag",
+          "before": false,
+          "at": true,
+          "first": 8
+        },
+        {
+          "id": "r_pxmag",
+          "before": false,
+          "at": true,
+          "first": 8
+        },
+        {
+          "id": "r_arcchain",
+          "before": false,
+          "at": true,
+          "first": 16
+        },
+        {
+          "id": "r_arcrange",
+          "before": false,
+          "at": true,
+          "first": 17
+        },
+        {
+          "id": "r_pxblast",
+          "before": false,
+          "at": true,
+          "first": 17
+        },
+        {
+          "id": "r_esgblast",
+          "before": false,
+          "at": true,
+          "first": 15
+        },
+        {
+          "id": "r_esgdur",
+          "before": false,
+          "at": true,
+          "first": 19
+        }
+      ]
+    }
+  },
+  "passed": true
+}

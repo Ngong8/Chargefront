@@ -1,0 +1,1014 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "r3r-ammo",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "afc4fc49ab79cceb478ed97350591d402c65c2204878a6977cc5d5955bdfb13b",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "campaign",
+      "pass": true
+    },
+    {
+      "key": "wall",
+      "pass": true
+    },
+    {
+      "key": "endless",
+      "pass": true
+    },
+    {
+      "key": "endless-plasma-squad",
+      "pass": true
+    },
+    {
+      "key": "continue",
+      "pass": true
+    },
+    {
+      "key": "h-key",
+      "pass": true
+    }
+  ],
+  "data": {
+    "campaign": {
+      "detection": {
+        "cart": 3,
+        "res": [
+          0,
+          2,
+          0
+        ],
+        "mag": [
+          0,
+          0,
+          0
+        ],
+        "alert": {
+          "lines": [
+            "ROOK — OUT OF AMMO"
+          ],
+          "prompt": null
+        },
+        "toast": "SQUAD: HOLD POSITION",
+        "pos": [
+          3,
+          20,
+          25
+        ]
+      },
+      "multiple": {
+        "cart": 3,
+        "res": [
+          0,
+          0,
+          0
+        ],
+        "mag": [
+          0,
+          0,
+          0
+        ],
+        "alert": {
+          "lines": [
+            "ROOK — OUT OF AMMO",
+            "VEX — OUT OF AMMO",
+            "KADE — OUT OF AMMO"
+          ],
+          "prompt": null
+        },
+        "toast": "SQUAD: HOLD POSITION",
+        "pos": [
+          3,
+          4,
+          30
+        ]
+      },
+      "boundary": {
+        "5": {
+          "before": {
+            "cart": 3,
+            "res": [
+              0,
+              5,
+              5
+            ]
+          },
+          "after": {
+            "cart": 2,
+            "res": [
+              1,
+              5,
+              5
+            ]
+          },
+          "dist": 5
+        },
+        "4.9": {
+          "before": {
+            "cart": 3,
+            "res": [
+              0,
+              5,
+              5
+            ]
+          },
+          "after": {
+            "cart": 2,
+            "res": [
+              1,
+              5,
+              5
+            ]
+          },
+          "dist": 4.9
+        },
+        "5.1": {
+          "before": {
+            "cart": 3,
+            "res": [
+              0,
+              5,
+              5
+            ]
+          },
+          "after": {
+            "cart": 3,
+            "res": [
+              0,
+              5,
+              5
+            ]
+          },
+          "dist": 5.1
+        }
+      },
+      "onlyDistant": {
+        "cart": 3,
+        "res": [
+          0,
+          1,
+          0
+        ],
+        "mag": [
+          0,
+          0,
+          0
+        ],
+        "alert": {
+          "lines": [
+            "ROOK — OUT OF AMMO",
+            "KADE — OUT OF AMMO"
+          ],
+          "prompt": null
+        },
+        "toast": "No squadmate within 5 m",
+        "pos": [
+          12,
+          40,
+          55
+        ]
+      },
+      "nearAndFar": {
+        "cart": 2,
+        "res": [
+          2,
+          0,
+          0
+        ],
+        "mag": [
+          0,
+          0,
+          0
+        ],
+        "alert": {
+          "lines": [
+            "VEX — OUT OF AMMO",
+            "KADE — OUT OF AMMO"
+          ],
+          "prompt": null
+        },
+        "toast": "Gave 1 cartridge to ROOK",
+        "pos": [
+          4,
+          30,
+          35
+        ]
+      },
+      "aimedFar": {
+        "cart": 3,
+        "res": [
+          0,
+          4,
+          0
+        ],
+        "mag": [
+          0,
+          4,
+          0
+        ],
+        "alert": {
+          "lines": [
+            "ROOK — OUT OF AMMO",
+            "KADE — OUT OF AMMO"
+          ],
+          "prompt": null
+        },
+        "toast": "Squad reserves are full",
+        "pos": [
+          8,
+          2,
+          45
+        ]
+      },
+      "promptAimed": {
+        "name": "ROOK",
+        "index": 0,
+        "sx": 640,
+        "sy": 409.0471945897905
+      },
+      "promptUnaimed": {
+        "cart": 3,
+        "res": [
+          0,
+          5,
+          5
+        ],
+        "mag": [
+          0,
+          5,
+          5
+        ],
+        "alert": {
+          "lines": [
+            "ROOK — OUT OF AMMO"
+          ],
+          "prompt": "[T] GIVE CARTRIDGE TO ROOK"
+        },
+        "toast": "SQUAD: HOLD POSITION",
+        "pos": [
+          3,
+          40,
+          41
+        ]
+      },
+      "aimedGive": {
+        "cart": 2,
+        "res": [
+          1,
+          5,
+          5
+        ],
+        "mag": [
+          0,
+          5,
+          5
+        ],
+        "alert": null,
+        "toast": "Gave 1 cartridge to ROOK",
+        "pos": [
+          3,
+          40,
+          41
+        ]
+      },
+      "downed": {
+        "cart": 3,
+        "res": [
+          0,
+          5,
+          5
+        ],
+        "mag": [
+          0,
+          5,
+          5
+        ],
+        "alert": null,
+        "toast": "ROOK is DOWN",
+        "pos": [
+          3,
+          40,
+          41
+        ]
+      },
+      "noCart": {
+        "cart": 0,
+        "res": [
+          0,
+          5,
+          5
+        ],
+        "mag": [
+          0,
+          5,
+          5
+        ],
+        "alert": {
+          "lines": [
+            "ROOK — OUT OF AMMO"
+          ],
+          "prompt": null
+        },
+        "toast": "SQUAD: HOLD POSITION",
+        "pos": [
+          3,
+          40,
+          41
+        ]
+      },
+      "noCartT": {
+        "cart": 0,
+        "res": [
+          0,
+          5,
+          5
+        ],
+        "mag": [
+          0,
+          5,
+          5
+        ],
+        "alert": {
+          "lines": [
+            "ROOK — OUT OF AMMO"
+          ],
+          "prompt": null
+        },
+        "toast": "No reserve cartridges to give",
+        "pos": [
+          3,
+          40,
+          41
+        ]
+      }
+    },
+    "wall": {
+      "d": 5,
+      "blocked": true,
+      "cart": 3,
+      "res": [
+        0,
+        0,
+        0
+      ]
+    },
+    "endless": {
+      "detection": {
+        "cart": 3,
+        "res": [
+          0,
+          2,
+          0
+        ],
+        "mag": [
+          0,
+          0,
+          0
+        ],
+        "alert": {
+          "lines": [
+            "ROOK — OUT OF AMMO"
+          ],
+          "prompt": null
+        },
+        "toast": "SQUAD: HOLD POSITION",
+        "pos": [
+          3,
+          20,
+          25
+        ]
+      },
+      "multiple": {
+        "cart": 3,
+        "res": [
+          0,
+          0,
+          0
+        ],
+        "mag": [
+          0,
+          0,
+          0
+        ],
+        "alert": {
+          "lines": [
+            "ROOK — OUT OF AMMO",
+            "VEX — OUT OF AMMO",
+            "KADE — OUT OF AMMO"
+          ],
+          "prompt": null
+        },
+        "toast": "SQUAD: HOLD POSITION",
+        "pos": [
+          3,
+          4,
+          30
+        ]
+      },
+      "boundary": {
+        "5": {
+          "before": {
+            "cart": 3,
+            "res": [
+              0,
+              5,
+              5
+            ]
+          },
+          "after": {
+            "cart": 2,
+            "res": [
+              1,
+              5,
+              5
+            ]
+          },
+          "dist": 5
+        },
+        "4.9": {
+          "before": {
+            "cart": 3,
+            "res": [
+              0,
+              5,
+              5
+            ]
+          },
+          "after": {
+            "cart": 2,
+            "res": [
+              1,
+              5,
+              5
+            ]
+          },
+          "dist": 4.9
+        },
+        "5.1": {
+          "before": {
+            "cart": 3,
+            "res": [
+              0,
+              5,
+              5
+            ]
+          },
+          "after": {
+            "cart": 3,
+            "res": [
+              0,
+              5,
+              5
+            ]
+          },
+          "dist": 5.1
+        }
+      },
+      "onlyDistant": {
+        "cart": 3,
+        "res": [
+          0,
+          1,
+          0
+        ],
+        "mag": [
+          0,
+          0,
+          0
+        ],
+        "alert": {
+          "lines": [
+            "ROOK — OUT OF AMMO",
+            "KADE — OUT OF AMMO"
+          ],
+          "prompt": null
+        },
+        "toast": "No squadmate within 5 m",
+        "pos": [
+          12,
+          40,
+          55
+        ]
+      },
+      "nearAndFar": {
+        "cart": 2,
+        "res": [
+          2,
+          0,
+          0
+        ],
+        "mag": [
+          0,
+          0,
+          0
+        ],
+        "alert": {
+          "lines": [
+            "VEX — OUT OF AMMO",
+            "KADE — OUT OF AMMO"
+          ],
+          "prompt": null
+        },
+        "toast": "Gave 1 cartridge to ROOK",
+        "pos": [
+          4,
+          30,
+          35
+        ]
+      },
+      "aimedFar": {
+        "cart": 3,
+        "res": [
+          0,
+          4,
+          0
+        ],
+        "mag": [
+          0,
+          4,
+          0
+        ],
+        "alert": {
+          "lines": [
+            "ROOK — OUT OF AMMO",
+            "KADE — OUT OF AMMO"
+          ],
+          "prompt": null
+        },
+        "toast": "Squad reserves are full",
+        "pos": [
+          8,
+          2,
+          45
+        ]
+      },
+      "promptAimed": {
+        "name": "ROOK",
+        "index": 0,
+        "sx": 640,
+        "sy": 412.7588930915257
+      },
+      "promptUnaimed": {
+        "cart": 3,
+        "res": [
+          0,
+          5,
+          5
+        ],
+        "mag": [
+          0,
+          5,
+          5
+        ],
+        "alert": {
+          "lines": [
+            "ROOK — OUT OF AMMO"
+          ],
+          "prompt": "[T] GIVE CARTRIDGE TO ROOK"
+        },
+        "toast": "SQUAD: HOLD POSITION",
+        "pos": [
+          3,
+          40,
+          41
+        ]
+      },
+      "aimedGive": {
+        "cart": 2,
+        "res": [
+          1,
+          5,
+          5
+        ],
+        "mag": [
+          0,
+          5,
+          5
+        ],
+        "alert": null,
+        "toast": "Gave 1 cartridge to ROOK",
+        "pos": [
+          3,
+          40,
+          41
+        ]
+      },
+      "downed": {
+        "cart": 3,
+        "res": [
+          0,
+          5,
+          5
+        ],
+        "mag": [
+          0,
+          5,
+          5
+        ],
+        "alert": null,
+        "toast": "ROOK is DOWN",
+        "pos": [
+          3,
+          40,
+          41
+        ]
+      },
+      "noCart": {
+        "cart": 0,
+        "res": [
+          0,
+          5,
+          5
+        ],
+        "mag": [
+          0,
+          5,
+          5
+        ],
+        "alert": {
+          "lines": [
+            "ROOK — OUT OF AMMO"
+          ],
+          "prompt": null
+        },
+        "toast": "SQUAD: HOLD POSITION",
+        "pos": [
+          3,
+          40,
+          41
+        ]
+      },
+      "noCartT": {
+        "cart": 0,
+        "res": [
+          0,
+          5,
+          5
+        ],
+        "mag": [
+          0,
+          5,
+          5
+        ],
+        "alert": {
+          "lines": [
+            "ROOK — OUT OF AMMO"
+          ],
+          "prompt": null
+        },
+        "toast": "No reserve cartridges to give",
+        "pos": [
+          3,
+          40,
+          41
+        ]
+      }
+    },
+    "endless-plasma-squad": {
+      "detection": {
+        "cart": 3,
+        "res": [
+          0,
+          2,
+          0
+        ],
+        "mag": [
+          0,
+          0,
+          0
+        ],
+        "alert": {
+          "lines": [
+            "ROOK — OUT OF AMMO"
+          ],
+          "prompt": null
+        },
+        "toast": "SQUAD: HOLD POSITION",
+        "pos": [
+          3,
+          20,
+          25
+        ]
+      },
+      "multiple": {
+        "cart": 3,
+        "res": [
+          0,
+          0,
+          0
+        ],
+        "mag": [
+          0,
+          0,
+          0
+        ],
+        "alert": {
+          "lines": [
+            "ROOK — OUT OF AMMO",
+            "VEX — OUT OF AMMO",
+            "KADE — OUT OF AMMO"
+          ],
+          "prompt": null
+        },
+        "toast": "SQUAD: HOLD POSITION",
+        "pos": [
+          3,
+          4,
+          30
+        ]
+      },
+      "boundary": {
+        "5": {
+          "before": {
+            "cart": 3,
+            "res": [
+              0,
+              5,
+              5
+            ]
+          },
+          "after": {
+            "cart": 2,
+            "res": [
+              1,
+              5,
+              5
+            ]
+          },
+          "dist": 5
+        },
+        "4.9": {
+          "before": {
+            "cart": 3,
+            "res": [
+              0,
+              5,
+              5
+            ]
+          },
+          "after": {
+            "cart": 2,
+            "res": [
+              1,
+              5,
+              5
+            ]
+          },
+          "dist": 4.9
+        },
+        "5.1": {
+          "before": {
+            "cart": 3,
+            "res": [
+              0,
+              5,
+              5
+            ]
+          },
+          "after": {
+            "cart": 3,
+            "res": [
+              0,
+              5,
+              5
+            ]
+          },
+          "dist": 5.1
+        }
+      },
+      "onlyDistant": {
+        "cart": 3,
+        "res": [
+          0,
+          1,
+          0
+        ],
+        "mag": [
+          0,
+          0,
+          0
+        ],
+        "alert": {
+          "lines": [
+            "ROOK — OUT OF AMMO",
+            "KADE — OUT OF AMMO"
+          ],
+          "prompt": null
+        },
+        "toast": "No squadmate within 5 m",
+        "pos": [
+          12,
+          40,
+          55
+        ]
+      },
+      "nearAndFar": {
+        "cart": 2,
+        "res": [
+          2,
+          0,
+          0
+        ],
+        "mag": [
+          0,
+          0,
+          0
+        ],
+        "alert": {
+          "lines": [
+            "VEX — OUT OF AMMO",
+            "KADE — OUT OF AMMO"
+          ],
+          "prompt": null
+        },
+        "toast": "Gave 1 cartridge to ROOK",
+        "pos": [
+          4,
+          30,
+          35
+        ]
+      },
+      "aimedFar": {
+        "cart": 3,
+        "res": [
+          0,
+          4,
+          0
+        ],
+        "mag": [
+          0,
+          4,
+          0
+        ],
+        "alert": {
+          "lines": [
+            "ROOK — OUT OF AMMO",
+            "KADE — OUT OF AMMO"
+          ],
+          "prompt": null
+        },
+        "toast": "Squad reserves are full",
+        "pos": [
+          8,
+          2,
+          45
+        ]
+      },
+      "promptAimed": {
+        "name": "ROOK",
+        "index": 0,
+        "sx": 640,
+        "sy": 412.7588930915257
+      },
+      "promptUnaimed": {
+        "cart": 3,
+        "res": [
+          0,
+          5,
+          5
+        ],
+        "mag": [
+          0,
+          5,
+          5
+        ],
+        "alert": {
+          "lines": [
+            "ROOK — OUT OF AMMO"
+          ],
+          "prompt": "[T] GIVE CARTRIDGE TO ROOK"
+        },
+        "toast": "SQUAD: HOLD POSITION",
+        "pos": [
+          3,
+          40,
+          41
+        ]
+      },
+      "aimedGive": {
+        "cart": 2,
+        "res": [
+          1,
+          5,
+          5
+        ],
+        "mag": [
+          0,
+          5,
+          5
+        ],
+        "alert": null,
+        "toast": "Gave 1 cartridge to ROOK",
+        "pos": [
+          3,
+          40,
+          41
+        ]
+      },
+      "downed": {
+        "cart": 3,
+        "res": [
+          0,
+          5,
+          5
+        ],
+        "mag": [
+          0,
+          5,
+          5
+        ],
+        "alert": null,
+        "toast": "ROOK is DOWN",
+        "pos": [
+          3,
+          40,
+          41
+        ]
+      },
+      "noCart": {
+        "cart": 0,
+        "res": [
+          0,
+          5,
+          5
+        ],
+        "mag": [
+          0,
+          5,
+          5
+        ],
+        "alert": {
+          "lines": [
+            "ROOK — OUT OF AMMO"
+          ],
+          "prompt": null
+        },
+        "toast": "SQUAD: HOLD POSITION",
+        "pos": [
+          3,
+          40,
+          41
+        ]
+      },
+      "noCartT": {
+        "cart": 0,
+        "res": [
+          0,
+          5,
+          5
+        ],
+        "mag": [
+          0,
+          5,
+          5
+        ],
+        "alert": {
+          "lines": [
+            "ROOK — OUT OF AMMO"
+          ],
+          "prompt": null
+        },
+        "toast": "No reserve cartridges to give",
+        "pos": [
+          3,
+          40,
+          41
+        ]
+      }
+    },
+    "continue": {
+      "mag": [
+        0,
+        0,
+        3
+      ],
+      "res": [
+        0,
+        2,
+        0
+      ],
+      "alert": {
+        "lines": [
+          "ROOK — OUT OF AMMO"
+        ],
+        "prompt": null
+      }
+    },
+    "h-key": {
+      "heal": {
+        "aimed": true
+      },
+      "healed": {
+        "hp": 100,
+        "medkits": 1
+      }
+    }
+  },
+  "passed": true
+}

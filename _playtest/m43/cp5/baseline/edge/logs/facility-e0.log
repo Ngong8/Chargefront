@@ -1,0 +1,21 @@
+E0 edge disabled {"mission":"sample_zero","phase":"M3_OVERRIDE","shots":0,"portal":{"id":"lab_security","locked":false,"forceOpen":false,"openT":0,"disabled":false,"visible":true}}
+E0 edge activated-firing-before-emergency {"mission":"sample_zero","phase":"M3_OVERRIDE","shots":3,"portal":{"id":"lab_security","locked":false,"forceOpen":false,"openT":0,"disabled":false,"visible":true}}
+E0 edge firing-cooldown-restored {"mission":"sample_zero","phase":"M3_OVERRIDE","shots":3,"portal":{"id":"lab_security","locked":false,"forceOpen":false,"openT":0,"disabled":false,"visible":true}}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(Math.abs((await state('firing-cooldown-restored')).turret.fireT-report.fireBoundary.mission.turretFireT)<1e-9)
+
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/facility-e0.mjs:20:218 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

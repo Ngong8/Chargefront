@@ -1,0 +1,4431 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "cp4mr2-ui",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "551dff80232e8571c1cd42bc3f2b8367f49d879ab651298287bcf87fb002b1ee",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "Main menu typography",
+      "pass": true
+    },
+    {
+      "key": "Guide",
+      "pass": true
+    },
+    {
+      "key": "Guide narrow scroll",
+      "pass": true
+    },
+    {
+      "key": "Credits",
+      "pass": true
+    },
+    {
+      "key": "Campaign revives",
+      "pass": true
+    },
+    {
+      "key": "Campaign restart",
+      "pass": true
+    },
+    {
+      "key": "Campaign typography",
+      "pass": true
+    },
+    {
+      "key": "HUD 960",
+      "pass": true
+    },
+    {
+      "key": "Waypoints 960",
+      "pass": true
+    },
+    {
+      "key": "HUD 1280",
+      "pass": true
+    },
+    {
+      "key": "Waypoints 1280",
+      "pass": true
+    },
+    {
+      "key": "HUD 1366",
+      "pass": true
+    },
+    {
+      "key": "Waypoints 1366",
+      "pass": true
+    },
+    {
+      "key": "HUD 1920",
+      "pass": true
+    },
+    {
+      "key": "Waypoints 1920",
+      "pass": true
+    },
+    {
+      "key": "DNA 30",
+      "pass": true
+    },
+    {
+      "key": "DNA 50",
+      "pass": true
+    },
+    {
+      "key": "DNA 100",
+      "pass": true
+    },
+    {
+      "key": "Upgraded health and shield readout",
+      "pass": true
+    },
+    {
+      "key": "one below",
+      "pass": true
+    },
+    {
+      "key": "one injured among near-healthy",
+      "pass": true
+    },
+    {
+      "key": "exactly at thresholds",
+      "pass": true
+    },
+    {
+      "key": "no Medkit",
+      "pass": true
+    },
+    {
+      "key": "injured partner outside radius",
+      "pass": true
+    },
+    {
+      "key": "cooldown",
+      "pass": true
+    },
+    {
+      "key": "feedback rate limit",
+      "pass": true
+    },
+    {
+      "key": "Endless medic slot 1",
+      "pass": true
+    },
+    {
+      "key": "Endless medic slot 2",
+      "pass": true
+    },
+    {
+      "key": "Endless medic slot 3",
+      "pass": true
+    },
+    {
+      "key": "downed",
+      "pass": true
+    },
+    {
+      "key": "dead",
+      "pass": true
+    },
+    {
+      "key": "Commander pulse",
+      "pass": true
+    },
+    {
+      "key": "tier counts only operators in range",
+      "pass": true
+    },
+    {
+      "key": "Squad pulse at 21–24 m",
+      "pass": true
+    },
+    {
+      "key": "Commander pulse at 21–24 m",
+      "pass": true
+    },
+    {
+      "key": "autonomous gate and activation",
+      "pass": true
+    },
+    {
+      "key": "formation assist",
+      "pass": true
+    },
+    {
+      "key": "formation spread",
+      "pass": true
+    },
+    {
+      "key": "formation hold",
+      "pass": true
+    },
+    {
+      "key": "formation defend",
+      "pass": true
+    },
+    {
+      "key": "Endless upgraded revives and Medkit",
+      "pass": true
+    },
+    {
+      "key": "Endless restart",
+      "pass": true
+    },
+    {
+      "key": "Endless typography",
+      "pass": true
+    }
+  ],
+  "data": {
+    "Main menu typography": [
+      {
+        "id": "btn-campaign",
+        "width": 135.0596923828125,
+        "lines": [
+          {
+            "x": 194.859375,
+            "y": 289.703125,
+            "w": 135.0625,
+            "h": 21
+          }
+        ],
+        "client": 318,
+        "font": [
+          "20px",
+          "400",
+          "23px",
+          "center",
+          "7px 18px",
+          "3.6px"
+        ]
+      },
+      {
+        "id": "btn-endless",
+        "width": 221.1553497314453,
+        "lines": [
+          {
+            "x": 151.8125,
+            "y": 350.703125,
+            "w": 221.15625,
+            "h": 21
+          }
+        ],
+        "client": 318,
+        "font": [
+          "20px",
+          "400",
+          "23px",
+          "center",
+          "7px 18px",
+          "3.6px"
+        ]
+      },
+      {
+        "id": "btn-guide",
+        "width": 259.084228515625,
+        "lines": [
+          {
+            "x": 132.84375,
+            "y": 496.09375,
+            "w": 259.09375,
+            "h": 21
+          }
+        ],
+        "client": 318,
+        "font": [
+          "20px",
+          "400",
+          "23px",
+          "center",
+          "7px 18px",
+          "3.6px"
+        ]
+      },
+      {
+        "id": "btn-credits",
+        "width": 115.19017028808594,
+        "lines": [
+          {
+            "x": 204.78125,
+            "y": 557.09375,
+            "w": 115.203125,
+            "h": 21
+          }
+        ],
+        "client": 318,
+        "font": [
+          "20px",
+          "400",
+          "23px",
+          "center",
+          "7px 18px",
+          "3.6px"
+        ]
+      }
+    ],
+    "Guide": "CONTROLS & GUIDE\nMOVEMENT & COMBAT\nW A S D Move\nMOUSE Look around\nLMB Fire equipped weapon\nRMB Aim down sights (zoom)\nSHIFT Sprint (uses stamina)\nSPACE Jump\nR Reload. A completed reload spends 1 cartridge from the shared reserve.\nE Interact — hold to power relays, revive squadmates, take the vial\nG Throw an ESG-180 grenade\n1 / 2 Directly equip weapon slots 1 or 2\nQ Cycle between equipped weapons\nH Use a Medkit to restore your health. The recovery notice shows the amount as a share of your current maximum.\nF Use the Commander ability (Surge Pulse in Campaign)\nM Cycle sound mode — music / highlights / all sounds\nP Pause or unpause during play. Unlike Esc it keeps fullscreen.\nESC Leave mouse lock to pause (browsers also leave fullscreen). Restart Mission or Restart Run asks for confirmation.\nSQUAD\n4 / 5 / 6 Squad command — ASSIST / SPREAD / HOLD\nIn every command squadmates return fire on close hostiles, on whatever hits them and on ranged hostiles that have spotted the team, as far as their weapon reaches. They do not chase those targets, and HOLD keeps its position.\nZ / X / Y Use the ability assigned to ROOK / VEX / KADE.\nCampaign: Bulwark / Medic Pulse / Target Designator. Endless: deployment choices.\nMedic Pulse — A squadmate can cast only when at least two sufficiently injured operators, counting the caster and Commander, are within the pulse’s 24 m range: two below 40% health, or three below 50% health, or four below 60% health. The more operators need treatment, the less health each one recovers; only those operators are treated and gain some shield. Downed and eliminated operators are excluded. A successful pulse spends one shared Medkit. The Commander’s 20 m pulse can activate whenever someone in range would benefit and a Medkit is available.\nT Give a cartridge to the eligible squadmate with the lowest reserve (within 5 m and in sight)\nT (aim) Give a cartridge to the squadmate under your crosshair (within 5 m and in sight)\nH (aim) Use a medkit on the injured squadmate under your crosshair (within 5 m and in sight)\nCRAFTING\nC Craft MEDKIT — 6 scrap\nV Craft UNIVERSAL CARTRIDGE — 4 scrap (adds 1 to the shared reserve)\nB Craft GRENADE — 1 power cell (+1, up to 5)\n\nCollect Scrap and Power Cells from defeated hostiles. Endless upgrades can change crafting costs and carrying limits.\n\nWEAPONRY\nBUL-117 — Fast, accurate laser rifle.\nCRW-8 — Close-range 8-pellet scattergun.\nARC-9 — Hits instantly and can arc to nearby hostiles.\nPX-4 — Explosive plasma. Choose two of four in Endless.\nBoth weapons share a reserve of Universal Cartridges. Each has its own magazine. Switching cancels an unfinished reload and keeps the cartridge.\nESG-180 — Homing electric grenades. The blast stuns most hostiles and slows Drones. Heavy hostiles resist the stun. Keep clear of the blast.\nENDLESS MUTATORS\nWaves 1–5 have no mutators. From Wave 6, each wave can roll POWER STORM, CORROSIVE RAIN, ARMOURED INFESTATION, BLACKOUT, or NONE. Active mutators end when the wave clears and grant a survival reward.\nSURVIVAL SYSTEMS\nVitals — Bars show remaining health and shield. Aimed squad readouts show percentages of each operator’s current capacities, including Endless upgrades.\nShield — Absorbs damage before health. Damage that reaches health is reduced by 40%. Recharge starts after 10 s without damage.\nHealth recovery — Critical health starts recovering after 15 s without damage. Use a Medkit or a healing ability to recover further.\nRevive — Hold E near a downed squadmate. They return with 30% of maximum health and a full shield.\nRESTART & EXTRACTION\nCampaign restart restores the current checkpoint or mission start. Endless restart starts a fresh run in the same arena with your loadout. Cancel stays paused.\nK Extract within 8 m of the Endless relay, between waves, at DNA Milestone 50 (150 banked DNA). After eligibility, Commander death triggers emergency recovery and a defeat debrief.\nBACK",
+    "Guide narrow scroll": {
+      "scrollHeight": 1307,
+      "clientHeight": 372,
+      "width": 719,
+      "scrollWidth": 719,
+      "back": 507
+    },
+    "Credits": "CREDITS\n\nEngine — LittleJS by Frank Force and Three.js (both MIT).\n\nMusic — Tsorthan Grove (OpenGameArt). Streets After Midnight, Corrupt Data Stream, Safe Space, and Dreams of a Silver Tower.\n\nFont and icons — Glitch Slap by Chequered Ink. Health, shield and stamina icons by sbed and Lorc (Game-icons.net, CC BY 3.0).\n\nSound — Soundly recordings, project-generated effects, Soundly-derived explosion variants, and LittleJS/ZzFX synthesis.\n\nModels — Weapons, operators, creatures and terrain props are built procedurally in Charge Front. The four player weapon designs follow the accompanying concept sheets.\n\nSee Credits.txt for asset sources and license notes.\n\nBACK",
+    "Campaign revives": [
+      {
+        "hp": 39,
+        "max": 130,
+        "shield": 60,
+        "maxShield": 60,
+        "healed": 99
+      },
+      {
+        "hp": 30,
+        "max": 100,
+        "shield": 50,
+        "maxShield": 50,
+        "healed": 90
+      },
+      {
+        "hp": 33,
+        "max": 110,
+        "shield": 54,
+        "maxShield": 54,
+        "healed": 93
+      }
+    ],
+    "Campaign restart": {
+      "mode": "campaign",
+      "phase": 14,
+      "scrap": 0,
+      "medkits": 3,
+      "kills": 0,
+      "shots": 0,
+      "clock": 0.6000000000000002,
+      "replays": 0,
+      "save": {
+        "cf_campaign_v1": "{\"version\":4,\"campaignStarted\":true,\"campaignComplete\":false,\"completionRecord\":null,\"lastMission\":\"dead_signal\",\"operation\":{\"worldSnapshot\":\"dead_signal\",\"spacecraftState\":\"LANDED_LOCKED\",\"continuedState\":{\"version\":4,\"rewards\":{},\"chapterStats\":[],\"pickups\":[{\"kind\":\"scrap\",\"quantity\":2,\"x\":430,\"y\":165},{\"kind\":\"scrap\",\"quantity\":2,\"x\":372,\"y\":320},{\"kind\":\"scrap\",\"quantity\":2,\"x\":352,\"y\":470},{\"kind\":\"scrap\",\"quantity\":2,\"x\":405,\"y\":600},{\"kind\":\"power\",\"quantity\":0,\"x\":336,\"y\":662},{\"kind\":\"power\",\"quantity\":0,\"x\":384,\"y\":662},{\"kind\":\"scrap\",\"quantity\":2,\"x\":290,\"y\":395},{\"kind\":\"scrap\",\"quantity\":2,\"x\":470,\"y\":270},{\"kind\":\"scrap\",\"quantity\":2,\"x\":418,\"y\":396},{\"kind\":\"grenade\",\"quantity\":0,\"x\":330,\"y\":480},{\"kind\":\"grenade\",\"quantity\":0,\"x\":462,\"y\":208}],\"hostiles\":[{\"type\":\"drone\",\"x\":360,\"y\":645,\"hp\":105,\"maxHp\":105,\"shield\":0,\"speed\":8,\"dmg\":12,\"ambient\":true,\"scale\":1,\"focus\":-1,\"extractionNode\":null,\"enemyFocus\":-1,\"relayFocus\":-1,\"escortFocus\":false,\"attackT\":0,\"armed\":false,\"armT\":0,\"armBeep\":0,\"source\":\"facility_garrison\"},{\"type\":\"drone\",\"x\":370,\"y\":638,\"hp\":105,\"maxHp\":105,\"shield\":0,\"speed\":8,\"dmg\":12,\"ambient\":true,\"scale\":1,\"focus\":-1,\"extractionNode\":null,\"enemyFocus\":-1,\"relayFocus\":-1,\"escortFocus\":false,\"attackT\":0,\"armed\":false,\"armT\":0,\"armBeep\":0,\"source\":\"facility_garrison\"}],\"missionId\":\"dead_signal\",\"phase\":14,\"mainIndex\":1,\"missionTime\":0.016666666666666666,\"kills\":0,\"totalAmmoCrafted\":0,\"totalMedkitsCrafted\":0,\"worldState\":{\"localPower\":false,\"maintenanceBatteryInstalled\":false,\"relaysOnline\":false,\"betaSurvey\":false,\"shortcutOpen\":false,\"labAccess\":false,\"labOverride\":false,\"securityTurret\":false,\"emergency\":false,\"dnaSecured\":false,\"sampleOperationStarted\":false,\"containmentSynchronized\":false,\"extractionRouteActive\":false,\"extractionBeaconActive\":false,\"extractionInfestationStarted\":false,\"extractionInfestationCleared\":false,\"containmentIntact\":true,\"spacecraftState\":\"LANDED_LOCKED\"},\"optional\":{\"scan_growth\":false,\"portable_cell\":false},\"discovered\":{},\"enemyIntel\":false,\"player\":{\"maxHp\":100,\"hp\":100,\"maxShield\":56,\"shield\":56,\"abilityCd\":0,\"bulwarkT\":0,\"stamina\":100,\"shieldDelayT\":0,\"hpDelayT\":0,\"speed\":5.2,\"dmgTakenMult\":1,\"staminaDrainMult\":1,\"staminaRegenMult\":1,\"critChance\":0,\"reloadMult\":1,\"jumpMult\":1,\"grenadeDmgMult\":1,\"critMult\":2,\"grenades\":3,\"grenadeCd\":0,\"downed\":false,\"dead\":false,\"ability\":\"surge\",\"weaponStats\":{\"rifle\":{\"mag\":50,\"magSize\":50,\"dmgMult\":1,\"rateMult\":1,\"spread\":0.012,\"reloadTime\":1.7,\"range\":153},\"scatter\":{\"mag\":20,\"magSize\":20,\"dmgMult\":1,\"rateMult\":1,\"spread\":0.105,\"reloadTime\":2.05,\"range\":60}},\"position\":{\"x\":450,\"y\":80},\"yaw\":1.748889265026094,\"combat\":{\"version\":3,\"activeId\":\"rifle\",\"cartridges\":4,\"weapons\":{\"rifle\":{\"mag\":50},\"scatter\":{\"mag\":20}}}},\"craft\":{\"scraps\":0,\"powerCells\":0,\"medkits\":3},\"squadCommand\":\"assist\",\"squad\":[{\"maxHp\":130,\"hp\":130,\"maxShield\":60,\"shield\":60,\"mag\":30,\"magSize\":30,\"reserve\":3,\"abilityCd\":0,\"bulwarkT\":0,\"shieldDelayT\":0,\"hpDelayT\":0,\"dmgMult\":1,\"rateMult\":1,\"dmgTakenMult\":1,\"critChance\":0,\"reloadMult\":1,\"critMult\":2,\"speedMult\":1,\"downed\":false,\"dead\":false,\"weapon\":\"heavy\",\"ability\":\"bulwark\",\"position\":{\"x\":448,\"y\":78}},{\"maxHp\":100,\"hp\":100,\"maxShield\":50,\"shield\":50,\"mag\":70,\"magSize\":70,\"reserve\":3,\"abilityCd\":0,\"bulwarkT\":0,\"shieldDelayT\":0,\"hpDelayT\":0,\"dmgMult\":1,\"rateMult\":1,\"dmgTakenMult\":1,\"critChance\":0,\"reloadMult\":1,\"critMult\":2,\"speedMult\":1,\"downed\":false,\"dead\":false,\"weapon\":\"medic\",\"ability\":\"medic_pulse\",\"position\":{\"x\":452,\"y\":78}},{\"maxHp\":110,\"hp\":110,\"maxShield\":54,\"shield\":54,\"mag\":50,\"magSize\":50,\"reserve\":3,\"abilityCd\":0,\"bulwarkT\":0,\"shieldDelayT\":0,\"hpDelayT\":0,\"dmgMult\":1,\"rateMult\":1,\"dmgTakenMult\":1,\"critChance\":0,\"reloadMult\":1,\"critMult\":2,\"speedMult\":1,\"downed\":false,\"dead\":false,\"weapon\":\"rifle\",\"ability\":\"target_designator\",\"position\":{\"x\":450,\"y\":76.75}}],\"mission\":{\"maintenanceBatteryCarried\":false,\"scanned\":false,\"cellCarried\":false,\"cellUsed\":false,\"cellDestination\":null,\"relays\":[{\"powered\":false,\"powering\":false,\"progress\":0,\"hp\":620,\"defenseT\":0,\"budgetLeft\":24,\"spawnT\":0,\"spawnIndex\":0},{\"powered\":false,\"powering\":false,\"progress\":0,\"hp\":760,\"defenseT\":0,\"budgetLeft\":40,\"spawnT\":0,\"spawnIndex\":0},{\"powered\":false,\"powering\":false,\"progress\":0,\"hp\":920,\"defenseT\":0,\"budgetLeft\":55,\"spawnT\":0,\"spawnIndex\":0}],\"escort\":{\"state\":\"dormant\",\"hp\":260,\"routeIndex\":1,\"position\":{\"x\":205,\"y\":600},\"scanT\":0,\"ambushesLeft\":2,\"spawnT\":5,\"disableCount\":0,\"emergencyRepairT\":0},\"surveyComplete\":false,\"encounter\":{\"active\":false,\"t\":0,\"duration\":0,\"stage\":-1,\"spawnT\":0,\"pausedWarned\":false},\"lockdownDoors\":null,\"turretFireT\":0}}},\"missions\":{\"dead_signal\":{\"unlocked\":true,\"completed\":false,\"checkpoint\":\"lz_deployment\",\"bestOptional\":0},\"power_through\":{\"unlocked\":false,\"completed\":false,\"checkpoint\":\"facility_staging\",\"bestOptional\":0},\"sample_zero\":{\"unlocked\":false,\"completed\":false,\"checkpoint\":\"lab_command\",\"bestOptional\":0},\"break_contact\":{\"unlocked\":false,\"completed\":false,\"checkpoint\":\"containment_escape\",\"bestOptional\":0}}}",
+        "cf_campaign_v1.backup": "{\"version\":4,\"campaignStarted\":true,\"campaignComplete\":false,\"completionRecord\":null,\"lastMission\":\"dead_signal\",\"operation\":{\"worldSnapshot\":\"dead_signal\",\"spacecraftState\":\"INSERTION_APPROACH\",\"continuedState\":{\"version\":4,\"rewards\":{},\"chapterStats\":[],\"pickups\":[{\"kind\":\"scrap\",\"quantity\":2,\"x\":430,\"y\":165},{\"kind\":\"scrap\",\"quantity\":2,\"x\":372,\"y\":320},{\"kind\":\"scrap\",\"quantity\":2,\"x\":352,\"y\":470},{\"kind\":\"scrap\",\"quantity\":2,\"x\":405,\"y\":600},{\"kind\":\"power\",\"quantity\":0,\"x\":336,\"y\":662},{\"kind\":\"power\",\"quantity\":0,\"x\":384,\"y\":662},{\"kind\":\"scrap\",\"quantity\":2,\"x\":290,\"y\":395},{\"kind\":\"scrap\",\"quantity\":2,\"x\":470,\"y\":270},{\"kind\":\"scrap\",\"quantity\":2,\"x\":418,\"y\":396},{\"kind\":\"grenade\",\"quantity\":0,\"x\":330,\"y\":480},{\"kind\":\"grenade\",\"quantity\":0,\"x\":462,\"y\":208}],\"hostiles\":[{\"type\":\"drone\",\"x\":360,\"y\":645,\"hp\":105,\"maxHp\":105,\"shield\":0,\"speed\":8,\"dmg\":12,\"ambient\":true,\"scale\":1,\"focus\":-1,\"extractionNode\":null,\"enemyFocus\":-1,\"relayFocus\":-1,\"escortFocus\":false,\"attackT\":0,\"armed\":false,\"armT\":0,\"armBeep\":0,\"source\":\"facility_garrison\"},{\"type\":\"drone\",\"x\":370,\"y\":638,\"hp\":105,\"maxHp\":105,\"shield\":0,\"speed\":8,\"dmg\":12,\"ambient\":true,\"scale\":1,\"focus\":-1,\"extractionNode\":null,\"enemyFocus\":-1,\"relayFocus\":-1,\"escortFocus\":false,\"attackT\":0,\"armed\":false,\"armT\":0,\"armBeep\":0,\"source\":\"facility_garrison\"}],\"missionId\":\"dead_signal\",\"phase\":14,\"mainIndex\":1,\"missionTime\":0,\"kills\":0,\"totalAmmoCrafted\":0,\"totalMedkitsCrafted\":0,\"worldState\":{\"localPower\":false,\"maintenanceBatteryInstalled\":false,\"relaysOnline\":false,\"betaSurvey\":false,\"shortcutOpen\":false,\"labAccess\":false,\"labOverride\":false,\"securityTurret\":false,\"emergency\":false,\"dnaSecured\":false,\"sampleOperationStarted\":false,\"containmentSynchronized\":false,\"extractionRouteActive\":false,\"extractionBeaconActive\":false,\"extractionInfestationStarted\":false,\"extractionInfestationCleared\":false,\"containmentIntact\":true,\"spacecraftState\":\"INSERTION_APPROACH\"},\"optional\":{\"scan_growth\":false,\"portable_cell\":false},\"discovered\":{},\"enemyIntel\":false,\"player\":{\"maxHp\":100,\"hp\":100,\"maxShield\":56,\"shield\":56,\"abilityCd\":0,\"bulwarkT\":0,\"stamina\":100,\"shieldDelayT\":0,\"hpDelayT\":0,\"speed\":5.2,\"dmgTakenMult\":1,\"staminaDrainMult\":1,\"staminaRegenMult\":1,\"critChance\":0,\"reloadMult\":1,\"jumpMult\":1,\"grenadeDmgMult\":1,\"critMult\":2,\"grenades\":3,\"grenadeCd\":0,\"downed\":false,\"dead\":false,\"ability\":\"surge\",\"weaponStats\":{\"rifle\":{\"mag\":50,\"magSize\":50,\"dmgMult\":1,\"rateMult\":1,\"spread\":0.012,\"reloadTime\":1.7,\"range\":153},\"scatter\":{\"mag\":20,\"magSize\":20,\"dmgMult\":1,\"rateMult\":1,\"spread\":0.105,\"reloadTime\":2.05,\"range\":60}},\"position\":{\"x\":450,\"y\":80},\"yaw\":1.748889265026094,\"combat\":{\"version\":3,\"activeId\":\"rifle\",\"cartridges\":4,\"weapons\":{\"rifle\":{\"mag\":50},\"scatter\":{\"mag\":20}}}},\"craft\":{\"scraps\":0,\"powerCells\":0,\"medkits\":3},\"squadCommand\":\"assist\",\"squad\":[{\"maxHp\":130,\"hp\":130,\"maxShield\":60,\"shield\":60,\"mag\":30,\"magSize\":30,\"reserve\":3,\"abilityCd\":0,\"bulwarkT\":0,\"shieldDelayT\":0,\"hpDelayT\":0,\"dmgMult\":1,\"rateMult\":1,\"dmgTakenMult\":1,\"critChance\":0,\"reloadMult\":1,\"critMult\":2,\"speedMult\":1,\"downed\":false,\"dead\":false,\"weapon\":\"heavy\",\"ability\":\"bulwark\",\"position\":{\"x\":448,\"y\":78}},{\"maxHp\":100,\"hp\":100,\"maxShield\":50,\"shield\":50,\"mag\":70,\"magSize\":70,\"reserve\":3,\"abilityCd\":0,\"bulwarkT\":0,\"shieldDelayT\":0,\"hpDelayT\":0,\"dmgMult\":1,\"rateMult\":1,\"dmgTakenMult\":1,\"critChance\":0,\"reloadMult\":1,\"critMult\":2,\"speedMult\":1,\"downed\":false,\"dead\":false,\"weapon\":\"medic\",\"ability\":\"medic_pulse\",\"position\":{\"x\":452,\"y\":78}},{\"maxHp\":110,\"hp\":110,\"maxShield\":54,\"shield\":54,\"mag\":50,\"magSize\":50,\"reserve\":3,\"abilityCd\":0,\"bulwarkT\":0,\"shieldDelayT\":0,\"hpDelayT\":0,\"dmgMult\":1,\"rateMult\":1,\"dmgTakenMult\":1,\"critChance\":0,\"reloadMult\":1,\"critMult\":2,\"speedMult\":1,\"downed\":false,\"dead\":false,\"weapon\":\"rifle\",\"ability\":\"target_designator\",\"position\":{\"x\":450,\"y\":76}}],\"mission\":{\"maintenanceBatteryCarried\":false,\"scanned\":false,\"cellCarried\":false,\"cellUsed\":false,\"cellDestination\":null,\"relays\":[{\"powered\":false,\"powering\":false,\"progress\":0,\"hp\":620,\"defenseT\":0,\"budgetLeft\":24,\"spawnT\":0,\"spawnIndex\":0},{\"powered\":false,\"powering\":false,\"progress\":0,\"hp\":760,\"defenseT\":0,\"budgetLeft\":40,\"spawnT\":0,\"spawnIndex\":0},{\"powered\":false,\"powering\":false,\"progress\":0,\"hp\":920,\"defenseT\":0,\"budgetLeft\":55,\"spawnT\":0,\"spawnIndex\":0}],\"escort\":{\"state\":\"dormant\",\"hp\":260,\"routeIndex\":1,\"position\":{\"x\":205,\"y\":600},\"scanT\":0,\"ambushesLeft\":2,\"spawnT\":5,\"disableCount\":0,\"emergencyRepairT\":0},\"surveyComplete\":false,\"encounter\":{\"active\":false,\"t\":0,\"duration\":0,\"stage\":-1,\"spawnT\":0,\"pausedWarned\":false},\"lockdownDoors\":null,\"turretFireT\":0}}},\"missions\":{\"dead_signal\":{\"unlocked\":true,\"completed\":false,\"checkpoint\":\"lz_deployment\",\"bestOptional\":0},\"power_through\":{\"unlocked\":false,\"completed\":false,\"checkpoint\":\"facility_staging\",\"bestOptional\":0},\"sample_zero\":{\"unlocked\":false,\"completed\":false,\"checkpoint\":\"lab_command\",\"bestOptional\":0},\"break_contact\":{\"unlocked\":false,\"completed\":false,\"checkpoint\":\"containment_escape\",\"bestOptional\":0}}}"
+      }
+    },
+    "Campaign typography": [
+      {
+        "id": "btn-start",
+        "width": 225.99557495117188,
+        "lines": [
+          {
+            "x": 527,
+            "y": 247,
+            "w": 226,
+            "h": 21
+          }
+        ],
+        "client": 438,
+        "font": [
+          "20px",
+          "400",
+          "23px",
+          "center",
+          "7px 18px",
+          "3.6px"
+        ]
+      },
+      {
+        "id": "btn-select-mission",
+        "width": 224.49166870117188,
+        "lines": [
+          {
+            "x": 527.75,
+            "y": 308,
+            "w": 224.5,
+            "h": 21
+          }
+        ],
+        "client": 438,
+        "font": [
+          "20px",
+          "400",
+          "23px",
+          "center",
+          "7px 18px",
+          "3.6px"
+        ]
+      },
+      {
+        "id": "btn-continue-campaign",
+        "width": 394.7591552734375,
+        "lines": [
+          {
+            "x": 442.609375,
+            "y": 369,
+            "w": 394.765625,
+            "h": 21
+          }
+        ],
+        "client": 438,
+        "font": [
+          "20px",
+          "400",
+          "23px",
+          "center",
+          "7px 18px",
+          "3.6px"
+        ]
+      }
+    ],
+    "HUD 960": {
+      "size": [
+        960,
+        540
+      ],
+      "combat": [
+        148,
+        111,
+        264,
+        198
+      ],
+      "command": [
+        480,
+        522,
+        278,
+        34
+      ],
+      "buttons": [
+        [
+          390,
+          522,
+          80,
+          24
+        ],
+        [
+          480,
+          522,
+          80,
+          24
+        ],
+        [
+          570,
+          522,
+          80,
+          24
+        ]
+      ],
+      "gaps": [
+        9,
+        9,
+        10,
+        10
+      ],
+      "text": [
+        {
+          "t": "MAIN OBJECTIVE",
+          "x": 856.490234375,
+          "right": 944,
+          "y": 178,
+          "size": 10
+        },
+        {
+          "t": "WAVE 1 READY — HOLD E AT THE RELAY",
+          "x": 710.2578125,
+          "right": 944,
+          "y": 202,
+          "size": 12
+        },
+        {
+          "t": "OPTIONAL",
+          "x": 891.1826171875,
+          "right": 944,
+          "y": 233,
+          "size": 10
+        },
+        {
+          "t": "EXTRACTION LOCKED — DNA MILESTONE",
+          "x": 696.078125,
+          "right": 944,
+          "y": 257,
+          "size": 12
+        },
+        {
+          "t": "50 (0/50)",
+          "x": 880.671875,
+          "right": 944,
+          "y": 272,
+          "size": 12
+        },
+        {
+          "t": "E",
+          "x": 476.58203125,
+          "right": 483.41796875,
+          "y": 8,
+          "size": 10
+        },
+        {
+          "t": "Hold E at the relay to start wave 1",
+          "x": 378.789794921875,
+          "right": 581.210205078125,
+          "y": 24,
+          "size": 13
+        },
+        {
+          "t": "VITALS",
+          "x": 30,
+          "right": 73.125,
+          "y": 242,
+          "size": 12
+        },
+        {
+          "t": "COMMANDER",
+          "x": 32,
+          "right": 117.7822265625,
+          "y": 263,
+          "size": 13
+        },
+        {
+          "t": "[F] MEDIC PULSE READY",
+          "x": 32,
+          "right": 152.4931640625,
+          "y": 324,
+          "size": 10
+        },
+        {
+          "t": "ROOK",
+          "x": 32,
+          "right": 69.4892578125,
+          "y": 350,
+          "size": 13
+        },
+        {
+          "t": "RESERVE 3",
+          "x": 113,
+          "right": 168.9375,
+          "y": 350,
+          "size": 10
+        },
+        {
+          "t": "RECOVER",
+          "x": 214.67578125,
+          "right": 262,
+          "y": 350,
+          "size": 10
+        },
+        {
+          "t": "[Z] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "x": 32,
+          "right": 256.293701171875,
+          "y": 388,
+          "size": 9.5
+        },
+        {
+          "t": "VEX",
+          "x": 32,
+          "right": 57.5810546875,
+          "y": 406,
+          "size": 13
+        },
+        {
+          "t": "RESERVE 3",
+          "x": 113,
+          "right": 168.9375,
+          "y": 406,
+          "size": 10
+        },
+        {
+          "t": "RECOVER",
+          "x": 214.67578125,
+          "right": 262,
+          "y": 406,
+          "size": 10
+        },
+        {
+          "t": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "x": 32,
+          "right": 256.293701171875,
+          "y": 444,
+          "size": 9.5
+        },
+        {
+          "t": "KADE",
+          "x": 32,
+          "right": 66.6328125,
+          "y": 462,
+          "size": 13
+        },
+        {
+          "t": "RESERVE 3",
+          "x": 113,
+          "right": 168.9375,
+          "y": 462,
+          "size": 10
+        },
+        {
+          "t": "RECOVER",
+          "x": 214.67578125,
+          "right": 262,
+          "y": 462,
+          "size": 10
+        },
+        {
+          "t": "[Y] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "x": 32,
+          "right": 256.293701171875,
+          "y": 500,
+          "size": 9.5
+        },
+        {
+          "t": "COMBAT",
+          "x": 32,
+          "right": 82.091796875,
+          "y": 27,
+          "size": 12
+        },
+        {
+          "t": "[1] BUL-117",
+          "x": 32,
+          "right": 111.4267578125,
+          "y": 51,
+          "size": 14
+        },
+        {
+          "t": "50 / 50",
+          "x": 182.03125,
+          "right": 256,
+          "y": 51,
+          "size": 18
+        },
+        {
+          "t": "[2] CRW-8",
+          "x": 32,
+          "right": 86.27490234375,
+          "y": 73,
+          "size": 11
+        },
+        {
+          "t": "20 / 20",
+          "x": 207.859375,
+          "right": 256,
+          "y": 73,
+          "size": 12
+        },
+        {
+          "t": "CARTRIDGES",
+          "x": 32,
+          "right": 109.671875,
+          "y": 115,
+          "size": 12
+        },
+        {
+          "t": "6",
+          "x": 245.74609375,
+          "right": 256,
+          "y": 115,
+          "size": 14
+        },
+        {
+          "t": "GRENADES",
+          "x": 32,
+          "right": 98.55078125,
+          "y": 137,
+          "size": 12
+        },
+        {
+          "t": "3 / 5",
+          "x": 224.8515625,
+          "right": 256,
+          "y": 137,
+          "size": 12
+        },
+        {
+          "t": "MEDKITS",
+          "x": 32,
+          "right": 88.115234375,
+          "y": 159,
+          "size": 12
+        },
+        {
+          "t": "3 / 3",
+          "x": 225.4375,
+          "right": 256,
+          "y": 159,
+          "size": 12
+        },
+        {
+          "t": "SUPPLIES",
+          "x": 32,
+          "right": 89.7822265625,
+          "y": 179,
+          "size": 11
+        },
+        {
+          "t": "SCRAP 0  /  POWER CELLS 0",
+          "x": 32,
+          "right": 200.275390625,
+          "y": 196,
+          "size": 12
+        },
+        {
+          "t": "[4] ASSIST",
+          "x": 355.230712890625,
+          "right": 424.769287109375,
+          "y": 522,
+          "size": 13
+        },
+        {
+          "t": "[5] SPREAD",
+          "x": 442.977294921875,
+          "right": 517.022705078125,
+          "y": 522,
+          "size": 13
+        },
+        {
+          "t": "[6] HOLD",
+          "x": 540.734130859375,
+          "right": 599.265869140625,
+          "y": 522,
+          "size": 13
+        },
+        {
+          "t": "N",
+          "x": 864.703125,
+          "right": 873.296875,
+          "y": 22,
+          "size": 11
+        },
+        {
+          "t": "▼ BANK DNA",
+          "x": 865.33154296875,
+          "right": 949,
+          "y": 320,
+          "size": 13
+        }
+      ]
+    },
+    "Waypoints 960": [
+      {
+        "spot": {
+          "x": 480,
+          "y": 75
+        },
+        "box": {
+          "x0": 435.013671875,
+          "y0": 64,
+          "x1": 524.986328125,
+          "y1": 101
+        },
+        "status": {
+          "x0": 330,
+          "x1": 630,
+          "y0": 16,
+          "y1": 58
+        }
+      },
+      {
+        "spot": {
+          "x": 480,
+          "y": 301
+        },
+        "box": {
+          "x0": 435.013671875,
+          "y0": 290,
+          "x1": 524.986328125,
+          "y1": 327
+        },
+        "status": {
+          "x0": 330,
+          "x1": 630,
+          "y0": 16,
+          "y1": 58
+        }
+      },
+      {
+        "spot": {
+          "x": 334.986328125,
+          "y": 75
+        },
+        "box": {
+          "x0": 290,
+          "y0": 64,
+          "x1": 379.97265625,
+          "y1": 101
+        },
+        "status": {
+          "x0": 330,
+          "x1": 630,
+          "y0": 16,
+          "y1": 58
+        }
+      },
+      {
+        "spot": {
+          "x": 907.013671875,
+          "y": 277
+        },
+        "box": {
+          "x0": 862.02734375,
+          "y0": 266,
+          "x1": 952,
+          "y1": 303
+        },
+        "status": {
+          "x0": 330,
+          "x1": 630,
+          "y0": 16,
+          "y1": 58
+        }
+      }
+    ],
+    "HUD 1280": {
+      "size": [
+        1280,
+        720
+      ],
+      "combat": [
+        148,
+        111,
+        264,
+        198
+      ],
+      "command": [
+        640,
+        702,
+        278,
+        34
+      ],
+      "buttons": [
+        [
+          550,
+          702,
+          80,
+          24
+        ],
+        [
+          640,
+          702,
+          80,
+          24
+        ],
+        [
+          730,
+          702,
+          80,
+          24
+        ]
+      ],
+      "gaps": [
+        9,
+        9,
+        10,
+        10
+      ],
+      "text": [
+        {
+          "t": "MAIN OBJECTIVE",
+          "x": 1176.490234375,
+          "right": 1264,
+          "y": 178,
+          "size": 10
+        },
+        {
+          "t": "WAVE 1 READY — HOLD E AT THE RELAY",
+          "x": 1030.2578125,
+          "right": 1264,
+          "y": 202,
+          "size": 12
+        },
+        {
+          "t": "OPTIONAL",
+          "x": 1211.1826171875,
+          "right": 1264,
+          "y": 233,
+          "size": 10
+        },
+        {
+          "t": "EXTRACTION LOCKED — DNA MILESTONE 50",
+          "x": 995.5234375,
+          "right": 1264,
+          "y": 257,
+          "size": 12
+        },
+        {
+          "t": "(0/50)",
+          "x": 1221.2265625,
+          "right": 1264,
+          "y": 272,
+          "size": 12
+        },
+        {
+          "t": "E",
+          "x": 636.58203125,
+          "right": 643.41796875,
+          "y": 8,
+          "size": 10
+        },
+        {
+          "t": "Hold E at the relay to start wave 1",
+          "x": 538.789794921875,
+          "right": 741.210205078125,
+          "y": 24,
+          "size": 13
+        },
+        {
+          "t": "VITALS",
+          "x": 30,
+          "right": 73.125,
+          "y": 422,
+          "size": 12
+        },
+        {
+          "t": "COMMANDER",
+          "x": 32,
+          "right": 117.7822265625,
+          "y": 443,
+          "size": 13
+        },
+        {
+          "t": "[F] MEDIC PULSE READY",
+          "x": 32,
+          "right": 152.4931640625,
+          "y": 504,
+          "size": 10
+        },
+        {
+          "t": "ROOK",
+          "x": 32,
+          "right": 69.4892578125,
+          "y": 530,
+          "size": 13
+        },
+        {
+          "t": "RESERVE 3",
+          "x": 113,
+          "right": 168.9375,
+          "y": 530,
+          "size": 10
+        },
+        {
+          "t": "RECOVER",
+          "x": 214.67578125,
+          "right": 262,
+          "y": 530,
+          "size": 10
+        },
+        {
+          "t": "[Z] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "x": 32,
+          "right": 256.293701171875,
+          "y": 568,
+          "size": 9.5
+        },
+        {
+          "t": "VEX",
+          "x": 32,
+          "right": 57.5810546875,
+          "y": 586,
+          "size": 13
+        },
+        {
+          "t": "RESERVE 3",
+          "x": 113,
+          "right": 168.9375,
+          "y": 586,
+          "size": 10
+        },
+        {
+          "t": "RECOVER",
+          "x": 214.67578125,
+          "right": 262,
+          "y": 586,
+          "size": 10
+        },
+        {
+          "t": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "x": 32,
+          "right": 256.293701171875,
+          "y": 624,
+          "size": 9.5
+        },
+        {
+          "t": "KADE",
+          "x": 32,
+          "right": 66.6328125,
+          "y": 642,
+          "size": 13
+        },
+        {
+          "t": "RESERVE 3",
+          "x": 113,
+          "right": 168.9375,
+          "y": 642,
+          "size": 10
+        },
+        {
+          "t": "RECOVER",
+          "x": 214.67578125,
+          "right": 262,
+          "y": 642,
+          "size": 10
+        },
+        {
+          "t": "[Y] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "x": 32,
+          "right": 256.293701171875,
+          "y": 680,
+          "size": 9.5
+        },
+        {
+          "t": "COMBAT",
+          "x": 32,
+          "right": 82.091796875,
+          "y": 27,
+          "size": 12
+        },
+        {
+          "t": "[1] BUL-117",
+          "x": 32,
+          "right": 111.4267578125,
+          "y": 51,
+          "size": 14
+        },
+        {
+          "t": "50 / 50",
+          "x": 182.03125,
+          "right": 256,
+          "y": 51,
+          "size": 18
+        },
+        {
+          "t": "[2] CRW-8",
+          "x": 32,
+          "right": 86.27490234375,
+          "y": 73,
+          "size": 11
+        },
+        {
+          "t": "20 / 20",
+          "x": 207.859375,
+          "right": 256,
+          "y": 73,
+          "size": 12
+        },
+        {
+          "t": "CARTRIDGES",
+          "x": 32,
+          "right": 109.671875,
+          "y": 115,
+          "size": 12
+        },
+        {
+          "t": "6",
+          "x": 245.74609375,
+          "right": 256,
+          "y": 115,
+          "size": 14
+        },
+        {
+          "t": "GRENADES",
+          "x": 32,
+          "right": 98.55078125,
+          "y": 137,
+          "size": 12
+        },
+        {
+          "t": "3 / 5",
+          "x": 224.8515625,
+          "right": 256,
+          "y": 137,
+          "size": 12
+        },
+        {
+          "t": "MEDKITS",
+          "x": 32,
+          "right": 88.115234375,
+          "y": 159,
+          "size": 12
+        },
+        {
+          "t": "3 / 3",
+          "x": 225.4375,
+          "right": 256,
+          "y": 159,
+          "size": 12
+        },
+        {
+          "t": "SUPPLIES",
+          "x": 32,
+          "right": 89.7822265625,
+          "y": 179,
+          "size": 11
+        },
+        {
+          "t": "SCRAP 0  /  POWER CELLS 0",
+          "x": 32,
+          "right": 200.275390625,
+          "y": 196,
+          "size": 12
+        },
+        {
+          "t": "[4] ASSIST",
+          "x": 515.230712890625,
+          "right": 584.769287109375,
+          "y": 702,
+          "size": 13
+        },
+        {
+          "t": "[5] SPREAD",
+          "x": 602.977294921875,
+          "right": 677.022705078125,
+          "y": 702,
+          "size": 13
+        },
+        {
+          "t": "[6] HOLD",
+          "x": 700.734130859375,
+          "right": 759.265869140625,
+          "y": 702,
+          "size": 13
+        },
+        {
+          "t": "N",
+          "x": 1184.703125,
+          "right": 1193.296875,
+          "y": 22,
+          "size": 11
+        },
+        {
+          "t": "▼ BANK DNA",
+          "x": 1185.33154296875,
+          "right": 1269,
+          "y": 365.5301414562136,
+          "size": 13
+        }
+      ]
+    },
+    "Waypoints 1280": [
+      {
+        "spot": {
+          "x": 640,
+          "y": 75
+        },
+        "box": {
+          "x0": 595.013671875,
+          "y0": 64,
+          "x1": 684.986328125,
+          "y1": 101
+        },
+        "status": {
+          "x0": 490,
+          "x1": 790,
+          "y0": 16,
+          "y1": 58
+        }
+      },
+      {
+        "spot": {
+          "x": 640,
+          "y": 391
+        },
+        "box": {
+          "x0": 595.013671875,
+          "y0": 380,
+          "x1": 684.986328125,
+          "y1": 417
+        },
+        "status": {
+          "x0": 490,
+          "x1": 790,
+          "y0": 16,
+          "y1": 58
+        }
+      },
+      {
+        "spot": {
+          "x": 52.986328125,
+          "y": 231
+        },
+        "box": {
+          "x0": 8,
+          "y0": 220,
+          "x1": 97.97265625,
+          "y1": 257
+        },
+        "status": {
+          "x0": 490,
+          "x1": 790,
+          "y0": 16,
+          "y1": 58
+        }
+      },
+      {
+        "spot": {
+          "x": 1227.013671875,
+          "y": 277
+        },
+        "box": {
+          "x0": 1182.02734375,
+          "y0": 266,
+          "x1": 1272,
+          "y1": 303
+        },
+        "status": {
+          "x0": 490,
+          "x1": 790,
+          "y0": 16,
+          "y1": 58
+        }
+      }
+    ],
+    "HUD 1366": {
+      "size": [
+        1366,
+        768
+      ],
+      "combat": [
+        148,
+        111,
+        264,
+        198
+      ],
+      "command": [
+        683,
+        750,
+        278,
+        34
+      ],
+      "buttons": [
+        [
+          593,
+          750,
+          80,
+          24
+        ],
+        [
+          683,
+          750,
+          80,
+          24
+        ],
+        [
+          773,
+          750,
+          80,
+          24
+        ]
+      ],
+      "gaps": [
+        9,
+        9,
+        10,
+        10
+      ],
+      "text": [
+        {
+          "t": "MAIN OBJECTIVE",
+          "x": 1262.490234375,
+          "right": 1350,
+          "y": 178,
+          "size": 10
+        },
+        {
+          "t": "WAVE 1 READY — HOLD E AT THE RELAY",
+          "x": 1116.2578125,
+          "right": 1350,
+          "y": 202,
+          "size": 12
+        },
+        {
+          "t": "OPTIONAL",
+          "x": 1297.1826171875,
+          "right": 1350,
+          "y": 233,
+          "size": 10
+        },
+        {
+          "t": "EXTRACTION LOCKED — DNA MILESTONE 50",
+          "x": 1081.5234375,
+          "right": 1350,
+          "y": 257,
+          "size": 12
+        },
+        {
+          "t": "(0/50)",
+          "x": 1307.2265625,
+          "right": 1350,
+          "y": 272,
+          "size": 12
+        },
+        {
+          "t": "E",
+          "x": 679.58203125,
+          "right": 686.41796875,
+          "y": 8,
+          "size": 10
+        },
+        {
+          "t": "Hold E at the relay to start wave 1",
+          "x": 581.789794921875,
+          "right": 784.210205078125,
+          "y": 24,
+          "size": 13
+        },
+        {
+          "t": "VITALS",
+          "x": 30,
+          "right": 73.125,
+          "y": 470,
+          "size": 12
+        },
+        {
+          "t": "COMMANDER",
+          "x": 32,
+          "right": 117.7822265625,
+          "y": 491,
+          "size": 13
+        },
+        {
+          "t": "[F] MEDIC PULSE READY",
+          "x": 32,
+          "right": 152.4931640625,
+          "y": 552,
+          "size": 10
+        },
+        {
+          "t": "ROOK",
+          "x": 32,
+          "right": 69.4892578125,
+          "y": 578,
+          "size": 13
+        },
+        {
+          "t": "RESERVE 3",
+          "x": 113,
+          "right": 168.9375,
+          "y": 578,
+          "size": 10
+        },
+        {
+          "t": "RECOVER",
+          "x": 214.67578125,
+          "right": 262,
+          "y": 578,
+          "size": 10
+        },
+        {
+          "t": "[Z] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "x": 32,
+          "right": 256.293701171875,
+          "y": 616,
+          "size": 9.5
+        },
+        {
+          "t": "VEX",
+          "x": 32,
+          "right": 57.5810546875,
+          "y": 634,
+          "size": 13
+        },
+        {
+          "t": "RESERVE 3",
+          "x": 113,
+          "right": 168.9375,
+          "y": 634,
+          "size": 10
+        },
+        {
+          "t": "RECOVER",
+          "x": 214.67578125,
+          "right": 262,
+          "y": 634,
+          "size": 10
+        },
+        {
+          "t": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "x": 32,
+          "right": 256.293701171875,
+          "y": 672,
+          "size": 9.5
+        },
+        {
+          "t": "KADE",
+          "x": 32,
+          "right": 66.6328125,
+          "y": 690,
+          "size": 13
+        },
+        {
+          "t": "RESERVE 3",
+          "x": 113,
+          "right": 168.9375,
+          "y": 690,
+          "size": 10
+        },
+        {
+          "t": "RECOVER",
+          "x": 214.67578125,
+          "right": 262,
+          "y": 690,
+          "size": 10
+        },
+        {
+          "t": "[Y] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "x": 32,
+          "right": 256.293701171875,
+          "y": 728,
+          "size": 9.5
+        },
+        {
+          "t": "COMBAT",
+          "x": 32,
+          "right": 82.091796875,
+          "y": 27,
+          "size": 12
+        },
+        {
+          "t": "[1] BUL-117",
+          "x": 32,
+          "right": 111.4267578125,
+          "y": 51,
+          "size": 14
+        },
+        {
+          "t": "50 / 50",
+          "x": 182.03125,
+          "right": 256,
+          "y": 51,
+          "size": 18
+        },
+        {
+          "t": "[2] CRW-8",
+          "x": 32,
+          "right": 86.27490234375,
+          "y": 73,
+          "size": 11
+        },
+        {
+          "t": "20 / 20",
+          "x": 207.859375,
+          "right": 256,
+          "y": 73,
+          "size": 12
+        },
+        {
+          "t": "CARTRIDGES",
+          "x": 32,
+          "right": 109.671875,
+          "y": 115,
+          "size": 12
+        },
+        {
+          "t": "6",
+          "x": 245.74609375,
+          "right": 256,
+          "y": 115,
+          "size": 14
+        },
+        {
+          "t": "GRENADES",
+          "x": 32,
+          "right": 98.55078125,
+          "y": 137,
+          "size": 12
+        },
+        {
+          "t": "3 / 5",
+          "x": 224.8515625,
+          "right": 256,
+          "y": 137,
+          "size": 12
+        },
+        {
+          "t": "MEDKITS",
+          "x": 32,
+          "right": 88.115234375,
+          "y": 159,
+          "size": 12
+        },
+        {
+          "t": "3 / 3",
+          "x": 225.4375,
+          "right": 256,
+          "y": 159,
+          "size": 12
+        },
+        {
+          "t": "SUPPLIES",
+          "x": 32,
+          "right": 89.7822265625,
+          "y": 179,
+          "size": 11
+        },
+        {
+          "t": "SCRAP 0  /  POWER CELLS 0",
+          "x": 32,
+          "right": 200.275390625,
+          "y": 196,
+          "size": 12
+        },
+        {
+          "t": "[4] ASSIST",
+          "x": 558.230712890625,
+          "right": 627.769287109375,
+          "y": 750,
+          "size": 13
+        },
+        {
+          "t": "[5] SPREAD",
+          "x": 645.977294921875,
+          "right": 720.022705078125,
+          "y": 750,
+          "size": 13
+        },
+        {
+          "t": "[6] HOLD",
+          "x": 743.734130859375,
+          "right": 802.265869140625,
+          "y": 750,
+          "size": 13
+        },
+        {
+          "t": "N",
+          "x": 1270.703125,
+          "right": 1279.296875,
+          "y": 22,
+          "size": 11
+        },
+        {
+          "t": "▼ BANK DNA",
+          "x": 1271.33154296875,
+          "right": 1355,
+          "y": 389.89881755329446,
+          "size": 13
+        }
+      ]
+    },
+    "Waypoints 1366": [
+      {
+        "spot": {
+          "x": 683,
+          "y": 75
+        },
+        "box": {
+          "x0": 638.013671875,
+          "y0": 64,
+          "x1": 727.986328125,
+          "y1": 101
+        },
+        "status": {
+          "x0": 533,
+          "x1": 833,
+          "y0": 16,
+          "y1": 58
+        }
+      },
+      {
+        "spot": {
+          "x": 683,
+          "y": 415
+        },
+        "box": {
+          "x0": 638.013671875,
+          "y0": 404,
+          "x1": 727.986328125,
+          "y1": 441
+        },
+        "status": {
+          "x0": 533,
+          "x1": 833,
+          "y0": 16,
+          "y1": 58
+        }
+      },
+      {
+        "spot": {
+          "x": 52.986328125,
+          "y": 231
+        },
+        "box": {
+          "x0": 8,
+          "y0": 220,
+          "x1": 97.97265625,
+          "y1": 257
+        },
+        "status": {
+          "x0": 533,
+          "x1": 833,
+          "y0": 16,
+          "y1": 58
+        }
+      },
+      {
+        "spot": {
+          "x": 1313.013671875,
+          "y": 277
+        },
+        "box": {
+          "x0": 1268.02734375,
+          "y0": 266,
+          "x1": 1358,
+          "y1": 303
+        },
+        "status": {
+          "x0": 533,
+          "x1": 833,
+          "y0": 16,
+          "y1": 58
+        }
+      }
+    ],
+    "HUD 1920": {
+      "size": [
+        1920,
+        1080
+      ],
+      "combat": [
+        148,
+        111,
+        264,
+        198
+      ],
+      "command": [
+        960,
+        1062,
+        278,
+        34
+      ],
+      "buttons": [
+        [
+          870,
+          1062,
+          80,
+          24
+        ],
+        [
+          960,
+          1062,
+          80,
+          24
+        ],
+        [
+          1050,
+          1062,
+          80,
+          24
+        ]
+      ],
+      "gaps": [
+        9,
+        9,
+        10,
+        10
+      ],
+      "text": [
+        {
+          "t": "MAIN OBJECTIVE",
+          "x": 1816.490234375,
+          "right": 1904,
+          "y": 178,
+          "size": 10
+        },
+        {
+          "t": "WAVE 1 READY — HOLD E AT THE RELAY",
+          "x": 1670.2578125,
+          "right": 1904,
+          "y": 202,
+          "size": 12
+        },
+        {
+          "t": "OPTIONAL",
+          "x": 1851.1826171875,
+          "right": 1904,
+          "y": 233,
+          "size": 10
+        },
+        {
+          "t": "EXTRACTION LOCKED — DNA MILESTONE 50",
+          "x": 1635.5234375,
+          "right": 1904,
+          "y": 257,
+          "size": 12
+        },
+        {
+          "t": "(0/50)",
+          "x": 1861.2265625,
+          "right": 1904,
+          "y": 272,
+          "size": 12
+        },
+        {
+          "t": "E",
+          "x": 956.58203125,
+          "right": 963.41796875,
+          "y": 8,
+          "size": 10
+        },
+        {
+          "t": "Hold E at the relay to start wave 1",
+          "x": 858.789794921875,
+          "right": 1061.210205078125,
+          "y": 24,
+          "size": 13
+        },
+        {
+          "t": "VITALS",
+          "x": 30,
+          "right": 73.125,
+          "y": 782,
+          "size": 12
+        },
+        {
+          "t": "COMMANDER",
+          "x": 32,
+          "right": 117.7822265625,
+          "y": 803,
+          "size": 13
+        },
+        {
+          "t": "[F] MEDIC PULSE READY",
+          "x": 32,
+          "right": 152.4931640625,
+          "y": 864,
+          "size": 10
+        },
+        {
+          "t": "ROOK",
+          "x": 32,
+          "right": 69.4892578125,
+          "y": 890,
+          "size": 13
+        },
+        {
+          "t": "RESERVE 3",
+          "x": 113,
+          "right": 168.9375,
+          "y": 890,
+          "size": 10
+        },
+        {
+          "t": "RECOVER",
+          "x": 214.67578125,
+          "right": 262,
+          "y": 890,
+          "size": 10
+        },
+        {
+          "t": "[Z] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "x": 32,
+          "right": 256.293701171875,
+          "y": 928,
+          "size": 9.5
+        },
+        {
+          "t": "VEX",
+          "x": 32,
+          "right": 57.5810546875,
+          "y": 946,
+          "size": 13
+        },
+        {
+          "t": "RESERVE 3",
+          "x": 113,
+          "right": 168.9375,
+          "y": 946,
+          "size": 10
+        },
+        {
+          "t": "RECOVER",
+          "x": 214.67578125,
+          "right": 262,
+          "y": 946,
+          "size": 10
+        },
+        {
+          "t": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "x": 32,
+          "right": 256.293701171875,
+          "y": 984,
+          "size": 9.5
+        },
+        {
+          "t": "KADE",
+          "x": 32,
+          "right": 66.6328125,
+          "y": 1002,
+          "size": 13
+        },
+        {
+          "t": "RESERVE 3",
+          "x": 113,
+          "right": 168.9375,
+          "y": 1002,
+          "size": 10
+        },
+        {
+          "t": "RECOVER",
+          "x": 214.67578125,
+          "right": 262,
+          "y": 1002,
+          "size": 10
+        },
+        {
+          "t": "[Y] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "x": 32,
+          "right": 256.293701171875,
+          "y": 1040,
+          "size": 9.5
+        },
+        {
+          "t": "COMBAT",
+          "x": 32,
+          "right": 82.091796875,
+          "y": 27,
+          "size": 12
+        },
+        {
+          "t": "[1] BUL-117",
+          "x": 32,
+          "right": 111.4267578125,
+          "y": 51,
+          "size": 14
+        },
+        {
+          "t": "50 / 50",
+          "x": 182.03125,
+          "right": 256,
+          "y": 51,
+          "size": 18
+        },
+        {
+          "t": "[2] CRW-8",
+          "x": 32,
+          "right": 86.27490234375,
+          "y": 73,
+          "size": 11
+        },
+        {
+          "t": "20 / 20",
+          "x": 207.859375,
+          "right": 256,
+          "y": 73,
+          "size": 12
+        },
+        {
+          "t": "CARTRIDGES",
+          "x": 32,
+          "right": 109.671875,
+          "y": 115,
+          "size": 12
+        },
+        {
+          "t": "6",
+          "x": 245.74609375,
+          "right": 256,
+          "y": 115,
+          "size": 14
+        },
+        {
+          "t": "GRENADES",
+          "x": 32,
+          "right": 98.55078125,
+          "y": 137,
+          "size": 12
+        },
+        {
+          "t": "3 / 5",
+          "x": 224.8515625,
+          "right": 256,
+          "y": 137,
+          "size": 12
+        },
+        {
+          "t": "MEDKITS",
+          "x": 32,
+          "right": 88.115234375,
+          "y": 159,
+          "size": 12
+        },
+        {
+          "t": "3 / 3",
+          "x": 225.4375,
+          "right": 256,
+          "y": 159,
+          "size": 12
+        },
+        {
+          "t": "SUPPLIES",
+          "x": 32,
+          "right": 89.7822265625,
+          "y": 179,
+          "size": 11
+        },
+        {
+          "t": "SCRAP 0  /  POWER CELLS 0",
+          "x": 32,
+          "right": 200.275390625,
+          "y": 196,
+          "size": 12
+        },
+        {
+          "t": "[4] ASSIST",
+          "x": 835.230712890625,
+          "right": 904.769287109375,
+          "y": 1062,
+          "size": 13
+        },
+        {
+          "t": "[5] SPREAD",
+          "x": 922.977294921875,
+          "right": 997.022705078125,
+          "y": 1062,
+          "size": 13
+        },
+        {
+          "t": "[6] HOLD",
+          "x": 1020.734130859375,
+          "right": 1079.265869140625,
+          "y": 1062,
+          "size": 13
+        },
+        {
+          "t": "N",
+          "x": 1824.703125,
+          "right": 1833.296875,
+          "y": 22,
+          "size": 11
+        },
+        {
+          "t": "▼ BANK DNA",
+          "x": 1825.33154296875,
+          "right": 1909,
+          "y": 548.2952121843203,
+          "size": 13
+        }
+      ]
+    },
+    "Waypoints 1920": [
+      {
+        "spot": {
+          "x": 960,
+          "y": 75
+        },
+        "box": {
+          "x0": 915.013671875,
+          "y0": 64,
+          "x1": 1004.986328125,
+          "y1": 101
+        },
+        "status": {
+          "x0": 810,
+          "x1": 1110,
+          "y0": 16,
+          "y1": 58
+        }
+      },
+      {
+        "spot": {
+          "x": 960,
+          "y": 571
+        },
+        "box": {
+          "x0": 915.013671875,
+          "y0": 560,
+          "x1": 1004.986328125,
+          "y1": 597
+        },
+        "status": {
+          "x0": 810,
+          "x1": 1110,
+          "y0": 16,
+          "y1": 58
+        }
+      },
+      {
+        "spot": {
+          "x": 52.986328125,
+          "y": 231
+        },
+        "box": {
+          "x0": 8,
+          "y0": 220,
+          "x1": 97.97265625,
+          "y1": 257
+        },
+        "status": {
+          "x0": 810,
+          "x1": 1110,
+          "y0": 16,
+          "y1": 58
+        }
+      },
+      {
+        "spot": {
+          "x": 1867.013671875,
+          "y": 277
+        },
+        "box": {
+          "x0": 1822.02734375,
+          "y0": 266,
+          "x1": 1912,
+          "y1": 303
+        },
+        "status": {
+          "x0": 810,
+          "x1": 1110,
+          "y0": 16,
+          "y1": 58
+        }
+      }
+    ],
+    "DNA 30": {
+      "panel": {
+        "left": 292,
+        "top": 108.00000000000222,
+        "width": 394.4,
+        "height": 324,
+        "strains": [
+          {
+            "gene": {
+              "id": "adrenal",
+              "name": "ADRENAL SPLICE",
+              "desc": "Increase move speed by 5%"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "muscle",
+              "name": "DENSE MUSCLE",
+              "desc": "Increase fireteam max health by 8%"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "reflex",
+              "name": "REFLEX PLATING",
+              "desc": "Fire rate +4% (player + squad)"
+            },
+            "count": 2
+          },
+          {
+            "gene": {
+              "id": "thick",
+              "name": "THICK SKIN",
+              "desc": "Damage taken −4% (all squad)"
+            },
+            "count": 2
+          },
+          {
+            "gene": {
+              "id": "sharp",
+              "name": "SHARP INSTINCTS",
+              "desc": "Weapon damage +5% (player + squad)"
+            },
+            "count": 2
+          },
+          {
+            "gene": {
+              "id": "metab",
+              "name": "METABOLIC BOOST",
+              "desc": "Stamina drain −12%, regen +12%"
+            },
+            "count": 2
+          },
+          {
+            "gene": {
+              "id": "electro",
+              "name": "ELECTROPLATED",
+              "desc": "Increase fireteam max shield by 8%"
+            },
+            "count": 2
+          },
+          {
+            "gene": {
+              "id": "crit",
+              "name": "CRIT CALIBRATION",
+              "desc": "Crit chance +6% (x2 damage)"
+            },
+            "count": 2
+          },
+          {
+            "gene": {
+              "id": "regen",
+              "name": "REGENERATIVE CELLS",
+              "desc": "Heal below 60% after 6 s without damage"
+            },
+            "count": 2
+          },
+          {
+            "gene": {
+              "id": "hunter",
+              "name": "HUNTER'S DNA",
+              "desc": "Damage vs brutes/boss +5%"
+            },
+            "count": 2
+          },
+          {
+            "gene": {
+              "id": "reload",
+              "name": "QUICK RELOAD",
+              "desc": "Reload time −12% (player + squad)"
+            },
+            "count": 2
+          },
+          {
+            "gene": {
+              "id": "tactics",
+              "name": "SQUAD TACTICS",
+              "desc": "Squad move speed +6%"
+            },
+            "count": 2
+          },
+          {
+            "gene": {
+              "id": "gblst",
+              "name": "GRENADE BALLISTICS",
+              "desc": "Grenade blast damage +25%"
+            },
+            "count": 2
+          },
+          {
+            "gene": {
+              "id": "critpwr",
+              "name": "CRIT POWER",
+              "desc": "Crits deal ×2.25 dmg (player + squad)"
+            },
+            "count": 2
+          }
+        ]
+      },
+      "rows": [
+        {
+          "t": "DNA VIAL — MILESTONE 30",
+          "x": 398.501513671875,
+          "right": 579.898486328125,
+          "y": 124.00000000000222,
+          "size": 13
+        },
+        {
+          "t": "BANKED DNA 90   •   CARRIED DNA 0",
+          "x": 390.780078125,
+          "right": 587.619921875,
+          "y": 142.00000000000222,
+          "size": 11
+        },
+        {
+          "t": "GENETIC STRAINS INSTALLED",
+          "x": 412.00517578125,
+          "right": 566.39482421875,
+          "y": 175.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "ADRENAL SPLICE ×3",
+          "x": 304,
+          "right": 406.9443359375,
+          "y": 190.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "Increase move speed by 5%",
+          "x": 461,
+          "right": 592.875,
+          "y": 190.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "DENSE MUSCLE ×3",
+          "x": 304,
+          "right": 398.6630859375,
+          "y": 206.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "Increase fireteam max health by 8%",
+          "x": 461,
+          "right": 628.470703125,
+          "y": 206.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "REFLEX PLATING ×2",
+          "x": 304,
+          "right": 406.7392578125,
+          "y": 222.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "Fire rate +4% (player + squad)",
+          "x": 461,
+          "right": 599.0029296875,
+          "y": 222.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "THICK SKIN ×2",
+          "x": 304,
+          "right": 379.2880859375,
+          "y": 238.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "Damage taken −4% (all squad)",
+          "x": 461,
+          "right": 601.8935546875,
+          "y": 238.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "SHARP INSTINCTS ×2",
+          "x": 304,
+          "right": 413.3359375,
+          "y": 254.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "Weapon damage +5% (player + squad)",
+          "x": 461,
+          "right": 637.8701171875,
+          "y": 254.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "METABOLIC BOOST ×2",
+          "x": 304,
+          "right": 416.01171875,
+          "y": 270.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Stamina drain −12%, regen +12%",
+          "x": 461,
+          "right": 608.48046875,
+          "y": 270.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "ELECTROPLATED ×2",
+          "x": 304,
+          "right": 404.5712890625,
+          "y": 286.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Increase fireteam max shield by 8%",
+          "x": 461,
+          "right": 626.4150390625,
+          "y": 286.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "CRIT CALIBRATION ×2",
+          "x": 304,
+          "right": 415.845703125,
+          "y": 302.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Crit chance +6% (x2 damage)",
+          "x": 461,
+          "right": 598.8857421875,
+          "y": 302.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "REGENERATIVE CELLS ×2",
+          "x": 304,
+          "right": 433.4189453125,
+          "y": 318.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Heal below 60% after 6 s without damage",
+          "x": 461,
+          "right": 657.50390625,
+          "y": 318.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "HUNTER'S DNA ×2",
+          "x": 304,
+          "right": 394.8935546875,
+          "y": 334.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Damage vs brutes/boss +5%",
+          "x": 461,
+          "right": 596.6298828125,
+          "y": 334.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "QUICK RELOAD ×2",
+          "x": 304,
+          "right": 393.9072265625,
+          "y": 350.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Reload time −12% (player + squad)",
+          "x": 461,
+          "right": 619.53515625,
+          "y": 350.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "SQUAD TACTICS ×2",
+          "x": 304,
+          "right": 398.638671875,
+          "y": 366.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Squad move speed +6%",
+          "x": 461,
+          "right": 571.0048828125,
+          "y": 366.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "GRENADE BALLISTICS ×2",
+          "x": 304,
+          "right": 431.20703125,
+          "y": 382.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Grenade blast damage +25%",
+          "x": 461,
+          "right": 594.662109375,
+          "y": 382.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "CRIT POWER ×2",
+          "x": 304,
+          "right": 382.1396484375,
+          "y": 398.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Crits deal ×2.25 dmg (player + squad)",
+          "x": 461,
+          "right": 636.2978515625,
+          "y": 398.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "NEXT MILESTONE 31: REFLEX PLATING",
+          "x": 390.528125,
+          "right": 587.871875,
+          "y": 417.0000000000022,
+          "size": 10
+        }
+      ]
+    },
+    "DNA 50": {
+      "panel": {
+        "left": 292,
+        "top": 100.00000000000222,
+        "width": 394.4,
+        "height": 340,
+        "strains": [
+          {
+            "gene": {
+              "id": "adrenal",
+              "name": "ADRENAL SPLICE",
+              "desc": "Increase move speed by 5%"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "muscle",
+              "name": "DENSE MUSCLE",
+              "desc": "Increase fireteam max health by 8%"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "reflex",
+              "name": "REFLEX PLATING",
+              "desc": "Fire rate +4% (player + squad)"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "thick",
+              "name": "THICK SKIN",
+              "desc": "Damage taken −4% (all squad)"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "sharp",
+              "name": "SHARP INSTINCTS",
+              "desc": "Weapon damage +5% (player + squad)"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "metab",
+              "name": "METABOLIC BOOST",
+              "desc": "Stamina drain −12%, regen +12%"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "electro",
+              "name": "ELECTROPLATED",
+              "desc": "Increase fireteam max shield by 8%"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "crit",
+              "name": "CRIT CALIBRATION",
+              "desc": "Crit chance +6% (x2 damage)"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "regen",
+              "name": "REGENERATIVE CELLS",
+              "desc": "Heal below 60% after 6 s without damage"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "hunter",
+              "name": "HUNTER'S DNA",
+              "desc": "Damage vs brutes/boss +5%"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "reload",
+              "name": "QUICK RELOAD",
+              "desc": "Reload time −12% (player + squad)"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "tactics",
+              "name": "SQUAD TACTICS",
+              "desc": "Squad move speed +6%"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "gblst",
+              "name": "GRENADE BALLISTICS",
+              "desc": "Grenade blast damage +25%"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "critpwr",
+              "name": "CRIT POWER",
+              "desc": "Crits deal ×2.25 dmg (player + squad)"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "core",
+              "name": "CORE OVERRIDE",
+              "desc": "Increase damage by 2% and max health by 5%"
+            },
+            "count": 8
+          }
+        ]
+      },
+      "rows": [
+        {
+          "t": "DNA VIAL — MILESTONE 50",
+          "x": 398.184130859375,
+          "right": 580.215869140625,
+          "y": 116.00000000000222,
+          "size": 13
+        },
+        {
+          "t": "BANKED DNA 150   •   CARRIED DNA 0",
+          "x": 388.09453125,
+          "right": 590.30546875,
+          "y": 134.00000000000222,
+          "size": 11
+        },
+        {
+          "t": "GENETIC STRAINS INSTALLED",
+          "x": 412.00517578125,
+          "right": 566.39482421875,
+          "y": 167.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "ADRENAL SPLICE ×3",
+          "x": 304,
+          "right": 406.9443359375,
+          "y": 182.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "Increase move speed by 5%",
+          "x": 461,
+          "right": 592.875,
+          "y": 182.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "DENSE MUSCLE ×3",
+          "x": 304,
+          "right": 398.6630859375,
+          "y": 198.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "Increase fireteam max health by 8%",
+          "x": 461,
+          "right": 628.470703125,
+          "y": 198.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "REFLEX PLATING ×3",
+          "x": 304,
+          "right": 406.7392578125,
+          "y": 214.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "Fire rate +4% (player + squad)",
+          "x": 461,
+          "right": 599.0029296875,
+          "y": 214.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "THICK SKIN ×3",
+          "x": 304,
+          "right": 379.2880859375,
+          "y": 230.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "Damage taken −4% (all squad)",
+          "x": 461,
+          "right": 601.8935546875,
+          "y": 230.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "SHARP INSTINCTS ×3",
+          "x": 304,
+          "right": 413.3359375,
+          "y": 246.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "Weapon damage +5% (player + squad)",
+          "x": 461,
+          "right": 637.8701171875,
+          "y": 246.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "METABOLIC BOOST ×3",
+          "x": 304,
+          "right": 416.01171875,
+          "y": 262.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Stamina drain −12%, regen +12%",
+          "x": 461,
+          "right": 608.48046875,
+          "y": 262.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "ELECTROPLATED ×3",
+          "x": 304,
+          "right": 404.5712890625,
+          "y": 278.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Increase fireteam max shield by 8%",
+          "x": 461,
+          "right": 626.4150390625,
+          "y": 278.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "CRIT CALIBRATION ×3",
+          "x": 304,
+          "right": 415.845703125,
+          "y": 294.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Crit chance +6% (x2 damage)",
+          "x": 461,
+          "right": 598.8857421875,
+          "y": 294.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "REGENERATIVE CELLS ×3",
+          "x": 304,
+          "right": 433.4189453125,
+          "y": 310.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Heal below 60% after 6 s without damage",
+          "x": 461,
+          "right": 657.50390625,
+          "y": 310.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "HUNTER'S DNA ×3",
+          "x": 304,
+          "right": 394.8935546875,
+          "y": 326.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Damage vs brutes/boss +5%",
+          "x": 461,
+          "right": 596.6298828125,
+          "y": 326.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "QUICK RELOAD ×3",
+          "x": 304,
+          "right": 393.9072265625,
+          "y": 342.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Reload time −12% (player + squad)",
+          "x": 461,
+          "right": 619.53515625,
+          "y": 342.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "SQUAD TACTICS ×3",
+          "x": 304,
+          "right": 398.638671875,
+          "y": 358.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Squad move speed +6%",
+          "x": 461,
+          "right": 571.0048828125,
+          "y": 358.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "GRENADE BALLISTICS ×3",
+          "x": 304,
+          "right": 431.20703125,
+          "y": 374.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Grenade blast damage +25%",
+          "x": 461,
+          "right": 594.662109375,
+          "y": 374.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "CRIT POWER ×3",
+          "x": 304,
+          "right": 382.1396484375,
+          "y": 390.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Crits deal ×2.25 dmg (player + squad)",
+          "x": 461,
+          "right": 636.2978515625,
+          "y": 390.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "CORE OVERRIDE ×8",
+          "x": 304,
+          "right": 401.96875,
+          "y": 406.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Increase damage by 2% and max health by 5%",
+          "x": 461,
+          "right": 668.325439453125,
+          "y": 406.0000000000022,
+          "size": 9.5
+        },
+        {
+          "t": "NEXT MILESTONE 51: CORE OVERRIDE",
+          "x": 392.66923828125,
+          "right": 585.73076171875,
+          "y": 425.0000000000022,
+          "size": 10
+        }
+      ]
+    },
+    "DNA 100": {
+      "panel": {
+        "left": 292,
+        "top": 100.00000000000222,
+        "width": 394.4,
+        "height": 340,
+        "strains": [
+          {
+            "gene": {
+              "id": "adrenal",
+              "name": "ADRENAL SPLICE",
+              "desc": "Increase move speed by 5%"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "muscle",
+              "name": "DENSE MUSCLE",
+              "desc": "Increase fireteam max health by 8%"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "reflex",
+              "name": "REFLEX PLATING",
+              "desc": "Fire rate +4% (player + squad)"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "thick",
+              "name": "THICK SKIN",
+              "desc": "Damage taken −4% (all squad)"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "sharp",
+              "name": "SHARP INSTINCTS",
+              "desc": "Weapon damage +5% (player + squad)"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "metab",
+              "name": "METABOLIC BOOST",
+              "desc": "Stamina drain −12%, regen +12%"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "electro",
+              "name": "ELECTROPLATED",
+              "desc": "Increase fireteam max shield by 8%"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "crit",
+              "name": "CRIT CALIBRATION",
+              "desc": "Crit chance +6% (x2 damage)"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "regen",
+              "name": "REGENERATIVE CELLS",
+              "desc": "Heal below 60% after 6 s without damage"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "hunter",
+              "name": "HUNTER'S DNA",
+              "desc": "Damage vs brutes/boss +5%"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "reload",
+              "name": "QUICK RELOAD",
+              "desc": "Reload time −12% (player + squad)"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "tactics",
+              "name": "SQUAD TACTICS",
+              "desc": "Squad move speed +6%"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "gblst",
+              "name": "GRENADE BALLISTICS",
+              "desc": "Grenade blast damage +25%"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "critpwr",
+              "name": "CRIT POWER",
+              "desc": "Crits deal ×2.25 dmg (player + squad)"
+            },
+            "count": 3
+          },
+          {
+            "gene": {
+              "id": "core",
+              "name": "CORE OVERRIDE",
+              "desc": "Increase damage by 2% and max health by 5%"
+            },
+            "count": 58
+          }
+        ]
+      },
+      "rows": [
+        {
+          "t": "DNA VIAL — MILESTONE 100",
+          "x": 395.010302734375,
+          "right": 583.389697265625,
+          "y": 116.00000000000222,
+          "size": 13
+        },
+        {
+          "t": "BANKED DNA 300   •   CARRIED DNA 0",
+          "x": 387.0203125,
+          "right": 591.3796875,
+          "y": 134.00000000000222,
+          "size": 11
+        },
+        {
+          "t": "GENETIC STRAINS INSTALLED",
+          "x": 412.00517578125,
+          "right": 566.39482421875,
+          "y": 167.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "ADRENAL SPLICE ×3",
+          "x": 304,
+          "right": 406.9443359375,
+          "y": 182.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "Increase move speed by 5%",
+          "x": 461,
+          "right": 592.875,
+          "y": 182.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "DENSE MUSCLE ×3",
+          "x": 304,
+          "right": 398.6630859375,
+          "y": 198.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "Increase fireteam max health by 8%",
+          "x": 461,
+          "right": 628.470703125,
+          "y": 198.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "REFLEX PLATING ×3",
+          "x": 304,
+          "right": 406.7392578125,
+          "y": 214.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "Fire rate +4% (player + squad)",
+          "x": 461,
+          "right": 599.0029296875,
+          "y": 214.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "THICK SKIN ×3",
+          "x": 304,
+          "right": 379.2880859375,
+          "y": 230.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "Damage taken −4% (all squad)",
+          "x": 461,
+          "right": 601.8935546875,
+          "y": 230.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "SHARP INSTINCTS ×3",
+          "x": 304,
+          "right": 413.3359375,
+          "y": 246.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "Weapon damage +5% (player + squad)",
+          "x": 461,
+          "right": 637.8701171875,
+          "y": 246.00000000000222,
+          "size": 10
+        },
+        {
+          "t": "METABOLIC BOOST ×3",
+          "x": 304,
+          "right": 416.01171875,
+          "y": 262.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Stamina drain −12%, regen +12%",
+          "x": 461,
+          "right": 608.48046875,
+          "y": 262.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "ELECTROPLATED ×3",
+          "x": 304,
+          "right": 404.5712890625,
+          "y": 278.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Increase fireteam max shield by 8%",
+          "x": 461,
+          "right": 626.4150390625,
+          "y": 278.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "CRIT CALIBRATION ×3",
+          "x": 304,
+          "right": 415.845703125,
+          "y": 294.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Crit chance +6% (x2 damage)",
+          "x": 461,
+          "right": 598.8857421875,
+          "y": 294.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "REGENERATIVE CELLS ×3",
+          "x": 304,
+          "right": 433.4189453125,
+          "y": 310.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Heal below 60% after 6 s without damage",
+          "x": 461,
+          "right": 657.50390625,
+          "y": 310.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "HUNTER'S DNA ×3",
+          "x": 304,
+          "right": 394.8935546875,
+          "y": 326.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Damage vs brutes/boss +5%",
+          "x": 461,
+          "right": 596.6298828125,
+          "y": 326.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "QUICK RELOAD ×3",
+          "x": 304,
+          "right": 393.9072265625,
+          "y": 342.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Reload time −12% (player + squad)",
+          "x": 461,
+          "right": 619.53515625,
+          "y": 342.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "SQUAD TACTICS ×3",
+          "x": 304,
+          "right": 398.638671875,
+          "y": 358.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Squad move speed +6%",
+          "x": 461,
+          "right": 571.0048828125,
+          "y": 358.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "GRENADE BALLISTICS ×3",
+          "x": 304,
+          "right": 431.20703125,
+          "y": 374.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Grenade blast damage +25%",
+          "x": 461,
+          "right": 594.662109375,
+          "y": 374.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "CRIT POWER ×3",
+          "x": 304,
+          "right": 382.1396484375,
+          "y": 390.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Crits deal ×2.25 dmg (player + squad)",
+          "x": 461,
+          "right": 636.2978515625,
+          "y": 390.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "CORE OVERRIDE ×58",
+          "x": 304,
+          "right": 409.29296875,
+          "y": 406.0000000000022,
+          "size": 10
+        },
+        {
+          "t": "Increase damage by 2% and max health by 5%",
+          "x": 461,
+          "right": 668.325439453125,
+          "y": 406.0000000000022,
+          "size": 9.5
+        },
+        {
+          "t": "NEXT MILESTONE 101: CORE OVERRIDE",
+          "x": 390.22783203125,
+          "right": 588.17216796875,
+          "y": 425.0000000000022,
+          "size": 10
+        }
+      ]
+    },
+    "Upgraded health and shield readout": [
+      {
+        "t": "ROOK  75% HEALTH  •  40% SHIELD  •  RES 3/4",
+        "x": 503.031005859375,
+        "right": 846.968994140625,
+        "y": 312,
+        "size": 15
+      },
+      {
+        "t": "[H] USE MEDKIT ON ROOK",
+        "x": 590.880859375,
+        "right": 759.119140625,
+        "y": 344,
+        "size": 13
+      },
+      {
+        "t": "[T] GIVE CARTRIDGE (RES 3/4)",
+        "x": 574.51025390625,
+        "right": 775.48974609375,
+        "y": 358,
+        "size": 13
+      },
+      {
+        "t": "ROOK  75% HEALTH  •  NO SHIELD  •  RES 3/4",
+        "x": 507.462158203125,
+        "right": 842.537841796875,
+        "y": 312,
+        "size": 15
+      },
+      {
+        "t": "[H] USE MEDKIT ON ROOK",
+        "x": 590.880859375,
+        "right": 759.119140625,
+        "y": 344,
+        "size": 13
+      },
+      {
+        "t": "[T] GIVE CARTRIDGE (RES 3/4)",
+        "x": 574.51025390625,
+        "right": 775.48974609375,
+        "y": 358,
+        "size": 13
+      },
+      {
+        "t": "ROOK  —  DOWNED",
+        "x": 605.04638671875,
+        "right": 744.95361328125,
+        "y": 312,
+        "size": 15
+      },
+      {
+        "t": "HOLD [E] TO REVIVE",
+        "x": 604.6171875,
+        "right": 745.3828125,
+        "y": 344,
+        "size": 14
+      }
+    ],
+    "one below": {
+      "caster": 2,
+      "used": false,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            140.4,
+            0
+          ],
+          [
+            108,
+            0
+          ],
+          [
+            118.8,
+            0
+          ]
+        ],
+        "uses": 0,
+        "fx": 0
+      },
+      "after": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            140.4,
+            0
+          ],
+          [
+            108,
+            0
+          ],
+          [
+            118.8,
+            0
+          ]
+        ],
+        "uses": 0,
+        "fx": 0
+      }
+    },
+    "one injured among near-healthy": {
+      "caster": 2,
+      "used": false,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            93.6,
+            0
+          ],
+          [
+            72,
+            0
+          ],
+          [
+            79.2,
+            0
+          ]
+        ],
+        "uses": 0,
+        "fx": 0
+      },
+      "after": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            93.6,
+            0
+          ],
+          [
+            72,
+            0
+          ],
+          [
+            79.2,
+            0
+          ]
+        ],
+        "uses": 0,
+        "fx": 0
+      }
+    },
+    "exactly at thresholds": {
+      "caster": 2,
+      "used": false,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            48,
+            0
+          ],
+          [
+            62.400000000000006,
+            0
+          ],
+          [
+            72,
+            0
+          ],
+          [
+            79.2,
+            0
+          ]
+        ],
+        "uses": 0,
+        "fx": 0
+      },
+      "after": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            48,
+            0
+          ],
+          [
+            62.400000000000006,
+            0
+          ],
+          [
+            72,
+            0
+          ],
+          [
+            79.2,
+            0
+          ]
+        ],
+        "uses": 0,
+        "fx": 0
+      }
+    },
+    "no Medkit": {
+      "caster": 2,
+      "used": false,
+      "before": {
+        "medkits": 0,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            46.8,
+            0
+          ],
+          [
+            48,
+            0
+          ],
+          [
+            52.800000000000004,
+            0
+          ]
+        ],
+        "uses": 0,
+        "fx": 0
+      },
+      "after": {
+        "medkits": 0,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            46.8,
+            0
+          ],
+          [
+            48,
+            0
+          ],
+          [
+            52.800000000000004,
+            0
+          ]
+        ],
+        "uses": 0,
+        "fx": 0
+      }
+    },
+    "injured partner outside radius": {
+      "caster": 2,
+      "used": false,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            140.4,
+            0
+          ],
+          [
+            108,
+            0
+          ],
+          [
+            39.6,
+            0
+          ]
+        ],
+        "uses": 0,
+        "fx": 0
+      },
+      "after": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            140.4,
+            0
+          ],
+          [
+            108,
+            0
+          ],
+          [
+            39.6,
+            0
+          ]
+        ],
+        "uses": 0,
+        "fx": 0
+      }
+    },
+    "cooldown": {
+      "caster": 2,
+      "used": false,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          6,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            46.8,
+            0
+          ],
+          [
+            48,
+            0
+          ],
+          [
+            52.800000000000004,
+            0
+          ]
+        ],
+        "uses": 0,
+        "fx": 0
+      },
+      "after": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          6,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            46.8,
+            0
+          ],
+          [
+            48,
+            0
+          ],
+          [
+            52.800000000000004,
+            0
+          ]
+        ],
+        "uses": 0,
+        "fx": 0
+      }
+    },
+    "feedback rate limit": 1,
+    "Endless medic slot 1": {
+      "caster": 1,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            46.8,
+            0
+          ],
+          [
+            48,
+            0
+          ],
+          [
+            52.800000000000004,
+            0
+          ]
+        ],
+        "uses": 0,
+        "fx": 0
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          24,
+          0,
+          0
+        ],
+        "values": [
+          [
+            42,
+            18
+          ],
+          [
+            64.8,
+            18
+          ],
+          [
+            66,
+            18
+          ],
+          [
+            70.80000000000001,
+            18
+          ]
+        ],
+        "uses": 1,
+        "fx": 5
+      }
+    },
+    "Endless medic slot 2": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            46.8,
+            0
+          ],
+          [
+            48,
+            0
+          ],
+          [
+            52.800000000000004,
+            0
+          ]
+        ],
+        "uses": 1,
+        "fx": 0
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            42,
+            18
+          ],
+          [
+            64.8,
+            18
+          ],
+          [
+            66,
+            18
+          ],
+          [
+            70.80000000000001,
+            18
+          ]
+        ],
+        "uses": 2,
+        "fx": 5
+      }
+    },
+    "Endless medic slot 3": {
+      "caster": 3,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            46.8,
+            0
+          ],
+          [
+            48,
+            0
+          ],
+          [
+            52.800000000000004,
+            0
+          ]
+        ],
+        "uses": 2,
+        "fx": 0
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          24
+        ],
+        "values": [
+          [
+            42,
+            18
+          ],
+          [
+            64.8,
+            18
+          ],
+          [
+            66,
+            18
+          ],
+          [
+            70.80000000000001,
+            18
+          ]
+        ],
+        "uses": 3,
+        "fx": 5
+      }
+    },
+    "downed": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            46.8,
+            0
+          ],
+          [
+            48,
+            0
+          ],
+          [
+            118.8,
+            0
+          ]
+        ],
+        "uses": 3,
+        "fx": 0
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            48,
+            18
+          ],
+          [
+            70.8,
+            18
+          ],
+          [
+            72,
+            18
+          ],
+          [
+            118.8,
+            0
+          ]
+        ],
+        "uses": 4,
+        "fx": 4
+      }
+    },
+    "dead": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            46.8,
+            0
+          ],
+          [
+            48,
+            0
+          ],
+          [
+            118.8,
+            0
+          ]
+        ],
+        "uses": 4,
+        "fx": 0
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            48,
+            18
+          ],
+          [
+            70.8,
+            18
+          ],
+          [
+            72,
+            18
+          ],
+          [
+            118.8,
+            0
+          ]
+        ],
+        "uses": 5,
+        "fx": 4
+      }
+    },
+    "Commander pulse": {
+      "caster": 0,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            156,
+            125
+          ],
+          [
+            120,
+            96
+          ],
+          [
+            132,
+            106
+          ]
+        ],
+        "uses": 5,
+        "fx": 0
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          24,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            56,
+            18
+          ],
+          [
+            156,
+            125
+          ],
+          [
+            120,
+            96
+          ],
+          [
+            132,
+            106
+          ]
+        ],
+        "uses": 6,
+        "fx": 2
+      }
+    },
+    "tier counts only operators in range": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            46.8,
+            0
+          ],
+          [
+            48,
+            0
+          ],
+          [
+            52.800000000000004,
+            0
+          ]
+        ],
+        "uses": 6,
+        "fx": 0
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            48,
+            18
+          ],
+          [
+            70.8,
+            18
+          ],
+          [
+            72,
+            18
+          ],
+          [
+            52.800000000000004,
+            0
+          ]
+        ],
+        "uses": 7,
+        "fx": 4
+      }
+    },
+    "Squad pulse at 21–24 m": {
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            46.8,
+            0
+          ],
+          [
+            48,
+            0
+          ],
+          [
+            52.800000000000004,
+            0
+          ]
+        ],
+        "uses": 7,
+        "fx": 0
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            48,
+            18
+          ],
+          [
+            70.8,
+            18
+          ],
+          [
+            72,
+            18
+          ],
+          [
+            52.800000000000004,
+            0
+          ]
+        ],
+        "uses": 8,
+        "fx": 4
+      },
+      "used": true,
+      "caster": 2
+    },
+    "Commander pulse at 21–24 m": {
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            46.8,
+            0
+          ],
+          [
+            48,
+            0
+          ],
+          [
+            52.800000000000004,
+            0
+          ]
+        ],
+        "uses": 8,
+        "fx": 0
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          24,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            56,
+            18
+          ],
+          [
+            46.8,
+            0
+          ],
+          [
+            48,
+            0
+          ],
+          [
+            52.800000000000004,
+            0
+          ]
+        ],
+        "uses": 9,
+        "fx": 2
+      },
+      "used": true,
+      "caster": 0
+    },
+    "autonomous gate and activation": {
+      "kits": [
+        3,
+        3,
+        2
+      ],
+      "source": "autonomous"
+    },
+    "formation assist": {
+      "command": "assist",
+      "distances": [
+        2.4926291340670415,
+        3.0799999999999272,
+        0,
+        2.4379704674175304
+      ],
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            46.8,
+            0
+          ],
+          [
+            48,
+            0
+          ],
+          [
+            52.800000000000004,
+            0
+          ]
+        ],
+        "uses": 11,
+        "fx": 0
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            42,
+            18
+          ],
+          [
+            64.8,
+            18
+          ],
+          [
+            66,
+            18
+          ],
+          [
+            70.80000000000001,
+            18
+          ]
+        ],
+        "uses": 12,
+        "fx": 5
+      },
+      "radius": 24
+    },
+    "formation spread": {
+      "command": "spread",
+      "distances": [
+        5.600000000000011,
+        10.222956130917833,
+        0,
+        10.222956130917837
+      ],
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            46.8,
+            0
+          ],
+          [
+            48,
+            0
+          ],
+          [
+            52.800000000000004,
+            0
+          ]
+        ],
+        "uses": 12,
+        "fx": 5
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            42,
+            18
+          ],
+          [
+            64.8,
+            18
+          ],
+          [
+            66,
+            18
+          ],
+          [
+            70.80000000000001,
+            18
+          ]
+        ],
+        "uses": 13,
+        "fx": 10
+      },
+      "radius": 24
+    },
+    "formation hold": {
+      "command": "hold",
+      "distances": [
+        2,
+        4.123105625617661,
+        0,
+        4.123105625617661
+      ],
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            46.8,
+            0
+          ],
+          [
+            48,
+            0
+          ],
+          [
+            52.800000000000004,
+            0
+          ]
+        ],
+        "uses": 13,
+        "fx": 10
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            42,
+            18
+          ],
+          [
+            64.8,
+            18
+          ],
+          [
+            66,
+            18
+          ],
+          [
+            70.80000000000001,
+            18
+          ]
+        ],
+        "uses": 14,
+        "fx": 14
+      },
+      "radius": 24
+    },
+    "formation defend": {
+      "command": "defend",
+      "distances": [
+        7.4473382895652565,
+        26.274377526492437,
+        0,
+        13.55622603386538
+      ],
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            24,
+            0
+          ],
+          [
+            46.8,
+            0
+          ],
+          [
+            48,
+            0
+          ],
+          [
+            52.800000000000004,
+            0
+          ]
+        ],
+        "uses": 14,
+        "fx": 14
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            48,
+            18
+          ],
+          [
+            46.8,
+            0
+          ],
+          [
+            72,
+            18
+          ],
+          [
+            76.80000000000001,
+            18
+          ]
+        ],
+        "uses": 15,
+        "fx": 14
+      },
+      "radius": 24
+    },
+    "Endless upgraded revives and Medkit": [
+      {
+        "hp": 46.8,
+        "max": 156,
+        "shield": 125,
+        "maxShield": 125,
+        "healed": 106.8
+      },
+      {
+        "hp": 36,
+        "max": 120,
+        "shield": 96,
+        "maxShield": 96,
+        "healed": 96
+      },
+      {
+        "hp": 39.6,
+        "max": 132,
+        "shield": 106,
+        "maxShield": 106,
+        "healed": 99.6
+      }
+    ],
+    "Endless restart": {
+      "mode": "endless",
+      "phase": 13,
+      "scrap": 0,
+      "medkits": 3,
+      "kills": 0,
+      "shots": 0,
+      "clock": 0.016666666666666666,
+      "arena": "ridges",
+      "seed": 2908397532,
+      "replays": 1,
+      "save": {
+        "cf_campaign_v1": "{\"version\":4,\"campaignStarted\":true,\"campaignComplete\":false,\"completionRecord\":null,\"lastMission\":\"dead_signal\",\"operation\":{\"worldSnapshot\":\"dead_signal\",\"spacecraftState\":\"LANDED_LOCKED\",\"continuedState\":{\"version\":4,\"rewards\":{},\"chapterStats\":[],\"pickups\":[{\"kind\":\"scrap\",\"quantity\":2,\"x\":430,\"y\":165},{\"kind\":\"scrap\",\"quantity\":2,\"x\":372,\"y\":320},{\"kind\":\"scrap\",\"quantity\":2,\"x\":352,\"y\":470},{\"kind\":\"scrap\",\"quantity\":2,\"x\":405,\"y\":600},{\"kind\":\"power\",\"quantity\":0,\"x\":336,\"y\":662},{\"kind\":\"power\",\"quantity\":0,\"x\":384,\"y\":662},{\"kind\":\"scrap\",\"quantity\":2,\"x\":290,\"y\":395},{\"kind\":\"scrap\",\"quantity\":2,\"x\":470,\"y\":270},{\"kind\":\"scrap\",\"quantity\":2,\"x\":418,\"y\":396},{\"kind\":\"grenade\",\"quantity\":0,\"x\":330,\"y\":480},{\"kind\":\"grenade\",\"quantity\":0,\"x\":462,\"y\":208}],\"hostiles\":[{\"type\":\"drone\",\"x\":360,\"y\":645,\"hp\":105,\"maxHp\":105,\"shield\":0,\"speed\":8,\"dmg\":12,\"ambient\":true,\"scale\":1,\"focus\":-1,\"extractionNode\":null,\"enemyFocus\":-1,\"relayFocus\":-1,\"escortFocus\":false,\"attackT\":0,\"armed\":false,\"armT\":0,\"armBeep\":0,\"source\":\"facility_garrison\"},{\"type\":\"drone\",\"x\":370,\"y\":638,\"hp\":105,\"maxHp\":105,\"shield\":0,\"speed\":8,\"dmg\":12,\"ambient\":true,\"scale\":1,\"focus\":-1,\"extractionNode\":null,\"enemyFocus\":-1,\"relayFocus\":-1,\"escortFocus\":false,\"attackT\":0,\"armed\":false,\"armT\":0,\"armBeep\":0,\"source\":\"facility_garrison\"}],\"missionId\":\"dead_signal\",\"phase\":14,\"mainIndex\":1,\"missionTime\":0.016666666666666666,\"kills\":0,\"totalAmmoCrafted\":0,\"totalMedkitsCrafted\":0,\"worldState\":{\"localPower\":false,\"maintenanceBatteryInstalled\":false,\"relaysOnline\":false,\"betaSurvey\":false,\"shortcutOpen\":false,\"labAccess\":false,\"labOverride\":false,\"securityTurret\":false,\"emergency\":false,\"dnaSecured\":false,\"sampleOperationStarted\":false,\"containmentSynchronized\":false,\"extractionRouteActive\":false,\"extractionBeaconActive\":false,\"extractionInfestationStarted\":false,\"extractionInfestationCleared\":false,\"containmentIntact\":true,\"spacecraftState\":\"LANDED_LOCKED\"},\"optional\":{\"scan_growth\":false,\"portable_cell\":false},\"discovered\":{},\"enemyIntel\":false,\"player\":{\"maxHp\":100,\"hp\":100,\"maxShield\":56,\"shield\":56,\"abilityCd\":0,\"bulwarkT\":0,\"stamina\":100,\"shieldDelayT\":0,\"hpDelayT\":0,\"speed\":5.2,\"dmgTakenMult\":1,\"staminaDrainMult\":1,\"staminaRegenMult\":1,\"critChance\":0,\"reloadMult\":1,\"jumpMult\":1,\"grenadeDmgMult\":1,\"critMult\":2,\"grenades\":3,\"grenadeCd\":0,\"downed\":false,\"dead\":false,\"ability\":\"surge\",\"weaponStats\":{\"rifle\":{\"mag\":50,\"magSize\":50,\"dmgMult\":1,\"rateMult\":1,\"spread\":0.012,\"reloadTime\":1.7,\"range\":153},\"scatter\":{\"mag\":20,\"magSize\":20,\"dmgMult\":1,\"rateMult\":1,\"spread\":0.105,\"reloadTime\":2.05,\"range\":60}},\"position\":{\"x\":450,\"y\":80},\"yaw\":1.748889265026094,\"combat\":{\"version\":3,\"activeId\":\"rifle\",\"cartridges\":4,\"weapons\":{\"rifle\":{\"mag\":50},\"scatter\":{\"mag\":20}}}},\"craft\":{\"scraps\":0,\"powerCells\":0,\"medkits\":3},\"squadCommand\":\"assist\",\"squad\":[{\"maxHp\":130,\"hp\":130,\"maxShield\":60,\"shield\":60,\"mag\":30,\"magSize\":30,\"reserve\":3,\"abilityCd\":0,\"bulwarkT\":0,\"shieldDelayT\":0,\"hpDelayT\":0,\"dmgMult\":1,\"rateMult\":1,\"dmgTakenMult\":1,\"critChance\":0,\"reloadMult\":1,\"critMult\":2,\"speedMult\":1,\"downed\":false,\"dead\":false,\"weapon\":\"heavy\",\"ability\":\"bulwark\",\"position\":{\"x\":448,\"y\":78}},{\"maxHp\":100,\"hp\":100,\"maxShield\":50,\"shield\":50,\"mag\":70,\"magSize\":70,\"reserve\":3,\"abilityCd\":0,\"bulwarkT\":0,\"shieldDelayT\":0,\"hpDelayT\":0,\"dmgMult\":1,\"rateMult\":1,\"dmgTakenMult\":1,\"critChance\":0,\"reloadMult\":1,\"critMult\":2,\"speedMult\":1,\"downed\":false,\"dead\":false,\"weapon\":\"medic\",\"ability\":\"medic_pulse\",\"position\":{\"x\":452,\"y\":78}},{\"maxHp\":110,\"hp\":110,\"maxShield\":54,\"shield\":54,\"mag\":50,\"magSize\":50,\"reserve\":3,\"abilityCd\":0,\"bulwarkT\":0,\"shieldDelayT\":0,\"hpDelayT\":0,\"dmgMult\":1,\"rateMult\":1,\"dmgTakenMult\":1,\"critChance\":0,\"reloadMult\":1,\"critMult\":2,\"speedMult\":1,\"downed\":false,\"dead\":false,\"weapon\":\"rifle\",\"ability\":\"target_designator\",\"position\":{\"x\":450,\"y\":76.75}}],\"mission\":{\"maintenanceBatteryCarried\":false,\"scanned\":false,\"cellCarried\":false,\"cellUsed\":false,\"cellDestination\":null,\"relays\":[{\"powered\":false,\"powering\":false,\"progress\":0,\"hp\":620,\"defenseT\":0,\"budgetLeft\":24,\"spawnT\":0,\"spawnIndex\":0},{\"powered\":false,\"powering\":false,\"progress\":0,\"hp\":760,\"defenseT\":0,\"budgetLeft\":40,\"spawnT\":0,\"spawnIndex\":0},{\"powered\":false,\"powering\":false,\"progress\":0,\"hp\":920,\"defenseT\":0,\"budgetLeft\":55,\"spawnT\":0,\"spawnIndex\":0}],\"escort\":{\"state\":\"dormant\",\"hp\":260,\"routeIndex\":1,\"position\":{\"x\":205,\"y\":600},\"scanT\":0,\"ambushesLeft\":2,\"spawnT\":5,\"disableCount\":0,\"emergencyRepairT\":0},\"surveyComplete\":false,\"encounter\":{\"active\":false,\"t\":0,\"duration\":0,\"stage\":-1,\"spawnT\":0,\"pausedWarned\":false},\"lockdownDoors\":null,\"turretFireT\":0}}},\"missions\":{\"dead_signal\":{\"unlocked\":true,\"completed\":false,\"checkpoint\":\"lz_deployment\",\"bestOptional\":0},\"power_through\":{\"unlocked\":false,\"completed\":false,\"checkpoint\":\"facility_staging\",\"bestOptional\":0},\"sample_zero\":{\"unlocked\":false,\"completed\":false,\"checkpoint\":\"lab_command\",\"bestOptional\":0},\"break_contact\":{\"unlocked\":false,\"completed\":false,\"checkpoint\":\"containment_escape\",\"bestOptional\":0}}}",
+        "cf_campaign_v1.backup": "{\"version\":4,\"campaignStarted\":true,\"campaignComplete\":false,\"completionRecord\":null,\"lastMission\":\"dead_signal\",\"operation\":{\"worldSnapshot\":\"dead_signal\",\"spacecraftState\":\"INSERTION_APPROACH\",\"continuedState\":{\"version\":4,\"rewards\":{},\"chapterStats\":[],\"pickups\":[{\"kind\":\"scrap\",\"quantity\":2,\"x\":430,\"y\":165},{\"kind\":\"scrap\",\"quantity\":2,\"x\":372,\"y\":320},{\"kind\":\"scrap\",\"quantity\":2,\"x\":352,\"y\":470},{\"kind\":\"scrap\",\"quantity\":2,\"x\":405,\"y\":600},{\"kind\":\"power\",\"quantity\":0,\"x\":336,\"y\":662},{\"kind\":\"power\",\"quantity\":0,\"x\":384,\"y\":662},{\"kind\":\"scrap\",\"quantity\":2,\"x\":290,\"y\":395},{\"kind\":\"scrap\",\"quantity\":2,\"x\":470,\"y\":270},{\"kind\":\"scrap\",\"quantity\":2,\"x\":418,\"y\":396},{\"kind\":\"grenade\",\"quantity\":0,\"x\":330,\"y\":480},{\"kind\":\"grenade\",\"quantity\":0,\"x\":462,\"y\":208}],\"hostiles\":[{\"type\":\"drone\",\"x\":360,\"y\":645,\"hp\":105,\"maxHp\":105,\"shield\":0,\"speed\":8,\"dmg\":12,\"ambient\":true,\"scale\":1,\"focus\":-1,\"extractionNode\":null,\"enemyFocus\":-1,\"relayFocus\":-1,\"escortFocus\":false,\"attackT\":0,\"armed\":false,\"armT\":0,\"armBeep\":0,\"source\":\"facility_garrison\"},{\"type\":\"drone\",\"x\":370,\"y\":638,\"hp\":105,\"maxHp\":105,\"shield\":0,\"speed\":8,\"dmg\":12,\"ambient\":true,\"scale\":1,\"focus\":-1,\"extractionNode\":null,\"enemyFocus\":-1,\"relayFocus\":-1,\"escortFocus\":false,\"attackT\":0,\"armed\":false,\"armT\":0,\"armBeep\":0,\"source\":\"facility_garrison\"}],\"missionId\":\"dead_signal\",\"phase\":14,\"mainIndex\":1,\"missionTime\":0,\"kills\":0,\"totalAmmoCrafted\":0,\"totalMedkitsCrafted\":0,\"worldState\":{\"localPower\":false,\"maintenanceBatteryInstalled\":false,\"relaysOnline\":false,\"betaSurvey\":false,\"shortcutOpen\":false,\"labAccess\":false,\"labOverride\":false,\"securityTurret\":false,\"emergency\":false,\"dnaSecured\":false,\"sampleOperationStarted\":false,\"containmentSynchronized\":false,\"extractionRouteActive\":false,\"extractionBeaconActive\":false,\"extractionInfestationStarted\":false,\"extractionInfestationCleared\":false,\"containmentIntact\":true,\"spacecraftState\":\"INSERTION_APPROACH\"},\"optional\":{\"scan_growth\":false,\"portable_cell\":false},\"discovered\":{},\"enemyIntel\":false,\"player\":{\"maxHp\":100,\"hp\":100,\"maxShield\":56,\"shield\":56,\"abilityCd\":0,\"bulwarkT\":0,\"stamina\":100,\"shieldDelayT\":0,\"hpDelayT\":0,\"speed\":5.2,\"dmgTakenMult\":1,\"staminaDrainMult\":1,\"staminaRegenMult\":1,\"critChance\":0,\"reloadMult\":1,\"jumpMult\":1,\"grenadeDmgMult\":1,\"critMult\":2,\"grenades\":3,\"grenadeCd\":0,\"downed\":false,\"dead\":false,\"ability\":\"surge\",\"weaponStats\":{\"rifle\":{\"mag\":50,\"magSize\":50,\"dmgMult\":1,\"rateMult\":1,\"spread\":0.012,\"reloadTime\":1.7,\"range\":153},\"scatter\":{\"mag\":20,\"magSize\":20,\"dmgMult\":1,\"rateMult\":1,\"spread\":0.105,\"reloadTime\":2.05,\"range\":60}},\"position\":{\"x\":450,\"y\":80},\"yaw\":1.748889265026094,\"combat\":{\"version\":3,\"activeId\":\"rifle\",\"cartridges\":4,\"weapons\":{\"rifle\":{\"mag\":50},\"scatter\":{\"mag\":20}}}},\"craft\":{\"scraps\":0,\"powerCells\":0,\"medkits\":3},\"squadCommand\":\"assist\",\"squad\":[{\"maxHp\":130,\"hp\":130,\"maxShield\":60,\"shield\":60,\"mag\":30,\"magSize\":30,\"reserve\":3,\"abilityCd\":0,\"bulwarkT\":0,\"shieldDelayT\":0,\"hpDelayT\":0,\"dmgMult\":1,\"rateMult\":1,\"dmgTakenMult\":1,\"critChance\":0,\"reloadMult\":1,\"critMult\":2,\"speedMult\":1,\"downed\":false,\"dead\":false,\"weapon\":\"heavy\",\"ability\":\"bulwark\",\"position\":{\"x\":448,\"y\":78}},{\"maxHp\":100,\"hp\":100,\"maxShield\":50,\"shield\":50,\"mag\":70,\"magSize\":70,\"reserve\":3,\"abilityCd\":0,\"bulwarkT\":0,\"shieldDelayT\":0,\"hpDelayT\":0,\"dmgMult\":1,\"rateMult\":1,\"dmgTakenMult\":1,\"critChance\":0,\"reloadMult\":1,\"critMult\":2,\"speedMult\":1,\"downed\":false,\"dead\":false,\"weapon\":\"medic\",\"ability\":\"medic_pulse\",\"position\":{\"x\":452,\"y\":78}},{\"maxHp\":110,\"hp\":110,\"maxShield\":54,\"shield\":54,\"mag\":50,\"magSize\":50,\"reserve\":3,\"abilityCd\":0,\"bulwarkT\":0,\"shieldDelayT\":0,\"hpDelayT\":0,\"dmgMult\":1,\"rateMult\":1,\"dmgTakenMult\":1,\"critChance\":0,\"reloadMult\":1,\"critMult\":2,\"speedMult\":1,\"downed\":false,\"dead\":false,\"weapon\":\"rifle\",\"ability\":\"target_designator\",\"position\":{\"x\":450,\"y\":76}}],\"mission\":{\"maintenanceBatteryCarried\":false,\"scanned\":false,\"cellCarried\":false,\"cellUsed\":false,\"cellDestination\":null,\"relays\":[{\"powered\":false,\"powering\":false,\"progress\":0,\"hp\":620,\"defenseT\":0,\"budgetLeft\":24,\"spawnT\":0,\"spawnIndex\":0},{\"powered\":false,\"powering\":false,\"progress\":0,\"hp\":760,\"defenseT\":0,\"budgetLeft\":40,\"spawnT\":0,\"spawnIndex\":0},{\"powered\":false,\"powering\":false,\"progress\":0,\"hp\":920,\"defenseT\":0,\"budgetLeft\":55,\"spawnT\":0,\"spawnIndex\":0}],\"escort\":{\"state\":\"dormant\",\"hp\":260,\"routeIndex\":1,\"position\":{\"x\":205,\"y\":600},\"scanT\":0,\"ambushesLeft\":2,\"spawnT\":5,\"disableCount\":0,\"emergencyRepairT\":0},\"surveyComplete\":false,\"encounter\":{\"active\":false,\"t\":0,\"duration\":0,\"stage\":-1,\"spawnT\":0,\"pausedWarned\":false},\"lockdownDoors\":null,\"turretFireT\":0}}},\"missions\":{\"dead_signal\":{\"unlocked\":true,\"completed\":false,\"checkpoint\":\"lz_deployment\",\"bestOptional\":0},\"power_through\":{\"unlocked\":false,\"completed\":false,\"checkpoint\":\"facility_staging\",\"bestOptional\":0},\"sample_zero\":{\"unlocked\":false,\"completed\":false,\"checkpoint\":\"lab_command\",\"bestOptional\":0},\"break_contact\":{\"unlocked\":false,\"completed\":false,\"checkpoint\":\"containment_escape\",\"bestOptional\":0}}}",
+        "cf_endless_v1": "{\"version\":1,\"mode\":\"endless\",\"arena\":\"ridges\",\"configuration\":{\"player\":{\"slot1\":\"rifle\",\"slot2\":\"scatter\",\"ability\":\"medic_pulse\"},\"squad\":{\"rook\":{\"weapon\":\"scatter\",\"ability\":\"medic_pulse\"},\"vex\":{\"weapon\":\"arc\",\"ability\":\"medic_pulse\"},\"kade\":{\"weapon\":\"rifle\",\"ability\":\"medic_pulse\"}},\"posture\":\"balanced\"},\"run\":{\"wave\":0,\"waveActive\":false,\"waveT\":0,\"budgetLeft\":0,\"spawnT\":0,\"alive\":0,\"bossSpawned\":false,\"directorVersion\":2,\"intermissionT\":0,\"encounterSeed\":720284633,\"replayCount\":1,\"decisionRng\":1666871436,\"eventRng\":1684157859,\"dna\":0,\"dnaBanked\":0,\"milestone\":0,\"upgrades\":[],\"dnaRegen\":0,\"hunterMult\":0,\"medkitCap\":0,\"startMedkits\":0,\"grenadeCap\":0,\"startGrenades\":0,\"ammoCost\":0,\"medkitCost\":0,\"reserveCap\":0,\"shieldArrayOwned\":false,\"shieldArrayT\":0,\"supplyDrop\":0,\"dnaSyncMult\":1,\"bastionOwned\":false,\"bastionUsed\":false,\"turretOwned\":false,\"turretSlots\":[],\"fullRegen\":0,\"killHeal\":0,\"upgradeStacks\":{},\"mutator\":null,\"previousMutatorId\":null,\"arena\":{\"id\":\"ridges\",\"name\":\"SHATTERED RIDGES\"},\"cellChance\":0,\"waveClearHeal\":0,\"vacuum\":false,\"duplicateChance\":0,\"worldSeed\":2908397532},\"player\":{\"maxHp\":100,\"hp\":100,\"maxShield\":100,\"shield\":100,\"abilityCd\":0,\"bulwarkT\":0,\"stamina\":100,\"shieldDelayT\":0,\"hpDelayT\":0,\"speed\":5.2,\"dmgTakenMult\":1,\"staminaDrainMult\":1,\"staminaRegenMult\":1,\"critChance\":0,\"reloadMult\":1,\"jumpMult\":1,\"grenadeDmgMult\":1,\"critMult\":2,\"grenades\":3,\"grenadeCd\":0,\"downed\":false,\"dead\":false,\"ability\":\"medic_pulse\",\"weaponStats\":{\"rifle\":{\"mag\":50,\"magSize\":50,\"dmgMult\":1,\"rateMult\":1,\"spread\":0.012,\"reloadTime\":1.7,\"range\":153},\"scatter\":{\"mag\":20,\"magSize\":20,\"dmgMult\":1,\"rateMult\":1,\"spread\":0.105,\"reloadTime\":2.05,\"range\":60}},\"position\":{\"x\":400,\"y\":442},\"yaw\":0,\"combat\":{\"version\":3,\"activeId\":\"rifle\",\"cartridges\":6,\"weapons\":{\"rifle\":{\"mag\":50},\"scatter\":{\"mag\":20}}}},\"squad\":[{\"maxHp\":130,\"hp\":130,\"maxShield\":104,\"shield\":104,\"mag\":20,\"magSize\":20,\"reserve\":3,\"abilityCd\":0,\"bulwarkT\":0,\"shieldDelayT\":0,\"hpDelayT\":0,\"dmgMult\":1,\"rateMult\":1,\"dmgTakenMult\":1,\"critChance\":0,\"reloadMult\":1,\"critMult\":2,\"speedMult\":1,\"downed\":false,\"dead\":false,\"weapon\":\"scatter\",\"ability\":\"medic_pulse\",\"position\":{\"x\":398.4,\"y\":439.4}},{\"maxHp\":100,\"hp\":100,\"maxShield\":80,\"shield\":80,\"mag\":32,\"magSize\":32,\"reserve\":3,\"abilityCd\":0,\"bulwarkT\":0,\"shieldDelayT\":0,\"hpDelayT\":0,\"dmgMult\":1,\"rateMult\":1,\"dmgTakenMult\":1,\"critChance\":0,\"reloadMult\":1,\"critMult\":2,\"speedMult\":1,\"downed\":false,\"dead\":false,\"weapon\":\"arc\",\"ability\":\"medic_pulse\",\"position\":{\"x\":401.6,\"y\":439.4}},{\"maxHp\":110,\"hp\":110,\"maxShield\":88,\"shield\":88,\"mag\":50,\"magSize\":50,\"reserve\":3,\"abilityCd\":0,\"bulwarkT\":0,\"shieldDelayT\":0,\"hpDelayT\":0,\"dmgMult\":1,\"rateMult\":1,\"dmgTakenMult\":1,\"critChance\":0,\"reloadMult\":1,\"critMult\":2,\"speedMult\":1,\"downed\":false,\"dead\":false,\"weapon\":\"rifle\",\"ability\":\"medic_pulse\",\"position\":{\"x\":400,\"y\":438.2}}],\"craft\":{\"scraps\":0,\"powerCells\":0,\"medkits\":3},\"squadCommand\":\"assist\",\"kills\":0,\"missionTime\":0,\"totalAmmoCrafted\":0,\"totalMedkitsCrafted\":0,\"pickups\":[],\"offers\":[]}"
+      }
+    },
+    "Endless typography": [
+      {
+        "id": "btn-endless-continue",
+        "width": 295.9814758300781,
+        "lines": [
+          {
+            "x": 492,
+            "y": 325.5,
+            "w": 295.984375,
+            "h": 21
+          }
+        ],
+        "client": 438,
+        "font": [
+          "20px",
+          "400",
+          "23px",
+          "center",
+          "7px 18px",
+          "3.6px"
+        ]
+      },
+      {
+        "id": "btn-endless-new",
+        "width": 225.99557495117188,
+        "lines": [
+          {
+            "x": 527,
+            "y": 386.5,
+            "w": 226,
+            "h": 21
+          }
+        ],
+        "client": 438,
+        "font": [
+          "20px",
+          "400",
+          "23px",
+          "center",
+          "7px 18px",
+          "3.6px"
+        ]
+      }
+    ]
+  },
+  "passed": true
+}

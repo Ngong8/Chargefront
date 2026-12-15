@@ -1,0 +1,3556 @@
+{
+  "browser": "edge",
+  "hashes": {
+    "chargefront.html": "551dff80232e8571c1cd42bc3f2b8367f49d879ab651298287bcf87fb002b1ee",
+    "src/world/facility.js": "a3d31339c7972a9a366b5ae823dd0c792568b41ff3c396e8ec73f77fe0c308e1"
+  },
+  "states": [
+    {
+      "label": "before",
+      "phase": "M3_REACH_SAMPLE",
+      "mission": "sample_zero",
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": true,
+        "securityTurret": false,
+        "emergency": false,
+        "dnaSecured": false,
+        "sampleOperationStarted": false,
+        "containmentSynchronized": false,
+        "extractionRouteActive": false,
+        "extractionBeaconActive": false,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_LOCKED",
+        "labGarrisonSpawned": true
+      },
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "payload": true,
+      "glass": true,
+      "installation": true,
+      "field": true,
+      "dnaCount": 1,
+      "scale": 2.4,
+      "payloadZ": 3.858787716095043,
+      "doors": [
+        {
+          "id": "front",
+          "locked": false,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              355.6,
+              618,
+              4.1
+            ],
+            [
+              364.4,
+              618,
+              4.1
+            ]
+          ]
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              450,
+              748.7,
+              4.1
+            ],
+            [
+              450,
+              755.3,
+              4.1
+            ]
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 708,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 349,
+          "y": 728,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 336,
+          "y": 716,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 348,
+          "y": 706,
+          "source": "authored",
+          "hp": 105
+        }
+      ],
+      "squad": [
+        {
+          "pos": [
+            352.59442534435834,
+            763.3675792381282
+          ],
+          "mag": 30,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            360.5935360708375,
+            764.6220620687966
+          ],
+          "mag": 70,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            368.3342990651022,
+            763.7884564281758
+          ],
+          "mag": 50,
+          "mode": "FOLLOW"
+        }
+      ],
+      "stats": {
+        "rewards": {}
+      }
+    },
+    {
+      "label": "immediate",
+      "phase": "M3_STABILIZE",
+      "mission": "sample_zero",
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": true,
+        "securityTurret": false,
+        "emergency": true,
+        "dnaSecured": false,
+        "sampleOperationStarted": true,
+        "containmentSynchronized": false,
+        "extractionRouteActive": false,
+        "extractionBeaconActive": false,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_LOCKED",
+        "labGarrisonSpawned": true
+      },
+      "encounter": {
+        "active": true,
+        "state": "defence",
+        "t": 0,
+        "duration": 90,
+        "transferT": 0,
+        "transferDuration": 3.5,
+        "stage": -1,
+        "spawnT": 0.4,
+        "pausedWarned": false
+      },
+      "payload": true,
+      "glass": true,
+      "installation": true,
+      "field": true,
+      "dnaCount": 1,
+      "scale": 2.4,
+      "payloadZ": 3.858787716095043,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              355.6,
+              618,
+              4.1
+            ],
+            [
+              364.4,
+              618,
+              4.1
+            ]
+          ]
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              450,
+              748.7,
+              4.1
+            ],
+            [
+              450,
+              755.3,
+              4.1
+            ]
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 708,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 349,
+          "y": 728,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 336,
+          "y": 716,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 348,
+          "y": 706,
+          "source": "authored",
+          "hp": 105
+        }
+      ],
+      "squad": [
+        {
+          "pos": [
+            352.59442534435834,
+            763.3675792381282
+          ],
+          "mag": 30,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            360.5935360708375,
+            764.6220620687966
+          ],
+          "mag": 70,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            368.3342990651022,
+            763.7884564281758
+          ],
+          "mag": 50,
+          "mode": "FOLLOW"
+        }
+      ],
+      "stats": {
+        "rewards": {}
+      }
+    },
+    {
+      "label": "paused",
+      "phase": "M3_STABILIZE",
+      "mission": "sample_zero",
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": true,
+        "securityTurret": false,
+        "emergency": true,
+        "dnaSecured": false,
+        "sampleOperationStarted": true,
+        "containmentSynchronized": false,
+        "extractionRouteActive": false,
+        "extractionBeaconActive": false,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_LOCKED",
+        "labGarrisonSpawned": true
+      },
+      "encounter": {
+        "active": true,
+        "state": "defence",
+        "t": 0,
+        "duration": 90,
+        "transferT": 0,
+        "transferDuration": 3.5,
+        "stage": -1,
+        "spawnT": 0.4,
+        "pausedWarned": false
+      },
+      "payload": true,
+      "glass": true,
+      "installation": true,
+      "field": true,
+      "dnaCount": 1,
+      "scale": 2.4,
+      "payloadZ": 3.858787716095043,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              355.6,
+              618,
+              4.1
+            ],
+            [
+              364.4,
+              618,
+              4.1
+            ]
+          ]
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              450,
+              748.7,
+              4.1
+            ],
+            [
+              450,
+              755.3,
+              4.1
+            ]
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 708,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 349,
+          "y": 728,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 336,
+          "y": 716,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 348,
+          "y": 706,
+          "source": "authored",
+          "hp": 105
+        }
+      ],
+      "squad": [
+        {
+          "pos": [
+            352.59442534435834,
+            763.3675792381282
+          ],
+          "mag": 30,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            360.5935360708375,
+            764.6220620687966
+          ],
+          "mag": 70,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            368.3342990651022,
+            763.7884564281758
+          ],
+          "mag": 50,
+          "mode": "FOLLOW"
+        }
+      ],
+      "stats": {
+        "rewards": {}
+      }
+    },
+    {
+      "label": "duplicate",
+      "phase": "M3_STABILIZE",
+      "mission": "sample_zero",
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": true,
+        "securityTurret": false,
+        "emergency": true,
+        "dnaSecured": false,
+        "sampleOperationStarted": true,
+        "containmentSynchronized": false,
+        "extractionRouteActive": false,
+        "extractionBeaconActive": false,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_LOCKED",
+        "labGarrisonSpawned": true
+      },
+      "encounter": {
+        "active": true,
+        "state": "defence",
+        "t": 0,
+        "duration": 90,
+        "transferT": 0,
+        "transferDuration": 3.5,
+        "stage": -1,
+        "spawnT": 0.4,
+        "pausedWarned": false
+      },
+      "payload": true,
+      "glass": true,
+      "installation": true,
+      "field": true,
+      "dnaCount": 1,
+      "scale": 2.4,
+      "payloadZ": 3.858787716095043,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              355.6,
+              618,
+              4.1
+            ],
+            [
+              364.4,
+              618,
+              4.1
+            ]
+          ]
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              450,
+              748.7,
+              4.1
+            ],
+            [
+              450,
+              755.3,
+              4.1
+            ]
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 708,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 349,
+          "y": 728,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 336,
+          "y": 716,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 348,
+          "y": 706,
+          "source": "authored",
+          "hp": 105
+        }
+      ],
+      "squad": [
+        {
+          "pos": [
+            352.59442534435834,
+            763.3675792381282
+          ],
+          "mag": 30,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            360.5935360708375,
+            764.6220620687966
+          ],
+          "mag": 70,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            368.3342990651022,
+            763.7884564281758
+          ],
+          "mag": 50,
+          "mode": "FOLLOW"
+        }
+      ],
+      "stats": {
+        "rewards": {}
+      }
+    },
+    {
+      "label": "defence-30",
+      "phase": "M3_STABILIZE",
+      "mission": "sample_zero",
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": true,
+        "securityTurret": false,
+        "emergency": true,
+        "dnaSecured": false,
+        "sampleOperationStarted": true,
+        "containmentSynchronized": false,
+        "extractionRouteActive": false,
+        "extractionBeaconActive": false,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_LOCKED",
+        "labGarrisonSpawned": true
+      },
+      "encounter": {
+        "active": true,
+        "state": "defence",
+        "t": 30,
+        "duration": 90,
+        "transferT": 0,
+        "transferDuration": 3.5,
+        "stage": 1,
+        "spawnT": 5,
+        "pausedWarned": false
+      },
+      "payload": true,
+      "glass": true,
+      "installation": true,
+      "field": true,
+      "dnaCount": 1,
+      "scale": 2.4,
+      "payloadZ": 3.858787716095043,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              355.6,
+              618,
+              4.1
+            ],
+            [
+              364.4,
+              618,
+              4.1
+            ]
+          ]
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              450,
+              748.7,
+              4.1
+            ],
+            [
+              450,
+              755.3,
+              4.1
+            ]
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 708,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 349,
+          "y": 728,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 336,
+          "y": 716,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 348,
+          "y": 706,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 344.5,
+          "y": 691.95,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 705.75,
+          "source": "m3_stabilization",
+          "hp": 105
+        }
+      ],
+      "squad": [
+        {
+          "pos": [
+            352.59442534435834,
+            763.3675792381282
+          ],
+          "mag": 30,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            360.5935360708375,
+            764.6220620687966
+          ],
+          "mag": 70,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            368.3342990651022,
+            763.7884564281758
+          ],
+          "mag": 50,
+          "mode": "FOLLOW"
+        }
+      ],
+      "stats": {
+        "rewards": {}
+      }
+    },
+    {
+      "label": "defence-60",
+      "phase": "M3_STABILIZE",
+      "mission": "sample_zero",
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": true,
+        "securityTurret": false,
+        "emergency": true,
+        "dnaSecured": false,
+        "sampleOperationStarted": true,
+        "containmentSynchronized": false,
+        "extractionRouteActive": false,
+        "extractionBeaconActive": false,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_LOCKED",
+        "labGarrisonSpawned": true
+      },
+      "encounter": {
+        "active": true,
+        "state": "defence",
+        "t": 60,
+        "duration": 90,
+        "transferT": 0,
+        "transferDuration": 3.5,
+        "stage": 2,
+        "spawnT": 4.8,
+        "pausedWarned": false
+      },
+      "payload": true,
+      "glass": true,
+      "installation": true,
+      "field": true,
+      "dnaCount": 1,
+      "scale": 2.4,
+      "payloadZ": 3.858787716095043,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              355.6,
+              618,
+              4.1
+            ],
+            [
+              364.4,
+              618,
+              4.1
+            ]
+          ]
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              450,
+              748.7,
+              4.1
+            ],
+            [
+              450,
+              755.3,
+              4.1
+            ]
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 708,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 349,
+          "y": 728,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 336,
+          "y": 716,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 348,
+          "y": 706,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 344.5,
+          "y": 691.95,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 705.75,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 347.2,
+          "y": 691.95,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 374.7,
+          "y": 705.75,
+          "source": "m3_stabilization",
+          "hp": 105
+        }
+      ],
+      "squad": [
+        {
+          "pos": [
+            352.59442534435834,
+            763.3675792381282
+          ],
+          "mag": 30,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            360.5935360708375,
+            764.6220620687966
+          ],
+          "mag": 70,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            368.3342990651022,
+            763.7884564281758
+          ],
+          "mag": 50,
+          "mode": "FOLLOW"
+        }
+      ],
+      "stats": {
+        "rewards": {}
+      }
+    },
+    {
+      "label": "defence-89",
+      "phase": "M3_STABILIZE",
+      "mission": "sample_zero",
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": true,
+        "securityTurret": false,
+        "emergency": true,
+        "dnaSecured": false,
+        "sampleOperationStarted": true,
+        "containmentSynchronized": false,
+        "extractionRouteActive": false,
+        "extractionBeaconActive": false,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_LOCKED",
+        "labGarrisonSpawned": true
+      },
+      "encounter": {
+        "active": true,
+        "state": "defence",
+        "t": 89,
+        "duration": 90,
+        "transferT": 0,
+        "transferDuration": 3.5,
+        "stage": 2,
+        "spawnT": -24.2,
+        "pausedWarned": false
+      },
+      "payload": true,
+      "glass": true,
+      "installation": true,
+      "field": true,
+      "dnaCount": 1,
+      "scale": 2.4,
+      "payloadZ": 3.858787716095043,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              355.6,
+              618,
+              4.1
+            ],
+            [
+              364.4,
+              618,
+              4.1
+            ]
+          ]
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              450,
+              748.7,
+              4.1
+            ],
+            [
+              450,
+              755.3,
+              4.1
+            ]
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 708,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 349,
+          "y": 728,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 336,
+          "y": 716,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 348,
+          "y": 706,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 344.5,
+          "y": 691.95,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 705.75,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 347.2,
+          "y": 691.95,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 374.7,
+          "y": 705.75,
+          "source": "m3_stabilization",
+          "hp": 105
+        }
+      ],
+      "squad": [
+        {
+          "pos": [
+            352.59442534435834,
+            763.3675792381282
+          ],
+          "mag": 30,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            360.5935360708375,
+            764.6220620687966
+          ],
+          "mag": 70,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            368.3342990651022,
+            763.7884564281758
+          ],
+          "mag": 50,
+          "mode": "FOLLOW"
+        }
+      ],
+      "stats": {
+        "rewards": {}
+      }
+    },
+    {
+      "label": "at-90",
+      "phase": "M3_STABILIZE",
+      "mission": "sample_zero",
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": true,
+        "securityTurret": false,
+        "emergency": true,
+        "dnaSecured": false,
+        "sampleOperationStarted": true,
+        "containmentSynchronized": false,
+        "extractionRouteActive": false,
+        "extractionBeaconActive": false,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_LOCKED",
+        "labGarrisonSpawned": true
+      },
+      "encounter": {
+        "active": true,
+        "state": "transfer",
+        "t": 90,
+        "duration": 90,
+        "transferT": 0,
+        "transferDuration": 3.5,
+        "stage": 2,
+        "spawnT": 3.5,
+        "pausedWarned": false
+      },
+      "payload": true,
+      "glass": true,
+      "installation": true,
+      "field": true,
+      "dnaCount": 1,
+      "scale": 2.4,
+      "payloadZ": 3.72,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              355.6,
+              618,
+              4.1
+            ],
+            [
+              364.4,
+              618,
+              4.1
+            ]
+          ]
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              450,
+              748.7,
+              4.1
+            ],
+            [
+              450,
+              755.3,
+              4.1
+            ]
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 708,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 349,
+          "y": 728,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 336,
+          "y": 716,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 348,
+          "y": 706,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 344.5,
+          "y": 691.95,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 705.75,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 347.2,
+          "y": 691.95,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 374.7,
+          "y": 705.75,
+          "source": "m3_stabilization",
+          "hp": 105
+        }
+      ],
+      "squad": [
+        {
+          "pos": [
+            352.59442534435834,
+            763.3675792381282
+          ],
+          "mag": 30,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            360.5935360708375,
+            764.6220620687966
+          ],
+          "mag": 70,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            368.3342990651022,
+            763.7884564281758
+          ],
+          "mag": 50,
+          "mode": "FOLLOW"
+        }
+      ],
+      "stats": {
+        "rewards": {}
+      }
+    },
+    {
+      "label": "transfer-mid",
+      "phase": "M3_STABILIZE",
+      "mission": "sample_zero",
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": true,
+        "securityTurret": false,
+        "emergency": true,
+        "dnaSecured": false,
+        "sampleOperationStarted": true,
+        "containmentSynchronized": false,
+        "extractionRouteActive": false,
+        "extractionBeaconActive": false,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_LOCKED",
+        "labGarrisonSpawned": true
+      },
+      "encounter": {
+        "active": true,
+        "state": "transfer",
+        "t": 90,
+        "duration": 90,
+        "transferT": 1.75,
+        "transferDuration": 3.5,
+        "stage": 2,
+        "spawnT": 3.5,
+        "pausedWarned": false
+      },
+      "payload": true,
+      "glass": true,
+      "installation": true,
+      "field": true,
+      "dnaCount": 1,
+      "scale": 1.272,
+      "payloadZ": 2.3200000000000003,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              355.6,
+              618,
+              4.1
+            ],
+            [
+              364.4,
+              618,
+              4.1
+            ]
+          ]
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              450,
+              748.7,
+              4.1
+            ],
+            [
+              450,
+              755.3,
+              4.1
+            ]
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 708,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 349,
+          "y": 728,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 336,
+          "y": 716,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 348,
+          "y": 706,
+          "source": "authored",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 344.5,
+          "y": 691.95,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 705.75,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 347.2,
+          "y": 691.95,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 374.7,
+          "y": 705.75,
+          "source": "m3_stabilization",
+          "hp": 105
+        }
+      ],
+      "squad": [
+        {
+          "pos": [
+            352.59442534435834,
+            763.3675792381282
+          ],
+          "mag": 30,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            360.5935360708375,
+            764.6220620687966
+          ],
+          "mag": 70,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            368.3342990651022,
+            763.7884564281758
+          ],
+          "mag": 50,
+          "mode": "FOLLOW"
+        }
+      ],
+      "stats": {
+        "rewards": {}
+      }
+    },
+    {
+      "label": "transfer-restored",
+      "phase": "M3_STABILIZE",
+      "mission": "sample_zero",
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": true,
+        "securityTurret": false,
+        "emergency": true,
+        "dnaSecured": false,
+        "sampleOperationStarted": true,
+        "containmentSynchronized": false,
+        "extractionRouteActive": false,
+        "extractionBeaconActive": false,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_LOCKED",
+        "labGarrisonSpawned": true
+      },
+      "encounter": {
+        "active": true,
+        "state": "transfer",
+        "t": 90,
+        "duration": 90,
+        "transferT": 1.75,
+        "transferDuration": 3.5,
+        "stage": 2,
+        "spawnT": 3.5,
+        "pausedWarned": false
+      },
+      "payload": true,
+      "glass": true,
+      "installation": true,
+      "field": true,
+      "dnaCount": 1,
+      "scale": 1.272,
+      "payloadZ": 2.3200000000000003,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              355.6,
+              618,
+              4.1
+            ],
+            [
+              364.4,
+              618,
+              4.1
+            ]
+          ]
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              450,
+              748.7,
+              4.1
+            ],
+            [
+              450,
+              755.3,
+              4.1
+            ]
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 708,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 349,
+          "y": 728,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 336,
+          "y": 716,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 348,
+          "y": 706,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 344.5,
+          "y": 696.4000000000001,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 710.2,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 347.2,
+          "y": 696.4000000000001,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 374.7,
+          "y": 710.2,
+          "source": "m3_stabilization",
+          "hp": 105
+        }
+      ],
+      "squad": [
+        {
+          "pos": [
+            352.59442534435834,
+            763.3675792381282
+          ],
+          "mag": 30,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            360.5935360708375,
+            764.6220620687966
+          ],
+          "mag": 70,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            368.3342990651022,
+            763.7884564281758
+          ],
+          "mag": 50,
+          "mode": "FOLLOW"
+        }
+      ],
+      "stats": {
+        "rewards": {}
+      }
+    },
+    {
+      "label": "transfer-3.49",
+      "phase": "M3_STABILIZE",
+      "mission": "sample_zero",
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": true,
+        "securityTurret": false,
+        "emergency": true,
+        "dnaSecured": false,
+        "sampleOperationStarted": true,
+        "containmentSynchronized": false,
+        "extractionRouteActive": false,
+        "extractionBeaconActive": false,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_LOCKED",
+        "labGarrisonSpawned": true
+      },
+      "encounter": {
+        "active": true,
+        "state": "transfer",
+        "t": 90,
+        "duration": 90,
+        "transferT": 3.49,
+        "transferDuration": 3.5,
+        "stage": 2,
+        "spawnT": 3.5,
+        "pausedWarned": false
+      },
+      "payload": true,
+      "glass": true,
+      "installation": true,
+      "field": true,
+      "dnaCount": 1,
+      "scale": 0.14405514374344017,
+      "payloadZ": 0.9200684408163267,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              355.6,
+              618,
+              4.1
+            ],
+            [
+              364.4,
+              618,
+              4.1
+            ]
+          ]
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              450,
+              748.7,
+              4.1
+            ],
+            [
+              450,
+              755.3,
+              4.1
+            ]
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 708,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 349,
+          "y": 728,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 336,
+          "y": 716,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 348,
+          "y": 706,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 344.5,
+          "y": 696.4000000000001,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 710.2,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 347.2,
+          "y": 696.4000000000001,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 374.7,
+          "y": 710.2,
+          "source": "m3_stabilization",
+          "hp": 105
+        }
+      ],
+      "squad": [
+        {
+          "pos": [
+            352.59442534435834,
+            763.3675792381282
+          ],
+          "mag": 30,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            360.5935360708375,
+            764.6220620687966
+          ],
+          "mag": 70,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            368.3342990651022,
+            763.7884564281758
+          ],
+          "mag": 50,
+          "mode": "FOLLOW"
+        }
+      ],
+      "stats": {
+        "rewards": {}
+      }
+    },
+    {
+      "label": "complete",
+      "phase": "M4_BREAK_CONTACT",
+      "mission": "break_contact",
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": true,
+        "securityTurret": false,
+        "emergency": true,
+        "dnaSecured": true,
+        "sampleOperationStarted": true,
+        "containmentSynchronized": true,
+        "extractionRouteActive": true,
+        "extractionBeaconActive": true,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_INFESTED",
+        "labTurretHp": null,
+        "m4AlarmPlayed": true,
+        "breakContactsSpawned": true
+      },
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "payload": false,
+      "glass": true,
+      "installation": true,
+      "field": true,
+      "dnaCount": 1,
+      "scale": 0.14400000000000013,
+      "payloadZ": 0.9200000000000004,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              355.6,
+              618,
+              4.1
+            ],
+            [
+              364.4,
+              618,
+              4.1
+            ]
+          ]
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": false,
+          "forceOpen": true,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              450,
+              748.7,
+              4.1
+            ],
+            [
+              450,
+              755.3,
+              4.1
+            ]
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 708,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 349,
+          "y": 728,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 336,
+          "y": 716,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 348,
+          "y": 706,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 344.5,
+          "y": 696.4000000000001,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 710.2,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 347.2,
+          "y": 696.4000000000001,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 374.7,
+          "y": 710.2,
+          "source": "m3_stabilization",
+          "hp": 105
+        }
+      ],
+      "squad": [
+        {
+          "pos": [
+            352.59442534435834,
+            763.3675792381282
+          ],
+          "mag": 30,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            360.5935360708375,
+            764.6220620687966
+          ],
+          "mag": 70,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            368.3342990651022,
+            763.7884564281758
+          ],
+          "mag": 50,
+          "mode": "FOLLOW"
+        }
+      ],
+      "stats": {
+        "rewards": {}
+      }
+    },
+    {
+      "label": "dead",
+      "phase": "DEAD",
+      "mission": "sample_zero",
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": true,
+        "securityTurret": false,
+        "emergency": true,
+        "dnaSecured": false,
+        "sampleOperationStarted": true,
+        "containmentSynchronized": false,
+        "extractionRouteActive": false,
+        "extractionBeaconActive": false,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_LOCKED",
+        "labGarrisonSpawned": true
+      },
+      "encounter": {
+        "active": true,
+        "t": 30,
+        "duration": 90,
+        "stage": 1,
+        "spawnT": 5,
+        "pausedWarned": false,
+        "state": "defence",
+        "transferT": 0,
+        "transferDuration": 3.5
+      },
+      "payload": true,
+      "glass": true,
+      "installation": true,
+      "field": true,
+      "dnaCount": 1,
+      "scale": 2.4,
+      "payloadZ": 0.9200000000000004,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              355.6,
+              618,
+              4.1
+            ],
+            [
+              364.4,
+              618,
+              4.1
+            ]
+          ]
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              450,
+              748.7,
+              4.1
+            ],
+            [
+              450,
+              755.3,
+              4.1
+            ]
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 708,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 349,
+          "y": 728,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 336,
+          "y": 716,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 348,
+          "y": 706,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 344.5,
+          "y": 696.4000000000001,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 710.2,
+          "source": "m3_stabilization",
+          "hp": 105
+        }
+      ],
+      "squad": [
+        {
+          "pos": [
+            352.59442534435834,
+            763.3675792381282
+          ],
+          "mag": 30,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            360.5935360708375,
+            764.6220620687966
+          ],
+          "mag": 70,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            368.3342990651022,
+            763.7884564281758
+          ],
+          "mag": 50,
+          "mode": "FOLLOW"
+        }
+      ],
+      "stats": {
+        "rewards": {}
+      }
+    },
+    {
+      "label": "continue-launch",
+      "phase": "M3_STABILIZE",
+      "mission": "sample_zero",
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": true,
+        "securityTurret": false,
+        "emergency": true,
+        "dnaSecured": false,
+        "sampleOperationStarted": true,
+        "containmentSynchronized": false,
+        "extractionRouteActive": false,
+        "extractionBeaconActive": false,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_LOCKED",
+        "labGarrisonSpawned": true
+      },
+      "encounter": {
+        "active": true,
+        "t": 30.016666666666666,
+        "duration": 90,
+        "stage": 1,
+        "spawnT": 4.983333333333333,
+        "pausedWarned": false,
+        "state": "defence",
+        "transferT": 0,
+        "transferDuration": 3.5
+      },
+      "payload": true,
+      "glass": true,
+      "installation": true,
+      "field": true,
+      "dnaCount": 1,
+      "scale": 2.4,
+      "payloadZ": 3.6991145953186284,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              355.6,
+              618,
+              4.1
+            ],
+            [
+              364.4,
+              618,
+              4.1
+            ]
+          ]
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              450,
+              748.7,
+              4.1
+            ],
+            [
+              450,
+              755.3,
+              4.1
+            ]
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 708,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 349,
+          "y": 728,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 336,
+          "y": 716,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 348,
+          "y": 706,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 344.62512949783365,
+          "y": 696.4460476552028,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 371.9510444620352,
+          "y": 710.3240206961775,
+          "source": "m3_stabilization",
+          "hp": 105
+        }
+      ],
+      "squad": [
+        {
+          "pos": [
+            352.6041980816954,
+            763.4484576121396
+          ],
+          "mag": 30,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            360.5935360708375,
+            764.6220620687966
+          ],
+          "mag": 70,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            368.3342990651022,
+            763.7884564281758
+          ],
+          "mag": 50,
+          "mode": "FOLLOW"
+        }
+      ],
+      "stats": {
+        "rewards": {}
+      }
+    },
+    {
+      "label": "actual-continue",
+      "phase": "M3_STABILIZE",
+      "mission": "sample_zero",
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": true,
+        "securityTurret": false,
+        "emergency": true,
+        "dnaSecured": false,
+        "sampleOperationStarted": true,
+        "containmentSynchronized": false,
+        "extractionRouteActive": false,
+        "extractionBeaconActive": false,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_LOCKED",
+        "labGarrisonSpawned": true
+      },
+      "encounter": {
+        "active": true,
+        "t": 30.133333333333326,
+        "duration": 90,
+        "stage": 1,
+        "spawnT": 4.866666666666667,
+        "pausedWarned": false,
+        "state": "defence",
+        "transferT": 0,
+        "transferDuration": 3.5
+      },
+      "payload": true,
+      "glass": true,
+      "installation": true,
+      "field": true,
+      "dnaCount": 1,
+      "scale": 2.4,
+      "payloadZ": 3.6798873700882533,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              355.6,
+              618,
+              4.1
+            ],
+            [
+              364.4,
+              618,
+              4.1
+            ]
+          ]
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              450,
+              748.7,
+              4.1
+            ],
+            [
+              450,
+              755.3,
+              4.1
+            ]
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 708,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 349,
+          "y": 728,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 336,
+          "y": 716,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 348,
+          "y": 706,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 345.50103598266924,
+          "y": 696.7683812416221,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 371.6083556962817,
+          "y": 711.1921655694198,
+          "source": "m3_stabilization",
+          "hp": 105
+        }
+      ],
+      "squad": [
+        {
+          "pos": [
+            352.6726072430549,
+            764.0146062302192
+          ],
+          "mag": 30,
+          "mode": "DEFEND_OBJECTIVE"
+        },
+        {
+          "pos": [
+            360.27607290984133,
+            765.0957932293944
+          ],
+          "mag": 70,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            368.2542513420326,
+            764.1043384417121
+          ],
+          "mag": 50,
+          "mode": "FOLLOW"
+        }
+      ],
+      "stats": {
+        "rewards": {}
+      }
+    },
+    {
+      "label": "defence-restored",
+      "phase": "M3_STABILIZE",
+      "mission": "sample_zero",
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": true,
+        "securityTurret": false,
+        "emergency": true,
+        "dnaSecured": false,
+        "sampleOperationStarted": true,
+        "containmentSynchronized": false,
+        "extractionRouteActive": false,
+        "extractionBeaconActive": false,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_LOCKED",
+        "labGarrisonSpawned": true
+      },
+      "encounter": {
+        "active": true,
+        "t": 30,
+        "duration": 90,
+        "stage": 1,
+        "spawnT": 5,
+        "pausedWarned": false,
+        "state": "defence",
+        "transferT": 0,
+        "transferDuration": 3.5
+      },
+      "payload": true,
+      "glass": true,
+      "installation": true,
+      "field": true,
+      "dnaCount": 1,
+      "scale": 2.4,
+      "payloadZ": 3.6798873700882533,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              355.6,
+              618,
+              4.1
+            ],
+            [
+              364.4,
+              618,
+              4.1
+            ]
+          ]
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              450,
+              748.7,
+              4.1
+            ],
+            [
+              450,
+              755.3,
+              4.1
+            ]
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 708,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 349,
+          "y": 728,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 336,
+          "y": 716,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 348,
+          "y": 706,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 344.5,
+          "y": 696.4000000000001,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 710.2,
+          "source": "m3_stabilization",
+          "hp": 105
+        }
+      ],
+      "squad": [
+        {
+          "pos": [
+            352.59442534435834,
+            763.3675792381282
+          ],
+          "mag": 30,
+          "mode": "DEFEND_OBJECTIVE"
+        },
+        {
+          "pos": [
+            360.5935360708375,
+            764.6220620687966
+          ],
+          "mag": 70,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            368.3342990651022,
+            763.7884564281758
+          ],
+          "mag": 50,
+          "mode": "FOLLOW"
+        }
+      ],
+      "stats": {
+        "rewards": {}
+      }
+    },
+    {
+      "label": "legacy-migrated",
+      "phase": "M3_STABILIZE",
+      "mission": "sample_zero",
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": true,
+        "securityTurret": false,
+        "emergency": true,
+        "dnaSecured": false,
+        "sampleOperationStarted": true,
+        "containmentSynchronized": false,
+        "extractionRouteActive": false,
+        "extractionBeaconActive": false,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_LOCKED",
+        "labGarrisonSpawned": true
+      },
+      "encounter": {
+        "active": true,
+        "t": 8,
+        "duration": 90,
+        "stage": 0,
+        "spawnT": 2,
+        "pausedWarned": false,
+        "state": "defence",
+        "transferT": 0,
+        "transferDuration": 3.5
+      },
+      "payload": true,
+      "glass": true,
+      "installation": true,
+      "field": true,
+      "dnaCount": 1,
+      "scale": 2.4,
+      "payloadZ": 3.6798873700882533,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              355.6,
+              618,
+              4.1
+            ],
+            [
+              364.4,
+              618,
+              4.1
+            ]
+          ]
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              450,
+              748.7,
+              4.1
+            ],
+            [
+              450,
+              755.3,
+              4.1
+            ]
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 708,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 349,
+          "y": 728,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 336,
+          "y": 716,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 348,
+          "y": 706,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 344.5,
+          "y": 696.4000000000001,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 710.2,
+          "source": "m3_stabilization",
+          "hp": 105
+        }
+      ],
+      "squad": [
+        {
+          "pos": [
+            352.59442534435834,
+            763.3675792381282
+          ],
+          "mag": 30,
+          "mode": "DEFEND_OBJECTIVE"
+        },
+        {
+          "pos": [
+            360.5935360708375,
+            764.6220620687966
+          ],
+          "mag": 70,
+          "mode": "FOLLOW"
+        },
+        {
+          "pos": [
+            368.3342990651022,
+            763.7884564281758
+          ],
+          "mag": 50,
+          "mode": "FOLLOW"
+        }
+      ],
+      "stats": {
+        "rewards": {}
+      }
+    },
+    {
+      "label": "live-combat",
+      "phase": "M3_STABILIZE",
+      "mission": "sample_zero",
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": true,
+        "securityTurret": false,
+        "emergency": true,
+        "dnaSecured": false,
+        "sampleOperationStarted": true,
+        "containmentSynchronized": false,
+        "extractionRouteActive": false,
+        "extractionBeaconActive": false,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_LOCKED",
+        "labGarrisonSpawned": true
+      },
+      "encounter": {
+        "active": true,
+        "t": 33.016666666666495,
+        "duration": 90,
+        "stage": 1,
+        "spawnT": 1.983333333333344,
+        "pausedWarned": false,
+        "state": "defence",
+        "transferT": 0,
+        "transferDuration": 3.5
+      },
+      "payload": true,
+      "glass": true,
+      "installation": true,
+      "field": true,
+      "dnaCount": 1,
+      "scale": 2.4,
+      "payloadZ": 3.764111514484666,
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              355.6,
+              618,
+              4.1
+            ],
+            [
+              364.4,
+              618,
+              4.1
+            ]
+          ]
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "forceOpen": false,
+          "disabled": false,
+          "openT": 0,
+          "panels": [
+            [
+              450,
+              748.7,
+              4.1
+            ],
+            [
+              450,
+              755.3,
+              4.1
+            ]
+          ]
+        }
+      ],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 372,
+          "y": 708,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 349,
+          "y": 728,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 336,
+          "y": 716,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 348,
+          "y": 706,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 356.8814631666019,
+          "y": 709.3419164537385,
+          "source": "m3_stabilization",
+          "hp": 105
+        },
+        {
+          "type": "drone",
+          "x": 363.23695870430265,
+          "y": 732.3997046157667,
+          "source": "m3_stabilization",
+          "hp": 105
+        }
+      ],
+      "squad": [
+        {
+          "pos": [
+            353.88052791018634,
+            774.0112587670561
+          ],
+          "mag": 30,
+          "mode": "DEFEND_OBJECTIVE"
+        },
+        {
+          "pos": [
+            359.5447218430311,
+            766.187144391518
+          ],
+          "mag": 70,
+          "mode": "DEFEND_OBJECTIVE"
+        },
+        {
+          "pos": [
+            366.2435116726276,
+            772.0390612684577
+          ],
+          "mag": 50,
+          "mode": "DEFEND_OBJECTIVE"
+        }
+      ],
+      "stats": {
+        "rewards": {}
+      }
+    }
+  ],
+  "errors": [],
+  "rally": true,
+  "policy": [
+    {
+      "source": "ambient",
+      "nonDrone": false,
+      "otherDrone": false
+    },
+    {
+      "source": "carrier_spawn",
+      "nonDrone": false,
+      "otherDrone": false
+    },
+    {
+      "source": "authored",
+      "nonDrone": false,
+      "otherDrone": false
+    },
+    {
+      "source": "relay_defense",
+      "nonDrone": false,
+      "otherDrone": false
+    },
+    {
+      "source": "facility_patrol",
+      "nonDrone": false,
+      "otherDrone": false
+    },
+    {
+      "source": "m4_pursuit",
+      "nonDrone": false,
+      "otherDrone": false
+    },
+    {
+      "source": "survey_ambush",
+      "nonDrone": false,
+      "otherDrone": false
+    },
+    {
+      "source": "finale_drones",
+      "nonDrone": false,
+      "otherDrone": false
+    }
+  ],
+  "saved30": {
+    "version": 4,
+    "rewards": {},
+    "chapterStats": [
+      {
+        "missionId": "dead_signal",
+        "mainCompleted": 8,
+        "optionalCount": 0,
+        "activeSeconds": 0,
+        "kills": 0,
+        "cartridgesCrafted": 0,
+        "medkitsCrafted": 0
+      },
+      {
+        "missionId": "power_through",
+        "kills": 0,
+        "activeSeconds": 0,
+        "cartridgesCrafted": 0,
+        "medkitsCrafted": 0,
+        "mainCompleted": 6,
+        "optionalCount": 0
+      }
+    ],
+    "pickups": [
+      {
+        "kind": "scrap",
+        "quantity": 2,
+        "x": 430,
+        "y": 165
+      },
+      {
+        "kind": "scrap",
+        "quantity": 2,
+        "x": 372,
+        "y": 320
+      },
+      {
+        "kind": "scrap",
+        "quantity": 2,
+        "x": 352,
+        "y": 470
+      },
+      {
+        "kind": "scrap",
+        "quantity": 2,
+        "x": 405,
+        "y": 600
+      },
+      {
+        "kind": "power",
+        "quantity": 0,
+        "x": 336,
+        "y": 662
+      },
+      {
+        "kind": "power",
+        "quantity": 0,
+        "x": 384,
+        "y": 662
+      },
+      {
+        "kind": "scrap",
+        "quantity": 2,
+        "x": 290,
+        "y": 395
+      },
+      {
+        "kind": "scrap",
+        "quantity": 2,
+        "x": 470,
+        "y": 270
+      },
+      {
+        "kind": "scrap",
+        "quantity": 2,
+        "x": 418,
+        "y": 396
+      },
+      {
+        "kind": "grenade",
+        "quantity": 0,
+        "x": 330,
+        "y": 480
+      },
+      {
+        "kind": "grenade",
+        "quantity": 0,
+        "x": 462,
+        "y": 208
+      }
+    ],
+    "hostiles": [
+      {
+        "type": "drone",
+        "x": 372,
+        "y": 708,
+        "hp": 105,
+        "maxHp": 105,
+        "shield": 0,
+        "speed": 8,
+        "dmg": 12,
+        "ambient": true,
+        "scale": 1,
+        "focus": -1,
+        "extractionNode": null,
+        "enemyFocus": -1,
+        "relayFocus": -1,
+        "escortFocus": false,
+        "attackT": 0,
+        "armed": false,
+        "armT": 0,
+        "armBeep": 0,
+        "source": "authored"
+      },
+      {
+        "type": "drone",
+        "x": 349,
+        "y": 728,
+        "hp": 105,
+        "maxHp": 105,
+        "shield": 0,
+        "speed": 8,
+        "dmg": 12,
+        "ambient": true,
+        "scale": 1,
+        "focus": -1,
+        "extractionNode": null,
+        "enemyFocus": -1,
+        "relayFocus": -1,
+        "escortFocus": false,
+        "attackT": 0,
+        "armed": false,
+        "armT": 0,
+        "armBeep": 0,
+        "source": "authored"
+      },
+      {
+        "type": "drone",
+        "x": 336,
+        "y": 716,
+        "hp": 105,
+        "maxHp": 105,
+        "shield": 0,
+        "speed": 8,
+        "dmg": 12,
+        "ambient": true,
+        "scale": 1,
+        "focus": -1,
+        "extractionNode": null,
+        "enemyFocus": -1,
+        "relayFocus": -1,
+        "escortFocus": false,
+        "attackT": 0,
+        "armed": false,
+        "armT": 0,
+        "armBeep": 0,
+        "source": "authored"
+      },
+      {
+        "type": "drone",
+        "x": 348,
+        "y": 706,
+        "hp": 105,
+        "maxHp": 105,
+        "shield": 0,
+        "speed": 8,
+        "dmg": 12,
+        "ambient": true,
+        "scale": 1,
+        "focus": -1,
+        "extractionNode": null,
+        "enemyFocus": -1,
+        "relayFocus": -1,
+        "escortFocus": false,
+        "attackT": 0,
+        "armed": false,
+        "armT": 0,
+        "armBeep": 0,
+        "source": "authored"
+      },
+      {
+        "type": "drone",
+        "x": 344.5,
+        "y": 696.4000000000001,
+        "hp": 105,
+        "maxHp": 105,
+        "shield": 0,
+        "speed": 8,
+        "dmg": 12,
+        "ambient": false,
+        "scale": 1,
+        "focus": -1,
+        "extractionNode": null,
+        "enemyFocus": -1,
+        "relayFocus": -1,
+        "escortFocus": false,
+        "attackT": 0,
+        "armed": false,
+        "armT": 0,
+        "armBeep": 0,
+        "source": "m3_stabilization"
+      },
+      {
+        "type": "drone",
+        "x": 372,
+        "y": 710.2,
+        "hp": 105,
+        "maxHp": 105,
+        "shield": 0,
+        "speed": 8,
+        "dmg": 12,
+        "ambient": false,
+        "scale": 1,
+        "focus": -1,
+        "extractionNode": null,
+        "enemyFocus": -1,
+        "relayFocus": -1,
+        "escortFocus": false,
+        "attackT": 0,
+        "armed": false,
+        "armT": 0,
+        "armBeep": 0,
+        "source": "m3_stabilization"
+      }
+    ],
+    "missionId": "sample_zero",
+    "phase": 23,
+    "mainIndex": 5,
+    "missionTime": 0.6000000000000002,
+    "kills": 0,
+    "totalAmmoCrafted": 0,
+    "totalMedkitsCrafted": 0,
+    "worldState": {
+      "localPower": true,
+      "maintenanceBatteryInstalled": true,
+      "relaysOnline": true,
+      "betaSurvey": false,
+      "shortcutOpen": true,
+      "labAccess": true,
+      "labOverride": true,
+      "securityTurret": false,
+      "emergency": true,
+      "dnaSecured": false,
+      "sampleOperationStarted": true,
+      "containmentSynchronized": false,
+      "extractionRouteActive": false,
+      "extractionBeaconActive": false,
+      "extractionInfestationStarted": false,
+      "extractionInfestationCleared": false,
+      "containmentIntact": true,
+      "spacecraftState": "LANDED_LOCKED",
+      "labGarrisonSpawned": true
+    },
+    "optional": {
+      "security_turret": false
+    },
+    "discovered": {
+      "turret": true
+    },
+    "enemyIntel": false,
+    "player": {
+      "maxHp": 100,
+      "hp": 100,
+      "maxShield": 56,
+      "shield": 56,
+      "abilityCd": 0,
+      "bulwarkT": 0,
+      "stamina": 100,
+      "shieldDelayT": 0,
+      "hpDelayT": 0,
+      "speed": 5.2,
+      "dmgTakenMult": 1,
+      "staminaDrainMult": 1,
+      "staminaRegenMult": 1,
+      "critChance": 0,
+      "reloadMult": 1,
+      "jumpMult": 1,
+      "grenadeDmgMult": 1,
+      "critMult": 2,
+      "grenades": 3,
+      "grenadeCd": 0,
+      "downed": false,
+      "dead": false,
+      "ability": "surge",
+      "weaponStats": {
+        "rifle": {
+          "mag": 50,
+          "magSize": 50,
+          "dmgMult": 1,
+          "rateMult": 1,
+          "spread": 0.012,
+          "reloadTime": 1.7,
+          "range": 153
+        },
+        "scatter": {
+          "mag": 20,
+          "magSize": 20,
+          "dmgMult": 1,
+          "rateMult": 1,
+          "spread": 0.105,
+          "reloadTime": 2.05,
+          "range": 60
+        }
+      },
+      "position": {
+        "x": 364,
+        "y": 774
+      },
+      "yaw": 1.748889265026094,
+      "combat": {
+        "version": 3,
+        "activeId": "rifle",
+        "cartridges": 4,
+        "weapons": {
+          "rifle": {
+            "mag": 50
+          },
+          "scatter": {
+            "mag": 20
+          }
+        }
+      }
+    },
+    "craft": {
+      "scraps": 0,
+      "powerCells": 0,
+      "medkits": 3
+    },
+    "squadCommand": "assist",
+    "squad": [
+      {
+        "maxHp": 130,
+        "hp": 130,
+        "maxShield": 60,
+        "shield": 60,
+        "mag": 30,
+        "magSize": 30,
+        "reserve": 3,
+        "abilityCd": 0,
+        "bulwarkT": 0,
+        "shieldDelayT": 0,
+        "hpDelayT": 0,
+        "dmgMult": 1,
+        "rateMult": 1,
+        "dmgTakenMult": 1,
+        "critChance": 0,
+        "reloadMult": 1,
+        "critMult": 2,
+        "speedMult": 1,
+        "downed": false,
+        "dead": false,
+        "weapon": "heavy",
+        "ability": "bulwark",
+        "position": {
+          "x": 352.59442534435834,
+          "y": 763.3675792381282
+        }
+      },
+      {
+        "maxHp": 100,
+        "hp": 100,
+        "maxShield": 50,
+        "shield": 50,
+        "mag": 70,
+        "magSize": 70,
+        "reserve": 3,
+        "abilityCd": 0,
+        "bulwarkT": 0,
+        "shieldDelayT": 0,
+        "hpDelayT": 0,
+        "dmgMult": 1,
+        "rateMult": 1,
+        "dmgTakenMult": 1,
+        "critChance": 0,
+        "reloadMult": 1,
+        "critMult": 2,
+        "speedMult": 1,
+        "downed": false,
+        "dead": false,
+        "weapon": "medic",
+        "ability": "medic_pulse",
+        "position": {
+          "x": 360.5935360708375,
+          "y": 764.6220620687966
+        }
+      },
+      {
+        "maxHp": 110,
+        "hp": 110,
+        "maxShield": 54,
+        "shield": 54,
+        "mag": 50,
+        "magSize": 50,
+        "reserve": 3,
+        "abilityCd": 0,
+        "bulwarkT": 0,
+        "shieldDelayT": 0,
+        "hpDelayT": 0,
+        "dmgMult": 1,
+        "rateMult": 1,
+        "dmgTakenMult": 1,
+        "critChance": 0,
+        "reloadMult": 1,
+        "critMult": 2,
+        "speedMult": 1,
+        "downed": false,
+        "dead": false,
+        "weapon": "rifle",
+        "ability": "target_designator",
+        "position": {
+          "x": 368.3342990651022,
+          "y": 763.7884564281758
+        }
+      }
+    ],
+    "mission": {
+      "maintenanceBatteryCarried": false,
+      "scanned": false,
+      "cellCarried": false,
+      "cellUsed": false,
+      "cellDestination": null,
+      "relays": [
+        {
+          "powered": true,
+          "powering": false,
+          "progress": 1,
+          "hp": 620,
+          "defenseT": 0,
+          "budgetLeft": 24,
+          "spawnT": 0,
+          "spawnIndex": 0
+        },
+        {
+          "powered": true,
+          "powering": false,
+          "progress": 1,
+          "hp": 760,
+          "defenseT": 0,
+          "budgetLeft": 40,
+          "spawnT": 0,
+          "spawnIndex": 0
+        },
+        {
+          "powered": true,
+          "powering": false,
+          "progress": 1,
+          "hp": 920,
+          "defenseT": 0,
+          "budgetLeft": 55,
+          "spawnT": 0,
+          "spawnIndex": 0
+        }
+      ],
+      "escort": {
+        "state": "dormant",
+        "hp": 260,
+        "routeIndex": 1,
+        "position": {
+          "x": 205,
+          "y": 600
+        },
+        "scanT": 0,
+        "ambushesLeft": 2,
+        "spawnT": 5,
+        "disableCount": 0,
+        "emergencyRepairT": 0
+      },
+      "surveyComplete": false,
+      "encounter": {
+        "active": true,
+        "state": "defence",
+        "t": 30,
+        "duration": 90,
+        "transferT": 0,
+        "transferDuration": 3.5,
+        "stage": 1,
+        "spawnT": 5,
+        "pausedWarned": false
+      },
+      "lockdownDoors": [
+        {
+          "id": "",
+          "openT": 0
+        },
+        {
+          "id": "lab_emergency_exit",
+          "openT": 0
+        }
+      ],
+      "turretFireT": 0
+    }
+  },
+  "exitBefore": {
+    "mission": "sample_zero",
+    "blocked": true,
+    "time": 89
+  },
+  "carriedStats": [
+    {
+      "missionId": "dead_signal",
+      "mainCompleted": 8,
+      "optionalCount": 0,
+      "activeSeconds": 0,
+      "kills": 0,
+      "cartridgesCrafted": 0,
+      "medkitsCrafted": 0
+    },
+    {
+      "missionId": "power_through",
+      "mainCompleted": 6,
+      "optionalCount": 0,
+      "activeSeconds": 0,
+      "kills": 0,
+      "cartridgesCrafted": 0,
+      "medkitsCrafted": 0
+    },
+    {
+      "missionId": "sample_zero",
+      "kills": 0,
+      "activeSeconds": 0.6000000000000002,
+      "cartridgesCrafted": 0,
+      "medkitsCrafted": 0,
+      "mainCompleted": 7,
+      "optionalCount": 0
+    }
+  ],
+  "persisted": {
+    "wrote": true,
+    "mission": "sample_zero",
+    "phase": 23,
+    "valid": true,
+    "encounter": {
+      "active": true,
+      "t": 30,
+      "duration": 90,
+      "stage": 1,
+      "spawnT": 5,
+      "pausedWarned": false,
+      "state": "defence",
+      "transferT": 0,
+      "transferDuration": 3.5
+    }
+  },
+  "loadedProfile": {
+    "mission": "sample_zero",
+    "phase": 23,
+    "valid": true
+  },
+  "liveCombat": {
+    "director": {
+      "phase": "SCRIPTED_STABILIZATION",
+      "pressure": "ELEVATED",
+      "activeHostiles": 6,
+      "engagedHostiles": 0,
+      "activeCap": 18,
+      "budgetUsed": 12,
+      "budgetAvailable": 22,
+      "ammoPressure": 0.5714285714285714,
+      "squadCondition": 1,
+      "requests": 0,
+      "accepted": 0,
+      "rejected": 0,
+      "acceptance": 1,
+      "lastSpawnSource": null,
+      "lastRejectReason": null,
+      "sourceCounts": {
+        "m3_stabilization": 6
+      },
+      "rejectReasons": {}
+    },
+    "squad": [
+      {
+        "name": "ROOK",
+        "role": "heavy",
+        "mode": "DEFEND_OBJECTIVE",
+        "hp": 130,
+        "shield": 60,
+        "downed": false,
+        "position": {
+          "x": 353.88052791018634,
+          "y": 774.0112587670561
+        },
+        "formation": {
+          "x": 354,
+          "y": 775
+        },
+        "target": null,
+        "targetPosition": null,
+        "ability": "bulwark",
+        "abilityCooldown": 0,
+        "lastAbilitySource": null,
+        "lastAbilityTime": null
+      },
+      {
+        "name": "VEX",
+        "role": "medic",
+        "mode": "DEFEND_OBJECTIVE",
+        "hp": 100,
+        "shield": 50,
+        "downed": false,
+        "position": {
+          "x": 359.5447218430311,
+          "y": 766.187144391518
+        },
+        "formation": {
+          "x": 359,
+          "y": 767
+        },
+        "target": null,
+        "targetPosition": null,
+        "ability": "medic_pulse",
+        "abilityCooldown": 0,
+        "lastAbilitySource": null,
+        "lastAbilityTime": null
+      },
+      {
+        "name": "KADE",
+        "role": "rifle",
+        "mode": "DEFEND_OBJECTIVE",
+        "hp": 110,
+        "shield": 54,
+        "downed": false,
+        "position": {
+          "x": 366.2435116726276,
+          "y": 772.0390612684577
+        },
+        "formation": {
+          "x": 366,
+          "y": 773
+        },
+        "target": null,
+        "targetPosition": null,
+        "ability": "target_designator",
+        "abilityCooldown": 0,
+        "lastAbilitySource": null,
+        "lastAbilityTime": null
+      }
+    ]
+  }
+}

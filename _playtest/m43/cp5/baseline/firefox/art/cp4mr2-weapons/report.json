@@ -1,0 +1,1961 @@
+{
+  "name": "firefox",
+  "baseline": false,
+  "tag": "cp4mr2-weapons",
+  "version": "159.0",
+  "sourceHashes": {
+    "html": "551dff80232e8571c1cd42bc3f2b8367f49d879ab651298287bcf87fb002b1ee",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "rifle-65",
+      "pass": true
+    },
+    {
+      "key": "scatter-65",
+      "pass": true
+    },
+    {
+      "key": "rifle/scatter cancel 65",
+      "pass": true
+    },
+    {
+      "key": "arc-65 window",
+      "pass": true
+    },
+    {
+      "key": "arc-65",
+      "pass": true
+    },
+    {
+      "key": "plasma-65",
+      "pass": true
+    },
+    {
+      "key": "arc/plasma cancel 65",
+      "pass": true
+    },
+    {
+      "key": "rifle-75",
+      "pass": true
+    },
+    {
+      "key": "rifle contact samples",
+      "pass": true
+    },
+    {
+      "key": "scatter-75",
+      "pass": true
+    },
+    {
+      "key": "scatter contact samples",
+      "pass": true
+    },
+    {
+      "key": "rifle/scatter cancel 75",
+      "pass": true
+    },
+    {
+      "key": "arc-75 window",
+      "pass": true
+    },
+    {
+      "key": "arc-75",
+      "pass": true
+    },
+    {
+      "key": "arc contact samples",
+      "pass": true
+    },
+    {
+      "key": "plasma-75",
+      "pass": true
+    },
+    {
+      "key": "plasma contact samples",
+      "pass": true
+    },
+    {
+      "key": "arc/plasma cancel 75",
+      "pass": true
+    },
+    {
+      "key": "rifle-85",
+      "pass": true
+    },
+    {
+      "key": "scatter-85",
+      "pass": true
+    },
+    {
+      "key": "rifle/scatter cancel 85",
+      "pass": true
+    },
+    {
+      "key": "arc-85 window",
+      "pass": true
+    },
+    {
+      "key": "arc-85",
+      "pass": true
+    },
+    {
+      "key": "plasma-85",
+      "pass": true
+    },
+    {
+      "key": "arc/plasma cancel 85",
+      "pass": true
+    }
+  ],
+  "data": {
+    "rifle-65": {
+      "ready": {
+        "nearest": 0.4546125383640174,
+        "clip": 0.05,
+        "id": "rifle",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22344197560748702
+        },
+        "aim": 0,
+        "gap": 1.608167152903132e-13,
+        "left": [
+          0.15167810083264055,
+          -0.5616743373812569,
+          0.9261315004771654
+        ],
+        "visible": 1
+      },
+      "aimed": {
+        "nearest": 0.47826493325874253,
+        "clip": 0.05,
+        "id": "rifle",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22344197560748702
+        },
+        "aim": 0.9618666734529548,
+        "gap": 1.2710574864626038e-13,
+        "left": [
+          0.1574501192958897,
+          -0.7726031428592801,
+          0.9280607766806709
+        ],
+        "visible": 1
+      },
+      "pull": {
+        "nearest": 0.5228900606895195,
+        "clip": 0.05,
+        "id": "rifle",
+        "staged": {
+          "ownership": "hand",
+          "stage": "WITHDRAW",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22344197560748702
+        },
+        "aim": 0.003691073311675549,
+        "gap": 1.6282759644351747e-13,
+        "left": [
+          0.22273898577406168,
+          -0.38191414052594097,
+          0.9152693061788313
+        ],
+        "visible": 1
+      },
+      "sprint": {
+        "nearest": 0.39593494442442534,
+        "clip": 0.05,
+        "id": "rifle",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22344197560748702
+        },
+        "aim": 8.987635412955247e-12,
+        "gap": 1.1436482767251642e-13,
+        "left": [
+          0.146454400800975,
+          -0.7044706013423393,
+          0.9238234446596192
+        ],
+        "visible": 1
+      },
+      "reloaded": {
+        "id": "rifle",
+        "mag": 50,
+        "spare": 7,
+        "swap": 0,
+        "aim": 1.8098875146596167e-11,
+        "reloading": false,
+        "duration": 1.7,
+        "hand": true,
+        "visible": true,
+        "kick": 2.716494090838967e-16,
+        "cell": [
+          -0.04212,
+          -0.02106,
+          -0.1944
+        ]
+      },
+      "duration": 1.7
+    },
+    "scatter-65": {
+      "ready": {
+        "nearest": 0.419745271020588,
+        "clip": 0.05,
+        "id": "scatter",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.25217235016124806
+        },
+        "aim": 6.692717371375258e-14,
+        "gap": 5.684341886080802e-14,
+        "left": [
+          0.11678555035410186,
+          -0.6669783760828843,
+          0.9227519570106716
+        ],
+        "visible": 1
+      },
+      "aimed": {
+        "nearest": 0.43555080263786294,
+        "clip": 0.05,
+        "id": "scatter",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.25217235016124806
+        },
+        "aim": 0.9760870071371948,
+        "gap": 1.6078728054763224e-13,
+        "left": [
+          0.11974181891276572,
+          -0.819179819108922,
+          0.9245753470874807
+        ],
+        "visible": 1
+      },
+      "pull": {
+        "nearest": 0.5017884246907443,
+        "clip": 0.05,
+        "id": "scatter",
+        "staged": {
+          "ownership": "hand",
+          "stage": "WITHDRAW",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.25217235016124806
+        },
+        "aim": 0.0014539455410860194,
+        "gap": 5.904883742358415e-14,
+        "left": [
+          0.2422916437372921,
+          -0.5537461281217702,
+          0.9107938919016098
+        ],
+        "visible": 1
+      },
+      "sprint": {
+        "nearest": 0.3722795050447303,
+        "clip": 0.05,
+        "id": "scatter",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.25217235016124806
+        },
+        "aim": 1.3500368033257545e-13,
+        "gap": 8.043288061307713e-14,
+        "left": [
+          0.11527153734152629,
+          -0.7922747313075496,
+          0.9204269844630467
+        ],
+        "visible": 1
+      },
+      "reloaded": {
+        "id": "scatter",
+        "mag": 20,
+        "spare": 6,
+        "swap": 0,
+        "aim": 2.152862862758809e-13,
+        "reloading": false,
+        "duration": 2.05,
+        "hand": true,
+        "visible": true,
+        "kick": 3.3090638803206785e-11,
+        "cell": [
+          -0.02907,
+          -0.07497,
+          -0.1989
+        ]
+      },
+      "duration": 2.05
+    },
+    "rifle/scatter cancel 65": {
+      "id": "rifle",
+      "mag": 50,
+      "spare": 6,
+      "swap": 0,
+      "aim": 5.9282199177309566e-18,
+      "reloading": false,
+      "duration": 1.7,
+      "hand": true,
+      "visible": true,
+      "kick": 0,
+      "cell": [
+        -0.04212,
+        -0.02106,
+        -0.1944
+      ]
+    },
+    "arc-65 window": {
+      "visible": true,
+      "geometry": true,
+      "clear": 26,
+      "probes": 26,
+      "camera": [
+        -0.331663909853364,
+        0.2804653082429822,
+        0.9121057329209634
+      ],
+      "privateMaterial": true,
+      "bothOpaque": true,
+      "intensity": 0.6181082175659003,
+      "energy": 1,
+      "opacity": 1,
+      "reserve": 8,
+      "seated": true
+    },
+    "arc-65": {
+      "ready": {
+        "nearest": 0.4432578527756732,
+        "clip": 0.05,
+        "id": "arc",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22869470463984984
+        },
+        "aim": 0,
+        "gap": 1.7053950819000348e-13,
+        "left": [
+          0.1436421755955796,
+          -0.6493218343310114,
+          0.9211509527476633
+        ],
+        "visible": 1
+      },
+      "aimed": {
+        "nearest": 0.46042619991908396,
+        "clip": 0.05,
+        "id": "arc",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22869470463984984
+        },
+        "aim": 0.9618666734529548,
+        "gap": 8.04083576451566e-14,
+        "left": [
+          0.14696591913015686,
+          -0.7887741301331358,
+          0.9231291207792264
+        ],
+        "visible": 1
+      },
+      "pull": {
+        "nearest": 0.4902572361872899,
+        "clip": 0.05,
+        "id": "arc",
+        "staged": {
+          "ownership": "hand",
+          "stage": "WITHDRAW",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22869470463984984
+        },
+        "aim": 0.0023103150363310305,
+        "gap": 2.7533531010703882e-14,
+        "left": [
+          0.3232692032748616,
+          -0.48356578168414194,
+          0.8775749166839384
+        ],
+        "visible": 1
+      },
+      "sprint": {
+        "nearest": 0.39440838691837143,
+        "clip": 0.05,
+        "id": "arc",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22869470463984984
+        },
+        "aim": 1.098541141832161e-12,
+        "gap": 5.740271771535008e-14,
+        "left": [
+          0.14172746141650652,
+          -0.7795138687030873,
+          0.918707212267337
+        ],
+        "visible": 1
+      },
+      "reloaded": {
+        "id": "arc",
+        "mag": 32,
+        "spare": 7,
+        "swap": 0,
+        "aim": 1.7518103370493503e-12,
+        "reloading": false,
+        "duration": 1.9,
+        "hand": true,
+        "visible": true,
+        "kick": 4.404000884545011e-13,
+        "cell": [
+          -0.00468,
+          0.04212,
+          0.09204
+        ]
+      },
+      "duration": 1.9
+    },
+    "plasma-65": {
+      "ready": {
+        "nearest": 0.4480431054072369,
+        "clip": 0.05,
+        "id": "plasma",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.3539291200129496
+        },
+        "aim": 6.477955883534522e-15,
+        "gap": 1.1369030711563004e-13,
+        "left": [
+          0.1448900896909726,
+          -0.7325120712579193,
+          0.920880589651218
+        ],
+        "visible": 1
+      },
+      "aimed": {
+        "nearest": 0.4652248885596464,
+        "clip": 0.05,
+        "id": "plasma",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.3539291200129496
+        },
+        "aim": 0.9698026165776815,
+        "gap": 2.274170393950171e-13,
+        "left": [
+          0.16316732702120637,
+          -0.8037911994959269,
+          0.9227613582181635
+        ],
+        "visible": 1
+      },
+      "pull": {
+        "nearest": 0.5619948830939165,
+        "clip": 0.05,
+        "id": "plasma",
+        "staged": {
+          "ownership": "hand",
+          "stage": "WITHDRAW",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.3539291200129496
+        },
+        "aim": 0.0009113605229706744,
+        "gap": 8.051130391566797e-14,
+        "left": [
+          0.09423815488181134,
+          -0.16314138422157282,
+          0.9190033255212366
+        ],
+        "visible": 1
+      },
+      "sprint": {
+        "nearest": 0.3995922219418162,
+        "clip": 0.05,
+        "id": "plasma",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.3539291200129496
+        },
+        "aim": 1.0362612741129217e-14,
+        "gap": 8.043288061307713e-14,
+        "left": [
+          0.14215942380228677,
+          -0.8565699887650247,
+          0.9179041802964124
+        ],
+        "visible": 1
+      },
+      "reloaded": {
+        "id": "plasma",
+        "mag": 15,
+        "spare": 6,
+        "swap": 0,
+        "aim": 1.6524945154510192e-14,
+        "reloading": false,
+        "duration": 2.2,
+        "hand": true,
+        "visible": true,
+        "kick": 4.585646848847209e-18,
+        "cell": [
+          -0.0688,
+          -0.01204,
+          -0.344
+        ]
+      },
+      "duration": 2.2
+    },
+    "arc/plasma cancel 65": {
+      "id": "arc",
+      "mag": 32,
+      "spare": 6,
+      "swap": 0,
+      "aim": 7.036633537437552e-20,
+      "reloading": false,
+      "duration": 1.9,
+      "hand": true,
+      "visible": true,
+      "kick": 0,
+      "cell": [
+        -0.00468,
+        0.04212,
+        0.09204
+      ]
+    },
+    "rifle-75": {
+      "ready": {
+        "nearest": 0.4533458981796912,
+        "clip": 0.05,
+        "id": "rifle",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22344197560748702
+        },
+        "aim": 0,
+        "gap": 8.039364027381612e-14,
+        "left": [
+          0.12591062384690993,
+          -0.4716387449909544,
+          0.9261050855959357
+        ],
+        "visible": 1
+      },
+      "aimed": {
+        "nearest": 0.4783909120270664,
+        "clip": 0.05,
+        "id": "rifle",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22344197560748702
+        },
+        "aim": 0.9760870071371947,
+        "gap": 1.1370071466249427e-13,
+        "left": [
+          0.1367674436835406,
+          -0.6761520437208863,
+          0.9280837128693823
+        ],
+        "visible": 1
+      },
+      "pull": {
+        "nearest": 0.516734566594323,
+        "clip": 0.05,
+        "id": "rifle",
+        "staged": {
+          "ownership": "hand",
+          "stage": "WITHDRAW",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22344197560748702
+        },
+        "aim": 0.0014433221403511243,
+        "gap": 6.07087979554246e-14,
+        "left": [
+          0.13494145684367903,
+          -0.33138955928075675,
+          0.9154509591684535
+        ],
+        "visible": 1
+      },
+      "sprint": {
+        "nearest": 0.3966196534985329,
+        "clip": 0.05,
+        "id": "rifle",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22344197560748702
+        },
+        "aim": 1.1285815465205898e-11,
+        "gap": 5.701662731533487e-14,
+        "left": [
+          0.12149421762281039,
+          -0.5843151047393593,
+          0.9238440543240637
+        ],
+        "visible": 1
+      },
+      "reloaded": {
+        "id": "rifle",
+        "mag": 50,
+        "spare": 7,
+        "swap": 0,
+        "aim": 2.2726841449070555e-11,
+        "reloading": false,
+        "duration": 1.7,
+        "hand": true,
+        "visible": true,
+        "kick": 2.0124283188677244e-16,
+        "cell": [
+          -0.04212,
+          -0.02106,
+          -0.1944
+        ]
+      },
+      "duration": 1.7
+    },
+    "rifle contact samples": [
+      {
+        "progress": 0.08,
+        "cartridge": [
+          -0.04212000000005034,
+          -0.021059999999998524,
+          -0.19439999999985957
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.16,
+        "cartridge": [
+          -0.04211999999996863,
+          -0.02106000000000563,
+          -0.19439999999997326
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.2,
+        "cartridge": [
+          -0.042119999999925994,
+          -0.02106000000000563,
+          -0.19440000000008695
+        ],
+        "cellEdges": 0,
+        "palmEdges": 38,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.25,
+        "cartridge": [
+          -0.1248746296296872,
+          -0.02105999999999142,
+          -0.19439999999997326
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.32,
+        "cartridge": [
+          -0.26211999999999597,
+          -0.021060000000034055,
+          -0.19439999999997332
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.68,
+        "cartridge": [
+          -0.2621199999999959,
+          -0.02106000000000563,
+          -0.19440000000020063
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.76,
+        "cartridge": [
+          -0.1287089212827226,
+          -0.02105999999999142,
+          -0.19439999999985957
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.82,
+        "cartridge": [
+          -0.042120000000004154,
+          -0.02105999999999142,
+          -0.19439999999997326
+        ],
+        "cellEdges": 0,
+        "palmEdges": 38,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.9,
+        "cartridge": [
+          -0.04211999999993311,
+          -0.021059999999991422,
+          -0.19439999999985963
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 1,
+        "cartridge": [
+          -0.04211999999992244,
+          -0.021059999999996748,
+          -0.19439999999985957
+        ],
+        "cellEdges": 0,
+        "palmEdges": 20,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      }
+    ],
+    "scatter-75": {
+      "ready": {
+        "nearest": 0.41208602130257077,
+        "clip": 0.05,
+        "id": "scatter",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.25217235016124806
+        },
+        "aim": 1.8325783199660774e-18,
+        "gap": 5.685035733124713e-14,
+        "left": [
+          0.09816368233914459,
+          -0.5784600090040768,
+          0.9226143621235886
+        ],
+        "visible": 1
+      },
+      "aimed": {
+        "nearest": 0.435594721521511,
+        "clip": 0.05,
+        "id": "scatter",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.25217235016124806
+        },
+        "aim": 0.9618666734529548,
+        "gap": 5.684341886080802e-14,
+        "left": [
+          0.09974328570038368,
+          -0.6815051510922182,
+          0.9245578994850462
+        ],
+        "visible": 1
+      },
+      "pull": {
+        "nearest": 0.5001769680045526,
+        "clip": 0.05,
+        "id": "scatter",
+        "staged": {
+          "ownership": "hand",
+          "stage": "WITHDRAW",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.25217235016124806
+        },
+        "aim": 0.0011378524868439193,
+        "gap": 8.27294216932374e-14,
+        "left": [
+          0.19557786732210966,
+          -0.4645479455138911,
+          0.9107543238114424
+        ],
+        "visible": 1
+      },
+      "sprint": {
+        "nearest": 0.37155079862930046,
+        "clip": 0.05,
+        "id": "scatter",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.25217235016124806
+        },
+        "aim": 1.05653388698975e-13,
+        "gap": 1.1369030711563004e-13,
+        "left": [
+          0.09649339380535468,
+          -0.6572824519663171,
+          0.9204007099953161
+        ],
+        "visible": 1
+      },
+      "reloaded": {
+        "id": "scatter",
+        "mag": 20,
+        "spare": 6,
+        "swap": 0,
+        "aim": 2.127597975459915e-13,
+        "reloading": false,
+        "duration": 2.05,
+        "hand": true,
+        "visible": true,
+        "kick": 5.455724005590208e-11,
+        "cell": [
+          -0.02907,
+          -0.07497,
+          -0.1989
+        ]
+      },
+      "duration": 2.05
+    },
+    "scatter contact samples": [
+      {
+        "progress": 0.08,
+        "cartridge": [
+          -0.02906999999999372,
+          -0.07497000000000754,
+          -0.1988999999998669
+        ],
+        "cellEdges": 33,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.16,
+        "cartridge": [
+          -0.029069999999954632,
+          -0.07496999999999332,
+          -0.1989000000002079
+        ],
+        "cellEdges": 38,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.2,
+        "cartridge": [
+          -0.02907000000001858,
+          -0.07497000000003595,
+          -0.19890000000009422
+        ],
+        "cellEdges": 32,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.25,
+        "cartridge": [
+          -0.12310935185181648,
+          -0.0749699999999649,
+          -0.19889999999986685
+        ],
+        "cellEdges": 16,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.32,
+        "cartridge": [
+          -0.27907000000016075,
+          -0.07496999999997912,
+          -0.1988999999998669
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.68,
+        "cartridge": [
+          -0.27907000000008964,
+          -0.07497000000002174,
+          -0.19890000000009422
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.76,
+        "cartridge": [
+          -0.1274665014578247,
+          -0.07497000000002176,
+          -0.19889999999975322
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.82,
+        "cartridge": [
+          -0.02907000000008253,
+          -0.07497000000000753,
+          -0.19889999999986685
+        ],
+        "cellEdges": 33,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.9,
+        "cartridge": [
+          -0.02907000000005766,
+          -0.07497000000000753,
+          -0.19889999999998054
+        ],
+        "cellEdges": 38,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 1,
+        "cartridge": [
+          -0.029070000000025686,
+          -0.07496999999998621,
+          -0.19890000000009422
+        ],
+        "cellEdges": 38,
+        "palmEdges": 20,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      }
+    ],
+    "rifle/scatter cancel 75": {
+      "id": "rifle",
+      "mag": 50,
+      "spare": 6,
+      "swap": 0,
+      "aim": 2.6529556982461673e-21,
+      "reloading": false,
+      "duration": 1.7,
+      "hand": true,
+      "visible": true,
+      "kick": 0,
+      "cell": [
+        -0.04212,
+        -0.02106,
+        -0.1944
+      ]
+    },
+    "arc-75 window": {
+      "visible": true,
+      "geometry": true,
+      "clear": 26,
+      "probes": 26,
+      "camera": [
+        -0.3307017359854889,
+        0.2795708946213282,
+        0.9125137977604254
+      ],
+      "privateMaterial": true,
+      "bothOpaque": true,
+      "intensity": 0.7671863149609432,
+      "energy": 1,
+      "opacity": 1,
+      "reserve": 8,
+      "seated": true
+    },
+    "arc-75": {
+      "ready": {
+        "nearest": 0.4432298878908796,
+        "clip": 0.05,
+        "id": "arc",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22869470463984984
+        },
+        "aim": 0,
+        "gap": 5.685035733124713e-14,
+        "left": [
+          0.11953264005350148,
+          -0.5405445270526459,
+          0.9211501405014683
+        ],
+        "visible": 1
+      },
+      "aimed": {
+        "nearest": 0.460565849442105,
+        "clip": 0.05,
+        "id": "arc",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22869470463984984
+        },
+        "aim": 0.9698026165776815,
+        "gap": 5.685035733124713e-14,
+        "left": [
+          0.12646481377495403,
+          -0.6800992388882058,
+          0.923144706651056
+        ],
+        "visible": 1
+      },
+      "pull": {
+        "nearest": 0.4904142672918397,
+        "clip": 0.05,
+        "id": "arc",
+        "staged": {
+          "ownership": "hand",
+          "stage": "WITHDRAW",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22869470463984984
+        },
+        "aim": 0.0022970841484996774,
+        "gap": 1.2671103347366105e-13,
+        "left": [
+          0.2685967492352103,
+          -0.4006435148495537,
+          0.8775817808230462
+        ],
+        "visible": 1
+      },
+      "sprint": {
+        "nearest": 0.3945188942026334,
+        "clip": 0.05,
+        "id": "arc",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22869470463984984
+        },
+        "aim": 6.849380113028504e-13,
+        "gap": 1.273568571858195e-13,
+        "left": [
+          0.11793302563406653,
+          -0.6481456182212391,
+          0.9187110488735837
+        ],
+        "visible": 1
+      },
+      "reloaded": {
+        "id": "arc",
+        "mag": 32,
+        "spare": 7,
+        "swap": 0,
+        "aim": 1.0922499328856999e-12,
+        "reloading": false,
+        "duration": 1.9,
+        "hand": true,
+        "visible": true,
+        "kick": 2.2990900626285024e-13,
+        "cell": [
+          -0.00468,
+          0.04212,
+          0.09204
+        ]
+      },
+      "duration": 1.9
+    },
+    "arc contact samples": [
+      {
+        "progress": 0.08,
+        "cartridge": [
+          -0.004680000000028882,
+          0.04211999999999704,
+          0.09203999999999722
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.16,
+        "cartridge": [
+          -0.004679999999918306,
+          0.042119999999997056,
+          0.09203999999999725
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.2,
+        "cartridge": [
+          -0.0046799999999951325,
+          0.042120000000004154,
+          0.09203999999999724
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.25,
+        "cartridge": [
+          -0.08743462962966218,
+          0.04212000000004678,
+          0.09203999999999722
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.32,
+        "cartridge": [
+          -0.224680000000065,
+          0.042119999999975725,
+          0.09203999999999722
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.68,
+        "cartridge": [
+          -0.2246799999999673,
+          0.04211999999999704,
+          0.09203999999999722
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.76,
+        "cartridge": [
+          -0.09126892128277397,
+          0.042120000000032576,
+          0.09204000000011092
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.82,
+        "cartridge": [
+          -0.004679999999929406,
+          0.042119999999961515,
+          0.09203999999988353
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.9,
+        "cartridge": [
+          -0.0046799999999942435,
+          0.04212000000002546,
+          0.09203999999999722
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 1,
+        "cartridge": [
+          -0.004679999999950723,
+          0.042119999999999706,
+          0.09203999999988353
+        ],
+        "cellEdges": 0,
+        "palmEdges": 26,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      }
+    ],
+    "plasma-75": {
+      "ready": {
+        "nearest": 0.4492895024104655,
+        "clip": 0.05,
+        "id": "plasma",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.3539291200129496
+        },
+        "aim": 2.239685330092603e-19,
+        "gap": 5.685035733124713e-14,
+        "left": [
+          0.11996479227939533,
+          -0.6052192695961573,
+          0.9209532492215273
+        ],
+        "visible": 1
+      },
+      "aimed": {
+        "nearest": 0.4653188593897539,
+        "clip": 0.05,
+        "id": "plasma",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.3539291200129496
+        },
+        "aim": 0.9698026165776815,
+        "gap": 2.6645352591003757e-15,
+        "left": [
+          0.13866845747502127,
+          -0.6835237411052664,
+          0.9227652203641107
+        ],
+        "visible": 1
+      },
+      "pull": {
+        "nearest": 0.5620394461083151,
+        "clip": 0.05,
+        "id": "plasma",
+        "staged": {
+          "ownership": "hand",
+          "stage": "WITHDRAW",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.3539291200129496
+        },
+        "aim": 0.0009010535123620599,
+        "gap": 1.272577130207916e-13,
+        "left": [
+          0.0780487318973259,
+          -0.13460666521175796,
+          0.9189985778232714
+        ],
+        "visible": 1
+      },
+      "sprint": {
+        "nearest": 0.42404303780415376,
+        "clip": 0.05,
+        "id": "plasma",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.3539291200129496
+        },
+        "aim": 2.063173625046722e-14,
+        "gap": 5.685035733124713e-14,
+        "left": [
+          0.11827270098606754,
+          -0.6624295331865473,
+          0.9194152587864634
+        ],
+        "visible": 1
+      },
+      "reloaded": {
+        "id": "plasma",
+        "mag": 15,
+        "spare": 6,
+        "swap": 0,
+        "aim": 2.6053804883309672e-14,
+        "reloading": false,
+        "duration": 2.2,
+        "hand": true,
+        "visible": true,
+        "kick": 1.7396421226826746e-17,
+        "cell": [
+          -0.0688,
+          -0.01204,
+          -0.344
+        ]
+      },
+      "duration": 2.2
+    },
+    "plasma contact samples": [
+      {
+        "progress": 0.08,
+        "cartridge": [
+          -0.0688000000000315,
+          -0.01203999999998473,
+          -0.34399999999993724
+        ],
+        "cellEdges": 24,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.16,
+        "cartridge": [
+          -0.06879999999995867,
+          -0.012039999999899464,
+          -0.34399999999982356
+        ],
+        "cellEdges": 24,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.2,
+        "cartridge": [
+          -0.06880000000006703,
+          -0.012040000000013151,
+          -0.34400000000005093
+        ],
+        "cellEdges": 24,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.25,
+        "cartridge": [
+          -0.1816472222222849,
+          -0.012039999999899464,
+          -0.34399999999993724
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.32,
+        "cartridge": [
+          -0.36879999999997176,
+          -0.012040000000126835,
+          -0.3440000000000509
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.68,
+        "cartridge": [
+          -0.3687999999999896,
+          -0.012039999999956308,
+          -0.34399999999993724
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.76,
+        "cartridge": [
+          -0.18687580174923824,
+          -0.012039999999899464,
+          -0.34399999999993724
+        ],
+        "cellEdges": 0,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.82,
+        "cartridge": [
+          -0.06879999999996222,
+          -0.012040000000013151,
+          -0.34400000000005093
+        ],
+        "cellEdges": 24,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 0.9,
+        "cartridge": [
+          -0.06880000000001195,
+          -0.012040000000013148,
+          -0.3440000000000509
+        ],
+        "cellEdges": 24,
+        "palmEdges": 0,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      },
+      {
+        "progress": 1,
+        "cartridge": [
+          -0.06879999999993558,
+          -0.012039999999991835,
+          -0.34399999999982356
+        ],
+        "cellEdges": 24,
+        "palmEdges": 32,
+        "wristEdges": 0,
+        "sleeveEdges": 0
+      }
+    ],
+    "arc/plasma cancel 75": {
+      "id": "arc",
+      "mag": 32,
+      "spare": 6,
+      "swap": 0,
+      "aim": 6.746391097001002e-21,
+      "reloading": false,
+      "duration": 1.9,
+      "hand": true,
+      "visible": true,
+      "kick": 0,
+      "cell": [
+        -0.00468,
+        0.04212,
+        0.09204
+      ]
+    },
+    "rifle-85": {
+      "ready": {
+        "nearest": 0.4534006300719966,
+        "clip": 0.05,
+        "id": "rifle",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22344197560748702
+        },
+        "aim": 0,
+        "gap": 8.038873388460929e-14,
+        "left": [
+          0.10591861291232633,
+          -0.39657880984895905,
+          0.9261062321851729
+        ],
+        "visible": 1
+      },
+      "aimed": {
+        "nearest": 0.47826023172501664,
+        "clip": 0.05,
+        "id": "rifle",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22344197560748702
+        },
+        "aim": 0.9698026165776815,
+        "gap": 1.2710574864626038e-13,
+        "left": [
+          0.11696925904762949,
+          -0.5768017738355733,
+          0.9280720757171009
+        ],
+        "visible": 1
+      },
+      "pull": {
+        "nearest": 0.5226409117025241,
+        "clip": 0.05,
+        "id": "rifle",
+        "staged": {
+          "ownership": "hand",
+          "stage": "WITHDRAW",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22344197560748702
+        },
+        "aim": 0.0018349787633274522,
+        "gap": 2.6645352591003757e-15,
+        "left": [
+          0.15359577850169892,
+          -0.2623416375361343,
+          0.9152624152771706
+        ],
+        "visible": 1
+      },
+      "sprint": {
+        "nearest": 0.41310266481718827,
+        "clip": 0.05,
+        "id": "rifle",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22344197560748702
+        },
+        "aim": 8.997667813604865e-12,
+        "gap": 8.087789949110096e-14,
+        "left": [
+          0.10223672084523641,
+          -0.4620455006757228,
+          0.9245314990080279
+        ],
+        "visible": 1
+      },
+      "reloaded": {
+        "id": "rifle",
+        "mag": 50,
+        "spare": 7,
+        "swap": 0,
+        "aim": 1.4348308756939967e-11,
+        "reloading": false,
+        "duration": 1.7,
+        "hand": true,
+        "visible": true,
+        "kick": 8.181922968543966e-17,
+        "cell": [
+          -0.04212,
+          -0.02106,
+          -0.1944
+        ]
+      },
+      "duration": 1.7
+    },
+    "scatter-85": {
+      "ready": {
+        "nearest": 0.42121941738878377,
+        "clip": 0.05,
+        "id": "scatter",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.25217235016124806
+        },
+        "aim": 6.70018808185908e-14,
+        "gap": 1.1370071466249427e-13,
+        "left": [
+          0.08096170911802206,
+          -0.46271812694733666,
+          0.9228031547887481
+        ],
+        "visible": 1
+      },
+      "aimed": {
+        "nearest": 0.4354436599338669,
+        "clip": 0.05,
+        "id": "scatter",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.25217235016124806
+        },
+        "aim": 0.9618666734529558,
+        "gap": 1.1371805845725668e-13,
+        "left": [
+          0.08614956172722549,
+          -0.5874954135397086,
+          0.9245526708528975
+        ],
+        "visible": 1
+      },
+      "pull": {
+        "nearest": 0.5014994296287796,
+        "clip": 0.05,
+        "id": "scatter",
+        "staged": {
+          "ownership": "hand",
+          "stage": "WITHDRAW",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.25217235016124806
+        },
+        "aim": 0.001451480329862137,
+        "gap": 4.440892098500626e-15,
+        "left": [
+          0.16915879640084974,
+          -0.38752009063601683,
+          0.9107745462410312
+        ],
+        "visible": 1
+      },
+      "sprint": {
+        "nearest": 0.3719175051506909,
+        "clip": 0.05,
+        "id": "scatter",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.25217235016124806
+        },
+        "aim": 1.0672673992501431e-13,
+        "gap": 1.2748067896139425e-13,
+        "left": [
+          0.08053540097390734,
+          -0.5517254597195725,
+          0.9204141657391043
+        ],
+        "visible": 1
+      },
+      "reloaded": {
+        "id": "scatter",
+        "mag": 20,
+        "spare": 6,
+        "swap": 0,
+        "aim": 1.701939045527189e-13,
+        "reloading": false,
+        "duration": 2.05,
+        "hand": true,
+        "visible": true,
+        "kick": 4.618170666779129e-11,
+        "cell": [
+          -0.02907,
+          -0.07497,
+          -0.1989
+        ]
+      },
+      "duration": 2.05
+    },
+    "rifle/scatter cancel 85": {
+      "id": "rifle",
+      "mag": 50,
+      "spare": 6,
+      "swap": 0,
+      "aim": 1.4594023671855837e-18,
+      "reloading": false,
+      "duration": 1.7,
+      "hand": true,
+      "visible": true,
+      "kick": 0,
+      "cell": [
+        -0.04212,
+        -0.02106,
+        -0.1944
+      ]
+    },
+    "arc-85 window": {
+      "visible": true,
+      "geometry": true,
+      "clear": 26,
+      "probes": 26,
+      "camera": [
+        -0.32995817612748013,
+        0.27892027035495737,
+        0.9128345385026932
+      ],
+      "privateMaterial": true,
+      "bothOpaque": true,
+      "intensity": 0.5912368179615826,
+      "energy": 1,
+      "opacity": 1,
+      "reserve": 8,
+      "seated": true
+    },
+    "arc-85": {
+      "ready": {
+        "nearest": 0.4432298878908796,
+        "clip": 0.05,
+        "id": "arc",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22869470463984984
+        },
+        "aim": 0,
+        "gap": 5.685035733124713e-14,
+        "left": [
+          0.10038395306333175,
+          -0.4539512923667259,
+          0.9211501405014683
+        ],
+        "visible": 1
+      },
+      "aimed": {
+        "nearest": 0.46067722620614404,
+        "clip": 0.05,
+        "id": "arc",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22869470463984984
+        },
+        "aim": 0.9760870071371947,
+        "gap": 1.2715538963571249e-13,
+        "left": [
+          0.1105247430878794,
+          -0.5952595089931961,
+          0.9231570637604858
+        ],
+        "visible": 1
+      },
+      "pull": {
+        "nearest": 0.49088397542845996,
+        "clip": 0.05,
+        "id": "arc",
+        "staged": {
+          "ownership": "hand",
+          "stage": "WITHDRAW",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22869470463984984
+        },
+        "aim": 0.0029272496384031873,
+        "gap": 5.783398860650275e-14,
+        "left": [
+          0.2298824655582636,
+          -0.3379323176063707,
+          0.8776372703010359
+        ],
+        "visible": 1
+      },
+      "sprint": {
+        "nearest": 0.3942567145071507,
+        "clip": 0.05,
+        "id": "arc",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.22869470463984984
+        },
+        "aim": 8.728389629193199e-13,
+        "gap": 1.2721741363317477e-13,
+        "left": [
+          0.09862024844403977,
+          -0.5430001709165408,
+          0.9187020129481236
+        ],
+        "visible": 1
+      },
+      "reloaded": {
+        "id": "arc",
+        "mag": 32,
+        "spare": 7,
+        "swap": 0,
+        "aim": 1.3918898979708056e-12,
+        "reloading": false,
+        "duration": 1.9,
+        "hand": true,
+        "visible": true,
+        "kick": 1.4906020315579962e-13,
+        "cell": [
+          -0.00468,
+          0.04212,
+          0.09204
+        ]
+      },
+      "duration": 1.9
+    },
+    "plasma-85": {
+      "ready": {
+        "nearest": 0.44719156843154906,
+        "clip": 0.05,
+        "id": "plasma",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.3539291200129496
+        },
+        "aim": 5.1470191510453684e-15,
+        "gap": 8.038873388460929e-14,
+        "left": [
+          0.10056714063942487,
+          -0.5095856704669515,
+          0.9208319755789044
+        ],
+        "visible": 1
+      },
+      "aimed": {
+        "nearest": 0.4652457333372695,
+        "clip": 0.05,
+        "id": "plasma",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.3539291200129496
+        },
+        "aim": 0.9698026165776815,
+        "gap": 1.1368683772161603e-13,
+        "left": [
+          0.11992450481495223,
+          -0.5906220736920369,
+          0.922762011130808
+        ],
+        "visible": 1
+      },
+      "pull": {
+        "nearest": 0.5619969482198712,
+        "clip": 0.05,
+        "id": "plasma",
+        "staged": {
+          "ownership": "hand",
+          "stage": "WITHDRAW",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.3539291200129496
+        },
+        "aim": 0.0011504766264946002,
+        "gap": 1.3748416690659569e-13,
+        "left": [
+          0.06996367701896365,
+          -0.11201222886676096,
+          0.9190238650190349
+        ],
+        "visible": 1
+      },
+      "sprint": {
+        "nearest": 0.4240478832180088,
+        "clip": 0.05,
+        "id": "plasma",
+        "staged": {
+          "ownership": "socket",
+          "stage": "COMPLETE",
+          "recycled": false,
+          "visibleInFrustum": true,
+          "radius": 0.3539291200129496
+        },
+        "aim": 2.0860639313626443e-14,
+        "gap": 5.684341886080802e-14,
+        "left": [
+          0.09907002169310396,
+          -0.5548619521797584,
+          0.9194154572665068
+        ],
+        "visible": 1
+      },
+      "reloaded": {
+        "id": "plasma",
+        "mag": 15,
+        "spare": 6,
+        "swap": 0,
+        "aim": 2.6342864207854268e-14,
+        "reloading": false,
+        "duration": 2.2,
+        "hand": true,
+        "visible": true,
+        "kick": 1.3324412003754913e-17,
+        "cell": [
+          -0.0688,
+          -0.01204,
+          -0.344
+        ]
+      },
+      "duration": 2.2
+    },
+    "arc/plasma cancel 85": {
+      "id": "arc",
+      "mag": 32,
+      "spare": 6,
+      "swap": 0,
+      "aim": 3.714655874711099e-18,
+      "reloading": false,
+      "duration": 1.9,
+      "hand": true,
+      "visible": true,
+      "kick": 0,
+      "cell": [
+        -0.00468,
+        0.04212,
+        0.09204
+      ]
+    }
+  },
+  "passed": true
+}

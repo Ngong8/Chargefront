@@ -1,0 +1,18 @@
+FULLSCREENAVAILABLE firefox after {"fullscreen":true}
+INTROIGNORESOTHERINPUT firefox after {"accidental":[["Space",true],["ShiftLeft",true],["KeyW",true],["KeyF",true],["KeyE",true],["Digit1",true],["Escape",true],["Tab",true],["KeyP",true],["F8",true],["click",true],["Control+Enter",true]],"pauseVisible":false}
+CHECK PASS introIgnoresOtherInput
+INTROENTERSKIPS firefox after {"skipped":true,"phase":"DEPLOY"}
+CHECK PASS introEnterSkips
+PAUSEKEY firefox after {"first":{"pauseScreen":true,"paused":true,"fullscreen":false},"second":{"pauseScreen":false,"paused":false,"fullscreen":false},"fullscreenBefore":false}
+CHECK PASS pauseKey
+PAUSEKEYRESPECTSCONFIRM firefox after {"confirmOpen":true,"stillPaused":true,"gamePaused":true}
+CHECK PASS pauseKeyRespectsConfirm
+PAUSEKEYRESUMESAFTERCANCEL firefox after {"paused":false}
+CHECK PASS pauseKeyResumesAfterCancel
+TEXTS firefox after {"ladder":{"adrenal":"Increase move speed by 5%","muscle":"Increase fireteam max health by 8%","reflex":"Fire rate +4% (player + squad)","thick":"Damage taken −4% (all squad)","sharp":"Weapon damage +5% (player + squad)","metab":"Stamina drain −12%, regen +12%","electro":"Increase fireteam max shield by 8%","crit":"Crit chance +6% (x2 damage)","regen":"Heal below 60% after 6 s without damage","hunter":"Damage vs brutes/boss +5%","reload":"Reload time −12% (player + squad)","tactics":"Squad move speed +6%","gblst":"Grenade blast damage +25%","critpwr":"Crits deal ×2.25 dmg (player + squad)"},"core":"Increase damage by 2% and max health by 5%","relay":{"r_dmg":"Squad lasers +12% dmg","r_rate":
+CHECK PASS texts
+PERCENTEFFECTS firefox after {"muscle":{"rows":[{"who":"COMMANDER","base":{"hp":100,"shield":100},"dHp":8,"dShield":0,"curGain":8},{"who":"ROOK","base":{"hp":130,"shield":104},"dHp":10,"dShield":0,"curGain":10},{"who":"VEX","base":{"hp":100,"shield":80},"dHp":8,"dShield":0,"curGain":8},{"who":"KADE","base":{"hp":110,"shield":88},"dHp":9,"dShield":0,"curGain":9}],"dmgPlayer":0,"dmgSquad":0,"dSpeed":0,"baseSpeed":5.2},"electro":{"rows":[{"who":"COMMANDER","base":{"hp":100,"shield":100},"dHp":0,"dShield":8,"curGain":0},{"who":"ROOK","base":{"hp":130,"shield":104},"dHp":0,"dShield":8,"curGain":0},{"who":"VEX","base":{"hp":100,"shield":80},"dHp":0,"dShield":6,"curGain":0},{"who":"KADE","base":{"hp":110,"shield":88},"dHp":0,"
+CHECK PASS percentEffects
+NANOREGEN firefox after {"one stack at 60%":{"stacks":1,"hit":{"t":0.3333333333333333,"hp":[79.2,103.2,79.2,87.6],"max":[133,173,133,147]},"early":{"t":3.8333333333333335,"hp":[79.2,103.2,79.2,87.6],"max":[133,173,133,147]},"late":{"t":9.35,"hp":[80.7,104.7,80.7,89.1],"max":[133,173,133,147]},"later":{"t":19.383333333333333,"hp":[85.717,109.717,85.717,94.117],"max":[133,173,133,147]},"hit2":{"t":19.383333333333333,"hp":[85.717,109.717,85.717,94.117],"max":[133,173,133,147]},"afterHit":{"t":23.383333333333333,"hp":[85.717,109.717,85.717,94.117],"max":[133,173,133,147]}},"two stacks at 70%":{"stacks":2,"hit":{"t":23.383333333333333,"hp":[92.5,120.5,92.5,102.3],"max":[133,173,133,147]},"early":{"t":26.916666666666668,
+CHECK PASS nanoRegen
+PASS CP4-D browser firefox after cp4mr5

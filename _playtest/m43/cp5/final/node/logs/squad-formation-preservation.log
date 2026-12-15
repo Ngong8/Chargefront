@@ -1,0 +1,21 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: missing:     squadFormation.reset();
+
+    at once (file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/squad-formation-preservation.mjs:15:41)
+    at replaceExact (file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/squad-formation-preservation.mjs:23:36)
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/squad-formation-preservation.mjs:26:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

@@ -1,0 +1,22 @@
+renderer ready
+buffers ready
+capture ready
+REQUEST FAILED http://127.0.0.1:58836/Music/corrupt_data_stream.mp3 { errorText: 'NS_ERROR_PARSED_DATA_CACHED' }
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+1 !== 0
+
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/cp3ea-audio.mjs:36:20 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 1,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

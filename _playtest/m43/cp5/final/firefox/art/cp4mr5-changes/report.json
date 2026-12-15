@@ -1,0 +1,769 @@
+{
+  "name": "firefox",
+  "baseline": false,
+  "tag": "cp4mr5",
+  "version": "159.0",
+  "sourceHashes": {
+    "html": "afc4fc49ab79cceb478ed97350591d402c65c2204878a6977cc5d5955bdfb13b",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "introIgnoresOtherInput",
+      "pass": true
+    },
+    {
+      "key": "introEnterSkips",
+      "pass": true
+    },
+    {
+      "key": "pauseKey",
+      "pass": true
+    },
+    {
+      "key": "pauseKeyRespectsConfirm",
+      "pass": true
+    },
+    {
+      "key": "pauseKeyResumesAfterCancel",
+      "pass": true
+    },
+    {
+      "key": "texts",
+      "pass": true
+    },
+    {
+      "key": "percentEffects",
+      "pass": true
+    },
+    {
+      "key": "nanoRegen",
+      "pass": true
+    }
+  ],
+  "data": {
+    "fullscreenAvailable": {
+      "fullscreen": true
+    },
+    "introIgnoresOtherInput": {
+      "accidental": [
+        [
+          "Space",
+          true
+        ],
+        [
+          "ShiftLeft",
+          true
+        ],
+        [
+          "KeyW",
+          true
+        ],
+        [
+          "KeyF",
+          true
+        ],
+        [
+          "KeyE",
+          true
+        ],
+        [
+          "Digit1",
+          true
+        ],
+        [
+          "Escape",
+          true
+        ],
+        [
+          "Tab",
+          true
+        ],
+        [
+          "KeyP",
+          true
+        ],
+        [
+          "F8",
+          true
+        ],
+        [
+          "click",
+          true
+        ],
+        [
+          "Control+Enter",
+          true
+        ]
+      ],
+      "pauseVisible": false
+    },
+    "introEnterSkips": {
+      "skipped": true,
+      "phase": "DEPLOY"
+    },
+    "pauseKey": {
+      "first": {
+        "pauseScreen": true,
+        "paused": true,
+        "fullscreen": false
+      },
+      "second": {
+        "pauseScreen": false,
+        "paused": false,
+        "fullscreen": false
+      },
+      "fullscreenBefore": false
+    },
+    "pauseKeyRespectsConfirm": {
+      "confirmOpen": true,
+      "stillPaused": true,
+      "gamePaused": true
+    },
+    "pauseKeyResumesAfterCancel": {
+      "paused": false
+    },
+    "texts": {
+      "ladder": {
+        "adrenal": "Increase move speed by 5%",
+        "muscle": "Increase fireteam max health by 8%",
+        "reflex": "Fire rate +4% (player + squad)",
+        "thick": "Damage taken −4% (all squad)",
+        "sharp": "Weapon damage +5% (player + squad)",
+        "metab": "Stamina drain −12%, regen +12%",
+        "electro": "Increase fireteam max shield by 8%",
+        "crit": "Crit chance +6% (x2 damage)",
+        "regen": "Heal below 60% after 6 s without damage",
+        "hunter": "Damage vs brutes/boss +5%",
+        "reload": "Reload time −12% (player + squad)",
+        "tactics": "Squad move speed +6%",
+        "gblst": "Grenade blast damage +25%",
+        "critpwr": "Crits deal ×2.25 dmg (player + squad)"
+      },
+      "core": "Increase damage by 2% and max health by 5%",
+      "relay": {
+        "r_dmg": "Squad lasers +12% dmg",
+        "r_rate": "Fire rate +10%",
+        "r_vit": "Increase fireteam max health by 20%",
+        "r_shield": "Increase fireteam max shield by 20%",
+        "r_mag": "BUL-117 magazine +10",
+        "r_field": "+1 medkit cap, start each wave with +1",
+        "r_player": "Player rifle +15% dmg (player only)",
+        "r_crit": "Crit chance +8% (player + squad)",
+        "r_stam": "Sprint drain −25%, regen +25%",
+        "r_mob": "Increase move speed by 6%",
+        "r_reload": "Reload time −15% (player + squad)",
+        "r_bal": "Weapon spread −40%",
+        "r_ammo": "Ammo crafts at 3 scrap, +2 reserve cap",
+        "r_supply": "Wave-clear drops +3 scrap pickups",
+        "r_ap": "+20% dmg to brutes/boss",
+        "r_gren": "+1 grenade cap, start each wave with 1",
+        "r_scmag": "CRW-8 magazine +6 shells",
+        "r_arcmag": "ARC-9 magazine +8 charges",
+        "r_pxmag": "PX-4 magazine +5 rounds",
+        "r_pellet": "CRW-8 fires +2 pellets",
+        "r_arcchain": "ARC-9 chains to +1 target",
+        "r_arcrange": "ARC-9 chain jump +4 m",
+        "r_pxblast": "PX-4 blast radius +1.5 m",
+        "r_esgblast": "ESG-180 blast radius +2 m",
+        "r_esgdur": "ESG-180 stun +0.2 s (not heavies)",
+        "r_sarray": "50% less damage for first 10s of each wave",
+        "r_regen": "Slow continuous health recovery at any threshold, 6 s after the last hit",
+        "r_leech": "Commander recovers health on kills",
+        "r_jump": "Jump height +40%",
+        "r_cell": "Power cell drop chance +8%",
+        "r_super": "+20% all damage",
+        "r_uplink": "Squad +25% damage, +15% fire rate",
+        "r_dnasync": "DNA milestone rewards: +50% Scrap and Power Cells",
+        "r_craft": "Medkit: 4 Scrap. Cartridge: 2 Scrap.",
+        "r_turret": "Deploy a relay auto-turret (45 m, 14 dmg), up to 3",
+        "r_tdmg": "Relay turrets +40% damage",
+        "r_trate": "Relay turrets +25% fire rate",
+        "r_trange": "Relay turrets +10 m range",
+        "r_bastion": "Once per wave, auto-revive all squad",
+        "r_haste": "Increase move speed by 10%",
+        "r_lucky": "Crit chance +12% (player + squad)",
+        "r_heal": "Wave-clear heals squad 30% HP",
+        "r_vacuum": "Pickups magnet to you within 12 m",
+        "r_twin": "20% chance to fire a 2nd bolt"
+      }
+    },
+    "percentEffects": {
+      "muscle": {
+        "rows": [
+          {
+            "who": "COMMANDER",
+            "base": {
+              "hp": 100,
+              "shield": 100
+            },
+            "dHp": 8,
+            "dShield": 0,
+            "curGain": 8
+          },
+          {
+            "who": "ROOK",
+            "base": {
+              "hp": 130,
+              "shield": 104
+            },
+            "dHp": 10,
+            "dShield": 0,
+            "curGain": 10
+          },
+          {
+            "who": "VEX",
+            "base": {
+              "hp": 100,
+              "shield": 80
+            },
+            "dHp": 8,
+            "dShield": 0,
+            "curGain": 8
+          },
+          {
+            "who": "KADE",
+            "base": {
+              "hp": 110,
+              "shield": 88
+            },
+            "dHp": 9,
+            "dShield": 0,
+            "curGain": 9
+          }
+        ],
+        "dmgPlayer": 0,
+        "dmgSquad": 0,
+        "dSpeed": 0,
+        "baseSpeed": 5.2
+      },
+      "electro": {
+        "rows": [
+          {
+            "who": "COMMANDER",
+            "base": {
+              "hp": 100,
+              "shield": 100
+            },
+            "dHp": 0,
+            "dShield": 8,
+            "curGain": 0
+          },
+          {
+            "who": "ROOK",
+            "base": {
+              "hp": 130,
+              "shield": 104
+            },
+            "dHp": 0,
+            "dShield": 8,
+            "curGain": 0
+          },
+          {
+            "who": "VEX",
+            "base": {
+              "hp": 100,
+              "shield": 80
+            },
+            "dHp": 0,
+            "dShield": 6,
+            "curGain": 0
+          },
+          {
+            "who": "KADE",
+            "base": {
+              "hp": 110,
+              "shield": 88
+            },
+            "dHp": 0,
+            "dShield": 7,
+            "curGain": 0
+          }
+        ],
+        "dmgPlayer": 0,
+        "dmgSquad": 0,
+        "dSpeed": 0,
+        "baseSpeed": 5.2
+      },
+      "core": {
+        "rows": [
+          {
+            "who": "COMMANDER",
+            "base": {
+              "hp": 100,
+              "shield": 100
+            },
+            "dHp": 5,
+            "dShield": 0,
+            "curGain": 5
+          },
+          {
+            "who": "ROOK",
+            "base": {
+              "hp": 130,
+              "shield": 104
+            },
+            "dHp": 7,
+            "dShield": 0,
+            "curGain": 7
+          },
+          {
+            "who": "VEX",
+            "base": {
+              "hp": 100,
+              "shield": 80
+            },
+            "dHp": 5,
+            "dShield": 0,
+            "curGain": 5
+          },
+          {
+            "who": "KADE",
+            "base": {
+              "hp": 110,
+              "shield": 88
+            },
+            "dHp": 6,
+            "dShield": 0,
+            "curGain": 6
+          }
+        ],
+        "dmgPlayer": 0.02,
+        "dmgSquad": 0.02,
+        "dSpeed": 0,
+        "baseSpeed": 5.2
+      },
+      "r_vit": {
+        "rows": [
+          {
+            "who": "COMMANDER",
+            "base": {
+              "hp": 100,
+              "shield": 100
+            },
+            "dHp": 20,
+            "dShield": 0,
+            "curGain": 20
+          },
+          {
+            "who": "ROOK",
+            "base": {
+              "hp": 130,
+              "shield": 104
+            },
+            "dHp": 26,
+            "dShield": 0,
+            "curGain": 26
+          },
+          {
+            "who": "VEX",
+            "base": {
+              "hp": 100,
+              "shield": 80
+            },
+            "dHp": 20,
+            "dShield": 0,
+            "curGain": 20
+          },
+          {
+            "who": "KADE",
+            "base": {
+              "hp": 110,
+              "shield": 88
+            },
+            "dHp": 22,
+            "dShield": 0,
+            "curGain": 22
+          }
+        ],
+        "dmgPlayer": 0,
+        "dmgSquad": 0,
+        "dSpeed": 0,
+        "baseSpeed": 5.2
+      },
+      "r_shield": {
+        "rows": [
+          {
+            "who": "COMMANDER",
+            "base": {
+              "hp": 100,
+              "shield": 100
+            },
+            "dHp": 0,
+            "dShield": 20,
+            "curGain": 0
+          },
+          {
+            "who": "ROOK",
+            "base": {
+              "hp": 130,
+              "shield": 104
+            },
+            "dHp": 0,
+            "dShield": 21,
+            "curGain": 0
+          },
+          {
+            "who": "VEX",
+            "base": {
+              "hp": 100,
+              "shield": 80
+            },
+            "dHp": 0,
+            "dShield": 16,
+            "curGain": 0
+          },
+          {
+            "who": "KADE",
+            "base": {
+              "hp": 110,
+              "shield": 88
+            },
+            "dHp": 0,
+            "dShield": 18,
+            "curGain": 0
+          }
+        ],
+        "dmgPlayer": 0,
+        "dmgSquad": 0,
+        "dSpeed": 0,
+        "baseSpeed": 5.2
+      },
+      "adrenal": {
+        "rows": [
+          {
+            "who": "COMMANDER",
+            "base": {
+              "hp": 100,
+              "shield": 100
+            },
+            "dHp": 0,
+            "dShield": 0,
+            "curGain": 0
+          },
+          {
+            "who": "ROOK",
+            "base": {
+              "hp": 130,
+              "shield": 104
+            },
+            "dHp": 0,
+            "dShield": 0,
+            "curGain": 0
+          },
+          {
+            "who": "VEX",
+            "base": {
+              "hp": 100,
+              "shield": 80
+            },
+            "dHp": 0,
+            "dShield": 0,
+            "curGain": 0
+          },
+          {
+            "who": "KADE",
+            "base": {
+              "hp": 110,
+              "shield": 88
+            },
+            "dHp": 0,
+            "dShield": 0,
+            "curGain": 0
+          }
+        ],
+        "dmgPlayer": 0,
+        "dmgSquad": 0,
+        "dSpeed": 0.25,
+        "baseSpeed": 5.2
+      },
+      "r_mob": {
+        "rows": [
+          {
+            "who": "COMMANDER",
+            "base": {
+              "hp": 100,
+              "shield": 100
+            },
+            "dHp": 0,
+            "dShield": 0,
+            "curGain": 0
+          },
+          {
+            "who": "ROOK",
+            "base": {
+              "hp": 130,
+              "shield": 104
+            },
+            "dHp": 0,
+            "dShield": 0,
+            "curGain": 0
+          },
+          {
+            "who": "VEX",
+            "base": {
+              "hp": 100,
+              "shield": 80
+            },
+            "dHp": 0,
+            "dShield": 0,
+            "curGain": 0
+          },
+          {
+            "who": "KADE",
+            "base": {
+              "hp": 110,
+              "shield": 88
+            },
+            "dHp": 0,
+            "dShield": 0,
+            "curGain": 0
+          }
+        ],
+        "dmgPlayer": 0,
+        "dmgSquad": 0,
+        "dSpeed": 0.3,
+        "baseSpeed": 5.2
+      },
+      "r_haste": {
+        "rows": [
+          {
+            "who": "COMMANDER",
+            "base": {
+              "hp": 100,
+              "shield": 100
+            },
+            "dHp": 0,
+            "dShield": 0,
+            "curGain": 0
+          },
+          {
+            "who": "ROOK",
+            "base": {
+              "hp": 130,
+              "shield": 104
+            },
+            "dHp": 0,
+            "dShield": 0,
+            "curGain": 0
+          },
+          {
+            "who": "VEX",
+            "base": {
+              "hp": 100,
+              "shield": 80
+            },
+            "dHp": 0,
+            "dShield": 0,
+            "curGain": 0
+          },
+          {
+            "who": "KADE",
+            "base": {
+              "hp": 110,
+              "shield": 88
+            },
+            "dHp": 0,
+            "dShield": 0,
+            "curGain": 0
+          }
+        ],
+        "dmgPlayer": 0,
+        "dmgSquad": 0,
+        "dSpeed": 0.5,
+        "baseSpeed": 5.2
+      }
+    },
+    "nanoRegen": {
+      "one stack at 60%": {
+        "stacks": 1,
+        "hit": {
+          "t": 0.3333333333333333,
+          "hp": [
+            79.2,
+            103.2,
+            79.2,
+            87.6
+          ],
+          "max": [
+            133,
+            173,
+            133,
+            147
+          ]
+        },
+        "early": {
+          "t": 3.8333333333333335,
+          "hp": [
+            79.2,
+            103.2,
+            79.2,
+            87.6
+          ],
+          "max": [
+            133,
+            173,
+            133,
+            147
+          ]
+        },
+        "late": {
+          "t": 9.35,
+          "hp": [
+            80.7,
+            104.7,
+            80.7,
+            89.1
+          ],
+          "max": [
+            133,
+            173,
+            133,
+            147
+          ]
+        },
+        "later": {
+          "t": 19.383333333333333,
+          "hp": [
+            85.717,
+            109.717,
+            85.717,
+            94.117
+          ],
+          "max": [
+            133,
+            173,
+            133,
+            147
+          ]
+        },
+        "hit2": {
+          "t": 19.383333333333333,
+          "hp": [
+            85.717,
+            109.717,
+            85.717,
+            94.117
+          ],
+          "max": [
+            133,
+            173,
+            133,
+            147
+          ]
+        },
+        "afterHit": {
+          "t": 23.383333333333333,
+          "hp": [
+            85.717,
+            109.717,
+            85.717,
+            94.117
+          ],
+          "max": [
+            133,
+            173,
+            133,
+            147
+          ]
+        }
+      },
+      "two stacks at 70%": {
+        "stacks": 2,
+        "hit": {
+          "t": 23.383333333333333,
+          "hp": [
+            92.5,
+            120.5,
+            92.5,
+            102.3
+          ],
+          "max": [
+            133,
+            173,
+            133,
+            147
+          ]
+        },
+        "early": {
+          "t": 26.916666666666668,
+          "hp": [
+            92.5,
+            120.5,
+            92.5,
+            102.3
+          ],
+          "max": [
+            133,
+            173,
+            133,
+            147
+          ]
+        },
+        "late": {
+          "t": 32.45,
+          "hp": [
+            95.55,
+            123.55,
+            95.55,
+            105.35
+          ],
+          "max": [
+            133,
+            173,
+            133,
+            147
+          ]
+        },
+        "later": {
+          "t": 42.5,
+          "hp": [
+            105.6,
+            133.6,
+            105.6,
+            115.4
+          ],
+          "max": [
+            133,
+            173,
+            133,
+            147
+          ]
+        },
+        "hit2": {
+          "t": 42.5,
+          "hp": [
+            105.6,
+            133.6,
+            105.6,
+            115.4
+          ],
+          "max": [
+            133,
+            173,
+            133,
+            147
+          ]
+        },
+        "afterHit": {
+          "t": 46.516666666666666,
+          "hp": [
+            105.6,
+            133.6,
+            105.6,
+            115.4
+          ],
+          "max": [
+            133,
+            173,
+            133,
+            147
+          ]
+        }
+      }
+    }
+  },
+  "passed": true
+}

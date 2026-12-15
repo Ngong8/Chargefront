@@ -1,0 +1,7616 @@
+{
+  "name": "firefox",
+  "baseline": false,
+  "tag": "cp4mr3-medic",
+  "version": "159.0",
+  "sourceHashes": {
+    "html": "551dff80232e8571c1cd42bc3f2b8367f49d879ab651298287bcf87fb002b1ee",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "deployment text",
+      "pass": true
+    },
+    {
+      "key": "configuration",
+      "pass": true
+    },
+    {
+      "key": "01 one critically injured",
+      "pass": true
+    },
+    {
+      "key": "02 two below 40",
+      "pass": true
+    },
+    {
+      "key": "03 three below 50",
+      "pass": true
+    },
+    {
+      "key": "04 four below 60",
+      "pass": true
+    },
+    {
+      "key": "05a exactly 40",
+      "pass": true
+    },
+    {
+      "key": "05b exactly 50",
+      "pass": true
+    },
+    {
+      "key": "05c exactly 60",
+      "pass": true
+    },
+    {
+      "key": "05d one of two exactly 40",
+      "pass": true
+    },
+    {
+      "key": "05e just below 40",
+      "pass": true
+    },
+    {
+      "key": "05f just below 50",
+      "pass": true
+    },
+    {
+      "key": "05g just below 60",
+      "pass": true
+    },
+    {
+      "key": "06 healthy mixed with injured",
+      "pass": true
+    },
+    {
+      "key": "07a downed does not count",
+      "pass": true
+    },
+    {
+      "key": "07b eliminated does not count",
+      "pass": true
+    },
+    {
+      "key": "07c others still qualify",
+      "pass": true
+    },
+    {
+      "key": "07d eliminated excluded from a group",
+      "pass": true
+    },
+    {
+      "key": "07e downed caster",
+      "pass": true
+    },
+    {
+      "key": "08a only partner outside 24 m",
+      "pass": true
+    },
+    {
+      "key": "08b distant cannot enable",
+      "pass": true
+    },
+    {
+      "key": "08c distant cannot dilute",
+      "pass": true
+    },
+    {
+      "key": "08d three injured, two reachable",
+      "pass": true
+    },
+    {
+      "key": "08e 23.9 m counts",
+      "pass": true
+    },
+    {
+      "key": "08f 24 m does not",
+      "pass": true
+    },
+    {
+      "key": "09a two critical plus two light",
+      "pass": true
+    },
+    {
+      "key": "09b two critical plus one moderate",
+      "pass": true
+    },
+    {
+      "key": "09c two critical, third above 50",
+      "pass": true
+    },
+    {
+      "key": "09d four critical",
+      "pass": true
+    },
+    {
+      "key": "11a shield capped",
+      "pass": true
+    },
+    {
+      "key": "11b health capped",
+      "pass": true
+    },
+    {
+      "key": "12 no Medkit",
+      "pass": true
+    },
+    {
+      "key": "13 cooldown",
+      "pass": true
+    },
+    {
+      "key": "13b second cast refused",
+      "pass": true
+    },
+    {
+      "key": "14 caster 1 duo",
+      "pass": true
+    },
+    {
+      "key": "14 caster 1 group",
+      "pass": true
+    },
+    {
+      "key": "14 caster 1 full",
+      "pass": true
+    },
+    {
+      "key": "14 caster 2 duo",
+      "pass": true
+    },
+    {
+      "key": "14 caster 2 group",
+      "pass": true
+    },
+    {
+      "key": "14 caster 2 full",
+      "pass": true
+    },
+    {
+      "key": "14 caster 3 duo",
+      "pass": true
+    },
+    {
+      "key": "14 caster 3 group",
+      "pass": true
+    },
+    {
+      "key": "14 caster 3 full",
+      "pass": true
+    },
+    {
+      "key": "14b three medics in one tick",
+      "pass": true
+    },
+    {
+      "key": "15a auto one injured",
+      "pass": true
+    },
+    {
+      "key": "15b auto exactly at thresholds",
+      "pass": true
+    },
+    {
+      "key": "15c auto without a nearby enemy",
+      "pass": true
+    },
+    {
+      "key": "15d auto without Medkit",
+      "pass": true
+    },
+    {
+      "key": "15e auto duo",
+      "pass": true
+    },
+    {
+      "key": "15e auto group",
+      "pass": true
+    },
+    {
+      "key": "15e auto full",
+      "pass": true
+    },
+    {
+      "key": "16a Commander with one lightly injured",
+      "pass": true
+    },
+    {
+      "key": "16b Commander treats everyone in range who benefits",
+      "pass": true
+    },
+    {
+      "key": "16c Commander 20 m",
+      "pass": true
+    },
+    {
+      "key": "16d Commander nominal",
+      "pass": true
+    },
+    {
+      "key": "17 HUD 960",
+      "pass": true
+    },
+    {
+      "key": "17 HUD 1280",
+      "pass": true
+    },
+    {
+      "key": "17 HUD 1920",
+      "pass": true
+    },
+    {
+      "key": "17b manual rejection feedback is rate limited",
+      "pass": true
+    },
+    {
+      "key": "key press reject-one",
+      "pass": true
+    },
+    {
+      "key": "key press two",
+      "pass": true
+    },
+    {
+      "key": "key press three",
+      "pass": true
+    },
+    {
+      "key": "key press four",
+      "pass": true
+    },
+    {
+      "key": "10 upgrade capacities",
+      "pass": true
+    },
+    {
+      "key": "10a health that was 45% of base is under 40% of upgraded",
+      "pass": true
+    },
+    {
+      "key": "10b upgraded exactly 40",
+      "pass": true
+    },
+    {
+      "key": "10c upgraded full team",
+      "pass": true
+    },
+    {
+      "key": "17c Guide",
+      "pass": true
+    }
+  ],
+  "data": {
+    "deployment text": "ENDLESS DEPLOYMENT\n\nChoose two different weapons. Full magazines and 6 shared cartridges.\nChoose each operator’s weapon and ability. Restart keeps your deployment and arena, with fresh supplies.\n\nPLAYER LOADOUT\nWeapon Slot 1\nWeapon Slot 2\nAbility\nROOK\nWeapon\nAbility\nVEX\nWeapon\nAbility\nKADE\nWeapon\nAbility\nSQUAD\nSquad posture\n\nBalanced: standard formation · Close escort: tight leash · Wide screen: spaced support.\nSquad Medic Pulse needs at least two sufficiently injured operators in range. Full controls are in the Guide.\n\nCONFIRM SETUP\nBACK TO MAIN MENU",
+    "configuration": {
+      "tiers": [
+        {
+          "id": "full-team",
+          "count": 4,
+          "ratio": 0.6,
+          "heal": 18
+        },
+        {
+          "id": "group",
+          "count": 3,
+          "ratio": 0.5,
+          "heal": 24
+        },
+        {
+          "id": "critical-duo",
+          "count": 2,
+          "ratio": 0.4,
+          "heal": 32
+        }
+      ],
+      "squadRadius": 24,
+      "commanderRadius": 20,
+      "heal": 32,
+      "shield": 18,
+      "cooldown": 24
+    },
+    "01 one critically injured": {
+      "caster": 2,
+      "used": false,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            5,
+            0
+          ],
+          [
+            130,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 0,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            5,
+            0
+          ],
+          [
+            130,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 0,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        },
+        {
+          "text": "[Y] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE WAIT: INSUFFICIENT INJURIES"
+      ],
+      "plan": null
+    },
+    "02 two below 40": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            20,
+            0
+          ],
+          [
+            45.5,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 0,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            52,
+            18
+          ],
+          [
+            77.5,
+            18
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 1,
+        "fx": 3,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "critical-duo",
+        "heal": 32,
+        "recipients": [
+          0,
+          1
+        ]
+      }
+    },
+    "03 three below 50": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            45,
+            0
+          ],
+          [
+            58.5,
+            0
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 1,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            69,
+            18
+          ],
+          [
+            82.5,
+            18
+          ],
+          [
+            69,
+            18
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 2,
+        "fx": 4,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "group",
+        "heal": 24,
+        "recipients": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "04 four below 60": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            55.00000000000001,
+            0
+          ],
+          [
+            71.5,
+            0
+          ],
+          [
+            55.00000000000001,
+            0
+          ],
+          [
+            60.50000000000001,
+            0
+          ]
+        ],
+        "uses": 2,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            73,
+            18
+          ],
+          [
+            89.5,
+            18
+          ],
+          [
+            73,
+            18
+          ],
+          [
+            78.5,
+            18
+          ]
+        ],
+        "uses": 3,
+        "fx": 5,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "full-team",
+        "heal": 18,
+        "recipients": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "05a exactly 40": {
+      "caster": 2,
+      "used": false,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            40,
+            0
+          ],
+          [
+            52,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 3,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            40,
+            0
+          ],
+          [
+            52,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 3,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        },
+        {
+          "text": "[Y] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE WAIT: INSUFFICIENT INJURIES"
+      ],
+      "plan": null
+    },
+    "05b exactly 50": {
+      "caster": 2,
+      "used": false,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            50,
+            0
+          ],
+          [
+            65,
+            0
+          ],
+          [
+            50,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 3,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            50,
+            0
+          ],
+          [
+            65,
+            0
+          ],
+          [
+            50,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 3,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        },
+        {
+          "text": "[Y] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE WAIT: INSUFFICIENT INJURIES"
+      ],
+      "plan": null
+    },
+    "05c exactly 60": {
+      "caster": 2,
+      "used": false,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            60,
+            0
+          ],
+          [
+            78,
+            0
+          ],
+          [
+            60,
+            0
+          ],
+          [
+            66,
+            0
+          ]
+        ],
+        "uses": 3,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            60,
+            0
+          ],
+          [
+            78,
+            0
+          ],
+          [
+            60,
+            0
+          ],
+          [
+            66,
+            0
+          ]
+        ],
+        "uses": 3,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        },
+        {
+          "text": "[Y] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE WAIT: INSUFFICIENT INJURIES"
+      ],
+      "plan": null
+    },
+    "05d one of two exactly 40": {
+      "caster": 2,
+      "used": false,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            39.900000000000006,
+            0
+          ],
+          [
+            52,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 3,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            39.900000000000006,
+            0
+          ],
+          [
+            52,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 3,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        },
+        {
+          "text": "[Y] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE WAIT: INSUFFICIENT INJURIES"
+      ],
+      "plan": null
+    },
+    "05e just below 40": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            39.900000000000006,
+            0
+          ],
+          [
+            51.870000000000005,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 3,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            71.9,
+            18
+          ],
+          [
+            83.87,
+            18
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 4,
+        "fx": 3,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "critical-duo",
+        "heal": 32,
+        "recipients": [
+          0,
+          1
+        ]
+      }
+    },
+    "05f just below 50": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            49.9,
+            0
+          ],
+          [
+            64.87,
+            0
+          ],
+          [
+            49.9,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 4,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            73.9,
+            18
+          ],
+          [
+            88.87,
+            18
+          ],
+          [
+            73.9,
+            18
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 5,
+        "fx": 4,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "group",
+        "heal": 24,
+        "recipients": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "05g just below 60": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            59.9,
+            0
+          ],
+          [
+            77.86999999999999,
+            0
+          ],
+          [
+            59.9,
+            0
+          ],
+          [
+            65.89,
+            0
+          ]
+        ],
+        "uses": 5,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            77.9,
+            18
+          ],
+          [
+            95.86999999999999,
+            18
+          ],
+          [
+            77.9,
+            18
+          ],
+          [
+            83.89,
+            18
+          ]
+        ],
+        "uses": 6,
+        "fx": 5,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "full-team",
+        "heal": 18,
+        "recipients": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "06 healthy mixed with injured": {
+      "caster": 3,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            100,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            95,
+            0
+          ],
+          [
+            33,
+            0
+          ]
+        ],
+        "uses": 6,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          24
+        ],
+        "values": [
+          [
+            100,
+            0
+          ],
+          [
+            45,
+            18
+          ],
+          [
+            95,
+            0
+          ],
+          [
+            65,
+            18
+          ]
+        ],
+        "uses": 7,
+        "fx": 3,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        5,
+        2.8284271247461903,
+        5.0990195135927845,
+        0
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "KADE — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "critical-duo",
+        "heal": 32,
+        "recipients": [
+          1,
+          3
+        ]
+      }
+    },
+    "07a downed does not count": {
+      "caster": 2,
+      "used": false,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            20,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 7,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            20,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 7,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse OFFLINE",
+          "size": 10,
+          "width": 122.53333282470703
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        },
+        {
+          "text": "[Y] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE WAIT: INSUFFICIENT INJURIES"
+      ],
+      "plan": null
+    },
+    "07b eliminated does not count": {
+      "caster": 2,
+      "used": false,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            20,
+            0
+          ],
+          [
+            130,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "uses": 7,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            20,
+            0
+          ],
+          [
+            130,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "uses": 7,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        },
+        {
+          "text": "[Y] Medic Pulse OFFLINE",
+          "size": 10,
+          "width": 122.53333282470703
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE WAIT: INSUFFICIENT INJURIES"
+      ],
+      "plan": null
+    },
+    "07c others still qualify": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            20,
+            0
+          ],
+          [
+            39,
+            0
+          ],
+          [
+            90,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "uses": 7,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            52,
+            18
+          ],
+          [
+            71,
+            18
+          ],
+          [
+            90,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "uses": 8,
+        "fx": 3,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse OFFLINE",
+          "size": 10,
+          "width": 122.53333282470703
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "critical-duo",
+        "heal": 32,
+        "recipients": [
+          0,
+          1
+        ]
+      }
+    },
+    "07d eliminated excluded from a group": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            45,
+            0
+          ],
+          [
+            58.5,
+            0
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "uses": 8,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            69,
+            18
+          ],
+          [
+            82.5,
+            18
+          ],
+          [
+            69,
+            18
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "uses": 9,
+        "fx": 4,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse OFFLINE",
+          "size": 10,
+          "width": 122.53333282470703
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "group",
+        "heal": 24,
+        "recipients": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "07e downed caster": {
+      "caster": 2,
+      "used": false,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            20,
+            0
+          ],
+          [
+            26,
+            0
+          ],
+          [
+            20,
+            0
+          ],
+          [
+            22,
+            0
+          ]
+        ],
+        "uses": 9,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            20,
+            0
+          ],
+          [
+            26,
+            0
+          ],
+          [
+            20,
+            0
+          ],
+          [
+            22,
+            0
+          ]
+        ],
+        "uses": 9,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse OFFLINE",
+          "size": 10,
+          "width": 122.53333282470703
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [],
+      "plan": {
+        "id": "group",
+        "heal": 24,
+        "recipients": [
+          0,
+          1,
+          3
+        ]
+      }
+    },
+    "08a only partner outside 24 m": {
+      "caster": 2,
+      "used": false,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            20,
+            0
+          ],
+          [
+            39,
+            0
+          ],
+          [
+            90,
+            0
+          ],
+          [
+            99,
+            0
+          ]
+        ],
+        "uses": 9,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            20,
+            0
+          ],
+          [
+            39,
+            0
+          ],
+          [
+            90,
+            0
+          ],
+          [
+            99,
+            0
+          ]
+        ],
+        "uses": 9,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        32,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse WAIT: OUT OF RANGE",
+          "size": 10,
+          "width": 180.76666259765625
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: OUT OF RANGE",
+          "size": 10,
+          "width": 180.76666259765625
+        },
+        {
+          "text": "[Y] Medic Pulse WAIT: OUT OF RANGE",
+          "size": 10,
+          "width": 180.76666259765625
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE WAIT: OUT OF RANGE"
+      ],
+      "plan": null
+    },
+    "08b distant cannot enable": {
+      "caster": 2,
+      "used": false,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            55.00000000000001,
+            0
+          ],
+          [
+            71.5,
+            0
+          ],
+          [
+            55.00000000000001,
+            0
+          ],
+          [
+            60.50000000000001,
+            0
+          ]
+        ],
+        "uses": 9,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            55.00000000000001,
+            0
+          ],
+          [
+            71.5,
+            0
+          ],
+          [
+            55.00000000000001,
+            0
+          ],
+          [
+            60.50000000000001,
+            0
+          ]
+        ],
+        "uses": 9,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        30
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse WAIT: OUT OF RANGE",
+          "size": 10,
+          "width": 180.76666259765625
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: OUT OF RANGE",
+          "size": 10,
+          "width": 180.76666259765625
+        },
+        {
+          "text": "[Y] Medic Pulse WAIT: OUT OF RANGE",
+          "size": 10,
+          "width": 180.76666259765625
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE WAIT: OUT OF RANGE"
+      ],
+      "plan": null
+    },
+    "08c distant cannot dilute": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            20,
+            0
+          ],
+          [
+            39,
+            0
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            60.50000000000001,
+            0
+          ]
+        ],
+        "uses": 9,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            44,
+            18
+          ],
+          [
+            63,
+            18
+          ],
+          [
+            69,
+            18
+          ],
+          [
+            60.50000000000001,
+            0
+          ]
+        ],
+        "uses": 10,
+        "fx": 4,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        30
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse WAIT: OUT OF RANGE",
+          "size": 10,
+          "width": 180.76666259765625
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "group",
+        "heal": 24,
+        "recipients": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "08d three injured, two reachable": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            20,
+            0
+          ],
+          [
+            39,
+            0
+          ],
+          [
+            90,
+            0
+          ],
+          [
+            38.5,
+            0
+          ]
+        ],
+        "uses": 10,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            52,
+            18
+          ],
+          [
+            71,
+            18
+          ],
+          [
+            90,
+            0
+          ],
+          [
+            38.5,
+            0
+          ]
+        ],
+        "uses": 11,
+        "fx": 3,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        30
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse WAIT: OUT OF RANGE",
+          "size": 10,
+          "width": 180.76666259765625
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "critical-duo",
+        "heal": 32,
+        "recipients": [
+          0,
+          1
+        ]
+      }
+    },
+    "08e 23.9 m counts": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            90,
+            0
+          ],
+          [
+            39,
+            0
+          ],
+          [
+            30,
+            0
+          ],
+          [
+            99,
+            0
+          ]
+        ],
+        "uses": 11,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            90,
+            0
+          ],
+          [
+            71,
+            18
+          ],
+          [
+            62,
+            18
+          ],
+          [
+            99,
+            0
+          ]
+        ],
+        "uses": 12,
+        "fx": 3,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        23.899999999999977,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "critical-duo",
+        "heal": 32,
+        "recipients": [
+          1,
+          2
+        ]
+      }
+    },
+    "08f 24 m does not": {
+      "caster": 2,
+      "used": false,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            90,
+            0
+          ],
+          [
+            39,
+            0
+          ],
+          [
+            30,
+            0
+          ],
+          [
+            99,
+            0
+          ]
+        ],
+        "uses": 12,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            90,
+            0
+          ],
+          [
+            39,
+            0
+          ],
+          [
+            30,
+            0
+          ],
+          [
+            99,
+            0
+          ]
+        ],
+        "uses": 12,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        24,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse WAIT: OUT OF RANGE",
+          "size": 10,
+          "width": 180.76666259765625
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: OUT OF RANGE",
+          "size": 10,
+          "width": 180.76666259765625
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE WAIT: OUT OF RANGE"
+      ],
+      "plan": null
+    },
+    "09a two critical plus two light": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            10,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            55.00000000000001,
+            0
+          ],
+          [
+            60.50000000000001,
+            0
+          ]
+        ],
+        "uses": 12,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            28,
+            18
+          ],
+          [
+            31,
+            18
+          ],
+          [
+            73,
+            18
+          ],
+          [
+            78.5,
+            18
+          ]
+        ],
+        "uses": 13,
+        "fx": 5,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "full-team",
+        "heal": 18,
+        "recipients": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "09b two critical plus one moderate": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            10,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            99,
+            0
+          ]
+        ],
+        "uses": 13,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            34,
+            18
+          ],
+          [
+            37,
+            18
+          ],
+          [
+            69,
+            18
+          ],
+          [
+            99,
+            0
+          ]
+        ],
+        "uses": 14,
+        "fx": 4,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "group",
+        "heal": 24,
+        "recipients": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "09c two critical, third above 50": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            10,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            55.00000000000001,
+            0
+          ],
+          [
+            99,
+            0
+          ]
+        ],
+        "uses": 14,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            42,
+            18
+          ],
+          [
+            45,
+            18
+          ],
+          [
+            55.00000000000001,
+            0
+          ],
+          [
+            99,
+            0
+          ]
+        ],
+        "uses": 15,
+        "fx": 3,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "critical-duo",
+        "heal": 32,
+        "recipients": [
+          0,
+          1
+        ]
+      }
+    },
+    "09d four critical": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            10,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "uses": 15,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            28,
+            18
+          ],
+          [
+            31,
+            18
+          ],
+          [
+            28,
+            18
+          ],
+          [
+            29,
+            18
+          ]
+        ],
+        "uses": 16,
+        "fx": 5,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "full-team",
+        "heal": 18,
+        "recipients": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "11a shield capped": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            20,
+            95
+          ],
+          [
+            39,
+            52
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 16,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            52,
+            100
+          ],
+          [
+            71,
+            70
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 17,
+        "fx": 3,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "critical-duo",
+        "heal": 32,
+        "recipients": [
+          0,
+          1
+        ]
+      }
+    },
+    "11b health capped": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            15.600000000000001,
+            0
+          ],
+          [
+            15.600000000000001,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 17,
+        "fx": 0,
+        "maxHp": [
+          40,
+          40,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            40,
+            18
+          ],
+          [
+            40,
+            18
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 18,
+        "fx": 3,
+        "maxHp": [
+          40,
+          40,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "critical-duo",
+        "heal": 32,
+        "recipients": [
+          0,
+          1
+        ]
+      }
+    },
+    "12 no Medkit": {
+      "caster": 2,
+      "used": false,
+      "before": {
+        "medkits": 0,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            10,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "uses": 18,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 0,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            10,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "uses": 18,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE NO MEDKIT",
+          "size": 10,
+          "width": 146.51666259765625
+        },
+        {
+          "text": "[Z] Medic Pulse NO MEDKIT",
+          "size": 10,
+          "width": 133.8333282470703
+        },
+        {
+          "text": "[X] Medic Pulse NO MEDKIT",
+          "size": 10,
+          "width": 133.8333282470703
+        },
+        {
+          "text": "[Y] Medic Pulse NO MEDKIT",
+          "size": 10,
+          "width": 133.8333282470703
+        }
+      ],
+      "notes": [
+        "VEX — NO MEDKIT: MEDIC PULSE OFFLINE"
+      ],
+      "plan": {
+        "id": "full-team",
+        "heal": 18,
+        "recipients": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "13 cooldown": {
+      "caster": 2,
+      "used": false,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          6,
+          0
+        ],
+        "values": [
+          [
+            10,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "uses": 18,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          6,
+          0
+        ],
+        "values": [
+          [
+            10,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "uses": 18,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse 6s",
+          "size": 10,
+          "width": 88.5
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "VEX ABILITY RECHARGING"
+      ],
+      "plan": {
+        "id": "full-team",
+        "heal": 18,
+        "recipients": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "13b second cast refused": {
+      "first": true,
+      "second": false,
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          24,
+          0,
+          0
+        ],
+        "values": [
+          [
+            52,
+            18
+          ],
+          [
+            58,
+            18
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 19,
+        "fx": 3,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "wounded": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          24,
+          0,
+          0
+        ],
+        "values": [
+          [
+            10,
+            18
+          ],
+          [
+            13,
+            18
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "uses": 19,
+        "fx": 3,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "end": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          24,
+          0,
+          0
+        ],
+        "values": [
+          [
+            10,
+            18
+          ],
+          [
+            13,
+            18
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "uses": 19,
+        "fx": 3,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      }
+    },
+    "14 caster 1 duo": {
+      "caster": 1,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            20,
+            0
+          ],
+          [
+            39,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 19,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          24,
+          0,
+          0
+        ],
+        "values": [
+          [
+            52,
+            18
+          ],
+          [
+            71,
+            18
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 20,
+        "fx": 3,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        2.23606797749979,
+        0,
+        3.1622776601683795,
+        2.8284271247461903
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "ROOK — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "critical-duo",
+        "heal": 32,
+        "recipients": [
+          0,
+          1
+        ]
+      }
+    },
+    "14 caster 1 group": {
+      "caster": 1,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            40,
+            0
+          ],
+          [
+            52,
+            0
+          ],
+          [
+            40,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 20,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          24,
+          0,
+          0
+        ],
+        "values": [
+          [
+            64,
+            18
+          ],
+          [
+            76,
+            18
+          ],
+          [
+            64,
+            18
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 21,
+        "fx": 4,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        2.23606797749979,
+        0,
+        3.1622776601683795,
+        2.8284271247461903
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "ROOK — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "group",
+        "heal": 24,
+        "recipients": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "14 caster 1 full": {
+      "caster": 1,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            50,
+            0
+          ],
+          [
+            65,
+            0
+          ],
+          [
+            50,
+            0
+          ],
+          [
+            55,
+            0
+          ]
+        ],
+        "uses": 21,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          24,
+          0,
+          0
+        ],
+        "values": [
+          [
+            68,
+            18
+          ],
+          [
+            83,
+            18
+          ],
+          [
+            68,
+            18
+          ],
+          [
+            73,
+            18
+          ]
+        ],
+        "uses": 22,
+        "fx": 5,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        2.23606797749979,
+        0,
+        3.1622776601683795,
+        2.8284271247461903
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "ROOK — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "full-team",
+        "heal": 18,
+        "recipients": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "14 caster 2 duo": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            20,
+            0
+          ],
+          [
+            39,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 22,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            52,
+            18
+          ],
+          [
+            71,
+            18
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 23,
+        "fx": 3,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "critical-duo",
+        "heal": 32,
+        "recipients": [
+          0,
+          1
+        ]
+      }
+    },
+    "14 caster 2 group": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            40,
+            0
+          ],
+          [
+            52,
+            0
+          ],
+          [
+            40,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 23,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            64,
+            18
+          ],
+          [
+            76,
+            18
+          ],
+          [
+            64,
+            18
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 24,
+        "fx": 4,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "group",
+        "heal": 24,
+        "recipients": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "14 caster 2 full": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            50,
+            0
+          ],
+          [
+            65,
+            0
+          ],
+          [
+            50,
+            0
+          ],
+          [
+            55,
+            0
+          ]
+        ],
+        "uses": 24,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            68,
+            18
+          ],
+          [
+            83,
+            18
+          ],
+          [
+            68,
+            18
+          ],
+          [
+            73,
+            18
+          ]
+        ],
+        "uses": 25,
+        "fx": 5,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "full-team",
+        "heal": 18,
+        "recipients": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "14 caster 3 duo": {
+      "caster": 3,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            20,
+            0
+          ],
+          [
+            39,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 25,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          24
+        ],
+        "values": [
+          [
+            52,
+            18
+          ],
+          [
+            71,
+            18
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 26,
+        "fx": 3,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        5,
+        2.8284271247461903,
+        5.0990195135927845,
+        0
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "KADE — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "critical-duo",
+        "heal": 32,
+        "recipients": [
+          0,
+          1
+        ]
+      }
+    },
+    "14 caster 3 group": {
+      "caster": 3,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            40,
+            0
+          ],
+          [
+            52,
+            0
+          ],
+          [
+            40,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 26,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          24
+        ],
+        "values": [
+          [
+            64,
+            18
+          ],
+          [
+            76,
+            18
+          ],
+          [
+            64,
+            18
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 27,
+        "fx": 4,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        5,
+        2.8284271247461903,
+        5.0990195135927845,
+        0
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "KADE — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "group",
+        "heal": 24,
+        "recipients": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "14 caster 3 full": {
+      "caster": 3,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            50,
+            0
+          ],
+          [
+            65,
+            0
+          ],
+          [
+            50,
+            0
+          ],
+          [
+            55,
+            0
+          ]
+        ],
+        "uses": 27,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          24
+        ],
+        "values": [
+          [
+            68,
+            18
+          ],
+          [
+            83,
+            18
+          ],
+          [
+            68,
+            18
+          ],
+          [
+            73,
+            18
+          ]
+        ],
+        "uses": 28,
+        "fx": 5,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        5,
+        2.8284271247461903,
+        5.0990195135927845,
+        0
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "KADE — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "full-team",
+        "heal": 18,
+        "recipients": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "14b three medics in one tick": [
+      {
+        "caster": 1,
+        "used": true,
+        "before": {
+          "medkits": 3,
+          "cooldowns": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "values": [
+            [
+              45,
+              0
+            ],
+            [
+              58.5,
+              0
+            ],
+            [
+              45,
+              0
+            ],
+            [
+              49.5,
+              0
+            ]
+          ],
+          "uses": 28,
+          "fx": 0,
+          "maxHp": [
+            100,
+            130,
+            100,
+            110
+          ],
+          "maxShield": [
+            100,
+            104,
+            80,
+            88
+          ]
+        },
+        "after": {
+          "medkits": 2,
+          "cooldowns": [
+            0,
+            24,
+            0,
+            0
+          ],
+          "values": [
+            [
+              63,
+              18
+            ],
+            [
+              76.5,
+              18
+            ],
+            [
+              63,
+              18
+            ],
+            [
+              67.5,
+              18
+            ]
+          ],
+          "uses": 29,
+          "fx": 5,
+          "maxHp": [
+            100,
+            130,
+            100,
+            110
+          ],
+          "maxShield": [
+            100,
+            104,
+            80,
+            88
+          ]
+        }
+      },
+      {
+        "caster": 2,
+        "used": false,
+        "before": {
+          "medkits": 2,
+          "cooldowns": [
+            0,
+            24,
+            0,
+            0
+          ],
+          "values": [
+            [
+              63,
+              18
+            ],
+            [
+              76.5,
+              18
+            ],
+            [
+              63,
+              18
+            ],
+            [
+              67.5,
+              18
+            ]
+          ],
+          "uses": 29,
+          "fx": 5,
+          "maxHp": [
+            100,
+            130,
+            100,
+            110
+          ],
+          "maxShield": [
+            100,
+            104,
+            80,
+            88
+          ]
+        },
+        "after": {
+          "medkits": 2,
+          "cooldowns": [
+            0,
+            24,
+            0,
+            0
+          ],
+          "values": [
+            [
+              63,
+              18
+            ],
+            [
+              76.5,
+              18
+            ],
+            [
+              63,
+              18
+            ],
+            [
+              67.5,
+              18
+            ]
+          ],
+          "uses": 29,
+          "fx": 5,
+          "maxHp": [
+            100,
+            130,
+            100,
+            110
+          ],
+          "maxShield": [
+            100,
+            104,
+            80,
+            88
+          ]
+        }
+      },
+      {
+        "caster": 3,
+        "used": false,
+        "before": {
+          "medkits": 2,
+          "cooldowns": [
+            0,
+            24,
+            0,
+            0
+          ],
+          "values": [
+            [
+              63,
+              18
+            ],
+            [
+              76.5,
+              18
+            ],
+            [
+              63,
+              18
+            ],
+            [
+              67.5,
+              18
+            ]
+          ],
+          "uses": 29,
+          "fx": 5,
+          "maxHp": [
+            100,
+            130,
+            100,
+            110
+          ],
+          "maxShield": [
+            100,
+            104,
+            80,
+            88
+          ]
+        },
+        "after": {
+          "medkits": 2,
+          "cooldowns": [
+            0,
+            24,
+            0,
+            0
+          ],
+          "values": [
+            [
+              63,
+              18
+            ],
+            [
+              76.5,
+              18
+            ],
+            [
+              63,
+              18
+            ],
+            [
+              67.5,
+              18
+            ]
+          ],
+          "uses": 29,
+          "fx": 5,
+          "maxHp": [
+            100,
+            130,
+            100,
+            110
+          ],
+          "maxShield": [
+            100,
+            104,
+            80,
+            88
+          ]
+        }
+      }
+    ],
+    "15a auto one injured": {
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            5,
+            0
+          ],
+          [
+            130,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 29,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            5,
+            0
+          ],
+          [
+            130,
+            0
+          ],
+          [
+            100,
+            0
+          ],
+          [
+            110,
+            0
+          ]
+        ],
+        "uses": 29,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "sources": [
+        null,
+        null,
+        null
+      ],
+      "notes": []
+    },
+    "15b auto exactly at thresholds": {
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            40,
+            0
+          ],
+          [
+            52,
+            0
+          ],
+          [
+            60,
+            0
+          ],
+          [
+            99,
+            0
+          ]
+        ],
+        "uses": 29,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            40,
+            0
+          ],
+          [
+            52,
+            0
+          ],
+          [
+            60,
+            0
+          ],
+          [
+            99,
+            0
+          ]
+        ],
+        "uses": 29,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "sources": [
+        null,
+        null,
+        null
+      ],
+      "notes": []
+    },
+    "15c auto without a nearby enemy": {
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            10,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "uses": 29,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            10,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "uses": 29,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "sources": [
+        null,
+        null,
+        null
+      ],
+      "notes": []
+    },
+    "15d auto without Medkit": {
+      "before": {
+        "medkits": 0,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            10,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "uses": 29,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 0,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            10,
+            0
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "uses": 29,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "sources": [
+        null,
+        null,
+        null
+      ],
+      "notes": []
+    },
+    "15e auto duo": {
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            20,
+            0
+          ],
+          [
+            39,
+            0
+          ],
+          [
+            90,
+            0
+          ],
+          [
+            99,
+            0
+          ]
+        ],
+        "uses": 29,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          24,
+          0,
+          0
+        ],
+        "values": [
+          [
+            52,
+            18
+          ],
+          [
+            71,
+            18
+          ],
+          [
+            90,
+            0
+          ],
+          [
+            99,
+            0
+          ]
+        ],
+        "uses": 30,
+        "fx": 3,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "sources": [
+        "autonomous",
+        null,
+        null
+      ],
+      "notes": [
+        "ROOK — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left) // casualties stabilized"
+      ]
+    },
+    "15e auto group": {
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            45,
+            0
+          ],
+          [
+            58.5,
+            0
+          ],
+          [
+            45,
+            0
+          ],
+          [
+            99,
+            0
+          ]
+        ],
+        "uses": 30,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          24,
+          0,
+          0
+        ],
+        "values": [
+          [
+            69,
+            18
+          ],
+          [
+            82.5,
+            18
+          ],
+          [
+            69,
+            18
+          ],
+          [
+            99,
+            0
+          ]
+        ],
+        "uses": 31,
+        "fx": 4,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "sources": [
+        "autonomous",
+        null,
+        null
+      ],
+      "notes": [
+        "ROOK — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left) // casualties stabilized"
+      ]
+    },
+    "15e auto full": {
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            55.00000000000001,
+            0
+          ],
+          [
+            71.5,
+            0
+          ],
+          [
+            55.00000000000001,
+            0
+          ],
+          [
+            60.50000000000001,
+            0
+          ]
+        ],
+        "uses": 31,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          24,
+          0,
+          0
+        ],
+        "values": [
+          [
+            73,
+            18
+          ],
+          [
+            89.5,
+            18
+          ],
+          [
+            73,
+            18
+          ],
+          [
+            78.5,
+            18
+          ]
+        ],
+        "uses": 32,
+        "fx": 5,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "sources": [
+        "autonomous",
+        null,
+        null
+      ],
+      "notes": [
+        "ROOK — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left) // casualties stabilized"
+      ]
+    },
+    "16a Commander with one lightly injured": {
+      "caster": 0,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            95,
+            100
+          ],
+          [
+            130,
+            104
+          ],
+          [
+            100,
+            80
+          ],
+          [
+            110,
+            88
+          ]
+        ],
+        "uses": 32,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          24,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            100,
+            100
+          ],
+          [
+            130,
+            104
+          ],
+          [
+            100,
+            80
+          ],
+          [
+            110,
+            88
+          ]
+        ],
+        "uses": 33,
+        "fx": 2,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        0,
+        2.23606797749979,
+        3.605551275463989,
+        5
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        },
+        {
+          "text": "[Y] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        }
+      ],
+      "notes": [
+        "COMMANDER — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": null
+    },
+    "16b Commander treats everyone in range who benefits": {
+      "caster": 0,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            90,
+            0
+          ],
+          [
+            117,
+            0
+          ],
+          [
+            20,
+            0
+          ],
+          [
+            99,
+            0
+          ]
+        ],
+        "uses": 33,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          24,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            100,
+            18
+          ],
+          [
+            130,
+            18
+          ],
+          [
+            52,
+            18
+          ],
+          [
+            110,
+            18
+          ]
+        ],
+        "uses": 34,
+        "fx": 5,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        0,
+        2.23606797749979,
+        3.605551275463989,
+        5
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        },
+        {
+          "text": "[Y] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        }
+      ],
+      "notes": [
+        "COMMANDER — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": null
+    },
+    "16c Commander 20 m": {
+      "caster": 0,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            50,
+            0
+          ],
+          [
+            65,
+            0
+          ],
+          [
+            50,
+            0
+          ],
+          [
+            55,
+            0
+          ]
+        ],
+        "uses": 34,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          24,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            82,
+            18
+          ],
+          [
+            97,
+            18
+          ],
+          [
+            50,
+            0
+          ],
+          [
+            55,
+            0
+          ]
+        ],
+        "uses": 35,
+        "fx": 3,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        0,
+        19.899999999999977,
+        20,
+        22
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "COMMANDER — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": null
+    },
+    "16d Commander nominal": {
+      "caster": 0,
+      "used": false,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            100,
+            100
+          ],
+          [
+            130,
+            104
+          ],
+          [
+            100,
+            80
+          ],
+          [
+            110,
+            88
+          ]
+        ],
+        "uses": 35,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            100,
+            100
+          ],
+          [
+            130,
+            104
+          ],
+          [
+            100,
+            80
+          ],
+          [
+            110,
+            88
+          ]
+        ],
+        "uses": 35,
+        "fx": 0,
+        "maxHp": [
+          100,
+          130,
+          100,
+          110
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        0,
+        2.23606797749979,
+        3.605551275463989,
+        5
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        },
+        {
+          "text": "[Y] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        }
+      ],
+      "notes": [
+        "COMMANDER — SQUAD VITALS NOMINAL"
+      ],
+      "plan": null
+    },
+    "17 HUD 960": {
+      "ready": [
+        [
+          {
+            "text": "[F] MEDIC PULSE READY",
+            "size": 10,
+            "width": 120.48332977294922
+          },
+          {
+            "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+            "size": 10,
+            "width": 164.9499969482422
+          },
+          {
+            "text": "[X] Medic Pulse READY (1 MEDKIT)",
+            "size": 10,
+            "width": 164.9499969482422
+          },
+          {
+            "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+            "size": 10,
+            "width": 164.9499969482422
+          }
+        ],
+        "READY (1 MEDKIT)"
+      ],
+      "injuries": [
+        [
+          {
+            "text": "[F] MEDIC PULSE READY",
+            "size": 10,
+            "width": 120.48332977294922
+          },
+          {
+            "text": "[Z] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+            "size": 9.5,
+            "width": 224.25
+          },
+          {
+            "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+            "size": 9.5,
+            "width": 224.25
+          },
+          {
+            "text": "[Y] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+            "size": 9.5,
+            "width": 224.25
+          }
+        ],
+        "WAIT: INSUFFICIENT INJURIES"
+      ],
+      "range": [
+        [
+          {
+            "text": "[F] MEDIC PULSE READY",
+            "size": 10,
+            "width": 120.48332977294922
+          },
+          {
+            "text": "[Z] Medic Pulse WAIT: OUT OF RANGE",
+            "size": 10,
+            "width": 180.76666259765625
+          },
+          {
+            "text": "[X] Medic Pulse WAIT: OUT OF RANGE",
+            "size": 10,
+            "width": 180.76666259765625
+          },
+          {
+            "text": "[Y] Medic Pulse WAIT: OUT OF RANGE",
+            "size": 10,
+            "width": 180.76666259765625
+          }
+        ],
+        "WAIT: OUT OF RANGE"
+      ],
+      "medkit": [
+        [
+          {
+            "text": "[F] MEDIC PULSE NO MEDKIT",
+            "size": 10,
+            "width": 146.51666259765625
+          },
+          {
+            "text": "[Z] Medic Pulse NO MEDKIT",
+            "size": 10,
+            "width": 133.8333282470703
+          },
+          {
+            "text": "[X] Medic Pulse NO MEDKIT",
+            "size": 10,
+            "width": 133.8333282470703
+          },
+          {
+            "text": "[Y] Medic Pulse NO MEDKIT",
+            "size": 10,
+            "width": 133.8333282470703
+          }
+        ],
+        "NO MEDKIT"
+      ],
+      "cooldown": [
+        [
+          {
+            "text": "[F] MEDIC PULSE READY",
+            "size": 10,
+            "width": 120.48332977294922
+          },
+          {
+            "text": "[Z] Medic Pulse 13s",
+            "size": 10,
+            "width": 92.9000015258789
+          },
+          {
+            "text": "[X] Medic Pulse 13s",
+            "size": 10,
+            "width": 92.9000015258789
+          },
+          {
+            "text": "[Y] Medic Pulse 13s",
+            "size": 10,
+            "width": 92.9000015258789
+          }
+        ],
+        "13s"
+      ]
+    },
+    "17 HUD 1280": {
+      "ready": [
+        [
+          {
+            "text": "[F] MEDIC PULSE READY",
+            "size": 10,
+            "width": 120.48332977294922
+          },
+          {
+            "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+            "size": 10,
+            "width": 164.9499969482422
+          },
+          {
+            "text": "[X] Medic Pulse READY (1 MEDKIT)",
+            "size": 10,
+            "width": 164.9499969482422
+          },
+          {
+            "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+            "size": 10,
+            "width": 164.9499969482422
+          }
+        ],
+        "READY (1 MEDKIT)"
+      ],
+      "injuries": [
+        [
+          {
+            "text": "[F] MEDIC PULSE READY",
+            "size": 10,
+            "width": 120.48332977294922
+          },
+          {
+            "text": "[Z] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+            "size": 9.5,
+            "width": 224.25
+          },
+          {
+            "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+            "size": 9.5,
+            "width": 224.25
+          },
+          {
+            "text": "[Y] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+            "size": 9.5,
+            "width": 224.25
+          }
+        ],
+        "WAIT: INSUFFICIENT INJURIES"
+      ],
+      "range": [
+        [
+          {
+            "text": "[F] MEDIC PULSE READY",
+            "size": 10,
+            "width": 120.48332977294922
+          },
+          {
+            "text": "[Z] Medic Pulse WAIT: OUT OF RANGE",
+            "size": 10,
+            "width": 180.76666259765625
+          },
+          {
+            "text": "[X] Medic Pulse WAIT: OUT OF RANGE",
+            "size": 10,
+            "width": 180.76666259765625
+          },
+          {
+            "text": "[Y] Medic Pulse WAIT: OUT OF RANGE",
+            "size": 10,
+            "width": 180.76666259765625
+          }
+        ],
+        "WAIT: OUT OF RANGE"
+      ],
+      "medkit": [
+        [
+          {
+            "text": "[F] MEDIC PULSE NO MEDKIT",
+            "size": 10,
+            "width": 146.51666259765625
+          },
+          {
+            "text": "[Z] Medic Pulse NO MEDKIT",
+            "size": 10,
+            "width": 133.8333282470703
+          },
+          {
+            "text": "[X] Medic Pulse NO MEDKIT",
+            "size": 10,
+            "width": 133.8333282470703
+          },
+          {
+            "text": "[Y] Medic Pulse NO MEDKIT",
+            "size": 10,
+            "width": 133.8333282470703
+          }
+        ],
+        "NO MEDKIT"
+      ],
+      "cooldown": [
+        [
+          {
+            "text": "[F] MEDIC PULSE READY",
+            "size": 10,
+            "width": 120.48332977294922
+          },
+          {
+            "text": "[Z] Medic Pulse 13s",
+            "size": 10,
+            "width": 92.9000015258789
+          },
+          {
+            "text": "[X] Medic Pulse 13s",
+            "size": 10,
+            "width": 92.9000015258789
+          },
+          {
+            "text": "[Y] Medic Pulse 13s",
+            "size": 10,
+            "width": 92.9000015258789
+          }
+        ],
+        "13s"
+      ]
+    },
+    "17 HUD 1920": {
+      "ready": [
+        [
+          {
+            "text": "[F] MEDIC PULSE READY",
+            "size": 10,
+            "width": 120.48332977294922
+          },
+          {
+            "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+            "size": 10,
+            "width": 164.9499969482422
+          },
+          {
+            "text": "[X] Medic Pulse READY (1 MEDKIT)",
+            "size": 10,
+            "width": 164.9499969482422
+          },
+          {
+            "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+            "size": 10,
+            "width": 164.9499969482422
+          }
+        ],
+        "READY (1 MEDKIT)"
+      ],
+      "injuries": [
+        [
+          {
+            "text": "[F] MEDIC PULSE READY",
+            "size": 10,
+            "width": 120.48332977294922
+          },
+          {
+            "text": "[Z] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+            "size": 9.5,
+            "width": 224.25
+          },
+          {
+            "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+            "size": 9.5,
+            "width": 224.25
+          },
+          {
+            "text": "[Y] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+            "size": 9.5,
+            "width": 224.25
+          }
+        ],
+        "WAIT: INSUFFICIENT INJURIES"
+      ],
+      "range": [
+        [
+          {
+            "text": "[F] MEDIC PULSE READY",
+            "size": 10,
+            "width": 120.48332977294922
+          },
+          {
+            "text": "[Z] Medic Pulse WAIT: OUT OF RANGE",
+            "size": 10,
+            "width": 180.76666259765625
+          },
+          {
+            "text": "[X] Medic Pulse WAIT: OUT OF RANGE",
+            "size": 10,
+            "width": 180.76666259765625
+          },
+          {
+            "text": "[Y] Medic Pulse WAIT: OUT OF RANGE",
+            "size": 10,
+            "width": 180.76666259765625
+          }
+        ],
+        "WAIT: OUT OF RANGE"
+      ],
+      "medkit": [
+        [
+          {
+            "text": "[F] MEDIC PULSE NO MEDKIT",
+            "size": 10,
+            "width": 146.51666259765625
+          },
+          {
+            "text": "[Z] Medic Pulse NO MEDKIT",
+            "size": 10,
+            "width": 133.8333282470703
+          },
+          {
+            "text": "[X] Medic Pulse NO MEDKIT",
+            "size": 10,
+            "width": 133.8333282470703
+          },
+          {
+            "text": "[Y] Medic Pulse NO MEDKIT",
+            "size": 10,
+            "width": 133.8333282470703
+          }
+        ],
+        "NO MEDKIT"
+      ],
+      "cooldown": [
+        [
+          {
+            "text": "[F] MEDIC PULSE READY",
+            "size": 10,
+            "width": 120.48332977294922
+          },
+          {
+            "text": "[Z] Medic Pulse 13s",
+            "size": 10,
+            "width": 92.9000015258789
+          },
+          {
+            "text": "[X] Medic Pulse 13s",
+            "size": 10,
+            "width": 92.9000015258789
+          },
+          {
+            "text": "[Y] Medic Pulse 13s",
+            "size": 10,
+            "width": 92.9000015258789
+          }
+        ],
+        "13s"
+      ]
+    },
+    "17b manual rejection feedback is rate limited": [
+      "VEX — MEDIC PULSE WAIT: INSUFFICIENT INJURIES"
+    ],
+    "key press reject-one": {
+      "before": {
+        "kits": 3,
+        "vitals": [
+          0.12,
+          0.95,
+          0.9,
+          1
+        ]
+      },
+      "after": {
+        "kits": 3,
+        "vitals": [
+          0.12,
+          0.95,
+          0.9,
+          1
+        ]
+      }
+    },
+    "key press two": {
+      "before": {
+        "kits": 3,
+        "vitals": [
+          0.2,
+          0.3,
+          0.9,
+          0.85
+        ]
+      },
+      "after": {
+        "kits": 2,
+        "vitals": [
+          0.52,
+          0.546,
+          0.9,
+          0.85
+        ]
+      }
+    },
+    "key press three": {
+      "before": {
+        "kits": 3,
+        "vitals": [
+          0.45,
+          0.3,
+          0.45,
+          0.9
+        ]
+      },
+      "after": {
+        "kits": 2,
+        "vitals": [
+          0.69,
+          0.485,
+          0.69,
+          0.9
+        ]
+      }
+    },
+    "key press four": {
+      "before": {
+        "kits": 3,
+        "vitals": [
+          0.5,
+          0.3,
+          0.55,
+          0.45
+        ]
+      },
+      "after": {
+        "kits": 2,
+        "vitals": [
+          0.68,
+          0.438,
+          0.73,
+          0.614
+        ]
+      }
+    },
+    "10 upgrade capacities": {
+      "base": [
+        100,
+        130,
+        100,
+        110
+      ],
+      "upgraded": [
+        140,
+        182,
+        140,
+        154
+      ]
+    },
+    "10a health that was 45% of base is under 40% of upgraded": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            45,
+            0
+          ],
+          [
+            58.5,
+            0
+          ],
+          [
+            140,
+            0
+          ],
+          [
+            154,
+            0
+          ]
+        ],
+        "uses": 38,
+        "fx": 0,
+        "maxHp": [
+          140,
+          182,
+          140,
+          154
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            77,
+            18
+          ],
+          [
+            90.5,
+            18
+          ],
+          [
+            140,
+            0
+          ],
+          [
+            154,
+            0
+          ]
+        ],
+        "uses": 39,
+        "fx": 3,
+        "maxHp": [
+          140,
+          182,
+          140,
+          154
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "critical-duo",
+        "heal": 32,
+        "recipients": [
+          0,
+          1
+        ]
+      }
+    },
+    "10b upgraded exactly 40": {
+      "caster": 2,
+      "used": false,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            56,
+            0
+          ],
+          [
+            72.8,
+            0
+          ],
+          [
+            140,
+            0
+          ],
+          [
+            154,
+            0
+          ]
+        ],
+        "uses": 39,
+        "fx": 0,
+        "maxHp": [
+          140,
+          182,
+          140,
+          154
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            56,
+            0
+          ],
+          [
+            72.8,
+            0
+          ],
+          [
+            140,
+            0
+          ],
+          [
+            154,
+            0
+          ]
+        ],
+        "uses": 39,
+        "fx": 0,
+        "maxHp": [
+          140,
+          182,
+          140,
+          154
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        },
+        {
+          "text": "[X] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        },
+        {
+          "text": "[Y] Medic Pulse WAIT: INSUFFICIENT INJURIES",
+          "size": 9.5,
+          "width": 224.25
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE WAIT: INSUFFICIENT INJURIES"
+      ],
+      "plan": null
+    },
+    "10c upgraded full team": {
+      "caster": 2,
+      "used": true,
+      "before": {
+        "medkits": 3,
+        "cooldowns": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "values": [
+          [
+            77,
+            0
+          ],
+          [
+            100.10000000000001,
+            0
+          ],
+          [
+            77,
+            0
+          ],
+          [
+            84.7,
+            0
+          ]
+        ],
+        "uses": 39,
+        "fx": 0,
+        "maxHp": [
+          140,
+          182,
+          140,
+          154
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "after": {
+        "medkits": 2,
+        "cooldowns": [
+          0,
+          0,
+          24,
+          0
+        ],
+        "values": [
+          [
+            95,
+            18
+          ],
+          [
+            118.10000000000001,
+            18
+          ],
+          [
+            95,
+            18
+          ],
+          [
+            102.7,
+            18
+          ]
+        ],
+        "uses": 40,
+        "fx": 5,
+        "maxHp": [
+          140,
+          182,
+          140,
+          154
+        ],
+        "maxShield": [
+          100,
+          104,
+          80,
+          88
+        ]
+      },
+      "distances": [
+        3.605551275463989,
+        3.1622776601683795,
+        0,
+        5.0990195135927845
+      ],
+      "hud": [
+        {
+          "text": "[F] MEDIC PULSE READY",
+          "size": 10,
+          "width": 120.48332977294922
+        },
+        {
+          "text": "[Z] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[X] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        },
+        {
+          "text": "[Y] Medic Pulse READY (1 MEDKIT)",
+          "size": 10,
+          "width": 164.9499969482422
+        }
+      ],
+      "notes": [
+        "VEX — MEDIC PULSE DEPLOYED (-1 MEDKIT, 2 left)"
+      ],
+      "plan": {
+        "id": "full-team",
+        "heal": 18,
+        "recipients": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "17c Guide": "CONTROLS & GUIDE\nMOVEMENT & COMBAT\nW A S D Move\nMOUSE Look around\nLMB Fire equipped weapon\nRMB Aim down sights (zoom)\nSHIFT Sprint (uses stamina)\nSPACE Jump\nR Reload. A completed reload spends 1 cartridge from the shared reserve.\nE Interact — hold to power relays, revive squadmates, take the vial\nG Throw an ESG-180 grenade\n1 / 2 Directly equip weapon slots 1 or 2\nQ Cycle between equipped weapons\nH Use a Medkit to restore your health. The recovery notice shows the amount as a share of your current maximum.\nF Use the Commander ability (Surge Pulse in Campaign)\nM Cycle sound mode — music / highlights / all sounds\nP Pause or unpause during play. Unlike Esc it keeps fullscreen.\nESC Leave mouse lock to pause (browsers also leave fullscreen). Restart Mission or Restart Run asks for confirmation.\nSQUAD\n4 / 5 / 6 Squad command — ASSIST / SPREAD / HOLD\nIn every command squadmates return fire on close hostiles, on whatever hits them and on ranged hostiles that have spotted the team, as far as their weapon reaches. They do not chase those targets, and HOLD keeps its position.\nZ / X / Y Use the ability assigned to ROOK / VEX / KADE.\nCampaign: Bulwark / Medic Pulse / Target Designator. Endless: deployment choices.\nMedic Pulse — A squadmate can cast only when at least two sufficiently injured operators, counting the caster and Commander, are within the pulse’s 24 m range: two below 40% health, or three below 50% health, or four below 60% health. The more operators need treatment, the less health each one recovers; only those operators are treated and gain some shield. Downed and eliminated operators are excluded. A successful pulse spends one shared Medkit. The Commander’s 20 m pulse can activate whenever someone in range would benefit and a Medkit is available.\nT Give a cartridge to the eligible squadmate with the lowest reserve (within 5 m and in sight)\nT (aim) Give a cartridge to the squadmate under your crosshair (within 5 m and in sight)\nH (aim) Use a medkit on the injured squadmate under your crosshair (within 5 m and in sight)\nCRAFTING\nC Craft MEDKIT — 6 scrap\nV Craft UNIVERSAL CARTRIDGE — 4 scrap (adds 1 to the shared reserve)\nB Craft GRENADE — 1 power cell (+1, up to 5)\n\nCollect Scrap and Power Cells from defeated hostiles. Endless upgrades can change crafting costs and carrying limits.\n\nWEAPONRY\nBUL-117 — Fast, accurate laser rifle.\nCRW-8 — Close-range 8-pellet scattergun.\nARC-9 — Hits instantly and can arc to nearby hostiles.\nPX-4 — Explosive plasma. Choose two of four in Endless.\nBoth weapons share a reserve of Universal Cartridges. Each has its own magazine. Switching cancels an unfinished reload and keeps the cartridge.\nESG-180 — Homing electric grenades. The blast stuns most hostiles and slows Drones. Heavy hostiles resist the stun. Keep clear of the blast.\nENDLESS MUTATORS\nWaves 1–5 have no mutators. From Wave 6, each wave can roll POWER STORM, CORROSIVE RAIN, ARMOURED INFESTATION, BLACKOUT, or NONE. Active mutators end when the wave clears and grant a survival reward.\nSURVIVAL SYSTEMS\nVitals — Bars show remaining health and shield. Aimed squad readouts show percentages of each operator’s current capacities, including Endless upgrades.\nShield — Absorbs damage before health. Damage that reaches health is reduced by 40%. Recharge starts after 10 s without damage.\nHealth recovery — Critical health starts recovering after 15 s without damage. Use a Medkit or a healing ability to recover further.\nRevive — Hold E near a downed squadmate. They return with 30% of maximum health and a full shield.\nRESTART & EXTRACTION\nCampaign restart restores the current checkpoint or mission start. Endless restart starts a fresh run in the same arena with your loadout. Cancel stays paused.\nK Extract within 8 m of the Endless relay, between waves, at DNA Milestone 50 (150 banked DNA). After eligibility, Commander death triggers emergency recovery and a defeat debrief.\nBACK"
+  },
+  "passed": true
+}

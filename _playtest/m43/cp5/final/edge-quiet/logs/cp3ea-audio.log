@@ -1,0 +1,22 @@
+renderer ready
+buffers ready
+capture ready
+REQUEST FAILED http://127.0.0.1:60217/SFX/DroneAlert.wav { errorText: 'net::ERR_ABORTED' }
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(samples.length>audio.rate*5)
+
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/cp3ea-audio.mjs:32:2 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

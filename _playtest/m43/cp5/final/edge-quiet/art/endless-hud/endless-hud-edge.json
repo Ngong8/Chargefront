@@ -1,0 +1,2356 @@
+{
+  "results": {
+    "runs": [
+      {
+        "deployed": {
+          "config": {
+            "player": {
+              "slot1": "rifle",
+              "slot2": "scatter",
+              "ability": "surge"
+            },
+            "squad": {
+              "rook": {
+                "weapon": "arc",
+                "ability": "medic_pulse"
+              },
+              "vex": {
+                "weapon": "plasma",
+                "ability": "target_designator"
+              },
+              "kade": {
+                "weapon": "scatter",
+                "ability": "bulwark"
+              }
+            },
+            "posture": "escort"
+          },
+          "combat": {
+            "version": 3,
+            "activeId": "rifle",
+            "cartridges": 6,
+            "weapons": {
+              "rifle": {
+                "mag": 50
+              },
+              "scatter": {
+                "mag": 20
+              }
+            }
+          },
+          "squad": [
+            {
+              "name": "ROOK",
+              "role": "heavy",
+              "mode": "RECOVER",
+              "hp": 130,
+              "shield": 104,
+              "downed": false,
+              "position": {
+                "x": 398.1856864383321,
+                "y": 439.68657173285595
+              },
+              "formation": {
+                "x": 398.04,
+                "y": 440.46
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "medic_pulse",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            },
+            {
+              "name": "VEX",
+              "role": "medic",
+              "mode": "RECOVER",
+              "hp": 100,
+              "shield": 80,
+              "downed": false,
+              "position": {
+                "x": 398.96376193992705,
+                "y": 442.55617283115737
+              },
+              "formation": {
+                "x": 398.04,
+                "y": 443.54
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "target_designator",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            },
+            {
+              "name": "KADE",
+              "role": "rifle",
+              "mode": "RECOVER",
+              "hp": 110,
+              "shield": 88,
+              "downed": false,
+              "position": {
+                "x": 397.5464748734055,
+                "y": 440.9586402973995
+              },
+              "formation": {
+                "x": 396.15,
+                "y": 442
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "bulwark",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            }
+          ],
+          "weaponTuning": [
+            {
+              "weapon": "arc",
+              "preferred": 26,
+              "cadence": 0.42,
+              "damage": 20.16,
+              "ability": "medic_pulse"
+            },
+            {
+              "weapon": "plasma",
+              "preferred": 32,
+              "cadence": 0.8,
+              "damage": 35.519999999999996,
+              "ability": "target_designator"
+            },
+            {
+              "weapon": "scatter",
+              "preferred": 18,
+              "cadence": 0.68,
+              "damage": 6.24,
+              "ability": "bulwark"
+            }
+          ]
+        },
+        "weapons": [
+          {
+            "before": {
+              "mag": 50,
+              "hp": 100000
+            },
+            "after": {
+              "id": "rifle",
+              "mag": 39,
+              "hp": 99758
+            }
+          },
+          {
+            "before": {
+              "mag": 20,
+              "hp": 99758
+            },
+            "after": {
+              "id": "scatter",
+              "mag": 18,
+              "hp": 99563
+            }
+          }
+        ],
+        "reload": [
+          {
+            "x": 205,
+            "y": 91,
+            "width": 100,
+            "height": 5,
+            "progress": 0.02941176470588225,
+            "framed": true
+          },
+          {
+            "x": 205,
+            "y": 91,
+            "width": 100,
+            "height": 5,
+            "progress": 0.2450980392156854,
+            "framed": true
+          }
+        ],
+        "abilities": [
+          {
+            "name": "ROOK",
+            "ability": "medic_pulse",
+            "ok": true,
+            "cooldown": 24,
+            "bulwark": 0,
+            "origin": [
+              419.4926666666663,
+              452
+            ],
+            "effects": [
+              [
+                419.4926666666663,
+                452,
+                3.4663154439290214
+              ]
+            ],
+            "lastUser": "ROOK"
+          },
+          {
+            "name": "VEX",
+            "ability": "target_designator",
+            "ok": true,
+            "cooldown": 18,
+            "bulwark": 0,
+            "origin": [
+              423.4926666666663,
+              452
+            ],
+            "effects": [
+              [
+                419.4926666666663,
+                452,
+                3.4663154439290214
+              ],
+              [
+                440,
+                450,
+                4.303082847595215
+              ],
+              [
+                423.4926666666663,
+                452,
+                4.07212208340961
+              ]
+            ],
+            "lastUser": "VEX"
+          },
+          {
+            "name": "KADE",
+            "ability": "bulwark",
+            "ok": true,
+            "cooldown": 28,
+            "bulwark": 9,
+            "origin": [
+              427.4926666666663,
+              452
+            ],
+            "effects": [
+              [
+                419.4926666666663,
+                452,
+                3.4663154439290214
+              ],
+              [
+                440,
+                450,
+                4.303082847595215
+              ],
+              [
+                423.4926666666663,
+                452,
+                4.07212208340961
+              ],
+              [
+                427.4926666666663,
+                452,
+                3.788522216351807
+              ]
+            ],
+            "lastUser": "KADE"
+          }
+        ],
+        "squadAfter": [
+          {
+            "mag": 27,
+            "position": [
+              419.4926666666663,
+              452
+            ],
+            "preferred": 26,
+            "target": "brute",
+            "range": 70,
+            "fireT": 0.16835793478961286,
+            "reaction": 0
+          },
+          {
+            "mag": 12,
+            "position": [
+              423.4926666666663,
+              452
+            ],
+            "preferred": 32,
+            "target": "brute",
+            "range": 70,
+            "fireT": 0.4318663238185078,
+            "reaction": 0
+          },
+          {
+            "mag": 17,
+            "position": [
+              427.4926666666663,
+              452
+            ],
+            "preferred": 18,
+            "target": "brute",
+            "range": 60,
+            "fireT": 0.11292409436036466,
+            "reaction": 0
+          }
+        ],
+        "mutators": [
+          {
+            "wave": 1,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 2,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 3,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 4,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 5,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 6,
+            "id": "blackout",
+            "shield": 100
+          },
+          {
+            "wave": 7,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 8,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 9,
+            "id": "blackout",
+            "shield": 100
+          },
+          {
+            "wave": 10,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 11,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 12,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 13,
+            "id": "corrosive",
+            "shield": 100
+          },
+          {
+            "wave": 14,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 15,
+            "id": "storm",
+            "shield": 0
+          },
+          {
+            "wave": 16,
+            "id": "blackout",
+            "shield": 0
+          },
+          {
+            "wave": 17,
+            "id": "corrosive",
+            "shield": 0
+          },
+          {
+            "wave": 18,
+            "id": "armored",
+            "shield": 0
+          },
+          {
+            "wave": 19,
+            "id": "corrosive",
+            "shield": 0
+          },
+          {
+            "wave": 20,
+            "id": "storm",
+            "shield": 0
+          },
+          {
+            "wave": 21,
+            "id": "armored",
+            "shield": 0
+          },
+          {
+            "wave": 22,
+            "id": "blackout",
+            "shield": 0
+          },
+          {
+            "wave": 23,
+            "id": "corrosive",
+            "shield": 0
+          },
+          {
+            "wave": 24,
+            "id": "blackout",
+            "shield": 0
+          }
+        ],
+        "restarted": {
+          "config": {
+            "player": {
+              "slot1": "rifle",
+              "slot2": "scatter",
+              "ability": "surge"
+            },
+            "squad": {
+              "rook": {
+                "weapon": "arc",
+                "ability": "medic_pulse"
+              },
+              "vex": {
+                "weapon": "plasma",
+                "ability": "target_designator"
+              },
+              "kade": {
+                "weapon": "scatter",
+                "ability": "bulwark"
+              }
+            },
+            "posture": "escort"
+          },
+          "combat": {
+            "version": 3,
+            "activeId": "rifle",
+            "cartridges": 6,
+            "weapons": {
+              "rifle": {
+                "mag": 50
+              },
+              "scatter": {
+                "mag": 20
+              }
+            }
+          },
+          "arena": "crater",
+          "mutator": null,
+          "previous": null,
+          "cooldowns": [
+            0,
+            0,
+            0
+          ],
+          "save": null,
+          "shotsFired": 0,
+          "fullMagazines": {
+            "rifle": {
+              "mag": 50
+            },
+            "scatter": {
+              "mag": 20
+            }
+          }
+        },
+        "performance": {
+          "summary": {
+            "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+            "frames": 232,
+            "sampleWindow": 232,
+            "averageMs": 16.7,
+            "p95Ms": 17,
+            "p99Ms": 17.3,
+            "worstMs": 17.4,
+            "over33": 0,
+            "over50": 0,
+            "over100": 0,
+            "counters": {
+              "sceneObjectsRemoved": 186,
+              "shadowRefresh": 39,
+              "sceneObjectsAdded": 201
+            },
+            "hitches": [],
+            "longAnimationFrames": []
+          },
+          "pools": {
+            "shots": 6,
+            "shotPool": 186,
+            "impacts": 2,
+            "impactPool": 39,
+            "sparks": 8,
+            "sparkPool": 152
+          },
+          "effects": {
+            "impacts": [
+              [
+                441.5987880796935,
+                450.10836130445125,
+                8.436463113357792
+              ],
+              [
+                441.5385257044452,
+                449.8376639660898,
+                8.673497744800583
+              ]
+            ],
+            "arcs": 0,
+            "arcPool": 40
+          }
+        }
+      },
+      {
+        "deployed": {
+          "config": {
+            "player": {
+              "slot1": "arc",
+              "slot2": "plasma",
+              "ability": "surge"
+            },
+            "squad": {
+              "rook": {
+                "weapon": "rifle",
+                "ability": "target_designator"
+              },
+              "vex": {
+                "weapon": "scatter",
+                "ability": "bulwark"
+              },
+              "kade": {
+                "weapon": "arc",
+                "ability": "medic_pulse"
+              }
+            },
+            "posture": "screen"
+          },
+          "combat": {
+            "version": 3,
+            "activeId": "arc",
+            "cartridges": 6,
+            "weapons": {
+              "arc": {
+                "mag": 32
+              },
+              "plasma": {
+                "mag": 15
+              }
+            }
+          },
+          "squad": [
+            {
+              "name": "ROOK",
+              "role": "heavy",
+              "mode": "RECOVER",
+              "hp": 130,
+              "shield": 104,
+              "downed": false,
+              "position": {
+                "x": 396.7386855490387,
+                "y": 438.73146711426784
+              },
+              "formation": {
+                "x": 396.08,
+                "y": 438.92
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "target_designator",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            },
+            {
+              "name": "VEX",
+              "role": "medic",
+              "mode": "RECOVER",
+              "hp": 100,
+              "shield": 80,
+              "downed": false,
+              "position": {
+                "x": 398.4263700633896,
+                "y": 442.6967726165011
+              },
+              "formation": {
+                "x": 396.08,
+                "y": 445.08
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "bulwark",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            },
+            {
+              "name": "KADE",
+              "role": "rifle",
+              "mode": "RECOVER",
+              "hp": 110,
+              "shield": 88,
+              "downed": false,
+              "position": {
+                "x": 396.5326996739401,
+                "y": 440.22407631907924
+              },
+              "formation": {
+                "x": 392.3,
+                "y": 442
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "medic_pulse",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            }
+          ],
+          "weaponTuning": [
+            {
+              "weapon": "rifle",
+              "preferred": 34,
+              "cadence": 0.16,
+              "damage": 10.559999999999999,
+              "ability": "target_designator"
+            },
+            {
+              "weapon": "scatter",
+              "preferred": 18,
+              "cadence": 0.68,
+              "damage": 6.24,
+              "ability": "bulwark"
+            },
+            {
+              "weapon": "arc",
+              "preferred": 26,
+              "cadence": 0.42,
+              "damage": 20.16,
+              "ability": "medic_pulse"
+            }
+          ]
+        },
+        "weapons": [
+          {
+            "before": {
+              "mag": 32,
+              "hp": 100000
+            },
+            "after": {
+              "id": "arc",
+              "mag": 29,
+              "hp": 99874
+            }
+          },
+          {
+            "before": {
+              "mag": 15,
+              "hp": 99874
+            },
+            "after": {
+              "id": "plasma",
+              "mag": 13,
+              "hp": 99747.20551300442
+            }
+          }
+        ],
+        "reload": [
+          {
+            "x": 205,
+            "y": 91,
+            "width": 100,
+            "height": 5,
+            "progress": 0,
+            "framed": true
+          },
+          {
+            "x": 205,
+            "y": 91,
+            "width": 100,
+            "height": 5,
+            "progress": 0.20175438596491158,
+            "framed": true
+          }
+        ],
+        "abilities": [
+          {
+            "name": "ROOK",
+            "ability": "target_designator",
+            "ok": true,
+            "cooldown": 18,
+            "bulwark": 0,
+            "origin": [
+              419.4926666666663,
+              452
+            ],
+            "effects": [
+              [
+                440,
+                450,
+                8.328627967834473
+              ],
+              [
+                419.4926666666663,
+                452,
+                7.7514215506235695
+              ]
+            ],
+            "lastUser": "ROOK"
+          },
+          {
+            "name": "VEX",
+            "ability": "bulwark",
+            "ok": true,
+            "cooldown": 28,
+            "bulwark": 9,
+            "origin": [
+              423.4926666666663,
+              452
+            ],
+            "effects": [
+              [
+                440,
+                450,
+                8.328627967834473
+              ],
+              [
+                419.4926666666663,
+                452,
+                7.7514215506235695
+              ],
+              [
+                423.4926666666663,
+                452,
+                7.41084911664326
+              ]
+            ],
+            "lastUser": "VEX"
+          },
+          {
+            "name": "KADE",
+            "ability": "medic_pulse",
+            "ok": true,
+            "cooldown": 24,
+            "bulwark": 0,
+            "origin": [
+              427.4926666666663,
+              452
+            ],
+            "effects": [
+              [
+                440,
+                450,
+                8.328627967834473
+              ],
+              [
+                419.4926666666663,
+                452,
+                7.7514215506235695
+              ],
+              [
+                423.4926666666663,
+                452,
+                7.41084911664326
+              ],
+              [
+                427.4926666666663,
+                452,
+                7.549514028803485
+              ]
+            ],
+            "lastUser": "KADE"
+          }
+        ],
+        "squadAfter": [
+          {
+            "mag": 40,
+            "position": [
+              419.49491794657945,
+              451.8570437255146
+            ],
+            "preferred": 34,
+            "target": "brute",
+            "range": 70,
+            "fireT": 0.014899632247214103,
+            "reaction": 0
+          },
+          {
+            "mag": 17,
+            "position": [
+              423.3548283601732,
+              452.0379758599522
+            ],
+            "preferred": 18,
+            "target": "brute",
+            "range": 60,
+            "fireT": 0.4161133093008379,
+            "reaction": 0
+          },
+          {
+            "mag": 28,
+            "position": [
+              427.3517368636701,
+              451.9759094353853
+            ],
+            "preferred": 26,
+            "target": "brute",
+            "range": 70,
+            "fireT": 0.11899154528522221,
+            "reaction": 0
+          }
+        ],
+        "mutators": [
+          {
+            "wave": 1,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 2,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 3,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 4,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 5,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 6,
+            "id": "corrosive",
+            "shield": 100
+          },
+          {
+            "wave": 7,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 8,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 9,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 10,
+            "id": "corrosive",
+            "shield": 100
+          },
+          {
+            "wave": 11,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 12,
+            "id": "corrosive",
+            "shield": 100
+          },
+          {
+            "wave": 13,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 14,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 15,
+            "id": "blackout",
+            "shield": 100
+          },
+          {
+            "wave": 16,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 17,
+            "id": "corrosive",
+            "shield": 100
+          },
+          {
+            "wave": 18,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 19,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 20,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 21,
+            "id": "corrosive",
+            "shield": 100
+          },
+          {
+            "wave": 22,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 23,
+            "id": "corrosive",
+            "shield": 100
+          },
+          {
+            "wave": 24,
+            "id": "blackout",
+            "shield": 100
+          }
+        ],
+        "restarted": {
+          "config": {
+            "player": {
+              "slot1": "arc",
+              "slot2": "plasma",
+              "ability": "surge"
+            },
+            "squad": {
+              "rook": {
+                "weapon": "rifle",
+                "ability": "target_designator"
+              },
+              "vex": {
+                "weapon": "scatter",
+                "ability": "bulwark"
+              },
+              "kade": {
+                "weapon": "arc",
+                "ability": "medic_pulse"
+              }
+            },
+            "posture": "screen"
+          },
+          "combat": {
+            "version": 3,
+            "activeId": "arc",
+            "cartridges": 6,
+            "weapons": {
+              "arc": {
+                "mag": 32
+              },
+              "plasma": {
+                "mag": 15
+              }
+            }
+          },
+          "arena": "ridges",
+          "mutator": null,
+          "previous": null,
+          "cooldowns": [
+            0,
+            0,
+            0
+          ],
+          "save": null,
+          "shotsFired": 0,
+          "fullMagazines": {
+            "arc": {
+              "mag": 32
+            },
+            "plasma": {
+              "mag": 15
+            }
+          }
+        },
+        "performance": {
+          "summary": {
+            "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+            "frames": 230,
+            "sampleWindow": 230,
+            "averageMs": 16.8,
+            "p95Ms": 17,
+            "p99Ms": 17.4,
+            "worstMs": 33.4,
+            "over33": 1,
+            "over50": 0,
+            "over100": 0,
+            "counters": {
+              "sceneObjectsRemoved": 171,
+              "shadowRefresh": 39,
+              "sceneObjectsAdded": 122
+            },
+            "hitches": [],
+            "longAnimationFrames": []
+          },
+          "pools": {
+            "shots": 1,
+            "shotPool": 191,
+            "impacts": 0,
+            "impactPool": 41,
+            "sparks": 0,
+            "sparkPool": 160
+          },
+          "effects": {
+            "impacts": [],
+            "arcs": 0,
+            "arcPool": 40
+          }
+        }
+      },
+      {
+        "deployed": {
+          "config": {
+            "player": {
+              "slot1": "scatter",
+              "slot2": "arc",
+              "ability": "surge"
+            },
+            "squad": {
+              "rook": {
+                "weapon": "plasma",
+                "ability": "bulwark"
+              },
+              "vex": {
+                "weapon": "arc",
+                "ability": "medic_pulse"
+              },
+              "kade": {
+                "weapon": "rifle",
+                "ability": "target_designator"
+              }
+            },
+            "posture": "balanced"
+          },
+          "combat": {
+            "version": 3,
+            "activeId": "scatter",
+            "cartridges": 6,
+            "weapons": {
+              "scatter": {
+                "mag": 20
+              },
+              "arc": {
+                "mag": 32
+              }
+            }
+          },
+          "squad": [
+            {
+              "name": "ROOK",
+              "role": "heavy",
+              "mode": "RECOVER",
+              "hp": 130,
+              "shield": 104,
+              "downed": false,
+              "position": {
+                "x": 397.78620873693365,
+                "y": 439.34384163250047
+              },
+              "formation": {
+                "x": 397.2,
+                "y": 439.8
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "bulwark",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            },
+            {
+              "name": "VEX",
+              "role": "medic",
+              "mode": "RECOVER",
+              "hp": 100,
+              "shield": 80,
+              "downed": false,
+              "position": {
+                "x": 398.3038970834281,
+                "y": 443.01409318591124
+              },
+              "formation": {
+                "x": 397.2,
+                "y": 444.2
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "medic_pulse",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            },
+            {
+              "name": "KADE",
+              "role": "rifle",
+              "mode": "RECOVER",
+              "hp": 110,
+              "shield": 88,
+              "downed": false,
+              "position": {
+                "x": 396.5335258686054,
+                "y": 440.9346103665371
+              },
+              "formation": {
+                "x": 394.5,
+                "y": 442
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "target_designator",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            }
+          ],
+          "weaponTuning": [
+            {
+              "weapon": "plasma",
+              "preferred": 32,
+              "cadence": 0.8,
+              "damage": 35.519999999999996,
+              "ability": "bulwark"
+            },
+            {
+              "weapon": "arc",
+              "preferred": 26,
+              "cadence": 0.42,
+              "damage": 20.16,
+              "ability": "medic_pulse"
+            },
+            {
+              "weapon": "rifle",
+              "preferred": 34,
+              "cadence": 0.16,
+              "damage": 10.559999999999999,
+              "ability": "target_designator"
+            }
+          ]
+        },
+        "weapons": [
+          {
+            "before": {
+              "mag": 20,
+              "hp": 100000
+            },
+            "after": {
+              "id": "scatter",
+              "mag": 18,
+              "hp": 99792
+            }
+          },
+          {
+            "before": {
+              "mag": 32,
+              "hp": 99792
+            },
+            "after": {
+              "id": "arc",
+              "mag": 29,
+              "hp": 99666
+            }
+          }
+        ],
+        "reload": [
+          {
+            "x": 205,
+            "y": 91,
+            "width": 100,
+            "height": 5,
+            "progress": 0,
+            "framed": true
+          },
+          {
+            "x": 205,
+            "y": 91,
+            "width": 100,
+            "height": 5,
+            "progress": 0.1788617886178856,
+            "framed": true
+          }
+        ],
+        "abilities": [
+          {
+            "name": "ROOK",
+            "ability": "bulwark",
+            "ok": true,
+            "cooldown": 28,
+            "bulwark": 9,
+            "origin": [
+              419.4926666666663,
+              452
+            ],
+            "effects": [
+              [
+                419.4926666666663,
+                452,
+                5.3143436103820445
+              ]
+            ],
+            "lastUser": "ROOK"
+          },
+          {
+            "name": "VEX",
+            "ability": "medic_pulse",
+            "ok": true,
+            "cooldown": 24,
+            "bulwark": 0,
+            "origin": [
+              423.4926666666663,
+              452
+            ],
+            "effects": [
+              [
+                419.4926666666663,
+                452,
+                5.3143436103820445
+              ],
+              [
+                423.4926666666663,
+                452,
+                5.718095907847044
+              ]
+            ],
+            "lastUser": "VEX"
+          },
+          {
+            "name": "KADE",
+            "ability": "target_designator",
+            "ok": true,
+            "cooldown": 18,
+            "bulwark": 0,
+            "origin": [
+              427.4926666666663,
+              452
+            ],
+            "effects": [
+              [
+                419.4926666666663,
+                452,
+                5.3143436103820445
+              ],
+              [
+                423.4926666666663,
+                452,
+                5.718095907847044
+              ],
+              [
+                440,
+                450,
+                7.684659862518311
+              ],
+              [
+                427.4926666666663,
+                452,
+                6.6176909572600815
+              ]
+            ],
+            "lastUser": "KADE"
+          }
+        ],
+        "squadAfter": [
+          {
+            "mag": 12,
+            "position": [
+              419.4926666666663,
+              452
+            ],
+            "preferred": 32,
+            "target": "brute",
+            "range": 70,
+            "fireT": 0.512331080706279,
+            "reaction": 0
+          },
+          {
+            "mag": 27,
+            "position": [
+              423.4926666666663,
+              452
+            ],
+            "preferred": 26,
+            "target": "brute",
+            "range": 70,
+            "fireT": 0.21980438738480018,
+            "reaction": 0
+          },
+          {
+            "mag": 38,
+            "position": [
+              427.4926666666663,
+              452
+            ],
+            "preferred": 34,
+            "target": "brute",
+            "range": 70,
+            "fireT": 0.06043753849488126,
+            "reaction": 0
+          }
+        ],
+        "mutators": [
+          {
+            "wave": 1,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 2,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 3,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 4,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 5,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 6,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 7,
+            "id": "corrosive",
+            "shield": 100
+          },
+          {
+            "wave": 8,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 9,
+            "id": "blackout",
+            "shield": 100
+          },
+          {
+            "wave": 10,
+            "id": "corrosive",
+            "shield": 100
+          },
+          {
+            "wave": 11,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 12,
+            "id": "blackout",
+            "shield": 100
+          },
+          {
+            "wave": 13,
+            "id": "corrosive",
+            "shield": 100
+          },
+          {
+            "wave": 14,
+            "id": "blackout",
+            "shield": 100
+          },
+          {
+            "wave": 15,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 16,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 17,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 18,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 19,
+            "id": "blackout",
+            "shield": 100
+          },
+          {
+            "wave": 20,
+            "id": "corrosive",
+            "shield": 100
+          },
+          {
+            "wave": 21,
+            "id": "blackout",
+            "shield": 100
+          },
+          {
+            "wave": 22,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 23,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 24,
+            "id": null,
+            "shield": 100
+          }
+        ],
+        "restarted": {
+          "config": {
+            "player": {
+              "slot1": "scatter",
+              "slot2": "arc",
+              "ability": "surge"
+            },
+            "squad": {
+              "rook": {
+                "weapon": "plasma",
+                "ability": "bulwark"
+              },
+              "vex": {
+                "weapon": "arc",
+                "ability": "medic_pulse"
+              },
+              "kade": {
+                "weapon": "rifle",
+                "ability": "target_designator"
+              }
+            },
+            "posture": "balanced"
+          },
+          "combat": {
+            "version": 3,
+            "activeId": "scatter",
+            "cartridges": 6,
+            "weapons": {
+              "scatter": {
+                "mag": 20
+              },
+              "arc": {
+                "mag": 32
+              }
+            }
+          },
+          "arena": "valley",
+          "mutator": null,
+          "previous": null,
+          "cooldowns": [
+            0,
+            0,
+            0
+          ],
+          "save": null,
+          "shotsFired": 0,
+          "fullMagazines": {
+            "scatter": {
+              "mag": 20
+            },
+            "arc": {
+              "mag": 32
+            }
+          }
+        },
+        "performance": {
+          "summary": {
+            "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+            "frames": 233,
+            "sampleWindow": 233,
+            "averageMs": 16.7,
+            "p95Ms": 17,
+            "p99Ms": 17.4,
+            "worstMs": 32.9,
+            "over33": 0,
+            "over50": 0,
+            "over100": 0,
+            "counters": {
+              "sceneObjectsRemoved": 254,
+              "sceneObjectsAdded": 213,
+              "shadowRefresh": 40
+            },
+            "hitches": [],
+            "longAnimationFrames": []
+          },
+          "pools": {
+            "shots": 0,
+            "shotPool": 192,
+            "impacts": 1,
+            "impactPool": 40,
+            "sparks": 4,
+            "sparkPool": 156
+          },
+          "effects": {
+            "impacts": [
+              [
+                438.768785646824,
+                450.12903149138725,
+                10.1717986256117
+              ]
+            ],
+            "arcs": 0,
+            "arcPool": 40
+          }
+        }
+      },
+      {
+        "deployed": {
+          "config": {
+            "player": {
+              "slot1": "plasma",
+              "slot2": "rifle",
+              "ability": "surge"
+            },
+            "squad": {
+              "rook": {
+                "weapon": "scatter",
+                "ability": "target_designator"
+              },
+              "vex": {
+                "weapon": "rifle",
+                "ability": "medic_pulse"
+              },
+              "kade": {
+                "weapon": "plasma",
+                "ability": "bulwark"
+              }
+            },
+            "posture": "balanced"
+          },
+          "combat": {
+            "version": 3,
+            "activeId": "plasma",
+            "cartridges": 6,
+            "weapons": {
+              "plasma": {
+                "mag": 15
+              },
+              "rifle": {
+                "mag": 50
+              }
+            }
+          },
+          "squad": [
+            {
+              "name": "ROOK",
+              "role": "heavy",
+              "mode": "RECOVER",
+              "hp": 130,
+              "shield": 104,
+              "downed": false,
+              "position": {
+                "x": 397.78620873693365,
+                "y": 439.34384163250047
+              },
+              "formation": {
+                "x": 397.2,
+                "y": 439.8
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "target_designator",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            },
+            {
+              "name": "VEX",
+              "role": "medic",
+              "mode": "RECOVER",
+              "hp": 100,
+              "shield": 80,
+              "downed": false,
+              "position": {
+                "x": 398.6149608873045,
+                "y": 442.68051830087165
+              },
+              "formation": {
+                "x": 397.2,
+                "y": 444.2
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "medic_pulse",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            },
+            {
+              "name": "KADE",
+              "role": "rifle",
+              "mode": "RECOVER",
+              "hp": 110,
+              "shield": 88,
+              "downed": false,
+              "position": {
+                "x": 397.07098996488924,
+                "y": 440.61473027463563
+              },
+              "formation": {
+                "x": 394.5,
+                "y": 442
+              },
+              "target": null,
+              "targetPosition": null,
+              "ability": "bulwark",
+              "abilityCooldown": 0,
+              "lastAbilitySource": null,
+              "lastAbilityTime": null
+            }
+          ],
+          "weaponTuning": [
+            {
+              "weapon": "scatter",
+              "preferred": 18,
+              "cadence": 0.68,
+              "damage": 6.24,
+              "ability": "target_designator"
+            },
+            {
+              "weapon": "rifle",
+              "preferred": 34,
+              "cadence": 0.16,
+              "damage": 10.559999999999999,
+              "ability": "medic_pulse"
+            },
+            {
+              "weapon": "plasma",
+              "preferred": 32,
+              "cadence": 0.8,
+              "damage": 35.519999999999996,
+              "ability": "bulwark"
+            }
+          ]
+        },
+        "weapons": [
+          {
+            "before": {
+              "mag": 15,
+              "hp": 100000
+            },
+            "after": {
+              "id": "plasma",
+              "mag": 13,
+              "hp": 99873.97757856864
+            }
+          },
+          {
+            "before": {
+              "mag": 50,
+              "hp": 99873.97757856864
+            },
+            "after": {
+              "id": "rifle",
+              "mag": 40,
+              "hp": 99653.97757856864
+            }
+          }
+        ],
+        "reload": [
+          {
+            "x": 205,
+            "y": 91,
+            "width": 100,
+            "height": 5,
+            "progress": 0,
+            "framed": true
+          },
+          {
+            "x": 205,
+            "y": 91,
+            "width": 100,
+            "height": 5,
+            "progress": 0.17424242424242364,
+            "framed": true
+          }
+        ],
+        "abilities": [
+          {
+            "name": "ROOK",
+            "ability": "target_designator",
+            "ok": true,
+            "cooldown": 18,
+            "bulwark": 0,
+            "origin": [
+              419.4926666666663,
+              452
+            ],
+            "effects": [
+              [
+                440,
+                450,
+                7.684659862518311
+              ],
+              [
+                419.4926666666663,
+                452,
+                5.764343610382045
+              ]
+            ],
+            "lastUser": "ROOK"
+          },
+          {
+            "name": "VEX",
+            "ability": "medic_pulse",
+            "ok": true,
+            "cooldown": 24,
+            "bulwark": 0,
+            "origin": [
+              423.4926666666663,
+              452
+            ],
+            "effects": [
+              [
+                440,
+                450,
+                7.684659862518311
+              ],
+              [
+                419.4926666666663,
+                452,
+                5.764343610382045
+              ],
+              [
+                423.4926666666663,
+                452,
+                5.718095907847044
+              ]
+            ],
+            "lastUser": "VEX"
+          },
+          {
+            "name": "KADE",
+            "ability": "bulwark",
+            "ok": true,
+            "cooldown": 28,
+            "bulwark": 9,
+            "origin": [
+              427.4926666666663,
+              452
+            ],
+            "effects": [
+              [
+                440,
+                450,
+                7.684659862518311
+              ],
+              [
+                419.4926666666663,
+                452,
+                5.764343610382045
+              ],
+              [
+                423.4926666666663,
+                452,
+                5.718095907847044
+              ],
+              [
+                427.4926666666663,
+                452,
+                6.167690957260081
+              ]
+            ],
+            "lastUser": "KADE"
+          }
+        ],
+        "squadAfter": [
+          {
+            "mag": 17,
+            "position": [
+              419.4926666666663,
+              452
+            ],
+            "preferred": 18,
+            "target": "brute",
+            "range": 60,
+            "fireT": 0.1818534040348273,
+            "reaction": 0
+          },
+          {
+            "mag": 38,
+            "position": [
+              423.4926666666663,
+              452
+            ],
+            "preferred": 34,
+            "target": "brute",
+            "range": 70,
+            "fireT": 0.029261596324893526,
+            "reaction": 0
+          },
+          {
+            "mag": 12,
+            "position": [
+              427.4926666666663,
+              452
+            ],
+            "preferred": 32,
+            "target": "brute",
+            "range": 70,
+            "fireT": 0.7275854853966716,
+            "reaction": 0
+          }
+        ],
+        "mutators": [
+          {
+            "wave": 1,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 2,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 3,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 4,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 5,
+            "id": null,
+            "shield": 100
+          },
+          {
+            "wave": 6,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 7,
+            "id": "corrosive",
+            "shield": 100
+          },
+          {
+            "wave": 8,
+            "id": "blackout",
+            "shield": 100
+          },
+          {
+            "wave": 9,
+            "id": "corrosive",
+            "shield": 100
+          },
+          {
+            "wave": 10,
+            "id": "blackout",
+            "shield": 100
+          },
+          {
+            "wave": 11,
+            "id": "armored",
+            "shield": 100
+          },
+          {
+            "wave": 12,
+            "id": "storm",
+            "shield": 0
+          },
+          {
+            "wave": 13,
+            "id": "blackout",
+            "shield": 0
+          },
+          {
+            "wave": 14,
+            "id": "armored",
+            "shield": 0
+          },
+          {
+            "wave": 15,
+            "id": "storm",
+            "shield": 0
+          },
+          {
+            "wave": 16,
+            "id": "blackout",
+            "shield": 0
+          },
+          {
+            "wave": 17,
+            "id": "armored",
+            "shield": 0
+          },
+          {
+            "wave": 18,
+            "id": "corrosive",
+            "shield": 0
+          },
+          {
+            "wave": 19,
+            "id": null,
+            "shield": 0
+          },
+          {
+            "wave": 20,
+            "id": null,
+            "shield": 0
+          },
+          {
+            "wave": 21,
+            "id": null,
+            "shield": 0
+          },
+          {
+            "wave": 22,
+            "id": "storm",
+            "shield": 0
+          },
+          {
+            "wave": 23,
+            "id": "corrosive",
+            "shield": 0
+          },
+          {
+            "wave": 24,
+            "id": "armored",
+            "shield": 0
+          }
+        ],
+        "restarted": {
+          "config": {
+            "player": {
+              "slot1": "plasma",
+              "slot2": "rifle",
+              "ability": "surge"
+            },
+            "squad": {
+              "rook": {
+                "weapon": "scatter",
+                "ability": "target_designator"
+              },
+              "vex": {
+                "weapon": "rifle",
+                "ability": "medic_pulse"
+              },
+              "kade": {
+                "weapon": "plasma",
+                "ability": "bulwark"
+              }
+            },
+            "posture": "balanced"
+          },
+          "combat": {
+            "version": 3,
+            "activeId": "plasma",
+            "cartridges": 6,
+            "weapons": {
+              "plasma": {
+                "mag": 15
+              },
+              "rifle": {
+                "mag": 50
+              }
+            }
+          },
+          "arena": "valley",
+          "mutator": null,
+          "previous": null,
+          "cooldowns": [
+            0,
+            0,
+            0
+          ],
+          "save": null,
+          "shotsFired": 0,
+          "fullMagazines": {
+            "plasma": {
+              "mag": 15
+            },
+            "rifle": {
+              "mag": 50
+            }
+          }
+        },
+        "performance": {
+          "summary": {
+            "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+            "frames": 233,
+            "sampleWindow": 233,
+            "averageMs": 16.7,
+            "p95Ms": 16.8,
+            "p99Ms": 17.1,
+            "worstMs": 33.3,
+            "over33": 1,
+            "over50": 0,
+            "over100": 0,
+            "counters": {
+              "sceneObjectsRemoved": 131,
+              "shadowRefresh": 40,
+              "sceneObjectsAdded": 123
+            },
+            "hitches": [],
+            "longAnimationFrames": []
+          },
+          "pools": {
+            "shots": 17,
+            "shotPool": 175,
+            "impacts": 0,
+            "impactPool": 41,
+            "sparks": 0,
+            "sparkPool": 160
+          },
+          "effects": {
+            "impacts": [],
+            "arcs": 0,
+            "arcPool": 40
+          }
+        }
+      }
+    ],
+    "terrains": [
+      {
+        "arena": "crater",
+        "min": 0,
+        "max": 6.151783466339111,
+        "flatSamples": 4,
+        "samples": 64
+      },
+      {
+        "arena": "ridges",
+        "min": 0,
+        "max": 14.842212677001953,
+        "flatSamples": 4,
+        "samples": 64
+      },
+      {
+        "arena": "valley",
+        "min": 0,
+        "max": 9.874077796936035,
+        "flatSamples": 4,
+        "samples": 64
+      },
+      {
+        "arena": "valley",
+        "min": 0,
+        "max": 9.874077796936035,
+        "flatSamples": 4,
+        "samples": 64
+      }
+    ],
+    "flatCapture": {
+      "arena": "crater",
+      "min": 0,
+      "max": 6.151783466339111,
+      "flatSamples": 4,
+      "samples": 64
+    },
+    "crwModerate": {
+      "before": {
+        "hp": 100000,
+        "distance": 45,
+        "position": [
+          465,
+          450
+        ],
+        "mag": 18
+      },
+      "after": {
+        "hp": 99532,
+        "position": [
+          465,
+          450
+        ],
+        "mag": 13,
+        "pause": "cf-overlay hidden"
+      },
+      "damage": 468
+    },
+    "lastSquadAttempt": {
+      "squadMags": [
+        20,
+        50,
+        15
+      ],
+      "squadAfter": [
+        {
+          "mag": 17,
+          "position": [
+            419.4926666666663,
+            452
+          ],
+          "preferred": 18,
+          "target": "brute",
+          "range": 60,
+          "fireT": 0.1818534040348273,
+          "reaction": 0
+        },
+        {
+          "mag": 38,
+          "position": [
+            423.4926666666663,
+            452
+          ],
+          "preferred": 34,
+          "target": "brute",
+          "range": 70,
+          "fireT": 0.029261596324893526,
+          "reaction": 0
+        },
+        {
+          "mag": 12,
+          "position": [
+            427.4926666666663,
+            452
+          ],
+          "preferred": 32,
+          "target": "brute",
+          "range": 70,
+          "fireT": 0.7275854853966716,
+          "reaction": 0
+        }
+      ]
+    },
+    "heightCapture": {
+      "arena": "ridges",
+      "min": 0,
+      "max": 14.842212677001953,
+      "flatSamples": 4,
+      "samples": 64
+    },
+    "projectiles": {
+      "rows": [
+        {
+          "id": "rifle",
+          "full": 0.95,
+          "faded": 0.4749999999999993,
+          "travel": 147.89999999999998,
+          "finalTravel": 153,
+          "pooled": true,
+          "sameMaterial": true
+        },
+        {
+          "id": "scatter",
+          "full": 0.95,
+          "faded": 0.4750000000000002,
+          "travel": 54.89999999999998,
+          "finalTravel": 60,
+          "pooled": true,
+          "sameMaterial": true
+        },
+        {
+          "id": "arc",
+          "mechanism": "hitscan",
+          "range": 72,
+          "projectiles": 0
+        },
+        {
+          "id": "plasma",
+          "full": 0.95,
+          "faded": 0.4749999999999993,
+          "travel": 104.89999999999998,
+          "finalTravel": 109.99999999999994,
+          "pooled": true,
+          "sameMaterial": true
+        }
+      ],
+      "chainDamage": [
+        42,
+        30.24000000000524,
+        25.19999999999709
+      ],
+      "chainStun": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "blastDamage": [
+        72.63384615383984,
+        48.043076923073386
+      ],
+      "edgeChainDamage": [
+        42,
+        0
+      ],
+      "edgeBlastDamage": [
+        69.55999999999767,
+        0
+      ],
+      "blockedDamage": 0,
+      "outOfRangeDamage": 0,
+      "isolationBoundary": {
+        "combat": {
+          "version": 3,
+          "activeId": "rifle",
+          "cartridges": 4,
+          "weapons": {
+            "rifle": {
+              "mag": 50
+            },
+            "scatter": {
+              "mag": 20
+            }
+          }
+        },
+        "abilities": [
+          "bulwark",
+          "medic_pulse",
+          "target_designator"
+        ]
+      },
+      "pool": {
+        "shots": 0,
+        "shotPool": 192,
+        "impacts": 3,
+        "impactPool": 38,
+        "sparks": 35,
+        "sparkPool": 125
+      }
+    },
+    "campaign": [
+      {
+        "origin": "new_campaign",
+        "combat": {
+          "version": 3,
+          "activeId": "rifle",
+          "cartridges": 4,
+          "weapons": {
+            "rifle": {
+              "mag": 50
+            },
+            "scatter": {
+              "mag": 20
+            }
+          }
+        },
+        "squad": [
+          {
+            "role": "heavy",
+            "ability": "bulwark",
+            "preferred": 13
+          },
+          {
+            "role": "medic",
+            "ability": "medic_pulse",
+            "preferred": 22
+          },
+          {
+            "role": "rifle",
+            "ability": "target_designator",
+            "preferred": 34
+          }
+        ],
+        "checkpoint": true
+      },
+      {
+        "origin": "mission_select",
+        "combat": {
+          "version": 3,
+          "activeId": "rifle",
+          "cartridges": 4,
+          "weapons": {
+            "rifle": {
+              "mag": 50
+            },
+            "scatter": {
+              "mag": 20
+            }
+          }
+        },
+        "squad": [
+          {
+            "role": "heavy",
+            "ability": "bulwark",
+            "preferred": 13
+          },
+          {
+            "role": "medic",
+            "ability": "medic_pulse",
+            "preferred": 22
+          },
+          {
+            "role": "rifle",
+            "ability": "target_designator",
+            "preferred": 34
+          }
+        ],
+        "checkpoint": false
+      },
+      {
+        "origin": "continue_campaign",
+        "combat": {
+          "version": 3,
+          "activeId": "rifle",
+          "cartridges": 4,
+          "weapons": {
+            "rifle": {
+              "mag": 50
+            },
+            "scatter": {
+              "mag": 20
+            }
+          }
+        },
+        "squad": [
+          {
+            "role": "heavy",
+            "ability": "bulwark",
+            "preferred": 13
+          },
+          {
+            "role": "medic",
+            "ability": "medic_pulse",
+            "preferred": 22
+          },
+          {
+            "role": "rifle",
+            "ability": "target_designator",
+            "preferred": 34
+          }
+        ],
+        "checkpoint": true
+      }
+    ]
+  },
+  "errors": [],
+  "consoles": [
+    "The AudioContext encountered an error from the audio device or the WebAudio renderer.",
+    "The AudioContext encountered an error from the audio device or the WebAudio renderer."
+  ]
+}

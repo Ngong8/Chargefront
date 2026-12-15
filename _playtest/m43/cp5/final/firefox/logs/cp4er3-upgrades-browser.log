@@ -1,0 +1,78 @@
+INVENTORY firefox after {"weapons":4,"upgrades":44}
+CHECK PASS inventory
+CRW8-UPGRADES firefox after {"base":{"dmgMult":1,"rateMult":1,"magSize":20,"mag":20,"pellets":8,"spread":0.105,"dmg":13},"scatter":[{"tier":0,"dmgMult":1,"rateMult":1,"magSize":20,"mag":20,"pellets":8,"spread":0.105,"dmg":13,"fire":{"added":8,"mag":19,"dmg":13}},{"tier":1,"dmgMult":1,"rateMult":1,"magSize":26,"mag":26,"pellets":8,"spread":0.105,"dmg":13,"buyMag":{"found":true,"price":{"s":12,"p":0},"text":"CRW-8 magazine 20 to 26","spent":{"s":12,"p":0},"count":1},"buyPellet":{"found":false},"fire":{"added":8,"mag":25,"dmg":13}},{"tier":2,"dmgMult":1,"rateMult":1,"magSize":26,"mag":26,"pellets":8,"spread":0.105,"dmg":13,"buyMag":{"found":false},"buyPellet":{"found":false},"fire":{"added":8,"mag":25,"dmg":13}}],"refuse"
+CHECK FAIL crw8-upgrades Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
+    8,
++   8,
++   8
+-   10,
+-   12
+  ]
+
+ARC9-UPGRADES firefox after {"arc":[{"tier":0,"dmgMult":1,"rateMult":1,"magSize":32,"mag":32,"chains":3,"chainRange":12,"spread":0.01,"dmg":42,"c10":{"targets":2,"expected":4,"hp":[true,true,false,false,false,false,false,false]},"c14":{"targets":1,"expected":1,"hp":[true,false,false,false,false,false,false,false]},"c18":{"targets":1,"expected":1,"hp":[true,false,false,false,false,false,false,false]}},{"tier":1,"dmgMult":1,"rateMult":1,"magSize":40,"mag":37,"chains":3,"chainRange":12,"spread":0.01,"dmg":42,"c10":{"targets":2,"expected":4,"hp":[true,true,false,false,false,false,false,false]},"c14":{"targets":1,"expected":1,"hp":[true,false,false,false,false,false,false,false]},"c18":{"targets":1,"expected":1,"hp":[true,f
+CHECK FAIL arc9-upgrades Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
+    3,
++   3,
++   3
+-   4,
+-   5
+  ]
+
+CRW-ARC-CONTINUE firefox after {"preSave":{"scatter":{"dmgMult":1,"rateMult":1,"magSize":26,"mag":25,"pellets":8,"spread":0.105,"dmg":13},"arc":{"dmgMult":1,"rateMult":1,"magSize":40,"mag":31,"chains":3,"chainRange":12,"spread":0.01,"dmg":42}},"postLoad":{"scatter":{"dmgMult":1,"rateMult":1,"magSize":26,"mag":25,"pellets":8,"spread":0.105,"dmg":13},"arc":{"dmgMult":1,"rateMult":1,"magSize":40,"mag":31,"chains":3,"chainRange":12,"spread":0.01,"dmg":42}},"stacks1":{"r_scmag":1,"r_arcmag":1}}
+CHECK FAIL crw-arc-continue Expected values to be strictly equal:
+
+undefined !== 2
+
+PX4-UPGRADES firefox after {"px":[{"tier":0,"dmgMult":1,"rateMult":1,"magSize":15,"mag":15,"splash":6.5,"spread":0.018,"dmg":74,"hits":{"primary":0,"r72":0,"r88":0,"r104":0}},{"tier":1,"dmgMult":1,"rateMult":1,"magSize":20,"mag":19,"splash":6.5,"spread":0.018,"dmg":74,"buy":{"blast":{"found":false},"mag":{"found":true,"price":{"s":13,"p":0},"text":"PX-4 magazine 15 to 20","spent":{"s":13,"p":0},"count":1}},"hits":{"primary":0,"r72":0,"r88":0,"r104":0}},{"tier":2,"dmgMult":1,"rateMult":1,"magSize":20,"mag":19,"splash":6.5,"spread":0.018,"dmg":74,"buy":{"blast":{"found":false},"mag":{"found":false}},"hits":{"primary":63.38719225523528,"r72":0,"r88":0,"r104":0}}]}
+CHECK FAIL px4-upgrades Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
+    6.5,
++   6.5,
++   6.5
+-   8,
+-   9.5
+  ]
+
+PX4-CONTINUE firefox after {"pxPre":{"dmgMult":1,"rateMult":1,"magSize":20,"mag":19,"splash":6.5,"spread":0.018,"dmg":74},"pxPost":{"dmgMult":1,"rateMult":1,"magSize":20,"mag":19,"splash":6.5,"spread":0.018,"dmg":74}}
+CHECK FAIL px4-continue Expected values to be strictly equal:
+
+20 !== 25
+
+GATING firefox after {"seen":["r_ammo","r_ap","r_bal","r_bastion","r_cell","r_craft","r_crit","r_dmg","r_dnasync","r_field","r_gren","r_haste","r_heal","r_jump","r_leech","r_lucky","r_mag","r_mob","r_player","r_rate","r_regen","r_reload","r_sarray","r_scmag","r_shield","r_stam","r_super","r_supply","r_turret","r_twin","r_uplink","r_vacuum","r_vit"]}
+CHECK FAIL gating r_pellet is offered for this loadout
+ESG-UPGRADES firefox after {"esg":[{"tier":0,"buy":null,"near":109,"mid":0,"far":0,"out":0,"stunSkitter":0.65,"stunBoss":0.65,"squadHurt":0,"cap":5},{"tier":1,"buy":{"blast":{"found":false},"dur":{"found":false},"fab":{"found":true,"price":{"s":0,"p":1},"text":"+1 grenade cap, start each wave with 1","spent":{"s":0,"p":1},"count":1}},"near":109,"mid":0,"far":0,"out":0,"stunSkitter":0.65,"stunBoss":0.65,"squadHurt":0,"cap":6},{"tier":2,"buy":{"blast":{"found":false},"dur":{"found":false},"fab":{"found":false}},"near":109,"mid":0,"far":0,"out":0,"stunSkitter":0.65,"stunBoss":0.65,"squadHurt":0,"cap":6}]}
+CHECK FAIL esg-upgrades Radius 18 reaches 17.5 m, not 19.5 m
+TURRET-UPGRADES firefox after {"turret":[{"near":{"dist":30,"stats":{"dmg":14,"cd":0.8,"range":45},"shots":4,"hit":42},"far":{"dist":50,"stats":{"dmg":14,"cd":0.8,"range":45},"shots":0,"hit":200}},{"buy":{"d":{"found":false},"r":{"found":false},"o":{"found":false}},"near":{"dist":30,"stats":{"dmg":14,"cd":0.8,"range":45},"shots":5,"hit":56},"far":{"dist":50,"stats":{"dmg":14,"cd":0.8,"range":45},"shots":0,"hit":384}},{"buy":{"d":{"found":false},"r":{"found":false},"o":{"found":false}},"near":{"dist":30,"stats":{"dmg":14,"cd":0.8,"range":45},"shots":5,"hit":56},"far":{"dist":50,"stats":{"dmg":14,"cd":0.8,"range":45},"shots":0,"hit":464}}]}
+CHECK FAIL turret-upgrades Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
+    14,
++   14,
++   14
+-   19.6,
+-   25.2
+  ]
+
+AFFORDABILITY firefox after {"poor":null}
+CHECK FAIL affordability Power-cell upgrade without a cell: nothing charged, nothing installed
++ actual - expected
+
++ null
+- {
+-   p: 0,
+-   s: 500,
+-   stack: 0
+- }
+
+FRESH-RUN-RESET firefox after {"reset":{"scatter":{"dmgMult":1,"rateMult":1,"magSize":20,"mag":20,"pellets":8,"spread":0.105,"dmg":13},"arc":{"dmgMult":1,"rateMult":1,"magSize":32,"mag":32,"chains":3,"spread":0.01,"dmg":42}},"resetStacks":{}}
+CHECK PASS fresh-run-reset
+FAIL CP4-D browser firefox after r3-upgrades

@@ -1,0 +1,21 @@
+INTEGRATION edge M1-to-M2-carried {"mission":"power_through","phase":"MOVE_R1","command":"assist","chapters":[{"missionId":"dead_signal","kills":7,"activeSeconds":111,"cartridgesCrafted":2,"medkitsCrafted":1,"mainCompleted":8,"optionalCount":0}]}
+INTEGRATION edge M2-to-M3-carried {"mission":"sample_zero","phase":"M3_ENTER_LAB","command":"assist","chapters":[{"missionId":"dead_signal","mainCompleted":8,"optionalCount":0,"activeSeconds":111,"kills":7,"cartridgesCrafted":2,"medkitsCrafted":1},{"missionId":"power_through","kills":9,"activeSeconds":222,"cartridgesCrafted":0,"medkitsCrafted":0,"mainCompleted":6,"optionalCount":0}]}
+INTEGRATION edge cold-M3-geometry-and-chapters {"mission":"sample_zero","phase":"M3_OVERRIDE","command":"assist","chapters":[{"missionId":"dead_signal","mainCompleted":8,"optionalCount":0,"activeSeconds":111,"kills":7,"cartridgesCrafted":2,"medkitsCrafted":1},{"missionId":"power_through","kills":9,"activeSeconds":222,"cartridgesCrafted":0,"medkitsCrafted":0,"mainCompleted":6,"optionalCount":0}]}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+306 !== 301
+
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/facility-e-integration.mjs:16:511 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 306,
+  expected: 301,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.20.0

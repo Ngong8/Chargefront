@@ -1,0 +1,17 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.goto: Timeout 30000ms exceeded.
+Call log:
+[2m  - navigating to "file:///C:/Game%20projects/GenAI%20projects/Chargefront/chargefront.html?perfDiagnostics=1&endlessFixture=1", waiting until "load"[22m
+
+    at launch (C:\Game projects\GenAI projects\Chargefront\tests\universal-abilities.mjs:18:13)
+    at C:\Game projects\GenAI projects\Chargefront\tests\universal-abilities.mjs:43:9 {
+  log: [
+    '  - navigating to "file:///C:/Game%20projects/GenAI%20projects/Chargefront/chargefront.html?perfDiagnostics=1&endlessFixture=1", waiting until "load"'
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.20.0

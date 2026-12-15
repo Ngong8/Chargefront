@@ -1,0 +1,21 @@
+SHIELD_CAMPAIGN edge after {"commander":{"max":56,"shield":56},"squad":[{"max":60,"shield":60},{"max":50,"shield":50},{"max":54,"shield":54}],"table":{"COMMANDER":56,"ROOK":60,"VEX":50,"KADE":54},"regen":20,"mode":"campaign"}
+CHECK FAIL shield_campaign Expected values to be strictly equal:
+
+56 !== 80
+
+M1_TO_M2 edge after {"mission":"power_through","drones":[],"total":0}
+CHECK PASS m1_to_m2
+M3_START edge after {"mission":"sample_zero","phase":"M3_ENTER_LAB"}
+CHECK PASS m3_start
+M3_BAY_IDLE edge after {"slots":12,"m4slots":4}
+CHECK FAIL m3_bay_idle Expected values to be strictly equal:
++ actual - expected
+
++ undefined
+- false
+
+M3_STAB_STATE edge after {"phase":"M3_STABILIZE","enc":"defence"}
+CHECK PASS m3_stab_state
+FAILURE TypeError: Cannot read properties of undefined (reading 'toFixed')
+    at file:///C:/Game%20projects/GenAI%20projects/Chargefront/tests/cp4f-state.mjs:52:101
+FAIL CP4-D browser edge after cp4f

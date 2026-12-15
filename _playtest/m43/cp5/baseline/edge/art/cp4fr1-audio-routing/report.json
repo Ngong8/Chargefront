@@ -1,0 +1,334 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "fr1-audio-routing",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "551dff80232e8571c1cd42bc3f2b8367f49d879ab651298287bcf87fb002b1ee",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "decoded_keys",
+      "pass": true
+    },
+    {
+      "key": "arc9_fire",
+      "pass": true
+    },
+    {
+      "key": "px4_fire",
+      "pass": true
+    },
+    {
+      "key": "px4_reload",
+      "pass": true
+    },
+    {
+      "key": "bul117_fire",
+      "pass": true
+    },
+    {
+      "key": "scatter_fire",
+      "pass": true
+    },
+    {
+      "key": "bul117_reload",
+      "pass": true
+    },
+    {
+      "key": "esg_throw",
+      "pass": true
+    },
+    {
+      "key": "drone_destroyed",
+      "pass": true
+    },
+    {
+      "key": "runner_detonated",
+      "pass": true
+    },
+    {
+      "key": "spitter_spit",
+      "pass": true
+    },
+    {
+      "key": "screecher_attack",
+      "pass": true
+    },
+    {
+      "key": "pickup_revive",
+      "pass": true
+    }
+  ],
+  "data": {
+    "decoded_keys": {
+      "droneBurst": {
+        "files": 1,
+        "buffers": 1,
+        "pools": [
+          3
+        ],
+        "ready": 3,
+        "ctx": "running"
+      },
+      "runnerBurst": {
+        "files": 1,
+        "buffers": 1,
+        "pools": [
+          3
+        ],
+        "ready": 3,
+        "ctx": "running"
+      },
+      "pickup": {
+        "files": 1,
+        "buffers": 1,
+        "pools": [
+          3
+        ],
+        "ready": 3,
+        "ctx": "running"
+      },
+      "revive": {
+        "files": 1,
+        "buffers": 1,
+        "pools": [
+          3
+        ],
+        "ready": 3,
+        "ctx": "running"
+      },
+      "grenadeThrow": {
+        "files": 1,
+        "buffers": 1,
+        "pools": [
+          3
+        ],
+        "ready": 3,
+        "ctx": "running"
+      },
+      "acidSpit": {
+        "files": 2,
+        "buffers": 2,
+        "pools": [
+          3,
+          3
+        ],
+        "ready": 6,
+        "ctx": "running"
+      },
+      "arcShot": {
+        "files": 1,
+        "buffers": 1,
+        "pools": [
+          3
+        ],
+        "ready": 3,
+        "ctx": "running"
+      },
+      "plasmaShot": {
+        "files": 3,
+        "buffers": 3,
+        "pools": [
+          3,
+          3,
+          3
+        ],
+        "ready": 9,
+        "ctx": "running"
+      },
+      "plasmaReload": {
+        "files": 2,
+        "buffers": 2,
+        "pools": [
+          3,
+          3
+        ],
+        "ready": 6,
+        "ctx": "running"
+      },
+      "relayOnline": {
+        "files": 1,
+        "buffers": 1,
+        "pools": [
+          3
+        ],
+        "ready": 3,
+        "ctx": "running"
+      },
+      "screech": {
+        "files": 1,
+        "buffers": 1,
+        "pools": [
+          3
+        ],
+        "ready": 3,
+        "ctx": "running"
+      }
+    },
+    "arc9_fire": [
+      "file:arcShot",
+      "file:laserSparks"
+    ],
+    "px4_fire": [
+      "file:plasmaShot"
+    ],
+    "px4_reload": [
+      "file:plasmaReload"
+    ],
+    "bul117_fire": [
+      "file:laserShot"
+    ],
+    "scatter_fire": [
+      "file:scatterShot"
+    ],
+    "bul117_reload": [
+      "file:reload"
+    ],
+    "esg_throw": [
+      "file:grenadeThrow"
+    ],
+    "drone_destroyed": [
+      "file:droneHit",
+      "file:droneBurst"
+    ],
+    "runner_detonated": [
+      "file:runnerBurst",
+      "file:enemyDie"
+    ],
+    "spitter_spit": [
+      "file:scatterShot",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:explode",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:scatterShot",
+      "file:laserSparks",
+      "file:laserShot",
+      "snd:spit",
+      "file:acidSpit",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:acidPool",
+      "file:scatterShot",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:scatterShot",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:laserSparks",
+      "snd:spit",
+      "file:acidSpit",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:scatterShot",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserSparks",
+      "file:unitHit",
+      "file:acidPool",
+      "file:laserSparks",
+      "file:laserShot",
+      "file:laserShot"
+    ],
+    "screecher_attack": [
+      {
+        "k": "file:screech",
+        "vol": 0.85,
+        "p": 0.97,
+        "d": 18.5
+      },
+      {
+        "k": "file:screech",
+        "vol": 0.85,
+        "p": 1,
+        "d": 22.5
+      }
+    ],
+    "pickup_revive": [
+      "snd:pickup:0.8",
+      "file:pickup:0.56",
+      "snd:revive:0.8",
+      "file:revive:0.48"
+    ]
+  },
+  "passed": true
+}

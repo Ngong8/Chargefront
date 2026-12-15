@@ -1,0 +1,641 @@
+{
+  "name": "firefox",
+  "baseline": false,
+  "tag": "r3-esg",
+  "version": "159.0",
+  "sourceHashes": {
+    "html": "afc4fc49ab79cceb478ed97350591d402c65c2204878a6977cc5d5955bdfb13b",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "campaign-archetype-matrix",
+      "pass": true
+    },
+    {
+      "key": "campaign-multi-victim",
+      "pass": true
+    },
+    {
+      "key": "campaign-heavy-resistance",
+      "pass": true
+    },
+    {
+      "key": "campaign-drone-motion",
+      "pass": true
+    },
+    {
+      "key": "campaign-friendly",
+      "pass": true
+    },
+    {
+      "key": "campaign-real-throw",
+      "pass": true
+    },
+    {
+      "key": "campaign-death-cleanup",
+      "pass": true
+    },
+    {
+      "key": "endless-archetype-matrix",
+      "pass": true
+    },
+    {
+      "key": "endless-multi-victim",
+      "pass": true
+    },
+    {
+      "key": "endless-heavy-resistance",
+      "pass": true
+    },
+    {
+      "key": "endless-drone-motion",
+      "pass": true
+    },
+    {
+      "key": "endless-friendly",
+      "pass": true
+    },
+    {
+      "key": "endless-real-throw",
+      "pass": true
+    },
+    {
+      "key": "endless-death-cleanup",
+      "pass": true
+    },
+    {
+      "key": "endless-continue-state",
+      "pass": true
+    }
+  ],
+  "data": {
+    "campaign-archetype-matrix": {
+      "success": {
+        "calls": 418,
+        "rows": [
+          {
+            "type": "skitter",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 0,
+            "lost": 288
+          },
+          {
+            "type": "runner",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 0,
+            "lost": 287
+          },
+          {
+            "type": "spitter",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 287
+          },
+          {
+            "type": "screecher",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 287
+          },
+          {
+            "type": "shielded",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 287
+          },
+          {
+            "type": "tunneler",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 287
+          },
+          {
+            "type": "support",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 286
+          },
+          {
+            "type": "artillery",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 286
+          },
+          {
+            "type": "brute",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 3,
+            "lost": 286
+          },
+          {
+            "type": "carrier",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 3,
+            "lost": 286
+          },
+          {
+            "type": "boss",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 3,
+            "lost": 286
+          },
+          {
+            "type": "drone",
+            "stun": 0,
+            "slow": 2,
+            "resist": 0,
+            "lost": 285
+          }
+        ]
+      },
+      "failure": {
+        "calls": 416,
+        "rows": [
+          {
+            "type": "skitter",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 0,
+            "lost": 288
+          },
+          {
+            "type": "runner",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 0,
+            "lost": 287
+          },
+          {
+            "type": "spitter",
+            "stun": 0,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 287
+          },
+          {
+            "type": "screecher",
+            "stun": 0,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 287
+          },
+          {
+            "type": "shielded",
+            "stun": 0,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 287
+          },
+          {
+            "type": "tunneler",
+            "stun": 0,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 287
+          },
+          {
+            "type": "support",
+            "stun": 0,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 286
+          },
+          {
+            "type": "artillery",
+            "stun": 0,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 286
+          },
+          {
+            "type": "brute",
+            "stun": 0,
+            "slow": 0,
+            "resist": 3,
+            "lost": 286
+          },
+          {
+            "type": "carrier",
+            "stun": 0,
+            "slow": 0,
+            "resist": 3,
+            "lost": 286
+          },
+          {
+            "type": "boss",
+            "stun": 0,
+            "slow": 0,
+            "resist": 3,
+            "lost": 286
+          },
+          {
+            "type": "drone",
+            "stun": 0,
+            "slow": 2,
+            "resist": 0,
+            "lost": 285
+          }
+        ]
+      }
+    },
+    "campaign-multi-victim": {
+      "nearStunned": 8,
+      "near": 8,
+      "farStunned": 0,
+      "farHurt": 0,
+      "calls": 377
+    },
+    "campaign-heavy-resistance": {
+      "brute:esg": 20,
+      "brute:alternate": 20,
+      "carrier:esg": 20,
+      "carrier:alternate": 20,
+      "boss:esg": 20,
+      "boss:alternate": 20
+    },
+    "campaign-drone-motion": {
+      "d": {
+        "none": 0.13333333333332575,
+        "arc": 0.07999999999998408,
+        "esg": 0.07999999999998408,
+        "both": 0.07999999999998408
+      },
+      "att": {
+        "none": 0.016666666666667496,
+        "arc": 0.01249999999999929,
+        "esg": 0.01249999999999929,
+        "both": 0.01249999999999929
+      },
+      "attRatios": {
+        "arc": 0.7499999999999201,
+        "esg": 0.7499999999999201,
+        "both": 0.7499999999999201
+      },
+      "wind": {
+        "none": 0,
+        "esg": 0,
+        "both": 0
+      },
+      "windRatio": null,
+      "windBoth": null,
+      "ratios": {
+        "arc": 0.5999999999999147,
+        "esg": 0.5999999999999147,
+        "both": 0.5999999999999147
+      },
+      "stunned": 0,
+      "baseSpeed": 8,
+      "speed0": 8
+    },
+    "campaign-friendly": {
+      "player": {
+        "hp": 0,
+        "sh": 9
+      },
+      "squad": [
+        {
+          "dHp": 0,
+          "dSh": 0,
+          "stun": 0,
+          "down": false
+        },
+        {
+          "dHp": 0,
+          "dSh": 0,
+          "stun": 0,
+          "down": false
+        },
+        {
+          "dHp": 0,
+          "dSh": 0,
+          "stun": 0,
+          "down": false
+        }
+      ]
+    },
+    "campaign-real-throw": {
+      "grenadesAfterThrow": 2,
+      "inFlight": 0,
+      "stunnedOrHurt": [
+        {
+          "hp": 395,
+          "stun": 0.5833333333333331
+        },
+        {
+          "hp": 371,
+          "stun": 0.65
+        }
+      ]
+    },
+    "campaign-death-cleanup": {
+      "pre": {
+        "slow": 2,
+        "stun": 0.65,
+        "resist": 0.9
+      },
+      "after": {
+        "slow": 0,
+        "resist": 0
+      }
+    },
+    "endless-archetype-matrix": {
+      "success": {
+        "calls": 418,
+        "rows": [
+          {
+            "type": "skitter",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 0,
+            "lost": 288
+          },
+          {
+            "type": "runner",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 0,
+            "lost": 287
+          },
+          {
+            "type": "spitter",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 287
+          },
+          {
+            "type": "screecher",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 287
+          },
+          {
+            "type": "shielded",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 287
+          },
+          {
+            "type": "tunneler",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 287
+          },
+          {
+            "type": "support",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 286
+          },
+          {
+            "type": "artillery",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 286
+          },
+          {
+            "type": "brute",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 3,
+            "lost": 286
+          },
+          {
+            "type": "carrier",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 3,
+            "lost": 286
+          },
+          {
+            "type": "boss",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 3,
+            "lost": 286
+          },
+          {
+            "type": "drone",
+            "stun": 0,
+            "slow": 2,
+            "resist": 0,
+            "lost": 285
+          }
+        ]
+      },
+      "failure": {
+        "calls": 416,
+        "rows": [
+          {
+            "type": "skitter",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 0,
+            "lost": 288
+          },
+          {
+            "type": "runner",
+            "stun": 0.65,
+            "slow": 0,
+            "resist": 0,
+            "lost": 287
+          },
+          {
+            "type": "spitter",
+            "stun": 0,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 287
+          },
+          {
+            "type": "screecher",
+            "stun": 0,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 287
+          },
+          {
+            "type": "shielded",
+            "stun": 0,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 287
+          },
+          {
+            "type": "tunneler",
+            "stun": 0,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 287
+          },
+          {
+            "type": "support",
+            "stun": 0,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 286
+          },
+          {
+            "type": "artillery",
+            "stun": 0,
+            "slow": 0,
+            "resist": 0.9,
+            "lost": 286
+          },
+          {
+            "type": "brute",
+            "stun": 0,
+            "slow": 0,
+            "resist": 3,
+            "lost": 286
+          },
+          {
+            "type": "carrier",
+            "stun": 0,
+            "slow": 0,
+            "resist": 3,
+            "lost": 286
+          },
+          {
+            "type": "boss",
+            "stun": 0,
+            "slow": 0,
+            "resist": 3,
+            "lost": 286
+          },
+          {
+            "type": "drone",
+            "stun": 0,
+            "slow": 2,
+            "resist": 0,
+            "lost": 285
+          }
+        ]
+      }
+    },
+    "endless-multi-victim": {
+      "nearStunned": 8,
+      "near": 8,
+      "farStunned": 0,
+      "farHurt": 0,
+      "calls": 377
+    },
+    "endless-heavy-resistance": {
+      "brute:esg": 20,
+      "brute:alternate": 20,
+      "carrier:esg": 20,
+      "carrier:alternate": 20,
+      "boss:esg": 20,
+      "boss:alternate": 20
+    },
+    "endless-drone-motion": {
+      "d": {
+        "none": 0.19999999999998863,
+        "arc": 0.12000000000000455,
+        "esg": 0.12000000000000455,
+        "both": 0.12000000000000455
+      },
+      "att": {
+        "none": 0.016666666666667496,
+        "arc": 0.01249999999999929,
+        "esg": 0.01249999999999929,
+        "both": 0.01249999999999929
+      },
+      "attRatios": {
+        "arc": 0.7499999999999201,
+        "esg": 0.7499999999999201,
+        "both": 0.7499999999999201
+      },
+      "wind": {
+        "none": 0,
+        "esg": 0,
+        "both": 0
+      },
+      "windRatio": null,
+      "windBoth": null,
+      "ratios": {
+        "arc": 0.6000000000000568,
+        "esg": 0.6000000000000568,
+        "both": 0.6000000000000568
+      },
+      "stunned": 0,
+      "baseSpeed": 12,
+      "speed0": 12
+    },
+    "endless-friendly": {
+      "player": {
+        "hp": 0,
+        "sh": 9
+      },
+      "squad": [
+        {
+          "dHp": 0,
+          "dSh": 0,
+          "stun": 0,
+          "down": false
+        },
+        {
+          "dHp": 0,
+          "dSh": 0,
+          "stun": 0,
+          "down": false
+        },
+        {
+          "dHp": 0,
+          "dSh": 0,
+          "stun": 0,
+          "down": false
+        }
+      ]
+    },
+    "endless-real-throw": {
+      "grenadesAfterThrow": 2,
+      "inFlight": 0,
+      "stunnedOrHurt": [
+        {
+          "hp": 455.0160000001779,
+          "stun": 0.6166666666666666
+        },
+        {
+          "hp": 342.86688000010327,
+          "stun": 0.6166666666666666
+        }
+      ]
+    },
+    "endless-death-cleanup": {
+      "pre": {
+        "slow": 2,
+        "stun": 0.65,
+        "resist": 0.9
+      },
+      "after": {
+        "slow": 0,
+        "resist": 0
+      }
+    },
+    "endless-continue-state": {
+      "stunned": true,
+      "saved": true
+    }
+  },
+  "passed": true
+}

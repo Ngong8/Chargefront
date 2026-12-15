@@ -1,0 +1,142 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "r3r-transition-audio",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "afc4fc49ab79cceb478ed97350591d402c65c2204878a6977cc5d5955bdfb13b",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "natural-transition",
+      "pass": true
+    },
+    {
+      "key": "armed-runner-at-completion",
+      "pass": true
+    },
+    {
+      "key": "legit-campaign-runner",
+      "pass": true
+    },
+    {
+      "key": "legit-endless-runner",
+      "pass": true
+    },
+    {
+      "key": "reentry-paths",
+      "pass": true
+    }
+  ],
+  "data": {
+    "m2-to-m3": {
+      "events": [
+        {
+          "t": 1518.7000000029802,
+          "k": "file:accessOk",
+          "vol": 0.8,
+          "spatial": false,
+          "d": null,
+          "mission": "sample_zero",
+          "phase": "M3_ENTER_LAB"
+        },
+        {
+          "t": 1592.8999999985099,
+          "k": "--- transition done ---"
+        }
+      ],
+      "mission": "sample_zero",
+      "phase": "M3_ENTER_LAB",
+      "player": [
+        382,
+        650
+      ],
+      "runners": [],
+      "enemies": [
+        {
+          "type": "drone",
+          "x": 358,
+          "y": 699,
+          "d": 55,
+          "armed": false
+        },
+        {
+          "type": "drone",
+          "x": 356,
+          "y": 723,
+          "d": 78,
+          "armed": false
+        },
+        {
+          "type": "drone",
+          "x": 333,
+          "y": 730,
+          "d": 94,
+          "armed": false
+        },
+        {
+          "type": "drone",
+          "x": 355,
+          "y": 724,
+          "d": 79,
+          "armed": false
+        }
+      ]
+    },
+    "natural-transition": {
+      "runnerBeepsInWindow": 0,
+      "runnerBeeps": [],
+      "mission": "sample_zero"
+    },
+    "armed-runner-at-completion": {
+      "armedBefore": [
+        {
+          "armed": true,
+          "beeps": 2
+        }
+      ],
+      "tMark": 1586.2999999970198,
+      "afterTransition": []
+    },
+    "legit-campaign-runner": {
+      "beeps": [
+        0.7
+      ],
+      "explode": 1,
+      "dead": true
+    },
+    "legit-endless-runner": {
+      "beeps": [
+        0.7
+      ],
+      "explode": 1,
+      "dead": true
+    },
+    "reentry-paths": {
+      "reentry": [
+        {
+          "how": "mission_select",
+          "mission": "sample_zero",
+          "beeps": 0,
+          "runnerD": -1
+        },
+        {
+          "how": "retry-immediate",
+          "mission": "sample_zero",
+          "beeps": 0,
+          "runnerD": -1
+        },
+        {
+          "how": "continue",
+          "mission": "sample_zero",
+          "beeps": 0,
+          "runnerD": -1
+        }
+      ]
+    }
+  },
+  "passed": true
+}

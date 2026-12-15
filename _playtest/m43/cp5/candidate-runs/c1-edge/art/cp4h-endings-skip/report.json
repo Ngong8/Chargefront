@@ -1,0 +1,881 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "h-ending-emergency",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "897f08a09892d1c70de038cbc392a5fe01b59573e2b5d83e2f82acc4ee268a8f",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "emergency-crater_world",
+      "pass": true
+    },
+    {
+      "key": "emergency-crater_activation",
+      "pass": true
+    },
+    {
+      "key": "emergency-crater_isolation",
+      "pass": true
+    },
+    {
+      "key": "emergency-crater_cinematic",
+      "pass": true
+    },
+    {
+      "key": "emergency-crater_results",
+      "pass": true
+    },
+    {
+      "key": "emergency-crater_retry",
+      "pass": true
+    }
+  ],
+  "data": {
+    "clips": [
+      {
+        "key": "emergency-crater",
+        "start": 16.871,
+        "end": 22.897
+      }
+    ],
+    "emergency-crater_world": {
+      "eligible": true,
+      "terrainMeshes": 1,
+      "arena": "crater"
+    },
+    "emergency-crater_activation": {
+      "kind": "emergency_recovery",
+      "phase": 12,
+      "payload": {
+        "mode": "endless",
+        "success": false,
+        "recovered": true,
+        "title": "SURVIVAL DEBRIEF",
+        "identity": "ENDLESS HORDE / IMPACT CRATER",
+        "summary": "DNA OBJECTIVE ACHIEVED — COMMANDER LOST",
+        "scope": "Final run statistics",
+        "totals": {
+          "activeSeconds": 234.63333333333384,
+          "kills": 13,
+          "cartridgesCrafted": 4,
+          "medkitsCrafted": 2
+        },
+        "wave": 18,
+        "cleared": 18,
+        "stats": [
+          {
+            "id": "wave",
+            "label": "Final wave reached",
+            "value": "18"
+          },
+          {
+            "id": "cleared",
+            "label": "Waves cleared",
+            "value": "18"
+          },
+          {
+            "id": "time",
+            "label": "Survival time",
+            "value": "3:54"
+          },
+          {
+            "id": "kills",
+            "label": "Hostile eliminations",
+            "value": "13"
+          },
+          {
+            "id": "cartridges",
+            "label": "Cartridges crafted",
+            "value": "4"
+          },
+          {
+            "id": "medkits",
+            "label": "Medkits crafted",
+            "value": "2"
+          },
+          {
+            "id": "dna",
+            "label": "DNA banked",
+            "value": "150"
+          }
+        ],
+        "chapters": [],
+        "notes": [
+          "Survival time includes intermissions and excludes pauses.",
+          "Eliminations include all neutralized hostiles. Replay retains this deployment and arena with fresh supplies."
+        ],
+        "replay": true,
+        "selectMission": false
+      },
+      "info": {
+        "kind": "emergency_recovery",
+        "t": 0,
+        "duration": 9.85,
+        "paused": false,
+        "survivors": [
+          "ROOK",
+          "VEX"
+        ],
+        "commander": false,
+        "modelVisible": true,
+        "frames": 0,
+        "prepared": false,
+        "lift": 5.85,
+        "boardEnd": 5.449999999999999,
+        "pulseTime": null,
+        "suppressedCount": null
+      },
+      "before": {
+        "lights": {
+          "point": 16,
+          "spot": 4
+        },
+        "counters": {
+          "activeSeconds": 234.63333333333384,
+          "kills": 13,
+          "cartridgesCrafted": 4,
+          "medkitsCrafted": 2
+        },
+        "wave": 18,
+        "waveActive": false,
+        "milestone": 50,
+        "dna": 150,
+        "profile": "{\"version\":4,\"campaignStarted\":false,\"campaignComplete\":true,\"completionRecord\":null,\"lastMission\":\"dead_signal\",\"operation\":{\"worldSnapshot\":\"dead_signal\",\"spacecraftState\":\"INSERTION_APPROACH\",\"continuedState\":null},\"missions\":{\"dead_signal\":{\"unlocked\":true,\"completed\":false,\"checkpoint\":\"lz_deployment\",\"bestOptional\":0},\"power_through\":{\"unlocked\":false,\"completed\":false,\"checkpoint\":\"facility_staging\",\"bestOptional\":0},\"sample_zero\":{\"unlocked\":false,\"completed\":false,\"checkpoint\":\"lab_command\",\"bestOptional\":0},\"break_contact\":{\"unlocked\":false,\"completed\":true,\"checkpoint\":\"containment_escape\",\"bestOptional\":0}}}"
+      }
+    },
+    "emergency-crater_isolation": {
+      "kills": 0,
+      "samePayload": true,
+      "success": false,
+      "dead": true
+    },
+    "emergency-crater_cinematic": [
+      {
+        "lights": {
+          "point": 16,
+          "spot": 4
+        },
+        "programs": 31,
+        "info": {
+          "kind": "emergency_recovery",
+          "t": 1.0793999999985098,
+          "duration": 9.85,
+          "paused": false,
+          "survivors": [
+            "ROOK",
+            "VEX"
+          ],
+          "commander": false,
+          "modelVisible": true,
+          "frames": 59,
+          "prepared": true,
+          "lift": 5.85,
+          "boardEnd": 5.449999999999999,
+          "pulseTime": null,
+          "suppressedCount": null
+        },
+        "phase": "DEAD",
+        "camera": [
+          373.5881819358084,
+          387.57380339713063,
+          15
+        ],
+        "quaternion": [
+          0.5127630849651568,
+          -0.19436683881380795,
+          -0.13993229512457786,
+          0.8244479992381026
+        ],
+        "counters": {
+          "activeSeconds": 234.63333333333384,
+          "kills": 13,
+          "cartridgesCrafted": 4,
+          "medkitsCrafted": 2
+        },
+        "payload": {
+          "mode": "endless",
+          "success": false,
+          "recovered": true,
+          "title": "SURVIVAL DEBRIEF",
+          "identity": "ENDLESS HORDE / IMPACT CRATER",
+          "summary": "DNA OBJECTIVE ACHIEVED — COMMANDER LOST",
+          "scope": "Final run statistics",
+          "totals": {
+            "activeSeconds": 234.63333333333384,
+            "kills": 13,
+            "cartridgesCrafted": 4,
+            "medkitsCrafted": 2
+          },
+          "wave": 18,
+          "cleared": 18,
+          "stats": [
+            {
+              "id": "wave",
+              "label": "Final wave reached",
+              "value": "18"
+            },
+            {
+              "id": "cleared",
+              "label": "Waves cleared",
+              "value": "18"
+            },
+            {
+              "id": "time",
+              "label": "Survival time",
+              "value": "3:54"
+            },
+            {
+              "id": "kills",
+              "label": "Hostile eliminations",
+              "value": "13"
+            },
+            {
+              "id": "cartridges",
+              "label": "Cartridges crafted",
+              "value": "4"
+            },
+            {
+              "id": "medkits",
+              "label": "Medkits crafted",
+              "value": "2"
+            },
+            {
+              "id": "dna",
+              "label": "DNA banked",
+              "value": "150"
+            }
+          ],
+          "chapters": [],
+          "notes": [
+            "Survival time includes intermissions and excludes pauses.",
+            "Eliminations include all neutralized hostiles. Replay retains this deployment and arena with fresh supplies."
+          ],
+          "replay": true,
+          "selectMission": false
+        },
+        "revealed": false,
+        "paused": true,
+        "viewmodel": false,
+        "profile": {
+          "version": 4,
+          "campaignStarted": false,
+          "campaignComplete": true,
+          "completionRecord": null,
+          "lastMission": "dead_signal",
+          "operation": {
+            "worldSnapshot": "dead_signal",
+            "spacecraftState": "INSERTION_APPROACH",
+            "continuedState": null
+          },
+          "missions": {
+            "dead_signal": {
+              "unlocked": true,
+              "completed": false,
+              "checkpoint": "lz_deployment",
+              "bestOptional": 0
+            },
+            "power_through": {
+              "unlocked": false,
+              "completed": false,
+              "checkpoint": "facility_staging",
+              "bestOptional": 0
+            },
+            "sample_zero": {
+              "unlocked": false,
+              "completed": false,
+              "checkpoint": "lab_command",
+              "bestOptional": 0
+            },
+            "break_contact": {
+              "unlocked": false,
+              "completed": true,
+              "checkpoint": "containment_escape",
+              "bestOptional": 0
+            }
+          }
+        },
+        "endlessSave": null
+      },
+      {
+        "lights": {
+          "point": 16,
+          "spot": 4
+        },
+        "programs": 31,
+        "info": {
+          "kind": "emergency_recovery",
+          "t": 2.0078999999985103,
+          "duration": 9.85,
+          "paused": false,
+          "survivors": [
+            "ROOK",
+            "VEX"
+          ],
+          "commander": false,
+          "modelVisible": true,
+          "frames": 111,
+          "prepared": true,
+          "lift": 5.85,
+          "boardEnd": 5.449999999999999,
+          "pulseTime": null,
+          "suppressedCount": null
+        },
+        "phase": "DEAD",
+        "camera": [
+          352,
+          377,
+          10.522749257622852
+        ],
+        "quaternion": [
+          0.5872681816612831,
+          -0.18417653113785282,
+          -0.2358525057854675,
+          0.7520430065501531
+        ],
+        "counters": {
+          "activeSeconds": 234.63333333333384,
+          "kills": 13,
+          "cartridgesCrafted": 4,
+          "medkitsCrafted": 2
+        },
+        "payload": {
+          "mode": "endless",
+          "success": false,
+          "recovered": true,
+          "title": "SURVIVAL DEBRIEF",
+          "identity": "ENDLESS HORDE / IMPACT CRATER",
+          "summary": "DNA OBJECTIVE ACHIEVED — COMMANDER LOST",
+          "scope": "Final run statistics",
+          "totals": {
+            "activeSeconds": 234.63333333333384,
+            "kills": 13,
+            "cartridgesCrafted": 4,
+            "medkitsCrafted": 2
+          },
+          "wave": 18,
+          "cleared": 18,
+          "stats": [
+            {
+              "id": "wave",
+              "label": "Final wave reached",
+              "value": "18"
+            },
+            {
+              "id": "cleared",
+              "label": "Waves cleared",
+              "value": "18"
+            },
+            {
+              "id": "time",
+              "label": "Survival time",
+              "value": "3:54"
+            },
+            {
+              "id": "kills",
+              "label": "Hostile eliminations",
+              "value": "13"
+            },
+            {
+              "id": "cartridges",
+              "label": "Cartridges crafted",
+              "value": "4"
+            },
+            {
+              "id": "medkits",
+              "label": "Medkits crafted",
+              "value": "2"
+            },
+            {
+              "id": "dna",
+              "label": "DNA banked",
+              "value": "150"
+            }
+          ],
+          "chapters": [],
+          "notes": [
+            "Survival time includes intermissions and excludes pauses.",
+            "Eliminations include all neutralized hostiles. Replay retains this deployment and arena with fresh supplies."
+          ],
+          "replay": true,
+          "selectMission": false
+        },
+        "revealed": false,
+        "paused": true,
+        "viewmodel": false,
+        "profile": {
+          "version": 4,
+          "campaignStarted": false,
+          "campaignComplete": true,
+          "completionRecord": null,
+          "lastMission": "dead_signal",
+          "operation": {
+            "worldSnapshot": "dead_signal",
+            "spacecraftState": "INSERTION_APPROACH",
+            "continuedState": null
+          },
+          "missions": {
+            "dead_signal": {
+              "unlocked": true,
+              "completed": false,
+              "checkpoint": "lz_deployment",
+              "bestOptional": 0
+            },
+            "power_through": {
+              "unlocked": false,
+              "completed": false,
+              "checkpoint": "facility_staging",
+              "bestOptional": 0
+            },
+            "sample_zero": {
+              "unlocked": false,
+              "completed": false,
+              "checkpoint": "lab_command",
+              "bestOptional": 0
+            },
+            "break_contact": {
+              "unlocked": false,
+              "completed": true,
+              "checkpoint": "containment_escape",
+              "bestOptional": 0
+            }
+          }
+        },
+        "endlessSave": null
+      },
+      {
+        "lights": {
+          "point": 16,
+          "spot": 4
+        },
+        "programs": 31,
+        "info": {
+          "kind": "emergency_recovery",
+          "t": 3.402499999999999,
+          "duration": 9.85,
+          "paused": false,
+          "survivors": [
+            "ROOK",
+            "VEX"
+          ],
+          "commander": false,
+          "modelVisible": true,
+          "frames": 189,
+          "prepared": true,
+          "lift": 5.85,
+          "boardEnd": 5.449999999999999,
+          "pulseTime": 2.45479999999702,
+          "suppressedCount": 1
+        },
+        "phase": "DEAD",
+        "camera": [
+          352,
+          377,
+          10.522749257622852
+        ],
+        "quaternion": [
+          0.5872681816612831,
+          -0.18417653113785282,
+          -0.2358525057854675,
+          0.7520430065501531
+        ],
+        "counters": {
+          "activeSeconds": 234.63333333333384,
+          "kills": 13,
+          "cartridgesCrafted": 4,
+          "medkitsCrafted": 2
+        },
+        "payload": {
+          "mode": "endless",
+          "success": false,
+          "recovered": true,
+          "title": "SURVIVAL DEBRIEF",
+          "identity": "ENDLESS HORDE / IMPACT CRATER",
+          "summary": "DNA OBJECTIVE ACHIEVED — COMMANDER LOST",
+          "scope": "Final run statistics",
+          "totals": {
+            "activeSeconds": 234.63333333333384,
+            "kills": 13,
+            "cartridgesCrafted": 4,
+            "medkitsCrafted": 2
+          },
+          "wave": 18,
+          "cleared": 18,
+          "stats": [
+            {
+              "id": "wave",
+              "label": "Final wave reached",
+              "value": "18"
+            },
+            {
+              "id": "cleared",
+              "label": "Waves cleared",
+              "value": "18"
+            },
+            {
+              "id": "time",
+              "label": "Survival time",
+              "value": "3:54"
+            },
+            {
+              "id": "kills",
+              "label": "Hostile eliminations",
+              "value": "13"
+            },
+            {
+              "id": "cartridges",
+              "label": "Cartridges crafted",
+              "value": "4"
+            },
+            {
+              "id": "medkits",
+              "label": "Medkits crafted",
+              "value": "2"
+            },
+            {
+              "id": "dna",
+              "label": "DNA banked",
+              "value": "150"
+            }
+          ],
+          "chapters": [],
+          "notes": [
+            "Survival time includes intermissions and excludes pauses.",
+            "Eliminations include all neutralized hostiles. Replay retains this deployment and arena with fresh supplies."
+          ],
+          "replay": true,
+          "selectMission": false
+        },
+        "revealed": false,
+        "paused": true,
+        "viewmodel": false,
+        "profile": {
+          "version": 4,
+          "campaignStarted": false,
+          "campaignComplete": true,
+          "completionRecord": null,
+          "lastMission": "dead_signal",
+          "operation": {
+            "worldSnapshot": "dead_signal",
+            "spacecraftState": "INSERTION_APPROACH",
+            "continuedState": null
+          },
+          "missions": {
+            "dead_signal": {
+              "unlocked": true,
+              "completed": false,
+              "checkpoint": "lz_deployment",
+              "bestOptional": 0
+            },
+            "power_through": {
+              "unlocked": false,
+              "completed": false,
+              "checkpoint": "facility_staging",
+              "bestOptional": 0
+            },
+            "sample_zero": {
+              "unlocked": false,
+              "completed": false,
+              "checkpoint": "lab_command",
+              "bestOptional": 0
+            },
+            "break_contact": {
+              "unlocked": false,
+              "completed": true,
+              "checkpoint": "containment_escape",
+              "bestOptional": 0
+            }
+          }
+        },
+        "endlessSave": null
+      },
+      {
+        "lights": {
+          "point": 16,
+          "spot": 4
+        },
+        "programs": 31,
+        "info": {
+          "kind": "emergency_recovery",
+          "t": 4.33339999999851,
+          "duration": 9.85,
+          "paused": false,
+          "survivors": [
+            "ROOK",
+            "VEX"
+          ],
+          "commander": false,
+          "modelVisible": true,
+          "frames": 241,
+          "prepared": true,
+          "lift": 5.85,
+          "boardEnd": 5.449999999999999,
+          "pulseTime": 2.45479999999702,
+          "suppressedCount": 1
+        },
+        "phase": "DEAD",
+        "camera": [
+          352,
+          377,
+          10.522749257622852
+        ],
+        "quaternion": [
+          0.5872681816612831,
+          -0.18417653113785282,
+          -0.2358525057854675,
+          0.7520430065501531
+        ],
+        "counters": {
+          "activeSeconds": 234.63333333333384,
+          "kills": 13,
+          "cartridgesCrafted": 4,
+          "medkitsCrafted": 2
+        },
+        "payload": {
+          "mode": "endless",
+          "success": false,
+          "recovered": true,
+          "title": "SURVIVAL DEBRIEF",
+          "identity": "ENDLESS HORDE / IMPACT CRATER",
+          "summary": "DNA OBJECTIVE ACHIEVED — COMMANDER LOST",
+          "scope": "Final run statistics",
+          "totals": {
+            "activeSeconds": 234.63333333333384,
+            "kills": 13,
+            "cartridgesCrafted": 4,
+            "medkitsCrafted": 2
+          },
+          "wave": 18,
+          "cleared": 18,
+          "stats": [
+            {
+              "id": "wave",
+              "label": "Final wave reached",
+              "value": "18"
+            },
+            {
+              "id": "cleared",
+              "label": "Waves cleared",
+              "value": "18"
+            },
+            {
+              "id": "time",
+              "label": "Survival time",
+              "value": "3:54"
+            },
+            {
+              "id": "kills",
+              "label": "Hostile eliminations",
+              "value": "13"
+            },
+            {
+              "id": "cartridges",
+              "label": "Cartridges crafted",
+              "value": "4"
+            },
+            {
+              "id": "medkits",
+              "label": "Medkits crafted",
+              "value": "2"
+            },
+            {
+              "id": "dna",
+              "label": "DNA banked",
+              "value": "150"
+            }
+          ],
+          "chapters": [],
+          "notes": [
+            "Survival time includes intermissions and excludes pauses.",
+            "Eliminations include all neutralized hostiles. Replay retains this deployment and arena with fresh supplies."
+          ],
+          "replay": true,
+          "selectMission": false
+        },
+        "revealed": false,
+        "paused": true,
+        "viewmodel": false,
+        "profile": {
+          "version": 4,
+          "campaignStarted": false,
+          "campaignComplete": true,
+          "completionRecord": null,
+          "lastMission": "dead_signal",
+          "operation": {
+            "worldSnapshot": "dead_signal",
+            "spacecraftState": "INSERTION_APPROACH",
+            "continuedState": null
+          },
+          "missions": {
+            "dead_signal": {
+              "unlocked": true,
+              "completed": false,
+              "checkpoint": "lz_deployment",
+              "bestOptional": 0
+            },
+            "power_through": {
+              "unlocked": false,
+              "completed": false,
+              "checkpoint": "facility_staging",
+              "bestOptional": 0
+            },
+            "sample_zero": {
+              "unlocked": false,
+              "completed": false,
+              "checkpoint": "lab_command",
+              "bestOptional": 0
+            },
+            "break_contact": {
+              "unlocked": false,
+              "completed": true,
+              "checkpoint": "containment_escape",
+              "bestOptional": 0
+            }
+          }
+        },
+        "endlessSave": null
+      }
+    ],
+    "emergency-crater_results": {
+      "lights": {
+        "point": 16,
+        "spot": 4
+      },
+      "programs": 31,
+      "info": null,
+      "phase": "DEAD",
+      "camera": [
+        352,
+        377,
+        10.522749257622852
+      ],
+      "quaternion": [
+        0.5872681816612831,
+        -0.18417653113785282,
+        -0.2358525057854675,
+        0.7520430065501531
+      ],
+      "counters": {
+        "activeSeconds": 234.63333333333384,
+        "kills": 13,
+        "cartridgesCrafted": 4,
+        "medkitsCrafted": 2
+      },
+      "payload": {
+        "mode": "endless",
+        "success": false,
+        "recovered": true,
+        "title": "SURVIVAL DEBRIEF",
+        "identity": "ENDLESS HORDE / IMPACT CRATER",
+        "summary": "DNA OBJECTIVE ACHIEVED — COMMANDER LOST",
+        "scope": "Final run statistics",
+        "totals": {
+          "activeSeconds": 234.63333333333384,
+          "kills": 13,
+          "cartridgesCrafted": 4,
+          "medkitsCrafted": 2
+        },
+        "wave": 18,
+        "cleared": 18,
+        "stats": [
+          {
+            "id": "wave",
+            "label": "Final wave reached",
+            "value": "18"
+          },
+          {
+            "id": "cleared",
+            "label": "Waves cleared",
+            "value": "18"
+          },
+          {
+            "id": "time",
+            "label": "Survival time",
+            "value": "3:54"
+          },
+          {
+            "id": "kills",
+            "label": "Hostile eliminations",
+            "value": "13"
+          },
+          {
+            "id": "cartridges",
+            "label": "Cartridges crafted",
+            "value": "4"
+          },
+          {
+            "id": "medkits",
+            "label": "Medkits crafted",
+            "value": "2"
+          },
+          {
+            "id": "dna",
+            "label": "DNA banked",
+            "value": "150"
+          }
+        ],
+        "chapters": [],
+        "notes": [
+          "Survival time includes intermissions and excludes pauses.",
+          "Eliminations include all neutralized hostiles. Replay retains this deployment and arena with fresh supplies."
+        ],
+        "replay": true,
+        "selectMission": false
+      },
+      "revealed": true,
+      "paused": true,
+      "viewmodel": false,
+      "profile": {
+        "version": 4,
+        "campaignStarted": false,
+        "campaignComplete": true,
+        "completionRecord": null,
+        "lastMission": "dead_signal",
+        "operation": {
+          "worldSnapshot": "dead_signal",
+          "spacecraftState": "INSERTION_APPROACH",
+          "continuedState": null
+        },
+        "missions": {
+          "dead_signal": {
+            "unlocked": true,
+            "completed": false,
+            "checkpoint": "lz_deployment",
+            "bestOptional": 0
+          },
+          "power_through": {
+            "unlocked": false,
+            "completed": false,
+            "checkpoint": "facility_staging",
+            "bestOptional": 0
+          },
+          "sample_zero": {
+            "unlocked": false,
+            "completed": false,
+            "checkpoint": "lab_command",
+            "bestOptional": 0
+          },
+          "break_contact": {
+            "unlocked": false,
+            "completed": true,
+            "checkpoint": "containment_escape",
+            "bestOptional": 0
+          }
+        }
+      },
+      "endlessSave": null
+    },
+    "emergency-crater_retry": {
+      "ending": null,
+      "result": null,
+      "phase": "ENDLESS",
+      "dead": false
+    },
+    "clipEnd": 22.898
+  },
+  "passed": true
+}

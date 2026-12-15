@@ -1,0 +1,25 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "h-results-flow",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "afc4fc49ab79cceb478ed97350591d402c65c2204878a6977cc5d5955bdfb13b",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "existing_results_flow",
+      "pass": true
+    }
+  ],
+  "data": {
+    "existing_results_flow": {
+      "status": 0,
+      "log": "RESULTS edge M3-to-M4 seamless M4_BREAK_CONTACT\nRESULTS edge Campaign failure DEAD\nRESULTS edge Fresh retry retains completed chapters DEPLOY\nRESULTS edge Fresh Campaign complete DONE\nRESULTS edge Standalone M4 complete DONE\nRESULTS edge Mission Select M3-to-M4 complete DONE\nRESULTS edge Endless resumed Game Over DEAD\nRESULTS edge Endless successful extraction DONE\nRESULTS edge Valid Campaign Continue M4_BREAK_CONTACT\nRESULTS edge Resumed Campaign complete DONE\nRESULTS edge Legacy partial history DONE\nPASS results-flow edge {\"states\":11,\"layouts\":15,\"fullTotals\":{\"activeSeconds\":1110,\"kills\":44,\"cartridgesCrafted\":14,\"medkitsCrafted\":10}}\n"
+    }
+  },
+  "passed": true
+}

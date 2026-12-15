@@ -1,0 +1,15 @@
+M3_SECTORS edge after {"late":21,"first":{"t":6.649999999999982,"minPair":9.360555539069281,"fromVial":[6.3,8,6.6],"side":[-3.9,5.8,5.4],"slotCount":3,"slotMinPair":9.219544457292887,"slotSide":[-4.5,4.8,4.5],"slotVial":[6.1,7.1,6.1],"modes":"DEFEND_OBJECTIVE,DEFEND_OBJECTIVE,DEFEND_OBJECTIVE"},"mid":{"t":16.583333333333673,"minPair":8.077747210701808,"fromVial":[6.3,6.1,6.6],"side":[-3.9,4.4,5.4],"slotCount":3,"slotMinPair":9.219544457292887,"slotSide":[-4.5,4.8,4.5],"slotVial":[6.1,7.1,6.1],"modes":"DEFEND_OBJECTIVE,DEFEND_OBJECTIVE,DEFEND_OBJECTIVE"},"last":{"t":26.6833333333331,"minPair":8.077747210701808,"fromVial":[6.3,6.1,6.6],"side":[-3.9,4.4,5.4],"slotCount":3,"slotMinPair":9.219544457292887,"slotSide":[
+CHECK PASS m3_sectors
+M3_ACTUAL_POSITIONS edge after {"mid":{"t":16.583333333333673,"minPair":8.077747210701808,"fromVial":[6.3,6.1,6.6],"side":[-3.9,4.4,5.4],"slotCount":3,"slotMinPair":9.219544457292887,"slotSide":[-4.5,4.8,4.5],"slotVial":[6.1,7.1,6.1],"modes":"DEFEND_OBJECTIVE,DEFEND_OBJECTIVE,DEFEND_OBJECTIVE"},"worst":{"t":8.616666666666674,"minPair":7.605918747922569,"fromVial":[6.3,5.5,6.6],"side":[-3.9,4.1,5.4],"slotCount":3,"slotMinPair":9.219544457292887,"slotSide":[-4.5,4.8,4.5],"slotVial":[6.1,7.1,6.1],"modes":"DEFEND_OBJECTIVE,DEFEND_OBJECTIVE,DEFEND_OBJECTIVE"},"tail":[{"t":24.666666666666547,"minPair":8.077747210701808,"fromVial":[6.3,6.1,6.6],"side":[-3.9,4.4,5.4],"slotCount":3,"slotMinPair":9.219544457292887,"slotSide":[-4.5,
+CHECK PASS m3_actual_positions
+HOLD_PRIORITY edge after {"cmd":[{"fs":[353.7061222630078,774.0448973547751],"hold":[353.7061222630078,774.0448973547751]},{"fs":[359.3866323651536,767.918828057671],"hold":[359.3866323651536,767.918828057671]},{"fs":[366.3390306502587,772.0676657117874],"hold":[366.3390306502587,772.0676657117874]}]}
+CHECK PASS hold_priority
+SPREAD_STILL_SECTORS edge after {"slots":[{"x":354,"y":775},{"x":359,"y":767},{"x":366,"y":773}],"cmd":"spread"}
+CHECK PASS spread_still_sectors
+BLOCKED_SECTOR_RECOVERS edge after {"before":{"x":354,"y":775},"after":{"slot":{"x":354,"y":775},"pos":[353.7061222630078,774.0448973547751]}}
+CHECK PASS blocked_sector_recovers
+ABILITY_VFX edge after {"base":{"live":[],"halos":0,"free":{"ring":1,"dome":0,"beam":1,"plus":0,"arc":0},"sceneKids":419,"fxInScene":0},"rook":true,"afterRook":{"live":["ring","dome"],"halos":1,"free":{"ring":0,"dome":0,"beam":1,"plus":0,"arc":0},"sceneKids":430,"fxInScene":3},"vex":true,"afterVex":{"live":["dome","ring","plus","plus","plus","plus"],"halos":1,"free":{"ring":1,"dome":0,"beam":1,"plus":0,"arc":0},"sceneKids":449,"fxInScene":7},"kade":true,"afterKade":{"live":["ring","plus","plus","plus","plus","beam","ring"],"halos":1,"free":{"ring":0,"dome":1,"beam":0,"plus":0,"arc":0},"sceneKids":440,"fxInScene":8},"surge":{"ok":true,"cdBefore":0},"afterSurge":{"live":["plus","plus","plus","plus","ring","ring","ri
+CHECK PASS ability_vfx
+ABILITY_VFX_CLEANUP edge after {"live":[],"halos":0,"free":{"ring":4,"dome":1,"beam":1,"plus":4,"arc":6},"sceneKids":429,"fxInScene":0}
+CHECK PASS ability_vfx_cleanup
+PASS CP4-D browser edge after fr3-sectors-vfx

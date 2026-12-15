@@ -1,0 +1,265 @@
+{
+  "browser": "edge",
+  "states": [
+    {
+      "label": "M3-inactive-until-optional",
+      "mission": "sample_zero",
+      "phase": "M3_OVERRIDE",
+      "turret": {
+        "active": false,
+        "reason": "inactive",
+        "scan": null,
+        "shots": 0,
+        "cooldown": 0,
+        "target": null,
+        "muzzle": [
+          0,
+          0,
+          0
+        ],
+        "lastShot": null
+      },
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": false,
+        "securityTurret": false,
+        "emergency": false,
+        "dnaSecured": false,
+        "sampleOperationStarted": false,
+        "containmentSynchronized": false,
+        "extractionRouteActive": false,
+        "extractionBeaconActive": false,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_LOCKED",
+        "labGarrisonSpawned": true
+      },
+      "chapters": [
+        {
+          "missionId": "dead_signal",
+          "mainCompleted": 8,
+          "optionalCount": 0,
+          "activeSeconds": 0,
+          "kills": 0,
+          "cartridgesCrafted": 0,
+          "medkitsCrafted": 0
+        },
+        {
+          "missionId": "power_through",
+          "kills": 0,
+          "activeSeconds": 0,
+          "cartridgesCrafted": 0,
+          "medkitsCrafted": 0,
+          "mainCompleted": 6,
+          "optionalCount": 0
+        }
+      ],
+      "combat": {
+        "version": 3,
+        "activeId": "rifle",
+        "cartridges": 4,
+        "weapons": {
+          "rifle": {
+            "mag": 50
+          },
+          "scatter": {
+            "mag": 20
+          }
+        }
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": false,
+          "openT": 0,
+          "disabled": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 0,
+          "disabled": false
+        },
+        {
+          "id": "lab_access",
+          "locked": false,
+          "openT": 0,
+          "disabled": false
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "openT": 0,
+          "disabled": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false
+        }
+      ],
+      "geometry": {
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32
+      }
+    },
+    {
+      "label": "native-E-activation-before-emergency",
+      "mission": "sample_zero",
+      "phase": "M3_OVERRIDE",
+      "turret": {
+        "active": true,
+        "reason": "fired",
+        "scan": {
+          "inRange": 1,
+          "outOfRange": 0,
+          "occluded": 0
+        },
+        "shots": 2,
+        "cooldown": 1.1,
+        "target": "drone",
+        "muzzle": [
+          354.11783765107805,
+          759.8828103625874,
+          1.7616616356315429
+        ],
+        "lastShot": {
+          "shot": 2,
+          "time": 4.85,
+          "target": "drone",
+          "rawDamage": 14,
+          "hpBefore": 948.2,
+          "hpAfter": 929.3000000000001,
+          "shieldBefore": 0,
+          "shieldAfter": 0,
+          "markedBefore": 0.28333333333333255,
+          "from": [
+            354.11783765107805,
+            759.8828103625874,
+            1.7616616356315429
+          ],
+          "to": [
+            350,
+            750,
+            4.1256342096470355
+          ],
+          "beam": true
+        }
+      },
+      "world": {
+        "localPower": true,
+        "maintenanceBatteryInstalled": true,
+        "relaysOnline": true,
+        "betaSurvey": false,
+        "shortcutOpen": true,
+        "labAccess": true,
+        "labOverride": false,
+        "securityTurret": true,
+        "emergency": false,
+        "dnaSecured": false,
+        "sampleOperationStarted": false,
+        "containmentSynchronized": false,
+        "extractionRouteActive": false,
+        "extractionBeaconActive": false,
+        "extractionInfestationStarted": false,
+        "extractionInfestationCleared": false,
+        "containmentIntact": true,
+        "spacecraftState": "LANDED_LOCKED",
+        "labGarrisonSpawned": true
+      },
+      "chapters": [
+        {
+          "missionId": "dead_signal",
+          "mainCompleted": 8,
+          "optionalCount": 0,
+          "activeSeconds": 0,
+          "kills": 0,
+          "cartridgesCrafted": 0,
+          "medkitsCrafted": 0
+        },
+        {
+          "missionId": "power_through",
+          "kills": 0,
+          "activeSeconds": 0,
+          "cartridgesCrafted": 0,
+          "medkitsCrafted": 0,
+          "mainCompleted": 6,
+          "optionalCount": 0
+        }
+      ],
+      "combat": {
+        "version": 3,
+        "activeId": "rifle",
+        "cartridges": 4,
+        "weapons": {
+          "rifle": {
+            "mag": 50
+          },
+          "scatter": {
+            "mag": 20
+          }
+        }
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": false,
+          "openT": 0,
+          "disabled": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 0,
+          "disabled": false
+        },
+        {
+          "id": "lab_access",
+          "locked": false,
+          "openT": 0,
+          "disabled": false
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "openT": 0,
+          "disabled": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false
+        }
+      ],
+      "geometry": {
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32
+      }
+    }
+  ],
+  "errors": []
+}

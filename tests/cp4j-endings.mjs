@@ -28,6 +28,9 @@ window.__iStart=path=>{
    e.z=terrainHeight(e.pos.x,e.pos.y)+(type==='drone'?3.2:0);e.syncMesh();
   }
  }
+ // CP5 OA-02: count emergency pulse cues once per ending (sampleOnline is the pulse sound).
+ if(!window.__iSfxWrapped){window.__iSfxWrapped=true;const sfx=playFileSfx;playFileSfx=(...args)=>{if(endingTransition&&args[0]==='sampleOnline')window.__iPulseCues=(window.__iPulseCues||0)+1;return sfx(...args);};}
+ window.__iPulseCues=0;
  const renderer=threeJS.renderer,fn=renderer.render.bind(renderer);
  renderer.render=(...args)=>{const now=performance.now(),T=endingTransition;
   try{return fn(...args)}finally{if(T)__iFrames.push({t:T.t,ms:performance.now()-now,wall:now,position:T.model?.position.toArray(),visible:T.model?.visible,
@@ -35,7 +38,8 @@ window.__iStart=path=>{
    stunned:[__endingTest.enemy.stunT,__iExtra.stunT],count:T.suppressedCount,fade:T.crossfading?Number(document.getElementById('campaign-result-screen').style.opacity):0,
    programCount:renderer.info.programs.length,hud:viewModel.visible,
    actors:T.threats?.map(a=>({id:a.enemy.tacticalId,visual:a.mesh.position.toArray(),logical:[a.enemy.pos.x,a.enemy.pos.y],tilt:a.detail.rotation.x})),
-   projectiles:enemyShots.length});}};
+   projectiles:enemyShots.length,pulseTime:T.pulseTime??null,lift:T.lift??null,boardEnd:T.boardEnd??null,duration:T.duration,
+   crew:T.actors.map(a=>[a.mesh.position.x,a.mesh.position.y,a.mesh.visible]),pulseCues:window.__iPulseCues});}};
  const begin=performance.now(),out=__triggerEnding(path);
  return {...out,sameModel:mode!=='endless'||endingTransition?.model===window.__jShip,ms:performance.now()-begin,near:endingTransition?.model?Math.hypot(endingTransition.x-player.pos.x,endingTransition.y-player.pos.y):null};
 };`});
@@ -75,17 +79,36 @@ try{
    if(before||!cinematic)return;
    assert(rows[0].visible);assert.equal(rows[0].gear[0],0);
    assert(rows.some(r=>r.boarders===(wipe?0:success?3:2)));
+   // CP5 OA-02 storyboard (R09-D27-R1, D43-D48): the shot is established before boarding starts,
+   // every real boarder walks in visibly, lift-off waits for the last boarder.
+   const crewCount=wipe?0:success?3:2,cameraAt=2.0,base=rows[0].position[2],moved=(r,i)=>Math.hypot(r.crew[i][0]-rows[0].crew[i][0],r.crew[i][1]-rows[0].crew[i][1]);
+   assert.equal(rows[0].crew.length,crewCount);assert.equal(rows[0].boarders,crewCount);
+   if(crewCount){
+    assert(rows[0].duration>7.2,'extended cinematic');
+    const settled=rows.filter(r=>r.t<=cameraAt);assert(settled.length>2);
+    assert(settled.every(r=>r.crew.every((c,i)=>moved(r,i)<.3)),'no boarding movement before the camera is established');
+    for(let i=0;i<crewCount;i++)assert(rows.some(r=>r.crew[i][2]&&moved(r,i)>4),'boarder '+i+' visibly approaches');
+    const aboard=rows.find(r=>r.boarders===0);assert(aboard&&aboard.t<=rows[0].lift+.05,'boarding completes before lift-off');
+    assert(rows.filter(r=>r.t<rows[0].lift).every(r=>r.position[2]===base),'no takeoff before boarding completes');
+   }
    if(path.startsWith('emergency')){
     const pulse=rows.find(r=>r.count>=2);
-    assert(pulse&&pulse.boarders===0&&pulse.stunned.every(t=>t>=7));
+    // R09-D27-R1 replaces the old "pulse after everyone is aboard" (boarders===0) expectation.
+    assert(pulse&&pulse.stunned.every(t=>t>=7));
+    assert(pulse.pulseTime>=cameraAt,'pulse after the camera is established');
+    assert.equal(pulse.boarders,crewCount,'pulse at the boarding approach, before anyone is aboard');
+    if(crewCount)assert(pulse.pulseTime<pulse.boardEnd,'pulse before boarding completes');
+    assert.equal(rows.at(-1).pulseCues,1,'emergency pulse cue exactly once');
+    assert(rows.every(r=>r.pulseTime==null||r.pulseTime===pulse.pulseTime));
     assert.equal(pulse.position[2],rows[0].position[2]);
-    const travelled=rows.filter(r=>r.t>1.8&&r.t<3.2);
+    const travelled=rows.filter(r=>r.t>1.8&&r.t<pulse.pulseTime+.4);
     assert(travelled.some(r=>r.actors.some((a,i)=>Math.hypot(a.visual[0]-rows[0].actors[i].visual[0],a.visual[1]-rows[0].actors[i].visual[1])>1)));
-    assert(rows.some(r=>r.t>3.3&&r.t<4.2&&r.actors.some(a=>Math.abs(a.tilt)>.12)));
+    assert(rows.some(r=>r.t>pulse.pulseTime+.1&&r.t<pulse.pulseTime+1&&r.actors.some(a=>Math.abs(a.tilt)>.12)));
     assert(rows.every(r=>r.actors.every((a,i)=>JSON.stringify(a.logical)===JSON.stringify(rows[0].actors[i].logical))));
     assert(rows.every(r=>r.projectiles===rows[0].projectiles));
    } else {
     assert(rows.every(r=>r.count==null&&r.stunned.every(t=>t===0)));
+    assert(rows.every(r=>r.pulseTime==null&&!r.pulseCues),'normal extraction has no emergency pulse');
    }
    assert(rows.some(r=>r.gear[0]>.1&&r.gear[0]<1.25&&r.position[2]>rows[0].position[2]));
    const cross=rows.filter(r=>r.fade>0&&r.fade<1);assert(cross.length>2);

@@ -1,0 +1,187 @@
+diff --git a/chargefront.html b/chargefront.html
+index 05d07e7..bd0f0e2 100644
+--- a/chargefront.html
++++ b/chargefront.html
+@@ -8307,7 +8307,8 @@ class Acid extends THREE.Group {
+         this.life = 3.0;
+         this.dmg = 10;
+         this.mat = mat(0x66ff88, { emissive: 0x33dd66, emissiveIntensity: 1.4, transparent: true, opacity: 0.9 });
+-        const ball = new THREE.Mesh(new THREE.SphereGeometry(0.22, 7, 6), this.mat);
++        this.geo = new THREE.SphereGeometry(0.22, 7, 6);   // per-instance; released in removeSelf (CP5 R14 leak fix)
++        const ball = new THREE.Mesh(this.geo, this.mat);
+         this.add(ball);
+         this.position.set(x, y, z + 0.9);
+         scene.add(this);
+@@ -8363,6 +8364,7 @@ class Acid extends THREE.Group {
+         if (i >= 0) acid.splice(i, 1);
+         scene.remove(this);
+         this.mat.dispose();
++        this.geo.dispose();
+     }
+ }
+ function spawnAcid(x, y, z, target, options) { return new Acid(x, y, z, target, options); }
+@@ -8443,10 +8445,13 @@ class EnemyShot extends THREE.Group {
+         this.gravity=style.gravity||0;
+         if(style.velocity){this.vel.fromArray(style.velocity);this.life=Math.max(3,(style.flightTime||5.5)+.5);}
+         this.mat = mat(style.color, { emissive: style.color, emissiveIntensity: 2.5, transparent: true, opacity: 0.9, depthWrite: false });
+-        const core = new THREE.Mesh(new THREE.SphereGeometry(style.size || 0.16, 8, 6), this.mat);
++        // Per-instance geometries, released in removeSelf with the material (CP5 R14 leak fix).
++        this.geos = [new THREE.SphereGeometry(style.size || 0.16, 8, 6)];
++        const core = new THREE.Mesh(this.geos[0], this.mat);
+         core.scale.set(1, 1, style.ring ? 0.55 : 2.8); this.add(core);
+         if (style.ring) {
+-            const ring = new THREE.Mesh(new THREE.TorusGeometry((style.size || 0.20) * 1.55, 0.045, 6, 12), this.mat);
++            this.geos.push(new THREE.TorusGeometry((style.size || 0.20) * 1.55, 0.045, 6, 12));
++            const ring = new THREE.Mesh(this.geos[1], this.mat);
+             ring.rotation.x = Math.PI / 2; this.add(ring);
+         }
+         this.position.set(x, y, z);
+@@ -8485,6 +8490,7 @@ class EnemyShot extends THREE.Group {
+         const i = enemyShots.indexOf(this);
+         if (i >= 0) enemyShots.splice(i, 1);
+         scene.remove(this); this.mat.dispose();
++        for (const g of this.geos) g.dispose();
+     }
+ }
+ function spawnEnemyShot(x, y, z, target, style) { return new EnemyShot(x, y, z, target, style); }
+@@ -9359,6 +9365,12 @@ class SquadMember extends LJS.ThreeJSObject {
+                 const angle = this.slot < other.slot ? -.8 : Math.PI-.8;
+                 separationX += (distance > .01 ? dx / distance : Math.cos(angle)) * strength;
+                 separationY += (distance > .01 ? dy / distance : Math.sin(angle)) * strength;
++                // CP5 C-SQ-02: someone directly ahead is passed on the right (both actors keep right),
++                // so head-on crossings slide past instead of squeezing through each other.
++                if (distance > .01 && -(dx * Math.cos(facing) + dy * Math.sin(facing)) > distance * .5) {
++                    separationX += Math.sin(facing) * strength * .8;
++                    separationY -= Math.cos(facing) * strength * .8;
++                }
+             }
+         }
+         let nx = this.pos.x + (Math.cos(facing) + separationX * 0.35) * sp * dt;
+@@ -9423,6 +9435,12 @@ class SquadMember extends LJS.ThreeJSObject {
+                 const live = this.incomingThreat();
+                 if (!live || Math.hypot(live.x - this.pos.x, live.y - this.pos.y) > ARB.evadeImminent) { this.evadeT = 0; this.evadePos = null; return false; }
+             }
++            // CP5 C-SQ-02: a sidestep that is closing on a squadmate already within 1.2 m ends early;
++            // ordinary movement (with its separation steering) takes over. Covers simultaneous dodges.
++            const ex = this.evadePos.x - this.pos.x, ey = this.evadePos.y - this.pos.y;
++            if (squadMembers.some(o => o !== this && !o.downed && Math.hypot(o.pos.x - this.pos.x, o.pos.y - this.pos.y) < 1.2 && (o.pos.x - this.pos.x) * ex + (o.pos.y - this.pos.y) * ey > 0)) {
++                this.evadeT = 0; this.evadePos = null; return false;
++            }
+             this.evadeT -= dt;
+             this.moveToward(this.evadePos, dt, 1.5, 0, true, true);
+             return true;
+@@ -9440,6 +9458,10 @@ class SquadMember extends LJS.ThreeJSObject {
+             const x = clamp(this.pos.x + Math.cos(away + turn) * distance, 2, WORLD - 2);
+             const y = clamp(this.pos.y + Math.sin(away + turn) * distance, 2, worldMaxY(x));
+             if (containmentPost && Math.hypot(x - containmentPost.x, y - containmentPost.y) > CONTAINMENT_EVADE_RADIUS) continue;
++            // CP5 C-SQ-02: never sidestep onto a squadmate (or where one is already sidestepping to).
++            const sx = x - this.pos.x, sy = y - this.pos.y, sl = sx * sx + sy * sy || 1;
++            const nearPath = (px, py) => { const k = clamp(((px - this.pos.x) * sx + (py - this.pos.y) * sy) / sl, 0, 1); return Math.hypot(this.pos.x + sx * k - px, this.pos.y + sy * k - py); };
++            if (squadMembers.some(o => o !== this && !o.downed && (Math.hypot(x - o.pos.x, y - o.pos.y) < 2 || nearPath(o.pos.x, o.pos.y) < 1.4 || (o.evadeT > 0 && o.evadePos && Math.hypot(x - o.evadePos.x, y - o.evadePos.y) < 2)))) continue;
+             if (!isInsideSolid(x, y) && squadWalkClear(this.pos, { x, y })) { found = LJS.vec2(x, y); break; }
+         }
+         if (!found) return false;
+@@ -13830,7 +13852,32 @@ function currentResultCounters() {
+    this controller owns only a paused visual scene, camera, fades and skip input. */
+ let endingRestore=null;
+ const endingCameraPosition=new THREE.Vector3(),endingLook=new THREE.Vector3(),endingPulsePoint=new THREE.Vector3();
+-const ENDING_PULSE_AT = 3.2, ENDING_CROSSFADE = 1.15;
++const ENDING_CROSSFADE = 1.15;
++/* CP5 OA-02 (R09-D27-R1, D43-D48): extraction storyboard. The transport shot is
++   established before anyone starts boarding; the real survivors then approach in
++   turn and complete boarding; the emergency-only suppression pulse fires once at
++   the boarding approach (after the shot is established, before anyone is aboard);
++   lift-off waits for the last boarder. Trial timing for owner review, not a rule. */
++const ENDING_TIMING = Object.freeze({
++    camera: 2.0,        // s: camera settles on the transport
++    pulseAt: 2.45,      // s: emergency recovery only, exactly once
++    boardStart: 2.15,   // s: first boarder leaves the staging line
++    boardStagger: 0.5,  // s between consecutive boarders
++    boardWalk: 2.8,     // s from the staging line to the hatch
++    liftAfter: 0.4,     // s after the last boarder is aboard
++    liftMin: 3.0,       // s: earliest lift-off when nobody boards
++    flight: 4.0,        // s of ascent before the debrief has fully replaced the shot
++});
++const ENDING_PULSE_AT = ENDING_TIMING.pulseAt;
++function endingSchedule(actorCount) {
++    const n = Math.max(0, actorCount | 0);
++    const boardEnd = n ? ENDING_TIMING.boardStart + (n - 1) * ENDING_TIMING.boardStagger + ENDING_TIMING.boardWalk : 0;
++    const lift = Math.max(ENDING_TIMING.liftMin, boardEnd + ENDING_TIMING.liftAfter);
++    return { boardEnd, lift, duration: lift + ENDING_TIMING.flight };
++}
++function endingBoardProgress(t, index) {
++    return smooth(clamp((t - ENDING_TIMING.boardStart - index * ENDING_TIMING.boardStagger) / ENDING_TIMING.boardWalk, 0, 1));
++}
+ function suppressEndingEnemies(T) {
+     if (!T.emergency || T.suppressed) return;
+     T.suppressed = true;
+@@ -13946,6 +13993,8 @@ function beginEndingTransition(kind) {
+     if(cinematic){
+         const live=survivors.map(m=>({mesh:m.mesh,name:m.def.name}));if(T.commander&&endingResources.commander)live.push({mesh:endingResources.commander,name:'COMMANDER'});
+         live.forEach((a,i)=>{a.index=i;a.mesh.visible=true;T.actors.push(a);});
++        const schedule=endingSchedule(T.actors.length);
++        T.boardEnd=schedule.boardEnd;T.lift=schedule.lift;T.duration=schedule.duration;
+     }
+     T.input=event=>{
+         if(!endingTransition||event.repeat)return;
+@@ -13992,27 +14041,30 @@ function renderEndingTransition() {
+     if(T.cinematic&&T.model){
+         if (T.emergency && T.t >= ENDING_PULSE_AT) suppressEndingEnemies(T);
+         if (T.emergency && step>0) animateRecoveryThreats(T,Math.min(step,.065));
+-        const flight = clamp((T.t - 3.55) / 4.8, 0, 1);
++        const flight = clamp((T.t - T.lift) / 4.8, 0, 1);
+         const launch = flight * flight;
+         T.model.position.set(T.x+(T.campaign?0:launch*15),T.y+launch*(T.campaign?26:-24),T.base+launch*(T.campaign?85:105));
+         T.model.rotation.y=-(T.emergency?.16:.08)*launch;
+-        const retraction = smooth(clamp((T.t - 3.85) / 1.55, 0, 1));
++        const retraction = smooth(clamp((T.t - T.lift - .3) / 1.55, 0, 1));
+         for (const gear of T.model.userData.landingGear || []) gear.position.y = retraction * 1.35;
++        // OA-02: stage the boarders on the camera side of the hull (fixed camera offset -16,-23)
++        // so their approach to the stern hatch is not hidden behind the nacelles.
++        if(T.side==null){const yaw=T.model.rotation.z;T.side=Math.sign(16*Math.sin(yaw)-23*Math.cos(yaw))||1;}
+         for(const a of T.actors){
+-            const board=smooth(clamp((T.t-.55-a.index*.15)/2.1,0,1));
+-            const localX=-11+board*7.8,localY=(-1.4+a.index*.85)*(1-board),yaw=T.model.rotation.z;
++            const board=endingBoardProgress(T.t,a.index);
++            const localX=-11+board*7.8,localY=T.side*(2.2+a.index*1.7)*(1-board),yaw=T.model.rotation.z;
+             const ax=T.x+localX*Math.cos(yaw)-localY*Math.sin(yaw),ay=T.y+localX*Math.sin(yaw)+localY*Math.cos(yaw);
+             a.mesh.position.set(ax,ay,lerp(terrainHeight(ax,ay),T.base-.8,board));a.mesh.rotation.set(0,0,yaw);a.mesh.visible=board<.995;
+             for(let i=0;i<(a.mesh.userData.legs||[]).length;i++)a.mesh.userData.legs[i].rotation.y=Math.sin(T.t*10+i*Math.PI)*.3*Math.sin(board*Math.PI);
+         }
+         const sx=T.model.position.x,sy=T.model.position.y,sz=T.model.position.z;
+-        endingCameraPosition.set(sx-16,sy-23,sz+lerp(8,1,smooth(clamp((T.t-3.55)/1.9,0,1))));
++        endingCameraPosition.set(sx-16,sy-23,sz+lerp(8,1,smooth(clamp((T.t-T.lift)/1.9,0,1))));
+         // Clamp the entire camera corridor above terrain/solids. Rise before
+         // travelling laterally from an operator who fell in a ravine or cover.
+         let safe=endingCameraPosition.z;
+         for(let i=1;i<=12;i++){const f=i/12,px=lerp(T.from.x,endingCameraPosition.x,f),py=lerp(T.from.y,endingCameraPosition.y,f);safe=Math.max(safe,terrainHeight(px,py)+6);}
+-        if(!T.campaign && T.t<1.8)solidQueryBounds(Math.min(T.from.x,endingCameraPosition.x),Math.min(T.from.y,endingCameraPosition.y),Math.max(T.from.x,endingCameraPosition.x),Math.max(T.from.y,endingCameraPosition.y),s=>{if(!s.disabled)safe=Math.max(safe,s.topY+6);return false;});
+-        const blend=smooth(clamp(T.t/1.8,0,1));
++        if(!T.campaign && T.t<ENDING_TIMING.camera)solidQueryBounds(Math.min(T.from.x,endingCameraPosition.x),Math.min(T.from.y,endingCameraPosition.y),Math.max(T.from.x,endingCameraPosition.x),Math.max(T.from.y,endingCameraPosition.y),s=>{if(!s.disabled)safe=Math.max(safe,s.topY+6);return false;});
++        const blend=smooth(clamp(T.t/ENDING_TIMING.camera,0,1));
+         const fov=lerp(endingRestore.fov,58,blend);
+         // The scene is fully fogged by 280 m. Drop distant submissions before
+         // the camera turns toward the skyline, while retaining the near terrain.
+@@ -14044,9 +14096,10 @@ function drawEndingTransition(W,H) {
+     if(T.cinematic){
+         LJS.drawRect(LJS.vec2(W/2,28),LJS.vec2(W,56),LJS.rgb(0,0,0,.9),0,false,true);
+         LJS.drawRect(LJS.vec2(W/2,H-40),LJS.vec2(W,80),LJS.rgb(0,0,0,.9),0,false,true);
+-        const text=T.kind==='campaign_epilogue'?(T.t<3?'DNA PACKAGE SECURED':'Recovery complete. Bringing the sample home.'):
+-            T.kind==='endless_extraction'?(T.t<3?'WITHDRAWAL WINDOW OPEN':'Survivors clear. Leaving the horde behind.'):
+-            T.t<2.5?'COMMANDER LOST — EMERGENCY RECOVERY':T.survivors.length?'Recover the remaining team. The commander is gone.':'No life signs. Recovery aborted.';
++        const late=T.t>=T.lift-.55;
++        const text=T.kind==='campaign_epilogue'?(!late?'DNA PACKAGE SECURED':'Recovery complete. Bringing the sample home.'):
++            T.kind==='endless_extraction'?(!late?'WITHDRAWAL WINDOW OPEN':'Survivors clear. Leaving the horde behind.'):
++            T.t<ENDING_PULSE_AT?'COMMANDER LOST — EMERGENCY RECOVERY':T.survivors.length?'Recover the remaining team. The commander is gone.':'No life signs. Recovery aborted.';
+         hudText(T.suppressed && T.t<T.pulseTime+.8?'TRANSPORT SUPPRESSION PULSE':text,LJS.vec2(W/2,H-57),Math.min(18,W/42),LJS.rgb(.87,.94,1),'center');
+         hudText(T.paused?'PAUSED — ESC TO RESUME':T.t>.8?'SPACE / ENTER TO SKIP  ·  ESC TO PAUSE':'',LJS.vec2(W/2,H-23),11,LJS.rgb(.64,.74,.84),'center');
+     }
+@@ -15650,7 +15703,7 @@ window.__cf = {
+     damageLabTurret(i,d){const t=labTurrets()[i];if(t)t.takeDamage(d);return t?{hp:t.hp,destroyed:t.destroyed,active:t.active}:null;},
+     labTurretStates(){return labTurrets().map(t=>({pos:[t.pos.x,t.pos.y],hp:t.hp,destroyed:t.destroyed,active:t.active,shots:t.shots}));},
+     labTurretInfo() {const t=campaignContent.lab?.turret;return t?{active:t.active,reason:t.reason||'uninitialized',scan:t.scan?{...t.scan}:null,shots:t.shots||0,cooldown:t.fireT,target:t.target?.type||null,muzzle:t.muzzleWorld?.toArray(),lastShot:t.events?.length?structuredClone(t.events[t.events.length-1]):null}:null;},
+-    endingInfo() {const t=endingTransition;return t?{kind:t.kind,t:t.t,duration:t.duration,paused:t.paused,survivors:t.survivors,commander:t.commander,modelVisible:!!t.model?.visible,frames:t.frames,prepared:t.prepared}:null;},
++    endingInfo() {const t=endingTransition;return t?{kind:t.kind,t:t.t,duration:t.duration,paused:t.paused,survivors:t.survivors,commander:t.commander,modelVisible:!!t.model?.visible,frames:t.frames,prepared:t.prepared,lift:t.lift??null,boardEnd:t.boardEnd??null,pulseTime:t.pulseTime??null,suppressedCount:t.suppressedCount??null}:null;},
+     resultInfo() { return {payload:resultScreen?structuredClone(resultScreen.payload):null,current:{...currentResultCounters()}}; },
+     get scrap() { return craft.scraps; },
+     get cells() { return craft.powerCells; },

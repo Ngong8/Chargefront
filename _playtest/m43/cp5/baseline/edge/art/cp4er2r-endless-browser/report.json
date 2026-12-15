@@ -1,0 +1,374 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "r2r-endless",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "551dff80232e8571c1cd42bc3f2b8367f49d879ab651298287bcf87fb002b1ee",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "locked-without-milestone",
+      "pass": true
+    },
+    {
+      "key": "milestone-boundary",
+      "pass": false,
+      "message": "The input did not match the regular expression /EXTRACTION AVAILABLE/. Input:\n\n'EXTRACTION READY — [K] NEAR THE RELAY'\n"
+    },
+    {
+      "key": "early-unlock-extract",
+      "pass": false,
+      "message": "The input did not match the regular expression /AVAILABLE/. Input:\n\n'EXTRACTION READY — [K] NEAR THE RELAY'\n"
+    },
+    {
+      "key": "continue",
+      "pass": false,
+      "message": "The input did not match the regular expression /AVAILABLE/. Input:\n\n'EXTRACTION READY — [K] NEAR THE RELAY'\n"
+    },
+    {
+      "key": "fresh-run-and-retry",
+      "pass": true
+    },
+    {
+      "key": "legacy-saves",
+      "pass": false,
+      "message": "Unlock only from verified banked DNA"
+    }
+  ],
+  "data": {
+    "locked-without-milestone": {
+      "rows": [
+        {
+          "wave": 1,
+          "milestone": 0,
+          "hud": "EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)",
+          "phase": "ENDLESS"
+        },
+        {
+          "wave": 2,
+          "milestone": 0,
+          "hud": "EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)",
+          "phase": "ENDLESS"
+        },
+        {
+          "wave": 3,
+          "milestone": 0,
+          "hud": "EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)",
+          "phase": "ENDLESS"
+        },
+        {
+          "wave": 4,
+          "milestone": 0,
+          "hud": "EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)",
+          "phase": "ENDLESS"
+        },
+        {
+          "wave": 5,
+          "milestone": 0,
+          "hud": "EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)",
+          "phase": "ENDLESS"
+        },
+        {
+          "wave": 6,
+          "milestone": 0,
+          "hud": "EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)",
+          "phase": "ENDLESS"
+        },
+        {
+          "wave": 7,
+          "milestone": 0,
+          "hud": "EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)",
+          "phase": "ENDLESS"
+        }
+      ],
+      "k6": {
+        "phase": "ENDLESS",
+        "toast": "EXTRACTION LOCKED — DNA MILESTONE 50 (0/50)",
+        "hud": "EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)"
+      },
+      "prompt": "RECOVERY — 8s    [U] UPGRADES",
+      "high": {
+        "wave": 30,
+        "phase": "ENDLESS",
+        "toast": "EXTRACTION LOCKED — DNA MILESTONE 50 (0/50)",
+        "hud": "EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)"
+      },
+      "far": {
+        "phase": "ENDLESS"
+      }
+    },
+    "milestone-boundary": {
+      "b0": {
+        "m": 49,
+        "banked": 147,
+        "hud": "EXTRACTION LOCKED — DNA MILESTONE 50  (49/50)"
+      },
+      "k49": "ENDLESS",
+      "b1": {
+        "m": 49,
+        "banked": 149,
+        "hud": "EXTRACTION LOCKED — DNA MILESTONE 50  (49/50)"
+      },
+      "b2": {
+        "m": 50,
+        "banked": 150,
+        "hud": "EXTRACTION READY — [K] NEAR THE RELAY",
+        "toast": "DNA MILESTONE 50 — EXTRACTION AVAILABLE AT THE RELAY"
+      },
+      "idle": {
+        "phase": "ENDLESS",
+        "hud": "EXTRACTION READY — [K] NEAR THE RELAY"
+      },
+      "prompt": "HOLD [E] — START NEXT WAVE    [U] UPGRADES  [K] EXTRACT",
+      "b3": {
+        "m": 60,
+        "hud": "EXTRACTION READY — [K] NEAR THE RELAY",
+        "toast": "MILESTONE REWARD: +120 scrap  +1 cell"
+      }
+    },
+    "early-unlock-extract": {
+      "w1": {
+        "wave": 1,
+        "active": false
+      },
+      "ms": {
+        "m": 50,
+        "hud": "EXTRACTION READY — [K] NEAR THE RELAY"
+      },
+      "spent": {
+        "m": 50,
+        "hud": "EXTRACTION READY — [K] NEAR THE RELAY"
+      },
+      "zero": {
+        "m": 50,
+        "hud": "EXTRACTION READY — [K] NEAR THE RELAY"
+      },
+      "started": {
+        "wave": 2,
+        "active": true
+      },
+      "midWave": "ENDLESS",
+      "cleared2": {
+        "wave": 2,
+        "m": 50,
+        "phase": "ENDLESS"
+      },
+      "still": {
+        "wave": 3,
+        "m": 50,
+        "hud": "EXTRACTION READY — [K] NEAR THE RELAY"
+      },
+      "afterK": "DONE",
+      "result": {
+        "phase": "DONE",
+        "res": {
+          "payload": {
+            "mode": "endless",
+            "success": true,
+            "recovered": false,
+            "title": "SURVIVAL DEBRIEF",
+            "identity": "ENDLESS HORDE / IMPACT CRATER",
+            "summary": "EXTRACTION SECURED",
+            "scope": "Final run statistics",
+            "totals": {
+              "activeSeconds": 12.5000000000002,
+              "kills": 0,
+              "cartridgesCrafted": 0,
+              "medkitsCrafted": 0
+            },
+            "wave": 3,
+            "cleared": 3,
+            "stats": [
+              {
+                "id": "wave",
+                "label": "Final wave reached",
+                "value": "3"
+              },
+              {
+                "id": "cleared",
+                "label": "Waves cleared",
+                "value": "3"
+              },
+              {
+                "id": "time",
+                "label": "Survival time",
+                "value": "0:12"
+              },
+              {
+                "id": "kills",
+                "label": "Hostile eliminations",
+                "value": "0"
+              },
+              {
+                "id": "cartridges",
+                "label": "Cartridges crafted",
+                "value": "0"
+              },
+              {
+                "id": "medkits",
+                "label": "Medkits crafted",
+                "value": "0"
+              },
+              {
+                "id": "dna",
+                "label": "DNA banked",
+                "value": "150"
+              }
+            ],
+            "chapters": [],
+            "notes": [
+              "Survival time includes intermissions and excludes pauses.",
+              "Eliminations include all neutralized hostiles. Replay retains this deployment and arena with fresh supplies."
+            ],
+            "replay": true,
+            "selectMission": false
+          },
+          "current": {
+            "activeSeconds": 12.5000000000002,
+            "kills": 0,
+            "cartridgesCrafted": 0,
+            "medkitsCrafted": 0
+          }
+        }
+      }
+    },
+    "continue": {
+      "saved49": {
+        "wave": 1,
+        "milestone": 49,
+        "banked": 147,
+        "hasLegacy": false
+      },
+      "c49": {
+        "m": 49,
+        "hud": "EXTRACTION LOCKED — DNA MILESTONE 50  (49/50)",
+        "wave": 1
+      },
+      "k49": "ENDLESS",
+      "b": {
+        "m": 50,
+        "hud": "EXTRACTION READY — [K] NEAR THE RELAY"
+      },
+      "saved50": {
+        "milestone": 50,
+        "banked": 150,
+        "hasLegacy": false
+      },
+      "c50": {
+        "m": 50,
+        "hud": "EXTRACTION READY — [K] NEAR THE RELAY",
+        "toast": "WAVE 1 CLEARED — rest, upgrade, go again"
+      },
+      "afterK": "DONE"
+    },
+    "fresh-run-and-retry": {
+      "before": {
+        "m": 50,
+        "hud": "EXTRACTION READY — [K] NEAR THE RELAY"
+      },
+      "fresh": {
+        "m": 0,
+        "banked": 0,
+        "hud": "EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)"
+      },
+      "stale": {
+        "save": 0
+      },
+      "retried": {
+        "m": 0,
+        "banked": 0,
+        "hud": "EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)"
+      }
+    },
+    "legacy-saves": {
+      "cases": [
+        {
+          "label": "legacy-wave6-flag",
+          "ok": true,
+          "phase": "ENDLESS",
+          "wave": 6,
+          "m": 0,
+          "banked": 0,
+          "hud": "EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)"
+        },
+        {
+          "label": "legacy-wave12-flag",
+          "ok": true,
+          "phase": "ENDLESS",
+          "wave": 12,
+          "m": 0,
+          "banked": 0,
+          "hud": "EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)"
+        },
+        {
+          "label": "forged-milestone-no-dna",
+          "ok": true,
+          "phase": "ENDLESS",
+          "wave": 1,
+          "m": 0,
+          "banked": 0,
+          "hud": "EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)"
+        },
+        {
+          "label": "forged-milestone-49-dna",
+          "ok": true,
+          "phase": "ENDLESS",
+          "wave": 1,
+          "m": 49,
+          "banked": 149,
+          "hud": "EXTRACTION LOCKED — DNA MILESTONE 50  (49/50)"
+        },
+        {
+          "label": "stale-low-milestone-150-dna",
+          "ok": true,
+          "phase": "ENDLESS",
+          "wave": 1,
+          "m": 50,
+          "banked": 150,
+          "hud": null
+        },
+        {
+          "label": "fractional",
+          "ok": true,
+          "phase": "ENDLESS",
+          "wave": 1,
+          "m": 50,
+          "banked": 150,
+          "hud": null
+        },
+        {
+          "label": "negative",
+          "ok": true,
+          "phase": "ENDLESS",
+          "wave": 1,
+          "m": 0,
+          "banked": 0,
+          "hud": "EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)"
+        },
+        {
+          "label": "strings",
+          "ok": true,
+          "phase": "ENDLESS",
+          "wave": 1,
+          "m": 0,
+          "banked": 0,
+          "hud": "EXTRACTION LOCKED — DNA MILESTONE 50  (0/50)"
+        },
+        {
+          "label": "huge",
+          "ok": true,
+          "phase": "ENDLESS",
+          "wave": 1,
+          "m": 333333,
+          "banked": 1000000,
+          "hud": "EXTRACTION READY — [K] NEAR THE RELAY"
+        }
+      ]
+    }
+  },
+  "passed": false
+}

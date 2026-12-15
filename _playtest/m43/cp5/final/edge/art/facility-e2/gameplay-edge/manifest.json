@@ -1,0 +1,5720 @@
+{
+  "browser": "edge",
+  "viewport": [
+    1280,
+    720
+  ],
+  "method": "Normal player-eye camera, first20-frame/warm64-frame regions plus unaccelerated combat and transfer; quiet setup relocations separated from native W/E legs",
+  "hashes": {
+    "chargefront.html": "afc4fc49ab79cceb478ed97350591d402c65c2204878a6977cc5d5955bdfb13b",
+    "src/world/facility.js": "a3d31339c7972a9a366b5ae823dd0c792568b41ff3c396e8ec73f77fe0c308e1"
+  },
+  "regions": [
+    {
+      "label": "01-exterior-far",
+      "kind": "quiet-warm",
+      "first": {
+        "frames": 21,
+        "p95": 50,
+        "worst": 83.5,
+        "counters": {
+          "shadowRefresh": 6
+        }
+      },
+      "frames": 65,
+      "p95": 33.3,
+      "p99": 33.4,
+      "worst": 33.4,
+      "renderMedian": 12,
+      "renderP95": 16.4,
+      "counters": {
+        "shadowRefresh": 12
+      },
+      "labTotalMs": 1.7999999821186066,
+      "labMaxMs": 0.10000000149011612,
+      "programs": 44,
+      "render": {
+        "calls": 420,
+        "triangles": 298298,
+        "points": 1060,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1435,
+        "textures": 21
+      },
+      "hitches": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "state": {
+        "mission": "power_through",
+        "phase": "MOVE_R1",
+        "player": [
+          300,
+          702
+        ],
+        "camera": [
+          300,
+          702,
+          6.238698501586915
+        ],
+        "eye": 1.62,
+        "exposure": 0.78,
+        "fog": [
+          40,
+          280
+        ],
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32,
+        "encounter": {
+          "active": false,
+          "t": 0,
+          "duration": 0,
+          "stage": -1,
+          "spawnT": 0,
+          "pausedWarned": false
+        },
+        "enemyTypes": [],
+        "turret": {
+          "active": false,
+          "shots": 0,
+          "events": []
+        },
+        "doors": [
+          {
+            "id": "front",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "bio_lab",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_access",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_security",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency_exit",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          }
+        ]
+      }
+    },
+    {
+      "label": "02-exterior-near",
+      "kind": "quiet-warm",
+      "first": {
+        "frames": 20,
+        "p95": 33.4,
+        "worst": 33.4,
+        "counters": {
+          "shadowRefresh": 5
+        }
+      },
+      "frames": 65,
+      "p95": 16.8,
+      "p99": 16.9,
+      "worst": 16.9,
+      "renderMedian": 7.1,
+      "renderP95": 10.5,
+      "counters": {
+        "shadowRefresh": 11
+      },
+      "labTotalMs": 1.4999999776482582,
+      "labMaxMs": 0.10000000149011612,
+      "programs": 44,
+      "render": {
+        "calls": 195,
+        "triangles": 282404,
+        "points": 900,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1435,
+        "textures": 21
+      },
+      "hitches": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "state": {
+        "mission": "power_through",
+        "phase": "MOVE_R1",
+        "player": [
+          323.3502582426777,
+          709.7834194142151
+        ],
+        "camera": [
+          323.3502582426777,
+          709.7834194142151,
+          2.049210855211582
+        ],
+        "eye": 1.62,
+        "exposure": 0.78,
+        "fog": [
+          40,
+          280
+        ],
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32,
+        "encounter": {
+          "active": false,
+          "t": 0,
+          "duration": 0,
+          "stage": -1,
+          "spawnT": 0,
+          "pausedWarned": false
+        },
+        "enemyTypes": [],
+        "turret": {
+          "active": false,
+          "shots": 0,
+          "events": []
+        },
+        "doors": [
+          {
+            "id": "front",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "bio_lab",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_access",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_security",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency_exit",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          }
+        ]
+      }
+    },
+    {
+      "label": "03-exterior-approach",
+      "kind": "quiet-warm",
+      "first": {
+        "frames": 21,
+        "p95": 16.8,
+        "worst": 50,
+        "counters": {
+          "shadowRefresh": 4
+        }
+      },
+      "frames": 64,
+      "p95": 16.8,
+      "p99": 16.9,
+      "worst": 16.9,
+      "renderMedian": 10.3,
+      "renderP95": 13.4,
+      "counters": {
+        "shadowRefresh": 10
+      },
+      "labTotalMs": 1.5000000149011612,
+      "labMaxMs": 0.10000000149011612,
+      "programs": 44,
+      "render": {
+        "calls": 459,
+        "triangles": 293238,
+        "points": 1060,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1435,
+        "textures": 21
+      },
+      "hitches": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "state": {
+        "mission": "power_through",
+        "phase": "MOVE_R1",
+        "player": [
+          360,
+          574
+        ],
+        "camera": [
+          360,
+          574,
+          1.646064566517503
+        ],
+        "eye": 1.62,
+        "exposure": 0.78,
+        "fog": [
+          40,
+          280
+        ],
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32,
+        "encounter": {
+          "active": false,
+          "t": 0,
+          "duration": 0,
+          "stage": -1,
+          "spawnT": 0,
+          "pausedWarned": false
+        },
+        "enemyTypes": [],
+        "turret": {
+          "active": false,
+          "shots": 0,
+          "events": []
+        },
+        "doors": [
+          {
+            "id": "front",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "bio_lab",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_access",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_security",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency_exit",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          }
+        ]
+      }
+    },
+    {
+      "label": "04-front-entrance",
+      "kind": "quiet-warm",
+      "first": {
+        "frames": 20,
+        "p95": 33.4,
+        "worst": 33.5,
+        "counters": {
+          "shadowRefresh": 5
+        }
+      },
+      "frames": 65,
+      "p95": 33.5,
+      "p99": 33.6,
+      "worst": 33.6,
+      "renderMedian": 12.9,
+      "renderP95": 22.8,
+      "counters": {
+        "shadowRefresh": 14
+      },
+      "labTotalMs": 2.600000001490116,
+      "labMaxMs": 0.10000000149011612,
+      "programs": 44,
+      "render": {
+        "calls": 397,
+        "triangles": 291598,
+        "points": 1060,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1435,
+        "textures": 21
+      },
+      "hitches": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "state": {
+        "mission": "power_through",
+        "phase": "MOVE_R1",
+        "player": [
+          360,
+          611.180000000015
+        ],
+        "camera": [
+          360,
+          611.180000000015,
+          1.7073736095650671
+        ],
+        "eye": 1.62,
+        "exposure": 0.78,
+        "fog": [
+          40,
+          280
+        ],
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32,
+        "encounter": {
+          "active": false,
+          "t": 0,
+          "duration": 0,
+          "stage": -1,
+          "spawnT": 0,
+          "pausedWarned": false
+        },
+        "enemyTypes": [],
+        "turret": {
+          "active": false,
+          "shots": 0,
+          "events": []
+        },
+        "doors": [
+          {
+            "id": "front",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "bio_lab",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_access",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_security",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency_exit",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          }
+        ]
+      }
+    },
+    {
+      "label": "05-main-hall",
+      "kind": "quiet-warm",
+      "first": {
+        "frames": 20,
+        "p95": 16.9,
+        "worst": 17,
+        "counters": {
+          "shadowRefresh": 3
+        }
+      },
+      "frames": 64,
+      "p95": 17,
+      "p99": 17.1,
+      "worst": 17.1,
+      "renderMedian": 9.1,
+      "renderP95": 11.6,
+      "counters": {
+        "shadowRefresh": 11
+      },
+      "labTotalMs": 0.9000000134110451,
+      "labMaxMs": 0.10000000149011612,
+      "programs": 44,
+      "render": {
+        "calls": 271,
+        "triangles": 225108,
+        "points": 1060,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1435,
+        "textures": 21
+      },
+      "hitches": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "state": {
+        "mission": "power_through",
+        "phase": "MOVE_R1",
+        "player": [
+          360,
+          632.1533333333567
+        ],
+        "camera": [
+          360,
+          632.1533333333567,
+          1.6199918510334432
+        ],
+        "eye": 1.62,
+        "exposure": 0.78,
+        "fog": [
+          40,
+          280
+        ],
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32,
+        "encounter": {
+          "active": false,
+          "t": 0,
+          "duration": 0,
+          "stage": -1,
+          "spawnT": 0,
+          "pausedWarned": false
+        },
+        "enemyTypes": [],
+        "turret": {
+          "active": false,
+          "shots": 0,
+          "events": []
+        },
+        "doors": [
+          {
+            "id": "front",
+            "locked": false,
+            "openT": 0.013169437403180722,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "bio_lab",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_access",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_security",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency_exit",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          }
+        ]
+      }
+    },
+    {
+      "label": "06-vault",
+      "kind": "quiet-warm",
+      "first": {
+        "frames": 20,
+        "p95": 17.1,
+        "worst": 17.2,
+        "counters": {
+          "shadowRefresh": 3
+        }
+      },
+      "frames": 64,
+      "p95": 16.9,
+      "p99": 17.2,
+      "worst": 17.2,
+      "renderMedian": 7.3,
+      "renderP95": 10.4,
+      "counters": {
+        "shadowRefresh": 11
+      },
+      "labTotalMs": 1.7000000104308128,
+      "labMaxMs": 0.20000000298023224,
+      "programs": 46,
+      "render": {
+        "calls": 236,
+        "triangles": 228186,
+        "points": 1060,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1477,
+        "textures": 25
+      },
+      "hitches": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "state": {
+        "mission": "sample_zero",
+        "phase": "M3_REACH_SECURITY",
+        "player": [
+          360,
+          673.2333333333733
+        ],
+        "camera": [
+          360,
+          673.2333333333733,
+          1.6199947071639933
+        ],
+        "eye": 1.62,
+        "exposure": 0.78,
+        "fog": [
+          40,
+          280
+        ],
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32,
+        "encounter": {
+          "active": false,
+          "t": 0,
+          "duration": 0,
+          "stage": -1,
+          "spawnT": 0,
+          "pausedWarned": false
+        },
+        "enemyTypes": [
+          "drone",
+          "drone",
+          "drone",
+          "drone"
+        ],
+        "turret": {
+          "active": false,
+          "shots": 0,
+          "events": []
+        },
+        "doors": [
+          {
+            "id": "front",
+            "locked": false,
+            "openT": 4.687274980740033e-16,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "bio_lab",
+            "locked": false,
+            "openT": 0.05783595681733151,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_access",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_security",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency_exit",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          }
+        ]
+      }
+    },
+    {
+      "label": "07-decontamination",
+      "kind": "quiet-warm",
+      "first": {
+        "frames": 20,
+        "p95": 16.8,
+        "worst": 16.9,
+        "counters": {
+          "sceneObjectsRemoved": 14,
+          "shadowRefresh": 3,
+          "sceneObjectsAdded": 32
+        }
+      },
+      "frames": 65,
+      "p95": 33.2,
+      "p99": 33.4,
+      "worst": 33.4,
+      "renderMedian": 7.8,
+      "renderP95": 15.1,
+      "counters": {
+        "sceneObjectsRemoved": 80,
+        "shadowRefresh": 12,
+        "sceneObjectsAdded": 51
+      },
+      "labTotalMs": 2.3000000044703484,
+      "labMaxMs": 0.29999999701976776,
+      "programs": 46,
+      "render": {
+        "calls": 164,
+        "triangles": 228656,
+        "points": 1060,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1488,
+        "textures": 25
+      },
+      "hitches": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "state": {
+        "mission": "sample_zero",
+        "phase": "M3_REACH_SECURITY",
+        "player": [
+          360,
+          696.2000000000492
+        ],
+        "camera": [
+          360,
+          696.2000000000492,
+          1.6199986152108439
+        ],
+        "eye": 1.62,
+        "exposure": 0.78,
+        "fog": [
+          40,
+          280
+        ],
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32,
+        "encounter": {
+          "active": false,
+          "t": 0,
+          "duration": 0,
+          "stage": -1,
+          "spawnT": 0,
+          "pausedWarned": false
+        },
+        "enemyTypes": [
+          "drone",
+          "drone",
+          "drone"
+        ],
+        "turret": {
+          "active": false,
+          "shots": 0,
+          "events": []
+        },
+        "doors": [
+          {
+            "id": "front",
+            "locked": false,
+            "openT": 1.4108374507472324e-24,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "bio_lab",
+            "locked": false,
+            "openT": 1.7408224226863765e-10,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_access",
+            "locked": false,
+            "openT": 0.9999914890277454,
+            "disabled": true,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_security",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency_exit",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          }
+        ]
+      }
+    },
+    {
+      "label": "08-research-security",
+      "kind": "quiet-warm",
+      "first": {
+        "frames": 20,
+        "p95": 33.4,
+        "worst": 33.5,
+        "counters": {
+          "shadowRefresh": 5
+        }
+      },
+      "frames": 65,
+      "p95": 33.4,
+      "p99": 50.1,
+      "worst": 50.1,
+      "renderMedian": 10.2,
+      "renderP95": 13.5,
+      "counters": {
+        "shadowRefresh": 17
+      },
+      "labTotalMs": 6.399999976158142,
+      "labMaxMs": 0.5,
+      "programs": 47,
+      "render": {
+        "calls": 215,
+        "triangles": 234354,
+        "points": 1060,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1534,
+        "textures": 25
+      },
+      "hitches": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "state": {
+        "mission": "sample_zero",
+        "phase": "M3_REACH_SAMPLE",
+        "player": [
+          359.7720619504124,
+          719.8725918886815
+        ],
+        "camera": [
+          359.7720619504124,
+          719.8725918886815,
+          1.6199999680362573
+        ],
+        "eye": 1.62,
+        "exposure": 0.78,
+        "fog": [
+          40,
+          280
+        ],
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32,
+        "encounter": {
+          "active": false,
+          "t": 0,
+          "duration": 0,
+          "stage": -1,
+          "spawnT": 0,
+          "pausedWarned": false
+        },
+        "enemyTypes": [],
+        "turret": {
+          "active": true,
+          "shots": 0,
+          "events": []
+        },
+        "doors": [
+          {
+            "id": "front",
+            "locked": false,
+            "openT": 3.452200087852437e-52,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "bio_lab",
+            "locked": false,
+            "openT": 4.259645444874224e-38,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_access",
+            "locked": true,
+            "openT": 3.7886728498346026e-26,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_security",
+            "locked": false,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency_exit",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          }
+        ]
+      }
+    },
+    {
+      "label": "09-containment-before",
+      "kind": "quiet-warm",
+      "first": {
+        "frames": 20,
+        "p95": 16.8,
+        "worst": 17,
+        "counters": {
+          "shadowRefresh": 3
+        }
+      },
+      "frames": 64,
+      "p95": 16.8,
+      "p99": 16.9,
+      "worst": 16.9,
+      "renderMedian": 5.5,
+      "renderP95": 7.1,
+      "counters": {
+        "shadowRefresh": 11
+      },
+      "labTotalMs": 3.1000000089406967,
+      "labMaxMs": 0.19999999552965164,
+      "programs": 47,
+      "render": {
+        "calls": 98,
+        "triangles": 224192,
+        "points": 900,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1534,
+        "textures": 25
+      },
+      "hitches": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "state": {
+        "mission": "sample_zero",
+        "phase": "M3_REACH_SAMPLE",
+        "player": [
+          366.7477209727623,
+          766.2166962408387
+        ],
+        "camera": [
+          366.7477209727623,
+          766.2166962408387,
+          1.6200060582234912
+        ],
+        "eye": 1.62,
+        "exposure": 0.78,
+        "fog": [
+          40,
+          280
+        ],
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32,
+        "encounter": {
+          "active": false,
+          "t": 0,
+          "duration": 0,
+          "stage": -1,
+          "spawnT": 0,
+          "pausedWarned": false
+        },
+        "enemyTypes": [],
+        "turret": {
+          "active": true,
+          "shots": 0,
+          "events": []
+        },
+        "doors": [
+          {
+            "id": "front",
+            "locked": false,
+            "openT": 2.6499955347787034e-67,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "bio_lab",
+            "locked": false,
+            "openT": 3.269810880423008e-53,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_access",
+            "locked": true,
+            "openT": 2.908280481808555e-41,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_security",
+            "locked": false,
+            "openT": 2.845753180595525e-7,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency_exit",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          }
+        ]
+      }
+    },
+    {
+      "label": "12-active-drone-defence-30",
+      "kind": "live-combat",
+      "first": null,
+      "frames": 64,
+      "p95": 33.5,
+      "p99": 50.1,
+      "worst": 50.1,
+      "renderMedian": 9.2,
+      "renderP95": 13.2,
+      "counters": {
+        "sceneObjectsRemoved": 46,
+        "shadowRefresh": 15,
+        "sceneObjectsAdded": 71
+      },
+      "labTotalMs": 7.8000000193715096,
+      "labMaxMs": 0.7000000029802322,
+      "programs": 48,
+      "render": {
+        "calls": 142,
+        "triangles": 233890,
+        "points": 900,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1594,
+        "textures": 25
+      },
+      "hitches": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "state": {
+        "mission": "sample_zero",
+        "phase": "M3_STABILIZE",
+        "player": [
+          366.82999410783265,
+          766.3121063754206
+        ],
+        "camera": [
+          366.82999410783265,
+          766.3121063754206,
+          1.62
+        ],
+        "eye": 1.62,
+        "exposure": 0.78,
+        "fog": [
+          40,
+          280
+        ],
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32,
+        "encounter": {
+          "active": true,
+          "state": "defence",
+          "t": 31.54999999999949,
+          "duration": 90,
+          "transferT": 0,
+          "transferDuration": 3.5,
+          "stage": 1,
+          "spawnT": 2.5500000000000105,
+          "pausedWarned": false
+        },
+        "enemyTypes": [
+          "drone",
+          "drone",
+          "drone"
+        ],
+        "turret": {
+          "active": true,
+          "shots": 14,
+          "events": [
+            {
+              "shot": 11,
+              "time": 98.91666666666667,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 91,
+              "hpAfter": 72.1,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0.5333333333333325,
+              "from": [
+                355.3083499640683,
+                759.6831967881442,
+                1.4946286516200467
+              ],
+              "to": [
+                356.999434736936,
+                734.5385631767367,
+                4.0959827587052775
+              ],
+              "beam": true
+            },
+            {
+              "shot": 12,
+              "time": 101.7,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 105,
+              "hpAfter": 91,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0,
+              "from": [
+                355.5007180370733,
+                759.7162429588788,
+                1.4871396729327344
+              ],
+              "to": [
+                363.2452205203575,
+                732.768162281187,
+                4.049921626256898
+              ],
+              "beam": true
+            },
+            {
+              "shot": 13,
+              "time": 102.8,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 22.78211117516173,
+              "hpAfter": 8.782111175161731,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0,
+              "from": [
+                355.7500793843886,
+                759.7907875865493,
+                1.5315340643168118
+              ],
+              "to": [
+                362.3391701594115,
+                740.3839068796494,
+                4.099579289296257
+              ],
+              "beam": true
+            },
+            {
+              "shot": 14,
+              "time": 104.13333333333334,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 91,
+              "hpAfter": 72.1,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0.6666666666666663,
+              "from": [
+                355.27252934557544,
+                759.6776530319,
+                1.4843764398508787
+              ],
+              "to": [
+                356.9984280968859,
+                732.6089050680673,
+                4.091666425218435
+              ],
+              "beam": true
+            }
+          ]
+        },
+        "doors": [
+          {
+            "id": "front",
+            "locked": true,
+            "openT": 1.86305786182512e-116,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "bio_lab",
+            "locked": false,
+            "openT": 2.29881401213836e-102,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_access",
+            "locked": true,
+            "openT": 2.0446429984186536e-90,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_security",
+            "locked": false,
+            "openT": 0.6587689820648228,
+            "disabled": true,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency_exit",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          }
+        ]
+      }
+    },
+    {
+      "label": "12-active-drone-defence-60",
+      "kind": "live-combat",
+      "first": null,
+      "frames": 64,
+      "p95": 50,
+      "p99": 66.8,
+      "worst": 66.8,
+      "renderMedian": 8.6,
+      "renderP95": 14.1,
+      "counters": {
+        "sceneObjectsRemoved": 165,
+        "sceneObjectsAdded": 175,
+        "shadowRefresh": 16
+      },
+      "labTotalMs": 6.599999986588955,
+      "labMaxMs": 0.3999999985098839,
+      "programs": 48,
+      "render": {
+        "calls": 140,
+        "triangles": 233794,
+        "points": 900,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1594,
+        "textures": 25
+      },
+      "hitches": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "state": {
+        "mission": "sample_zero",
+        "phase": "M3_STABILIZE",
+        "player": [
+          366.82999410783265,
+          766.3121063754206
+        ],
+        "camera": [
+          366.82999410783265,
+          766.3121063754206,
+          1.62
+        ],
+        "eye": 1.62,
+        "exposure": 0.78,
+        "fog": [
+          40,
+          280
+        ],
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32,
+        "encounter": {
+          "active": true,
+          "state": "defence",
+          "t": 61.66666666666445,
+          "duration": 90,
+          "transferT": 0,
+          "transferDuration": 3.5,
+          "stage": 2,
+          "spawnT": 2.533333333333342,
+          "pausedWarned": false
+        },
+        "enemyTypes": [
+          "drone",
+          "drone",
+          "drone"
+        ],
+        "turret": {
+          "active": true,
+          "shots": 31,
+          "events": [
+            {
+              "shot": 28,
+              "time": 128.91666666666666,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 11.734263174272726,
+              "hpAfter": -2.2657368257272736,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0,
+              "from": [
+                355.852337097855,
+                759.8261298799465,
+                1.515160654620808
+              ],
+              "to": [
+                363.6119573901652,
+                741.4280444652779,
+                3.9228132847616717
+              ],
+              "beam": true
+            },
+            {
+              "shot": 29,
+              "time": 130.53333333333333,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 91,
+              "hpAfter": 72.1,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0.5999999999999994,
+              "from": [
+                355.2989766791839,
+                759.6812872571696,
+                1.4880843580332166
+              ],
+              "to": [
+                356.9973645277541,
+                732.9655635736269,
+                4.1394924921413
+              ],
+              "beam": true
+            },
+            {
+              "shot": 30,
+              "time": 133.05,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 91,
+              "hpAfter": 72.1,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0.7333333333333332,
+              "from": [
+                355.53267042901416,
+                759.7229600707617,
+                1.482058989716534
+              ],
+              "to": [
+                363.2085225976653,
+                733.7007738689241,
+                4.124478657608521
+              ],
+              "beam": true
+            },
+            {
+              "shot": 31,
+              "time": 134.15,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 0.18738902910106603,
+              "hpAfter": -18.712610970898936,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0.7333333333333332,
+              "from": [
+                355.8316196885997,
+                759.8221265821379,
+                1.5462702639531845
+              ],
+              "to": [
+                362.5112796385448,
+                742.3292099944618,
+                4.01691484261112
+              ],
+              "beam": true
+            }
+          ]
+        },
+        "doors": [
+          {
+            "id": "front",
+            "locked": true,
+            "openT": 1.812840227470689e-159,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "bio_lab",
+            "locked": false,
+            "openT": 2.2368508257683368e-145,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_access",
+            "locked": true,
+            "openT": 1.989530842975803e-133,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_security",
+            "locked": false,
+            "openT": 0.007280553357156904,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency_exit",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          }
+        ]
+      }
+    },
+    {
+      "label": "15-sample-transfer",
+      "kind": "live-transfer",
+      "first": null,
+      "frames": 93,
+      "p95": 16.9,
+      "p99": 33.4,
+      "worst": 33.4,
+      "renderMedian": 5.9,
+      "renderP95": 9.3,
+      "counters": {
+        "sceneObjectsRemoved": 100,
+        "shadowRefresh": 16,
+        "sceneObjectsAdded": 57
+      },
+      "labTotalMs": 8.700000017881393,
+      "labMaxMs": 0.7000000029802322,
+      "programs": 48,
+      "render": {
+        "calls": 140,
+        "triangles": 233794,
+        "points": 900,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1595,
+        "textures": 25
+      },
+      "hitches": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "state": {
+        "mission": "sample_zero",
+        "phase": "M3_STABILIZE",
+        "player": [
+          366.82999410783265,
+          766.3121063754206
+        ],
+        "camera": [
+          366.82999410783265,
+          766.3121063754206,
+          1.62
+        ],
+        "eye": 1.62,
+        "exposure": 0.78,
+        "fog": [
+          40,
+          280
+        ],
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32,
+        "encounter": {
+          "active": true,
+          "state": "transfer",
+          "t": 90,
+          "duration": 90,
+          "transferT": 1.6166666666666658,
+          "transferDuration": 3.5,
+          "stage": 2,
+          "spawnT": 3.5,
+          "pausedWarned": false
+        },
+        "enemyTypes": [
+          "drone"
+        ],
+        "turret": {
+          "active": true,
+          "shots": 49,
+          "events": [
+            {
+              "shot": 46,
+              "time": 158.38333333333333,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 31.92606961313736,
+              "hpAfter": 17.92606961313736,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0,
+              "from": [
+                355.83956606225877,
+                759.8223202946142,
+                1.52448119763294
+              ],
+              "to": [
+                362.76946772526327,
+                741.8474319680861,
+                3.879454781117891
+              ],
+              "beam": true
+            },
+            {
+              "shot": 47,
+              "time": 160.13333333333333,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 91,
+              "hpAfter": 72.1,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0.6333333333333329,
+              "from": [
+                355.2914892899448,
+                759.678681068751,
+                1.47138747316031
+              ],
+              "to": [
+                356.9992995905051,
+                733.4718965186312,
+                3.8508462411673614
+              ],
+              "beam": true
+            },
+            {
+              "shot": 48,
+              "time": 162.25,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 105,
+              "hpAfter": 91,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0,
+              "from": [
+                355.53331040442674,
+                759.7250171645388,
+                1.5000662130057076
+              ],
+              "to": [
+                363.2032800372807,
+                733.8340040957437,
+                4.16070790726954
+              ],
+              "beam": true
+            },
+            {
+              "shot": 49,
+              "time": 164.81666666666666,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 91,
+              "hpAfter": 72.1,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0.6999999999999997,
+              "from": [
+                355.2677072552727,
+                759.6772389089999,
+                1.485825655114728
+              ],
+              "to": [
+                356.99897525702136,
+                732.4140428417636,
+                4.09721977451858
+              ],
+              "beam": true
+            }
+          ]
+        },
+        "doors": [
+          {
+            "id": "front",
+            "locked": true,
+            "openT": 2.888809797673068e-202,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "bio_lab",
+            "locked": false,
+            "openT": 3.5644821223039416e-188,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_access",
+            "locked": true,
+            "openT": 3.170371059108783e-176,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_security",
+            "locked": false,
+            "openT": 0.8536842716300554,
+            "disabled": true,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency_exit",
+            "locked": true,
+            "openT": 0,
+            "disabled": false,
+            "forceOpen": false
+          }
+        ]
+      }
+    },
+    {
+      "label": "16-transfer-release",
+      "kind": "transition",
+      "first": null,
+      "frames": 112,
+      "p95": 16.8,
+      "p99": 17,
+      "worst": 17.1,
+      "renderMedian": 6.4,
+      "renderP95": 9.7,
+      "counters": {
+        "shadowRefresh": 19,
+        "sceneObjectsRemoved": 204,
+        "sceneObjectsAdded": 192,
+        "meshesCreated": 5,
+        "geometriesCreated": 5,
+        "materialsCreated": 2,
+        "groupsObjectsCreated": 1,
+        "applyCampaignWorldSnapshot": 1
+      },
+      "labTotalMs": 8.700000032782555,
+      "labMaxMs": 1.1000000014901161,
+      "programs": 48,
+      "render": {
+        "calls": 146,
+        "triangles": 292018,
+        "points": 900,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1595,
+        "textures": 25
+      },
+      "hitches": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "state": {
+        "mission": "break_contact",
+        "phase": "M4_BREAK_CONTACT",
+        "player": [
+          366.82999410783265,
+          766.3121063754206
+        ],
+        "camera": [
+          366.82999410783265,
+          766.3121063754206,
+          1.62
+        ],
+        "eye": 1.62,
+        "exposure": 0.78,
+        "fog": [
+          40,
+          280
+        ],
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32,
+        "encounter": {
+          "active": false,
+          "t": 0,
+          "duration": 0,
+          "stage": -1,
+          "spawnT": 0,
+          "pausedWarned": false
+        },
+        "enemyTypes": [],
+        "turret": {
+          "active": true,
+          "shots": 50,
+          "events": [
+            {
+              "shot": 47,
+              "time": 160.13333333333333,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 91,
+              "hpAfter": 72.1,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0.6333333333333329,
+              "from": [
+                355.2914892899448,
+                759.678681068751,
+                1.47138747316031
+              ],
+              "to": [
+                356.9992995905051,
+                733.4718965186312,
+                3.8508462411673614
+              ],
+              "beam": true
+            },
+            {
+              "shot": 48,
+              "time": 162.25,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 105,
+              "hpAfter": 91,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0,
+              "from": [
+                355.53331040442674,
+                759.7250171645388,
+                1.5000662130057076
+              ],
+              "to": [
+                363.2032800372807,
+                733.8340040957437,
+                4.16070790726954
+              ],
+              "beam": true
+            },
+            {
+              "shot": 49,
+              "time": 164.81666666666666,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 91,
+              "hpAfter": 72.1,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0.6999999999999997,
+              "from": [
+                355.2677072552727,
+                759.6772389089999,
+                1.485825655114728
+              ],
+              "to": [
+                356.99897525702136,
+                732.4140428417636,
+                4.09721977451858
+              ],
+              "beam": true
+            },
+            {
+              "shot": 50,
+              "time": 165.91666666666666,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 9.09368298162958,
+              "hpAfter": -9.806317018370422,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0.6999999999999997,
+              "from": [
+                355.19736251853385,
+                759.6724019334376,
+                1.5065838592217644
+              ],
+              "to": [
+                356.9999088278979,
+                738.4140427691327,
+                3.83287235697619
+              ],
+              "beam": true
+            }
+          ]
+        },
+        "doors": [
+          {
+            "id": "front",
+            "locked": true,
+            "openT": 5.007037526588399e-205,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "bio_lab",
+            "locked": false,
+            "openT": 6.178148441481138e-191,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_access",
+            "locked": false,
+            "openT": 5.495054357318402e-179,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_security",
+            "locked": false,
+            "openT": 0.009225173699325583,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency",
+            "locked": false,
+            "openT": 0.10382222222222223,
+            "disabled": false,
+            "forceOpen": true
+          },
+          {
+            "id": "lab_emergency_exit",
+            "locked": false,
+            "openT": 0.10382222222222223,
+            "disabled": false,
+            "forceOpen": true
+          }
+        ]
+      }
+    },
+    {
+      "label": "18-M4-native-evacuation",
+      "kind": "live-traversal",
+      "first": null,
+      "frames": 276,
+      "p95": 50,
+      "p99": 66.6,
+      "worst": 100.2,
+      "renderMedian": 10.2,
+      "renderP95": 16.2,
+      "counters": {
+        "shadowRefresh": 58,
+        "meshesCreated": 24,
+        "groupsObjectsCreated": 28,
+        "sceneObjectsAdded": 24,
+        "sceneObjectsRemoved": 20
+      },
+      "labTotalMs": 18.80000001937151,
+      "labMaxMs": 0.29999999701976776,
+      "programs": 48,
+      "render": {
+        "calls": 273,
+        "triangles": 295924,
+        "points": 900,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1689,
+        "textures": 25
+      },
+      "hitches": [
+        {
+          "ms": 100.2,
+          "renderMs": 7.4,
+          "delta": {},
+          "ops": {
+            "updateShots": {
+              "calls": 1,
+              "ms": 0,
+              "maxMs": 0
+            },
+            "setShipThrusters": {
+              "calls": 1,
+              "ms": 0,
+              "maxMs": 0
+            },
+            "updateShip": {
+              "calls": 1,
+              "ms": 0,
+              "maxMs": 0
+            },
+            "updateBudgetLights": {
+              "calls": 1,
+              "ms": 0,
+              "maxMs": 0
+            },
+            "rebuildSolidGrid": {
+              "calls": 7,
+              "ms": 0.10000000149011612,
+              "maxMs": 0.10000000149011612
+            },
+            "updateEncounterDirector": {
+              "calls": 1,
+              "ms": 0,
+              "maxMs": 0
+            },
+            "updateHorde": {
+              "calls": 1,
+              "ms": 0,
+              "maxMs": 0
+            },
+            "updateAmbient": {
+              "calls": 1,
+              "ms": 0,
+              "maxMs": 0
+            },
+            "updateDrones": {
+              "calls": 1,
+              "ms": 0,
+              "maxMs": 0
+            },
+            "updateFacilityDoors": {
+              "calls": 1,
+              "ms": 0,
+              "maxMs": 0
+            },
+            "updateObjectives": {
+              "calls": 1,
+              "ms": 0,
+              "maxMs": 0
+            },
+            "updateRouteGuideVisibility": {
+              "calls": 1,
+              "ms": 0,
+              "maxMs": 0
+            },
+            "updateLabSystems": {
+              "calls": 1,
+              "ms": 0.10000000149011612,
+              "maxMs": 0.10000000149011612
+            },
+            "updateFinalCampaignEncounter": {
+              "calls": 1,
+              "ms": 0,
+              "maxMs": 0
+            },
+            "rebuildEnemyGrid": {
+              "calls": 1,
+              "ms": 0,
+              "maxMs": 0
+            },
+            "updateSquadAbilityAutonomy": {
+              "calls": 1,
+              "ms": 0,
+              "maxMs": 0
+            },
+            "gameUpdate": {
+              "calls": 1,
+              "ms": 0.6000000014901161,
+              "maxMs": 0.6000000014901161
+            },
+            "SquadMember.update": {
+              "calls": 3,
+              "ms": 0.19999999552965164,
+              "maxMs": 0.19999999552965164
+            },
+            "Infested.update": {
+              "calls": 4,
+              "ms": 0.20000000298023224,
+              "maxMs": 0.20000000298023224
+            },
+            "gameUpdatePost": {
+              "calls": 1,
+              "ms": 0,
+              "maxMs": 0
+            },
+            "drawMinimap": {
+              "calls": 1,
+              "ms": 0.19999999552965164,
+              "maxMs": 0.19999999552965164
+            },
+            "drawMarkers": {
+              "calls": 1,
+              "ms": 0,
+              "maxMs": 0
+            },
+            "drawHUD": {
+              "calls": 1,
+              "ms": 1.1999999955296516,
+              "maxMs": 1.1999999955296516
+            },
+            "gameRenderPost": {
+              "calls": 1,
+              "ms": 1.2999999970197678,
+              "maxMs": 1.2999999970197678
+            }
+          }
+        }
+      ],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "state": {
+        "mission": "break_contact",
+        "phase": "M4_BREAK_CONTACT",
+        "player": [
+          424.3052094197247,
+          751.9954071378813
+        ],
+        "camera": [
+          424.3052094197247,
+          751.9954071378813,
+          1.633459645890506
+        ],
+        "eye": 1.62,
+        "exposure": 0.78,
+        "fog": [
+          40,
+          280
+        ],
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32,
+        "encounter": {
+          "active": false,
+          "t": 0,
+          "duration": 0,
+          "stage": -1,
+          "spawnT": 0,
+          "pausedWarned": false
+        },
+        "enemyTypes": [
+          "drone",
+          "drone",
+          "drone",
+          "drone"
+        ],
+        "turret": {
+          "active": true,
+          "shots": 50,
+          "events": [
+            {
+              "shot": 47,
+              "time": 160.13333333333333,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 91,
+              "hpAfter": 72.1,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0.6333333333333329,
+              "from": [
+                355.2914892899448,
+                759.678681068751,
+                1.47138747316031
+              ],
+              "to": [
+                356.9992995905051,
+                733.4718965186312,
+                3.8508462411673614
+              ],
+              "beam": true
+            },
+            {
+              "shot": 48,
+              "time": 162.25,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 105,
+              "hpAfter": 91,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0,
+              "from": [
+                355.53331040442674,
+                759.7250171645388,
+                1.5000662130057076
+              ],
+              "to": [
+                363.2032800372807,
+                733.8340040957437,
+                4.16070790726954
+              ],
+              "beam": true
+            },
+            {
+              "shot": 49,
+              "time": 164.81666666666666,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 91,
+              "hpAfter": 72.1,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0.6999999999999997,
+              "from": [
+                355.2677072552727,
+                759.6772389089999,
+                1.485825655114728
+              ],
+              "to": [
+                356.99897525702136,
+                732.4140428417636,
+                4.09721977451858
+              ],
+              "beam": true
+            },
+            {
+              "shot": 50,
+              "time": 165.91666666666666,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 9.09368298162958,
+              "hpAfter": -9.806317018370422,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0.6999999999999997,
+              "from": [
+                355.19736251853385,
+                759.6724019334376,
+                1.5065838592217644
+              ],
+              "to": [
+                356.9999088278979,
+                738.4140427691327,
+                3.83287235697619
+              ],
+              "beam": true
+            }
+          ]
+        },
+        "doors": [
+          {
+            "id": "front",
+            "locked": true,
+            "openT": 7.887579643200095e-230,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "bio_lab",
+            "locked": false,
+            "openT": 9.732429130184316e-216,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_access",
+            "locked": false,
+            "openT": 8.656351916058942e-204,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_security",
+            "locked": false,
+            "openT": 1.4532404019221335e-27,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency",
+            "locked": false,
+            "openT": 0.999999999999999,
+            "disabled": true,
+            "forceOpen": true
+          },
+          {
+            "id": "lab_emergency_exit",
+            "locked": false,
+            "openT": 0.999999999999999,
+            "disabled": true,
+            "forceOpen": true
+          }
+        ]
+      }
+    },
+    {
+      "label": "19-power-service",
+      "kind": "quiet-warm",
+      "first": {
+        "frames": 20,
+        "p95": 50,
+        "worst": 50,
+        "counters": {
+          "shadowRefresh": 6,
+          "sceneObjectsAdded": 5,
+          "sceneObjectsRemoved": 2
+        }
+      },
+      "frames": 64,
+      "p95": 33.3,
+      "p99": 50.1,
+      "worst": 50.1,
+      "renderMedian": 8.2,
+      "renderP95": 11.3,
+      "counters": {
+        "shadowRefresh": 13,
+        "sceneObjectsRemoved": 5
+      },
+      "labTotalMs": 4.899999998509884,
+      "labMaxMs": 0.20000000298023224,
+      "programs": 48,
+      "render": {
+        "calls": 123,
+        "triangles": 282848,
+        "points": 900,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1689,
+        "textures": 25
+      },
+      "hitches": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "state": {
+        "mission": "break_contact",
+        "phase": "M4_BREAK_CONTACT",
+        "player": [
+          424.3052094197247,
+          751.9954071378813
+        ],
+        "camera": [
+          424.3052094197247,
+          751.9954071378813,
+          1.6200000826989227
+        ],
+        "eye": 1.62,
+        "exposure": 0.78,
+        "fog": [
+          40,
+          280
+        ],
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32,
+        "encounter": {
+          "active": false,
+          "t": 0,
+          "duration": 0,
+          "stage": -1,
+          "spawnT": 0,
+          "pausedWarned": false
+        },
+        "enemyTypes": [],
+        "turret": {
+          "active": true,
+          "shots": 50,
+          "events": [
+            {
+              "shot": 47,
+              "time": 160.13333333333333,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 91,
+              "hpAfter": 72.1,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0.6333333333333329,
+              "from": [
+                355.2914892899448,
+                759.678681068751,
+                1.47138747316031
+              ],
+              "to": [
+                356.9992995905051,
+                733.4718965186312,
+                3.8508462411673614
+              ],
+              "beam": true
+            },
+            {
+              "shot": 48,
+              "time": 162.25,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 105,
+              "hpAfter": 91,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0,
+              "from": [
+                355.53331040442674,
+                759.7250171645388,
+                1.5000662130057076
+              ],
+              "to": [
+                363.2032800372807,
+                733.8340040957437,
+                4.16070790726954
+              ],
+              "beam": true
+            },
+            {
+              "shot": 49,
+              "time": 164.81666666666666,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 91,
+              "hpAfter": 72.1,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0.6999999999999997,
+              "from": [
+                355.2677072552727,
+                759.6772389089999,
+                1.485825655114728
+              ],
+              "to": [
+                356.99897525702136,
+                732.4140428417636,
+                4.09721977451858
+              ],
+              "beam": true
+            },
+            {
+              "shot": 50,
+              "time": 165.91666666666666,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 9.09368298162958,
+              "hpAfter": -9.806317018370422,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0.6999999999999997,
+              "from": [
+                355.19736251853385,
+                759.6724019334376,
+                1.5065838592217644
+              ],
+              "to": [
+                356.9999088278979,
+                738.4140427691327,
+                3.83287235697619
+              ],
+              "beam": true
+            }
+          ]
+        },
+        "doors": [
+          {
+            "id": "front",
+            "locked": true,
+            "openT": 1.0979789062087549e-232,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "bio_lab",
+            "locked": false,
+            "openT": 1.3547884616704223e-218,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_access",
+            "locked": false,
+            "openT": 1.2049947180877354e-206,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_security",
+            "locked": false,
+            "openT": 2.022961895968213e-30,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency",
+            "locked": false,
+            "openT": 0.999999999999999,
+            "disabled": true,
+            "forceOpen": true
+          },
+          {
+            "id": "lab_emergency_exit",
+            "locked": false,
+            "openT": 0.999999999999999,
+            "disabled": true,
+            "forceOpen": true
+          }
+        ]
+      }
+    },
+    {
+      "label": "20-emergency-exit",
+      "kind": "quiet-warm",
+      "first": {
+        "frames": 20,
+        "p95": 16.8,
+        "worst": 16.8,
+        "counters": {
+          "shadowRefresh": 3
+        }
+      },
+      "frames": 64,
+      "p95": 16.8,
+      "p99": 16.9,
+      "worst": 16.9,
+      "renderMedian": 6.4,
+      "renderP95": 9.7,
+      "counters": {
+        "shadowRefresh": 11
+      },
+      "labTotalMs": 3.0999999940395355,
+      "labMaxMs": 0.20000000298023224,
+      "programs": 48,
+      "render": {
+        "calls": 165,
+        "triangles": 288616,
+        "points": 900,
+        "lines": 0
+      },
+      "memory": {
+        "geometries": 1689,
+        "textures": 25
+      },
+      "hitches": [],
+      "renderer": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x0000164C) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "state": {
+        "mission": "break_contact",
+        "phase": "M4_BREAK_CONTACT",
+        "player": [
+          443.1985422393237,
+          751.9998130985553
+        ],
+        "camera": [
+          443.1985422393237,
+          751.9998130985553,
+          1.620005988330389
+        ],
+        "eye": 1.62,
+        "exposure": 0.78,
+        "fog": [
+          40,
+          280
+        ],
+        "solids": 306,
+        "map": 28,
+        "slots": 8,
+        "fixtures": 32,
+        "encounter": {
+          "active": false,
+          "t": 0,
+          "duration": 0,
+          "stage": -1,
+          "spawnT": 0,
+          "pausedWarned": false
+        },
+        "enemyTypes": [],
+        "turret": {
+          "active": true,
+          "shots": 50,
+          "events": [
+            {
+              "shot": 47,
+              "time": 160.13333333333333,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 91,
+              "hpAfter": 72.1,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0.6333333333333329,
+              "from": [
+                355.2914892899448,
+                759.678681068751,
+                1.47138747316031
+              ],
+              "to": [
+                356.9992995905051,
+                733.4718965186312,
+                3.8508462411673614
+              ],
+              "beam": true
+            },
+            {
+              "shot": 48,
+              "time": 162.25,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 105,
+              "hpAfter": 91,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0,
+              "from": [
+                355.53331040442674,
+                759.7250171645388,
+                1.5000662130057076
+              ],
+              "to": [
+                363.2032800372807,
+                733.8340040957437,
+                4.16070790726954
+              ],
+              "beam": true
+            },
+            {
+              "shot": 49,
+              "time": 164.81666666666666,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 91,
+              "hpAfter": 72.1,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0.6999999999999997,
+              "from": [
+                355.2677072552727,
+                759.6772389089999,
+                1.485825655114728
+              ],
+              "to": [
+                356.99897525702136,
+                732.4140428417636,
+                4.09721977451858
+              ],
+              "beam": true
+            },
+            {
+              "shot": 50,
+              "time": 165.91666666666666,
+              "target": "drone",
+              "rawDamage": 14,
+              "hpBefore": 9.09368298162958,
+              "hpAfter": -9.806317018370422,
+              "shieldBefore": 0,
+              "shieldAfter": 0,
+              "markedBefore": 0.6999999999999997,
+              "from": [
+                355.19736251853385,
+                759.6724019334376,
+                1.5065838592217644
+              ],
+              "to": [
+                356.9999088278979,
+                738.4140427691327,
+                3.83287235697619
+              ],
+              "beam": true
+            }
+          ]
+        },
+        "doors": [
+          {
+            "id": "front",
+            "locked": true,
+            "openT": 5.713498358391258e-240,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "bio_lab",
+            "locked": false,
+            "openT": 7.049845500629035e-226,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_access",
+            "locked": false,
+            "openT": 6.270371229113067e-214,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_security",
+            "locked": false,
+            "openT": 1.0526786449488435e-37,
+            "disabled": false,
+            "forceOpen": false
+          },
+          {
+            "id": "lab_emergency",
+            "locked": false,
+            "openT": 0.999999999999999,
+            "disabled": true,
+            "forceOpen": true
+          },
+          {
+            "id": "lab_emergency_exit",
+            "locked": false,
+            "openT": 0.999999999999999,
+            "disabled": true,
+            "forceOpen": true
+          }
+        ]
+      }
+    }
+  ],
+  "captures": [
+    {
+      "id": "01-exterior-far",
+      "mission": "power_through",
+      "phase": "MOVE_R1",
+      "player": [
+        300,
+        702
+      ],
+      "camera": [
+        300,
+        702,
+        6.238698501586915
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "enemyTypes": [],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        }
+      ]
+    },
+    {
+      "id": "02-exterior-near",
+      "mission": "power_through",
+      "phase": "MOVE_R1",
+      "player": [
+        323.3502582426777,
+        709.7834194142151
+      ],
+      "camera": [
+        323.3502582426777,
+        709.7834194142151,
+        2.0492104328039082
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "enemyTypes": [],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        }
+      ]
+    },
+    {
+      "id": "03-exterior-approach",
+      "mission": "power_through",
+      "phase": "MOVE_R1",
+      "player": [
+        360,
+        574
+      ],
+      "camera": [
+        360,
+        574,
+        1.6460645664825597
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "enemyTypes": [],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        }
+      ]
+    },
+    {
+      "id": "04-front-entrance",
+      "mission": "power_through",
+      "phase": "MOVE_R1",
+      "player": [
+        360,
+        611.180000000015
+      ],
+      "camera": [
+        360,
+        611.180000000015,
+        1.7073735598927502
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "enemyTypes": [],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        }
+      ]
+    },
+    {
+      "id": "05-main-hall",
+      "mission": "power_through",
+      "phase": "MOVE_R1",
+      "player": [
+        360,
+        632.1533333333567
+      ],
+      "camera": [
+        360,
+        632.1533333333567,
+        1.6199926265101412
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "enemyTypes": [],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": false,
+          "openT": 0.012467067408344417,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        }
+      ]
+    },
+    {
+      "id": "06-vault",
+      "mission": "sample_zero",
+      "phase": "M3_REACH_SECURITY",
+      "player": [
+        360,
+        673.2333333333733
+      ],
+      "camera": [
+        360,
+        673.2333333333733,
+        1.6199952108439337
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "enemyTypes": [
+        "drone",
+        "drone",
+        "drone",
+        "drone"
+      ],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": false,
+          "openT": 4.437286981767231e-16,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 0.054751372453740496,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        }
+      ]
+    },
+    {
+      "id": "07-decontamination",
+      "mission": "sample_zero",
+      "phase": "M3_REACH_SECURITY",
+      "player": [
+        360,
+        696.2000000000492
+      ],
+      "camera": [
+        360,
+        696.2000000000492,
+        1.6199988662305314
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "enemyTypes": [
+        "drone",
+        "drone",
+        "drone"
+      ],
+      "turret": {
+        "active": false,
+        "shots": 0,
+        "events": []
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": false,
+          "openT": 1.2643611714163197e-24,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 1.5600863702688044e-10,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": false,
+          "openT": 0.9999923726557981,
+          "disabled": true,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        }
+      ]
+    },
+    {
+      "id": "08-research-security",
+      "mission": "sample_zero",
+      "phase": "M3_REACH_SAMPLE",
+      "player": [
+        359.7720619504124,
+        719.8725918886815
+      ],
+      "camera": [
+        359.7720619504124,
+        719.8725918886815,
+        1.6199999710780095
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "enemyTypes": [],
+      "turret": {
+        "active": true,
+        "shots": 0,
+        "events": []
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": false,
+          "openT": 3.2680827498336407e-52,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 4.032464354480932e-38,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": true,
+          "openT": 3.5866102978434236e-26,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        }
+      ]
+    },
+    {
+      "id": "09-containment-before",
+      "mission": "sample_zero",
+      "phase": "M3_REACH_SAMPLE",
+      "player": [
+        366.7477209727623,
+        766.2166962408387
+      ],
+      "camera": [
+        366.7477209727623,
+        766.2166962408387,
+        1.6200060582234912
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "enemyTypes": [],
+      "turret": {
+        "active": true,
+        "shots": 0,
+        "events": []
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": false,
+          "openT": 2.6499955347787034e-67,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 3.269810880423008e-53,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": true,
+          "openT": 2.908280481808555e-41,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "openT": 2.845753180595525e-7,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        }
+      ]
+    },
+    {
+      "id": "10-lockdown-activation",
+      "mission": "sample_zero",
+      "phase": "M3_STABILIZE",
+      "player": [
+        363.62376232867604,
+        773.2690996255855
+      ],
+      "camera": [
+        363.62376232867604,
+        773.2690996255855,
+        1.619989057510936
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": true,
+        "state": "defence",
+        "t": 0.03333333333333333,
+        "duration": 90,
+        "transferT": 0,
+        "transferDuration": 3.5,
+        "stage": 0,
+        "spawnT": 0.3666666666666667,
+        "pausedWarned": false
+      },
+      "enemyTypes": [],
+      "turret": {
+        "active": true,
+        "shots": 0,
+        "events": []
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "openT": 1.9122205852982927e-71,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 2.3594755513802567e-57,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": true,
+          "openT": 2.0985974248443278e-45,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "openT": 2.0534781063573686e-11,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        }
+      ]
+    },
+    {
+      "id": "11-turret-live-drone-hit",
+      "mission": "sample_zero",
+      "phase": "M3_STABILIZE",
+      "player": [
+        341.82130641720806,
+        740.2014892436677
+      ],
+      "camera": [
+        341.82130641720806,
+        740.2014892436677,
+        1.6198335057201154
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": true,
+        "state": "defence",
+        "t": 9.683333333333394,
+        "duration": 90,
+        "transferT": 0,
+        "transferDuration": 3.5,
+        "stage": 0,
+        "spawnT": 1.9500000000000126,
+        "pausedWarned": false
+      },
+      "enemyTypes": [
+        "drone",
+        "drone",
+        "drone"
+      ],
+      "turret": {
+        "active": true,
+        "shots": 2,
+        "events": [
+          {
+            "shot": 1,
+            "time": 79.58333333333333,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 105,
+            "hpAfter": 91,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0,
+            "from": [
+              355.8057879177215,
+              759.8044774889081,
+              1.4799711611107342
+            ],
+            "to": [
+              363.09823000051534,
+              736.2638818189826,
+              4.046004628969537
+            ],
+            "beam": true
+          },
+          {
+            "shot": 2,
+            "time": 82.13333333333334,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 91,
+            "hpAfter": 72.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6333333333333329,
+            "from": [
+              355.2701713567445,
+              759.6782257987331,
+              1.4926355215675855
+            ],
+            "to": [
+              356.99703530490933,
+              732.4082935899892,
+              4.167132844002039
+            ],
+            "beam": true
+          }
+        ]
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "openT": 3.159733056277907e-85,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 3.89877242850242e-71,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": true,
+          "openT": 3.4677001733384957e-59,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "openT": 0.4277147003809399,
+          "disabled": true,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        }
+      ]
+    },
+    {
+      "id": "12-active-drone-defence-30",
+      "mission": "sample_zero",
+      "phase": "M3_STABILIZE",
+      "player": [
+        366.82999410783265,
+        766.3121063754206
+      ],
+      "camera": [
+        366.82999410783265,
+        766.3121063754206,
+        1.62
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": true,
+        "state": "defence",
+        "t": 31.58333333333282,
+        "duration": 90,
+        "transferT": 0,
+        "transferDuration": 3.5,
+        "stage": 1,
+        "spawnT": 2.5166666666666773,
+        "pausedWarned": false
+      },
+      "enemyTypes": [
+        "drone",
+        "drone",
+        "drone"
+      ],
+      "turret": {
+        "active": true,
+        "shots": 14,
+        "events": [
+          {
+            "shot": 11,
+            "time": 98.91666666666667,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 91,
+            "hpAfter": 72.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.5333333333333325,
+            "from": [
+              355.3083499640683,
+              759.6831967881442,
+              1.4946286516200467
+            ],
+            "to": [
+              356.999434736936,
+              734.5385631767367,
+              4.0959827587052775
+            ],
+            "beam": true
+          },
+          {
+            "shot": 12,
+            "time": 101.7,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 105,
+            "hpAfter": 91,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0,
+            "from": [
+              355.5007180370733,
+              759.7162429588788,
+              1.4871396729327344
+            ],
+            "to": [
+              363.2452205203575,
+              732.768162281187,
+              4.049921626256898
+            ],
+            "beam": true
+          },
+          {
+            "shot": 13,
+            "time": 102.8,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 22.78211117516173,
+            "hpAfter": 8.782111175161731,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0,
+            "from": [
+              355.7500793843886,
+              759.7907875865493,
+              1.5315340643168118
+            ],
+            "to": [
+              362.3391701594115,
+              740.3839068796494,
+              4.099579289296257
+            ],
+            "beam": true
+          },
+          {
+            "shot": 14,
+            "time": 104.13333333333334,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 91,
+            "hpAfter": 72.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6666666666666663,
+            "from": [
+              355.27252934557544,
+              759.6776530319,
+              1.4843764398508787
+            ],
+            "to": [
+              356.9984280968859,
+              732.6089050680673,
+              4.091666425218435
+            ],
+            "beam": true
+          }
+        ]
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "openT": 1.6696310544818543e-116,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 2.060146032922573e-102,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": true,
+          "openT": 1.8323636186717213e-90,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "openT": 0.5903741224157817,
+          "disabled": true,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        }
+      ]
+    },
+    {
+      "id": "12-active-drone-defence-60",
+      "mission": "sample_zero",
+      "phase": "M3_STABILIZE",
+      "player": [
+        366.82999410783265,
+        766.3121063754206
+      ],
+      "camera": [
+        366.82999410783265,
+        766.3121063754206,
+        1.62
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": true,
+        "state": "defence",
+        "t": 61.68333333333111,
+        "duration": 90,
+        "transferT": 0,
+        "transferDuration": 3.5,
+        "stage": 2,
+        "spawnT": 2.5166666666666755,
+        "pausedWarned": false
+      },
+      "enemyTypes": [
+        "drone",
+        "drone",
+        "drone"
+      ],
+      "turret": {
+        "active": true,
+        "shots": 31,
+        "events": [
+          {
+            "shot": 28,
+            "time": 128.91666666666666,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 11.734263174272726,
+            "hpAfter": -2.2657368257272736,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0,
+            "from": [
+              355.852337097855,
+              759.8261298799465,
+              1.515160654620808
+            ],
+            "to": [
+              363.6119573901652,
+              741.4280444652779,
+              3.9228132847616717
+            ],
+            "beam": true
+          },
+          {
+            "shot": 29,
+            "time": 130.53333333333333,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 91,
+            "hpAfter": 72.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.5999999999999994,
+            "from": [
+              355.2989766791839,
+              759.6812872571696,
+              1.4880843580332166
+            ],
+            "to": [
+              356.9973645277541,
+              732.9655635736269,
+              4.1394924921413
+            ],
+            "beam": true
+          },
+          {
+            "shot": 30,
+            "time": 133.05,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 91,
+            "hpAfter": 72.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.7333333333333332,
+            "from": [
+              355.53267042901416,
+              759.7229600707617,
+              1.482058989716534
+            ],
+            "to": [
+              363.2085225976653,
+              733.7007738689241,
+              4.124478657608521
+            ],
+            "beam": true
+          },
+          {
+            "shot": 31,
+            "time": 134.15,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 0.18738902910106603,
+            "hpAfter": -18.712610970898936,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.7333333333333332,
+            "from": [
+              355.8316196885997,
+              759.8221265821379,
+              1.5462702639531845
+            ],
+            "to": [
+              362.5112796385448,
+              742.3292099944618,
+              4.01691484261112
+            ],
+            "beam": true
+          }
+        ]
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "openT": 1.716155415338919e-159,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 2.1175521150606923e-145,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": true,
+          "openT": 1.883422531350427e-133,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "openT": 0.006892257178108536,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        }
+      ]
+    },
+    {
+      "id": "13-defence-89",
+      "mission": "sample_zero",
+      "phase": "M3_STABILIZE",
+      "player": [
+        366.82999410783265,
+        766.3121063754206
+      ],
+      "camera": [
+        366.82999410783265,
+        766.3121063754206,
+        1.62
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": true,
+        "state": "defence",
+        "t": 89.03333333332957,
+        "duration": 90,
+        "transferT": 0,
+        "transferDuration": 3.5,
+        "stage": 2,
+        "spawnT": -0.7499999999999888,
+        "pausedWarned": false
+      },
+      "enemyTypes": [
+        "drone",
+        "drone"
+      ],
+      "turret": {
+        "active": true,
+        "shots": 48,
+        "events": [
+          {
+            "shot": 45,
+            "time": 157.28333333333333,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 105,
+            "hpAfter": 91,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0,
+            "from": [
+              355.51099451047656,
+              759.7197356042022,
+              1.498553606933705
+            ],
+            "to": [
+              363.20825621386393,
+              733.1991895543631,
+              4.164539835537248
+            ],
+            "beam": true
+          },
+          {
+            "shot": 46,
+            "time": 158.38333333333333,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 31.92606961313736,
+            "hpAfter": 17.92606961313736,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0,
+            "from": [
+              355.83956606225877,
+              759.8223202946142,
+              1.52448119763294
+            ],
+            "to": [
+              362.76946772526327,
+              741.8474319680861,
+              3.879454781117891
+            ],
+            "beam": true
+          },
+          {
+            "shot": 47,
+            "time": 160.13333333333333,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 91,
+            "hpAfter": 72.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6333333333333329,
+            "from": [
+              355.2914892899448,
+              759.678681068751,
+              1.47138747316031
+            ],
+            "to": [
+              356.9992995905051,
+              733.4718965186312,
+              3.8508462411673614
+            ],
+            "beam": true
+          },
+          {
+            "shot": 48,
+            "time": 162.25,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 105,
+            "hpAfter": 91,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0,
+            "from": [
+              355.53331040442674,
+              759.7250171645388,
+              1.5000662130057076
+            ],
+            "to": [
+              363.2032800372807,
+              733.8340040957437,
+              4.16070790726954
+            ],
+            "beam": true
+          }
+        ]
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "openT": 1.4927037961915757e-198,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 1.841836731413029e-184,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": true,
+          "openT": 1.6381919360283066e-172,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "openT": 0.8100146875199477,
+          "disabled": true,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        }
+      ]
+    },
+    {
+      "id": "14-transfer-start",
+      "mission": "sample_zero",
+      "phase": "M3_STABILIZE",
+      "player": [
+        366.82999410783265,
+        766.3121063754206
+      ],
+      "camera": [
+        366.82999410783265,
+        766.3121063754206,
+        1.62
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": true,
+        "state": "transfer",
+        "t": 90,
+        "duration": 90,
+        "transferT": 0,
+        "transferDuration": 3.5,
+        "stage": 2,
+        "spawnT": 3.5,
+        "pausedWarned": false
+      },
+      "enemyTypes": [
+        "drone"
+      ],
+      "turret": {
+        "active": true,
+        "shots": 48,
+        "events": [
+          {
+            "shot": 45,
+            "time": 157.28333333333333,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 105,
+            "hpAfter": 91,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0,
+            "from": [
+              355.51099451047656,
+              759.7197356042022,
+              1.498553606933705
+            ],
+            "to": [
+              363.20825621386393,
+              733.1991895543631,
+              4.164539835537248
+            ],
+            "beam": true
+          },
+          {
+            "shot": 46,
+            "time": 158.38333333333333,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 31.92606961313736,
+            "hpAfter": 17.92606961313736,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0,
+            "from": [
+              355.83956606225877,
+              759.8223202946142,
+              1.52448119763294
+            ],
+            "to": [
+              362.76946772526327,
+              741.8474319680861,
+              3.879454781117891
+            ],
+            "beam": true
+          },
+          {
+            "shot": 47,
+            "time": 160.13333333333333,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 91,
+            "hpAfter": 72.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6333333333333329,
+            "from": [
+              355.2914892899448,
+              759.678681068751,
+              1.47138747316031
+            ],
+            "to": [
+              356.9992995905051,
+              733.4718965186312,
+              3.8508462411673614
+            ],
+            "beam": true
+          },
+          {
+            "shot": 48,
+            "time": 162.25,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 105,
+            "hpAfter": 91,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0,
+            "from": [
+              355.53331040442674,
+              759.7250171645388,
+              1.5000662130057076
+            ],
+            "to": [
+              363.2032800372807,
+              733.8340040957437,
+              4.16070790726954
+            ],
+            "beam": true
+          }
+        ]
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "openT": 5.883038243895596e-200,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 7.259039574736804e-186,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": true,
+          "openT": 6.456435519950266e-174,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "openT": 0.11045915130609818,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        }
+      ]
+    },
+    {
+      "id": "15-transfer-mid",
+      "mission": "sample_zero",
+      "phase": "M3_STABILIZE",
+      "player": [
+        366.82999410783265,
+        766.3121063754206
+      ],
+      "camera": [
+        366.82999410783265,
+        766.3121063754206,
+        1.62
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": true,
+        "state": "transfer",
+        "t": 90,
+        "duration": 90,
+        "transferT": 1.6333333333333324,
+        "transferDuration": 3.5,
+        "stage": 2,
+        "spawnT": 3.5,
+        "pausedWarned": false
+      },
+      "enemyTypes": [
+        "drone"
+      ],
+      "turret": {
+        "active": true,
+        "shots": 49,
+        "events": [
+          {
+            "shot": 46,
+            "time": 158.38333333333333,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 31.92606961313736,
+            "hpAfter": 17.92606961313736,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0,
+            "from": [
+              355.83956606225877,
+              759.8223202946142,
+              1.52448119763294
+            ],
+            "to": [
+              362.76946772526327,
+              741.8474319680861,
+              3.879454781117891
+            ],
+            "beam": true
+          },
+          {
+            "shot": 47,
+            "time": 160.13333333333333,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 91,
+            "hpAfter": 72.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6333333333333329,
+            "from": [
+              355.2914892899448,
+              759.678681068751,
+              1.47138747316031
+            ],
+            "to": [
+              356.9992995905051,
+              733.4718965186312,
+              3.8508462411673614
+            ],
+            "beam": true
+          },
+          {
+            "shot": 48,
+            "time": 162.25,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 105,
+            "hpAfter": 91,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0,
+            "from": [
+              355.53331040442674,
+              759.7250171645388,
+              1.5000662130057076
+            ],
+            "to": [
+              363.2032800372807,
+              733.8340040957437,
+              4.16070790726954
+            ],
+            "beam": true
+          },
+          {
+            "shot": 49,
+            "time": 164.81666666666666,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 91,
+            "hpAfter": 72.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6999999999999997,
+            "from": [
+              355.2677072552727,
+              759.6772389089999,
+              1.485825655114728
+            ],
+            "to": [
+              356.99897525702136,
+              732.4140428417636,
+              4.09721977451858
+            ],
+            "beam": true
+          }
+        ]
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "openT": 2.7347399417971713e-202,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 3.374376409114398e-188,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": true,
+          "openT": 3.001284602622981e-176,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "openT": 0.8614877771431192,
+          "disabled": true,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": true,
+          "openT": 0,
+          "disabled": false,
+          "forceOpen": false
+        }
+      ]
+    },
+    {
+      "id": "16-transfer-complete",
+      "mission": "break_contact",
+      "phase": "M4_BREAK_CONTACT",
+      "player": [
+        366.82999410783265,
+        766.3121063754206
+      ],
+      "camera": [
+        366.82999410783265,
+        766.3121063754206,
+        1.62
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "enemyTypes": [],
+      "turret": {
+        "active": true,
+        "shots": 50,
+        "events": [
+          {
+            "shot": 47,
+            "time": 160.13333333333333,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 91,
+            "hpAfter": 72.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6333333333333329,
+            "from": [
+              355.2914892899448,
+              759.678681068751,
+              1.47138747316031
+            ],
+            "to": [
+              356.9992995905051,
+              733.4718965186312,
+              3.8508462411673614
+            ],
+            "beam": true
+          },
+          {
+            "shot": 48,
+            "time": 162.25,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 105,
+            "hpAfter": 91,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0,
+            "from": [
+              355.53331040442674,
+              759.7250171645388,
+              1.5000662130057076
+            ],
+            "to": [
+              363.2032800372807,
+              733.8340040957437,
+              4.16070790726954
+            ],
+            "beam": true
+          },
+          {
+            "shot": 49,
+            "time": 164.81666666666666,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 91,
+            "hpAfter": 72.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6999999999999997,
+            "from": [
+              355.2677072552727,
+              759.6772389089999,
+              1.485825655114728
+            ],
+            "to": [
+              356.99897525702136,
+              732.4140428417636,
+              4.09721977451858
+            ],
+            "beam": true
+          },
+          {
+            "shot": 50,
+            "time": 165.91666666666666,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 9.09368298162958,
+            "hpAfter": -9.806317018370422,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6999999999999997,
+            "from": [
+              355.19736251853385,
+              759.6724019334376,
+              1.5065838592217644
+            ],
+            "to": [
+              356.9999088278979,
+              738.4140427691327,
+              3.83287235697619
+            ],
+            "beam": true
+          }
+        ]
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "openT": 4.739995525170351e-205,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 5.84864719126881e-191,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": false,
+          "openT": 5.2019847915947543e-179,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "openT": 0.008733164435361552,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": false,
+          "openT": 0.15161837037037038,
+          "disabled": false,
+          "forceOpen": true
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": false,
+          "openT": 0.15161837037037038,
+          "disabled": false,
+          "forceOpen": true
+        }
+      ]
+    },
+    {
+      "id": "17-M4-north-access-unlocked",
+      "mission": "break_contact",
+      "phase": "M4_BREAK_CONTACT",
+      "player": [
+        360.2199552282478,
+        742.7829545417717
+      ],
+      "camera": [
+        360.2199552282478,
+        742.7829545417717,
+        1.6280774405792002
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "enemyTypes": [],
+      "turret": {
+        "active": true,
+        "shots": 50,
+        "events": [
+          {
+            "shot": 47,
+            "time": 160.13333333333333,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 91,
+            "hpAfter": 72.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6333333333333329,
+            "from": [
+              355.2914892899448,
+              759.678681068751,
+              1.47138747316031
+            ],
+            "to": [
+              356.9992995905051,
+              733.4718965186312,
+              3.8508462411673614
+            ],
+            "beam": true
+          },
+          {
+            "shot": 48,
+            "time": 162.25,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 105,
+            "hpAfter": 91,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0,
+            "from": [
+              355.53331040442674,
+              759.7250171645388,
+              1.5000662130057076
+            ],
+            "to": [
+              363.2032800372807,
+              733.8340040957437,
+              4.16070790726954
+            ],
+            "beam": true
+          },
+          {
+            "shot": 49,
+            "time": 164.81666666666666,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 91,
+            "hpAfter": 72.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6999999999999997,
+            "from": [
+              355.2677072552727,
+              759.6772389089999,
+              1.485825655114728
+            ],
+            "to": [
+              356.99897525702136,
+              732.4140428417636,
+              4.09721977451858
+            ],
+            "beam": true
+          },
+          {
+            "shot": 50,
+            "time": 165.91666666666666,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 9.09368298162958,
+            "hpAfter": -9.806317018370422,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6999999999999997,
+            "from": [
+              355.19736251853385,
+              759.6724019334376,
+              1.5065838592217644
+            ],
+            "to": [
+              356.9999088278979,
+              738.4140427691327,
+              3.83287235697619
+            ],
+            "beam": true
+          }
+        ]
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "openT": 7.79735397005698e-212,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 9.621100305714625e-198,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": false,
+          "openT": 8.557332291038323e-186,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "openT": 1.4366168495228605e-9,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": false,
+          "openT": 0.9999998604401241,
+          "disabled": true,
+          "forceOpen": true
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": false,
+          "openT": 0.9999998604401241,
+          "disabled": true,
+          "forceOpen": true
+        }
+      ]
+    },
+    {
+      "id": "18-M4-native-evacuation",
+      "mission": "break_contact",
+      "phase": "M4_BREAK_CONTACT",
+      "player": [
+        424.3052094197247,
+        751.9954071378813
+      ],
+      "camera": [
+        424.3052094197247,
+        751.9954071378813,
+        1.6310198260160969
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "enemyTypes": [
+        "drone",
+        "drone",
+        "drone",
+        "drone"
+      ],
+      "turret": {
+        "active": true,
+        "shots": 50,
+        "events": [
+          {
+            "shot": 47,
+            "time": 160.13333333333333,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 91,
+            "hpAfter": 72.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6333333333333329,
+            "from": [
+              355.2914892899448,
+              759.678681068751,
+              1.47138747316031
+            ],
+            "to": [
+              356.9992995905051,
+              733.4718965186312,
+              3.8508462411673614
+            ],
+            "beam": true
+          },
+          {
+            "shot": 48,
+            "time": 162.25,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 105,
+            "hpAfter": 91,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0,
+            "from": [
+              355.53331040442674,
+              759.7250171645388,
+              1.5000662130057076
+            ],
+            "to": [
+              363.2032800372807,
+              733.8340040957437,
+              4.16070790726954
+            ],
+            "beam": true
+          },
+          {
+            "shot": 49,
+            "time": 164.81666666666666,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 91,
+            "hpAfter": 72.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6999999999999997,
+            "from": [
+              355.2677072552727,
+              759.6772389089999,
+              1.485825655114728
+            ],
+            "to": [
+              356.99897525702136,
+              732.4140428417636,
+              4.09721977451858
+            ],
+            "beam": true
+          },
+          {
+            "shot": 50,
+            "time": 165.91666666666666,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 9.09368298162958,
+            "hpAfter": -9.806317018370422,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6999999999999997,
+            "from": [
+              355.19736251853385,
+              759.6724019334376,
+              1.5065838592217644
+            ],
+            "to": [
+              356.9999088278979,
+              738.4140427691327,
+              3.83287235697619
+            ],
+            "beam": true
+          }
+        ]
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "openT": 7.068673596688299e-230,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 8.721986710268291e-216,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": false,
+          "openT": 7.75763022379611e-204,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "openT": 1.3023617539714623e-27,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": false,
+          "openT": 0.999999999999999,
+          "disabled": true,
+          "forceOpen": true
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": false,
+          "openT": 0.999999999999999,
+          "disabled": true,
+          "forceOpen": true
+        }
+      ]
+    },
+    {
+      "id": "19-power-service",
+      "mission": "break_contact",
+      "phase": "M4_BREAK_CONTACT",
+      "player": [
+        424.3052094197247,
+        751.9954071378813
+      ],
+      "camera": [
+        424.3052094197247,
+        751.9954071378813,
+        1.6200000748290797
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "enemyTypes": [],
+      "turret": {
+        "active": true,
+        "shots": 50,
+        "events": [
+          {
+            "shot": 47,
+            "time": 160.13333333333333,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 91,
+            "hpAfter": 72.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6333333333333329,
+            "from": [
+              355.2914892899448,
+              759.678681068751,
+              1.47138747316031
+            ],
+            "to": [
+              356.9992995905051,
+              733.4718965186312,
+              3.8508462411673614
+            ],
+            "beam": true
+          },
+          {
+            "shot": 48,
+            "time": 162.25,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 105,
+            "hpAfter": 91,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0,
+            "from": [
+              355.53331040442674,
+              759.7250171645388,
+              1.5000662130057076
+            ],
+            "to": [
+              363.2032800372807,
+              733.8340040957437,
+              4.16070790726954
+            ],
+            "beam": true
+          },
+          {
+            "shot": 49,
+            "time": 164.81666666666666,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 91,
+            "hpAfter": 72.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6999999999999997,
+            "from": [
+              355.2677072552727,
+              759.6772389089999,
+              1.485825655114728
+            ],
+            "to": [
+              356.99897525702136,
+              732.4140428417636,
+              4.09721977451858
+            ],
+            "beam": true
+          },
+          {
+            "shot": 50,
+            "time": 165.91666666666666,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 9.09368298162958,
+            "hpAfter": -9.806317018370422,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6999999999999997,
+            "from": [
+              355.19736251853385,
+              759.6724019334376,
+              1.5065838592217644
+            ],
+            "to": [
+              356.9999088278979,
+              738.4140427691327,
+              3.83287235697619
+            ],
+            "beam": true
+          }
+        ]
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "openT": 1.0394200312109547e-232,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 1.2825330770479998e-218,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": false,
+          "openT": 1.1407283331230563e-206,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "openT": 1.915070594849908e-30,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": false,
+          "openT": 0.999999999999999,
+          "disabled": true,
+          "forceOpen": true
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": false,
+          "openT": 0.999999999999999,
+          "disabled": true,
+          "forceOpen": true
+        }
+      ]
+    },
+    {
+      "id": "20-emergency-exit",
+      "mission": "break_contact",
+      "phase": "M4_BREAK_CONTACT",
+      "player": [
+        443.1985422393237,
+        751.9998130985553
+      ],
+      "camera": [
+        443.1985422393237,
+        751.9998130985553,
+        1.6200054184654076
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 0,
+        "pausedWarned": false
+      },
+      "enemyTypes": [],
+      "turret": {
+        "active": true,
+        "shots": 50,
+        "events": [
+          {
+            "shot": 47,
+            "time": 160.13333333333333,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 91,
+            "hpAfter": 72.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6333333333333329,
+            "from": [
+              355.2914892899448,
+              759.678681068751,
+              1.47138747316031
+            ],
+            "to": [
+              356.9992995905051,
+              733.4718965186312,
+              3.8508462411673614
+            ],
+            "beam": true
+          },
+          {
+            "shot": 48,
+            "time": 162.25,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 105,
+            "hpAfter": 91,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0,
+            "from": [
+              355.53331040442674,
+              759.7250171645388,
+              1.5000662130057076
+            ],
+            "to": [
+              363.2032800372807,
+              733.8340040957437,
+              4.16070790726954
+            ],
+            "beam": true
+          },
+          {
+            "shot": 49,
+            "time": 164.81666666666666,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 91,
+            "hpAfter": 72.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6999999999999997,
+            "from": [
+              355.2677072552727,
+              759.6772389089999,
+              1.485825655114728
+            ],
+            "to": [
+              356.99897525702136,
+              732.4140428417636,
+              4.09721977451858
+            ],
+            "beam": true
+          },
+          {
+            "shot": 50,
+            "time": 165.91666666666666,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 9.09368298162958,
+            "hpAfter": -9.806317018370422,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6999999999999997,
+            "from": [
+              355.19736251853385,
+              759.6724019334376,
+              1.5065838592217644
+            ],
+            "to": [
+              356.9999088278979,
+              738.4140427691327,
+              3.83287235697619
+            ],
+            "beam": true
+          }
+        ]
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "openT": 5.408778445943725e-240,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 6.673853740595487e-226,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": false,
+          "openT": 5.935951430227037e-214,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "openT": 9.965357838849052e-38,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": false,
+          "openT": 0.999999999999999,
+          "disabled": true,
+          "forceOpen": true
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": false,
+          "openT": 0.999999999999999,
+          "disabled": true,
+          "forceOpen": true
+        }
+      ]
+    },
+    {
+      "id": "21-emergency-evacuated",
+      "mission": "break_contact",
+      "phase": "M4_REACH_LZ",
+      "player": [
+        455.15854223804985,
+        751.9999877147011
+      ],
+      "camera": [
+        455.15854223804985,
+        751.9999877147011,
+        2.5141678554886155
+      ],
+      "eye": 1.62,
+      "exposure": 0.78,
+      "fog": [
+        40,
+        280
+      ],
+      "solids": 306,
+      "map": 28,
+      "slots": 8,
+      "fixtures": 32,
+      "encounter": {
+        "active": false,
+        "t": 0,
+        "duration": 0,
+        "stage": -1,
+        "spawnT": 4.7666666666666675,
+        "pausedWarned": false
+      },
+      "enemyTypes": [],
+      "turret": {
+        "active": true,
+        "shots": 50,
+        "events": [
+          {
+            "shot": 47,
+            "time": 160.13333333333333,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 91,
+            "hpAfter": 72.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6333333333333329,
+            "from": [
+              355.2914892899448,
+              759.678681068751,
+              1.47138747316031
+            ],
+            "to": [
+              356.9992995905051,
+              733.4718965186312,
+              3.8508462411673614
+            ],
+            "beam": true
+          },
+          {
+            "shot": 48,
+            "time": 162.25,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 105,
+            "hpAfter": 91,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0,
+            "from": [
+              355.53331040442674,
+              759.7250171645388,
+              1.5000662130057076
+            ],
+            "to": [
+              363.2032800372807,
+              733.8340040957437,
+              4.16070790726954
+            ],
+            "beam": true
+          },
+          {
+            "shot": 49,
+            "time": 164.81666666666666,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 91,
+            "hpAfter": 72.1,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6999999999999997,
+            "from": [
+              355.2677072552727,
+              759.6772389089999,
+              1.485825655114728
+            ],
+            "to": [
+              356.99897525702136,
+              732.4140428417636,
+              4.09721977451858
+            ],
+            "beam": true
+          },
+          {
+            "shot": 50,
+            "time": 165.91666666666666,
+            "target": "drone",
+            "rawDamage": 14,
+            "hpBefore": 9.09368298162958,
+            "hpAfter": -9.806317018370422,
+            "shieldBefore": 0,
+            "shieldAfter": 0,
+            "markedBefore": 0.6999999999999997,
+            "from": [
+              355.19736251853385,
+              759.6724019334376,
+              1.5065838592217644
+            ],
+            "to": [
+              356.9999088278979,
+              738.4140427691327,
+              3.83287235697619
+            ],
+            "beam": true
+          }
+        ]
+      },
+      "doors": [
+        {
+          "id": "front",
+          "locked": true,
+          "openT": 2.807352629295824e-243,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "bio_lab",
+          "locked": false,
+          "openT": 3.463972694286886e-229,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_access",
+          "locked": false,
+          "openT": 3.0809745715351777e-217,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_security",
+          "locked": false,
+          "openT": 5.172382971564904e-41,
+          "disabled": false,
+          "forceOpen": false
+        },
+        {
+          "id": "lab_emergency",
+          "locked": false,
+          "openT": 0.999999999999999,
+          "disabled": true,
+          "forceOpen": true
+        },
+        {
+          "id": "lab_emergency_exit",
+          "locked": false,
+          "openT": 0.999999999999999,
+          "disabled": true,
+          "forceOpen": true
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "transferStart": {
+    "mission": "sample_zero",
+    "phase": "M3_STABILIZE",
+    "player": [
+      366.82999410783265,
+      766.3121063754206
+    ],
+    "camera": [
+      366.82999410783265,
+      766.3121063754206,
+      1.62
+    ],
+    "eye": 1.62,
+    "exposure": 0.78,
+    "fog": [
+      40,
+      280
+    ],
+    "solids": 306,
+    "map": 28,
+    "slots": 8,
+    "fixtures": 32,
+    "encounter": {
+      "active": true,
+      "state": "transfer",
+      "t": 90,
+      "duration": 90,
+      "transferT": 0,
+      "transferDuration": 3.5,
+      "stage": 2,
+      "spawnT": 3.5,
+      "pausedWarned": false
+    },
+    "enemyTypes": [
+      "drone"
+    ],
+    "turret": {
+      "active": true,
+      "shots": 48,
+      "events": [
+        {
+          "shot": 45,
+          "time": 157.28333333333333,
+          "target": "drone",
+          "rawDamage": 14,
+          "hpBefore": 105,
+          "hpAfter": 91,
+          "shieldBefore": 0,
+          "shieldAfter": 0,
+          "markedBefore": 0,
+          "from": [
+            355.51099451047656,
+            759.7197356042022,
+            1.498553606933705
+          ],
+          "to": [
+            363.20825621386393,
+            733.1991895543631,
+            4.164539835537248
+          ],
+          "beam": true
+        },
+        {
+          "shot": 46,
+          "time": 158.38333333333333,
+          "target": "drone",
+          "rawDamage": 14,
+          "hpBefore": 31.92606961313736,
+          "hpAfter": 17.92606961313736,
+          "shieldBefore": 0,
+          "shieldAfter": 0,
+          "markedBefore": 0,
+          "from": [
+            355.83956606225877,
+            759.8223202946142,
+            1.52448119763294
+          ],
+          "to": [
+            362.76946772526327,
+            741.8474319680861,
+            3.879454781117891
+          ],
+          "beam": true
+        },
+        {
+          "shot": 47,
+          "time": 160.13333333333333,
+          "target": "drone",
+          "rawDamage": 14,
+          "hpBefore": 91,
+          "hpAfter": 72.1,
+          "shieldBefore": 0,
+          "shieldAfter": 0,
+          "markedBefore": 0.6333333333333329,
+          "from": [
+            355.2914892899448,
+            759.678681068751,
+            1.47138747316031
+          ],
+          "to": [
+            356.9992995905051,
+            733.4718965186312,
+            3.8508462411673614
+          ],
+          "beam": true
+        },
+        {
+          "shot": 48,
+          "time": 162.25,
+          "target": "drone",
+          "rawDamage": 14,
+          "hpBefore": 105,
+          "hpAfter": 91,
+          "shieldBefore": 0,
+          "shieldAfter": 0,
+          "markedBefore": 0,
+          "from": [
+            355.53331040442674,
+            759.7250171645388,
+            1.5000662130057076
+          ],
+          "to": [
+            363.2032800372807,
+            733.8340040957437,
+            4.16070790726954
+          ],
+          "beam": true
+        }
+      ]
+    },
+    "doors": [
+      {
+        "id": "front",
+        "locked": true,
+        "openT": 5.883038243895596e-200,
+        "disabled": false,
+        "forceOpen": false
+      },
+      {
+        "id": "bio_lab",
+        "locked": false,
+        "openT": 7.259039574736804e-186,
+        "disabled": false,
+        "forceOpen": false
+      },
+      {
+        "id": "lab_access",
+        "locked": true,
+        "openT": 6.456435519950266e-174,
+        "disabled": false,
+        "forceOpen": false
+      },
+      {
+        "id": "lab_security",
+        "locked": false,
+        "openT": 0.11045915130609818,
+        "disabled": false,
+        "forceOpen": false
+      },
+      {
+        "id": "lab_emergency",
+        "locked": true,
+        "openT": 0,
+        "disabled": false,
+        "forceOpen": false
+      },
+      {
+        "id": "lab_emergency_exit",
+        "locked": true,
+        "openT": 0,
+        "disabled": false,
+        "forceOpen": false
+      }
+    ]
+  },
+  "passed": true
+}

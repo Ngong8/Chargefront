@@ -1,0 +1,62 @@
+{
+  "name": "edge",
+  "baseline": false,
+  "tag": "r1-drone",
+  "version": "158.0.4370.61",
+  "sourceHashes": {
+    "html": "afc4fc49ab79cceb478ed97350591d402c65c2204878a6977cc5d5955bdfb13b",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "actual-drone-motion-and-arc",
+      "pass": false,
+      "message": "The expression evaluated to a falsy value:\n\n  assert(Math.abs(r.ratio-.75)<1e-6)\n"
+    }
+  ],
+  "data": {
+    "actual-drone-motion-and-arc": {
+      "distances": [
+        0.13333333333332575,
+        0.07999999999998408
+      ],
+      "ratio": 0.5999999999999147,
+      "baseSpeed": 8,
+      "transient": {
+        "slow": 1.9833333333333334,
+        "stun": 0
+      },
+      "hit": {
+        "id": 1,
+        "kind": "enemy",
+        "mechanism": "hitscan",
+        "origin": [
+          400,
+          420,
+          4.981914806365967
+        ],
+        "muzzle": [
+          400,
+          420,
+          4.981914806365967
+        ],
+        "position": [
+          407.20703125,
+          420,
+          4.981914806365967
+        ],
+        "range": 72,
+        "primaryDamage": 42,
+        "chainTargets": 2
+      },
+      "damage": [
+        42,
+        30.23999999999978
+      ],
+      "secondaryStun": 0.65
+    }
+  },
+  "passed": false
+}

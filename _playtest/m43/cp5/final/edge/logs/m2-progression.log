@@ -1,0 +1,19 @@
+Relay approach {"phase":"MOVE_R1","pos":[211.2,575],"prompt":"HOLD [E] — ACTIVATE RELAY ALPHA"}
+Relay 1 {"phase":"MOVE_R2","relays":[true,false,false],"objective":"Advance to RELAY BETA and power it up"}
+Relay approach {"phase":"MOVE_R2","pos":[251.2,748],"prompt":"HOLD [E] — ACTIVATE RELAY BETA"}
+Relay 2 {"phase":"MOVE_R3","relays":[true,true,false],"objective":"Advance to RELAY GAMMA and power it up"}
+Former side entry blocked by wall [391.5,644]
+Relay approach {"phase":"MOVE_R3","pos":[581.2,585],"prompt":"HOLD [E] — ACTIVATE RELAY GAMMA"}
+Relay 3 {"phase":"M2_CONFIRM","relays":[true,true,true],"objective":"RELAY GAMMA ONLINE — return through the front entrance to the facility command terminal"}
+Return W {"distance":0.9872378693438464,"pos":[505.9615732306107,604.7763584724622],"blocked":false}
+Return W {"distance":0.8495138259769521,"pos":[455.8456340685349,600.0810972419947],"blocked":false}
+Return W {"distance":0.2931297756961346,"pos":[400.2931295786648,600.000339869795],"blocked":false}
+Return W {"distance":0.5272524138013212,"pos":[360.51160012426664,609.8724836453247],"blocked":false}
+Return W {"distance":0.8421889975889485,"pos":[360.01598874998837,627.1579627873225],"blocked":false}
+Return W {"distance":0.9416654397752051,"pos":[381.31525934094185,647.3535759671086],"blocked":false}
+Front-return FOLLOW [{"x":380.30188714386895,"y":642.5085667050095,"mode":"FOLLOW","solid":false},{"x":376.5447976604866,"y":646.5070470649599,"mode":"FOLLOW","solid":false},{"x":375.82963287621493,"y":642.0142830667053,"mode":"FOLLOW","solid":false}]
+Canonical return counters {"shadowRefresh":598,"sceneObjectsRemoved":1}
+Temporary save migration {"allOnline":false,"phase":"MOVE_R3","savedPhase":6,"position":[391.55,644]}
+Temporary save migration {"allOnline":true,"phase":"M2_CONFIRM","savedPhase":18,"position":[391.55,644]}
+East hostile -> FRONT -> Hall {"crossedFront":true,"enemySamples":[[396,627],[397,622],[398,618],[398,613],[397,610],[393,610],[388,610],[384,610],[379,610],[375,610],[371,610],[366,610]],"end":{"x":360.200871160667,"y":620.811850022094}}
+PASS canonical M2 front-entry progression

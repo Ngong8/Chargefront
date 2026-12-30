@@ -1,0 +1,206 @@
+{
+  "name": "firefox",
+  "baseline": false,
+  "tag": "cp4mr6",
+  "version": "155.0",
+  "sourceHashes": {
+    "html": "2c7ef849afe1126ac89b425a73e94214d7586979a0ae79e16db5d6356b0ad037",
+    "support": "83bd06e3a86985cdc3ede4b47f8635b2744db9744809bf4fb60bc560a0c0ce52",
+    "formation": "a5097f57ac22e58f60b7dd45ca0b69f08606319446c224cff52b65e80984047c"
+  },
+  "errors": [],
+  "checks": [
+    {
+      "key": "noMenuWind",
+      "pass": true
+    },
+    {
+      "key": "decoded",
+      "pass": true
+    },
+    {
+      "key": "tGiveCartridge",
+      "pass": true
+    },
+    {
+      "key": "acidImpact",
+      "pass": true
+    },
+    {
+      "key": "runnerArm",
+      "pass": true
+    },
+    {
+      "key": "ambush",
+      "pass": true
+    },
+    {
+      "key": "modes",
+      "pass": true
+    },
+    {
+      "key": "pageErrors",
+      "pass": true
+    }
+  ],
+  "data": {
+    "noMenuWind": {
+      "requests": [
+        {
+          "k": "uiClick",
+          "v": 0.5,
+          "p": 0,
+          "pos": false,
+          "t": 6107
+        },
+        {
+          "k": "uiClick",
+          "v": 0.5,
+          "p": 0,
+          "pos": false,
+          "t": 6881
+        }
+      ],
+      "windFile": false
+    },
+    "decoded": {
+      "cartridgeGive": 1,
+      "acidImpact": 2,
+      "runnerArm": 1,
+      "ambushAlert": 1
+    },
+    "tGiveCartridge": {
+      "give": [
+        {
+          "k": "cartridgeGive",
+          "v": 0.7,
+          "p": 1.0128,
+          "pos": false,
+          "t": 25374
+        }
+      ],
+      "started": 1
+    },
+    "acidImpact": {
+      "acid": [
+        {
+          "k": "acidImpact",
+          "v": 0.66,
+          "p": 1.0038,
+          "pos": false,
+          "t": 26346
+        },
+        {
+          "k": "acidImpact",
+          "v": 0.66,
+          "p": 0.9969,
+          "pos": false,
+          "t": 28826
+        },
+        {
+          "k": "acidImpact",
+          "v": 0.66,
+          "p": 0.9762,
+          "pos": false,
+          "t": 31295
+        }
+      ]
+    },
+    "runnerArm": {
+      "arm": [
+        {
+          "k": "runnerArm",
+          "v": 0.7,
+          "p": 1,
+          "pos": false,
+          "t": 33263
+        },
+        {
+          "k": "runnerArm",
+          "v": 0.7,
+          "p": 1.035,
+          "pos": false,
+          "t": 33762
+        },
+        {
+          "k": "runnerArm",
+          "v": 0.7,
+          "p": 1.07,
+          "pos": false,
+          "t": 34134
+        },
+        {
+          "k": "runnerArm",
+          "v": 0.7,
+          "p": 1.105,
+          "pos": false,
+          "t": 34488
+        },
+        {
+          "k": "runnerArm",
+          "v": 0.7,
+          "p": 1.14,
+          "pos": false,
+          "t": 34762
+        },
+        {
+          "k": "runnerArm",
+          "v": 0.7,
+          "p": 1.175,
+          "pos": false,
+          "t": 34985
+        },
+        {
+          "k": "runnerArm",
+          "v": 0.7,
+          "p": 1.21,
+          "pos": false,
+          "t": 35127
+        }
+      ]
+    },
+    "ambush": {
+      "alert": [
+        {
+          "k": "ambushAlert",
+          "v": 0.9,
+          "p": 0,
+          "pos": false,
+          "t": 39610
+        }
+      ],
+      "give": [],
+      "roar": 1
+    },
+    "modes": {
+      "modes": {
+        "music": {
+          "cartridgeGive": false,
+          "acidImpact": false,
+          "runnerArm": false,
+          "ambushAlert": false
+        },
+        "highlights": {
+          "cartridgeGive": true,
+          "acidImpact": false,
+          "runnerArm": true,
+          "ambushAlert": true
+        },
+        "full": {
+          "cartridgeGive": true,
+          "acidImpact": true,
+          "runnerArm": true,
+          "ambushAlert": true
+        }
+      },
+      "priority": {
+        "cartridgeGive": 3,
+        "acidImpact": 1,
+        "runnerArm": 3,
+        "ambushAlert": 3
+      }
+    },
+    "pageErrors": []
+  },
+  "passed": true
+}
